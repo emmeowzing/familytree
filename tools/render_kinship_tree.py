@@ -72,7 +72,9 @@ def render_kinship_tree(graph, destination, generation_links):
     ax.set(xlim=(-0.1, 10.1), ylim=(5.2, -0.1))
     ax.axis("off")
     # Draw edges first so parentage ends beneath the corresponding person card.
-    for a, b, edge in graph.subgraph(positions).edges(data=True):
+    edges = sorted(tuple(sorted((a, b))) for a, b in graph.edges if a in positions and b in positions)
+    for a, b in edges:
+        edge = graph[a][b]
         x, y = positions[a]
         u, v = positions[b]
         color = "#875AB5" if edge["kind"] == "spouse" else "#73879B"
