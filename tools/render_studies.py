@@ -80,4 +80,10 @@ for e in couples.get('extra_edges',[]):
         generation_links.append((e['b'],e['a'],1))
 nx.write_graphml(G,network/'kinship-network.graphml')
 from render_kinship_tree import render_kinship_tree
-render_kinship_tree(G, network, generation_links)
+render_kinship_tree(G, network, generation_links, {
+    "fackler-allis":"pearl-allis",
+    "clement-allis-household":"clement-allis",
+    "oliver-allis-household":"oliver-allis",
+    "james-allis-household":"james-allis",
+    "thomas-allis-household":"thomas-allis",
+})
