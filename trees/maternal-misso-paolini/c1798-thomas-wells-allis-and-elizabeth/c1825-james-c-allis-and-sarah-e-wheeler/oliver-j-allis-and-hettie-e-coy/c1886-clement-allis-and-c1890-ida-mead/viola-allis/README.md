@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Check the candidate January 10, 2011 Batavia death date against parent/sibling names in a primary obituary.
 
+Breadcrumb endpoint: 1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

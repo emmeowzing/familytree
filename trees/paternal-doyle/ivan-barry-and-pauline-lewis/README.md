@@ -16,6 +16,10 @@ Own obituary: **not-located**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Named as Janet's father and deceased before her 2021 obituary. His life dates and occupation remain unverified.
+
+Research remains open; this is not an exhausted trail.
+
 ### Pauline Lewis
 
 Named as Janet's mother, Pauline (Lewis) Barry, and deceased before her 2021 obituary. Her own life records remain unverified. [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge)
@@ -24,6 +28,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+Breadcrumb endpoint: Named as Janet's mother, Pauline (Lewis) Barry, and deceased before her 2021 obituary. Her own life records remain unverified.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: 1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay’s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

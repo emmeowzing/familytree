@@ -16,6 +16,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Documented in the 1950 Doyle household. His 2004 notice identifies his siblings; no occupation is stated in the retained evidence.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

@@ -9,7 +9,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch
-from plot_labels import check_labels
+from plot_labels import NODE_FONT_SIZE, check_labels
 
 matplotlib.use("Agg")
 matplotlib.rcParams["svg.hashsalt"] = "kinship-aligned"
@@ -19,7 +19,7 @@ ROOT = "tree-proband"
 MATERNAL, PATERNAL = "maternal-misso-paolini", "paternal-doyle"
 BOX_W, BOX_H, CELL = 1.40, 0.62, 1.58
 PAIR_CELL = 1.83
-ROW_GAP = 3.45
+ROW_GAP = 1.55
 
 
 def _generations(graph, links):
@@ -54,7 +54,7 @@ def render_complete_kinship(graph, destination, generation_links, household_line
         pair = tuple(k for k, e in graph[n].items() if e["kind"] == "household")
         assert len(pair) == 2 and all(k in people for k in pair), n
         members[n] = pair
-        pairs[frozenset(pair)] = "documented"
+        pairs[frozenset(pair)] = graph[n][pair[0]]["status"]
     for a, b, e in graph.edges(data=True):
         if e["kind"] == "spouse":
             pairs[frozenset((a, b))] = e["status"]
@@ -232,7 +232,7 @@ def render_complete_kinship(graph, destination, generation_links, household_line
 
     xlo, xhi = min(xpos.values()) - 1.1, max(xpos.values()) + 1.1
     ylo, yhi = -ROW_GAP * max(depth.values()) - 0.75, 0.95
-    fig, ax = plt.subplots(figsize=(max(12, (xhi - xlo) * 0.61), 20.2), dpi=150)
+    fig, ax = plt.subplots(figsize=(max(12, (xhi - xlo) * 0.61), 2 + 1.5 * max(depth.values())), dpi=150)
     fig.patch.set_facecolor("#F7F9FC")
     ax.set_facecolor("#F7F9FC")
     ax.set(xlim=(xlo, xhi), ylim=(ylo, yhi))
@@ -249,6 +249,7 @@ def render_complete_kinship(graph, destination, generation_links, household_line
     fig.subplots_adjust(left=0.02, right=0.98, top=0.92, bottom=0.052)
     shades = {
         "documented": ("#E8F4EF", "#6DAD98"),
+        "transcription-supported": ("#E5EEF8", "#6B8CB0"),
         "family-reported": ("#FFF3DB", "#C79A4D"),
         "unresolved": ("#EDF1F6", "#98AAC0"),
     }
@@ -326,14 +327,13 @@ def render_complete_kinship(graph, destination, generation_links, household_line
             zorder=4,
         )
         ax.add_patch(box)
-        fontsize = 8.1 if "\n" not in label or depth[n] != 1 else 7.2
         artist = ax.text(
             px,
             py,
             label,
             ha="center",
             va="center",
-            fontsize=fontsize,
+            fontsize=NODE_FONT_SIZE,
             color="white" if n == ROOT else "#182C44",
             weight="semibold" if n == ROOT else "normal",
             linespacing=1.02,
@@ -357,13 +357,21 @@ def render_complete_kinship(graph, destination, generation_links, household_line
     )
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
+    # Keep every node at the shared font size. Grow the whole canvas when a
+    # longer label needs more room; never make one person's name smaller.
+    required_scale = 1.0
     for box, artist in boxes:
         boundary = box.get_window_extent(renderer)
         text_box = artist.get_window_extent(renderer)
-        scale = min((boundary.width - 7) / text_box.width, (boundary.height - 8) / text_box.height, 1)
-        if scale < 1:
-            artist.set_fontsize(artist.get_fontsize() * scale * 0.97)
+        required_scale = max(required_scale, (text_box.width + 12) / boundary.width, (text_box.height + 12) / boundary.height)
+    if required_scale > 1:
+        fig.set_size_inches(fig.get_size_inches() * required_scale * 1.03)
+        fig.canvas.draw()
+        renderer = fig.canvas.get_renderer()
+    for box, artist in boxes:
+        boundary = box.get_window_extent(renderer)
         text_box = artist.get_window_extent(renderer)
+        assert artist.get_fontsize() == NODE_FONT_SIZE
         assert boundary.contains(text_box.x0, text_box.y0) and boundary.contains(text_box.x1, text_box.y1), artist.get_text()
     check_labels(fig)
     for ext in ("png", "svg"):

@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Check the candidate 1921-2005 Bates Road Cemetery record against parents and an original Albion obituary.
 
+Breadcrumb endpoint: 1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

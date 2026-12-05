@@ -16,6 +16,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Orleans County dispatcher, farmer, and collector of Massey Harris tractors; attended Trinity Lutheran Church. Lived in the Albion area throughout his life.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
@@ -27,7 +31,7 @@ Next records: Search dated local newspaper issues and civil/church records, chec
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| 1953-08-12 | Born in Albion. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler); [John Fackler](../README.md), [Pearl Allis](../README.md) |
+| 1953-08-12 | Born in Albion. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler); [John Edward Fackler](../README.md), [Pearl Allis](../README.md) |
 | 2020-03-28 | Died at age 66 in Medina. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |
 | Date not stated | Worked as an Orleans County dispatcher and operated a 60-acre farm. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |
 | Date not stated | Collected Massey Harris tractors and attended Trinity Lutheran Church. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |

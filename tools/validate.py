@@ -1,6 +1,7 @@
 """Check local links, branch parent structure, census images, and graph integrity."""
 
 import csv
+import hashlib
 import json
 import logging
 import re
@@ -38,6 +39,15 @@ for f in root.rglob("*.md"):
 for f in root.joinpath("sources").glob("*.jpg"):
     with Image.open(f) as im:
         im.verify()
+# Verify retained archival bytes against the reviewed custody manifest.
+checksummed = set()
+for line in root.joinpath("sources/checksums.sha256").read_text().splitlines():
+    digest, name = line.split("  ", 1)
+    path = (root / "sources" / name).resolve()
+    assert path.is_relative_to((root / "sources").resolve()), name
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == digest, name
+    checksummed.add(name)
+assert checksummed == {path.name for path in (root / "sources").iterdir() if path.suffix in {".jpg", ".png", ".pdf"}}
 with root.joinpath("studies/country-density/birthplaces.csv").open() as f:
     ids = [r["id"] for r in csv.DictReader(f)]
 assert len(ids) == len(set(ids))
@@ -46,7 +56,7 @@ assert all(id in G for id in people)
 assert set(G["tree-proband"]) == {"maternal-link", "doyle-start"}
 assert all(G["tree-proband"][p]["kind"] == "parent-child" for p in G["tree-proband"])
 assert nx.has_path(G, "misso-paolini", "doyle-parents")
-assert all(e.get("status") in {"documented", "family-reported", "unresolved"} for *_, e in G.edges(data=True))
+assert all(e.get("status") in {"documented", "transcription-supported", "family-reported", "unresolved"} for *_, e in G.edges(data=True))
 outline = subprocess.check_output(["tree", "-d", "--noreport", "trees"], text=True, cwd=root).strip()
 assert outline in root.joinpath("docs/tree-index.md").read_text()
 print(

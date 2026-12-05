@@ -6,27 +6,47 @@
       "thomas-allis",
       "elizabeth-allis",
       "james-allis",
+      "jonathan-sr",
       "sarah-wheeler",
       "ruth-allis",
+      "lizzie-fackler",
       "hettie-coy",
       "oliver-allis",
       "ej-allis",
       "seth-allis",
       "clark-allis",
+      "robert-fackler",
+      "mary-cook",
       "herbert-allis",
-      "clement-allis",
-      "john-misso",
-      "ida-mead",
-      "may-allis",
-      "antina-paolini"
+      "clement-allis"
     ]
   },
   {
     "stem": "family-lifetimes-02",
     "branch": "Maternal",
     "people": [
+      "john-misso",
+      "ida-mead",
+      "may-allis",
+      "elizabeth-dayworker",
+      "carl-fackler",
+      "elizabeth-older",
+      "leonard",
+      "helen-infant-fackler",
+      "herbert-fackler",
+      "antina-paolini",
+      "jonathan-jr",
+      "dorothy",
+      "ruth-fackler",
       "morris-allis",
       "albert-allis",
+      "helen-m-fackler"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-03",
+    "branch": "Maternal",
+    "people": [
       "irvin-allis",
       "gordon-allis",
       "viola-allis",
@@ -40,15 +60,15 @@
       "edna-allis",
       "anna",
       "mildred",
-      "norman"
+      "norman",
+      "john-jr",
+      "nelson"
     ]
   },
   {
-    "stem": "family-lifetimes-03",
+    "stem": "family-lifetimes-04",
     "branch": "Maternal",
     "people": [
-      "john-jr",
-      "nelson",
       "marguerite",
       "roger",
       "mariea",
@@ -56,12 +76,16 @@
       "grandmother-link",
       "james-f",
       "maternal-link",
+      "augusta-lindke",
+      "charles-dayworker",
       "elijah-allis",
-      "lydia-warren"
+      "hannah-fisher",
+      "lydia-warren",
+      "william-cook"
     ]
   },
   {
-    "stem": "family-lifetimes-04",
+    "stem": "family-lifetimes-05",
     "branch": "Paternal",
     "people": [
       "john-m-doyle",
@@ -81,7 +105,7 @@
     ]
   },
   {
-    "stem": "family-lifetimes-05",
+    "stem": "family-lifetimes-06",
     "branch": "Subject",
     "people": [
       "tree-proband"

@@ -5,22 +5,36 @@ work. It does not certify complete research, full standards compliance or hosted
 
 ## Verified locally
 
-- The research inventory contains 69 independent identities, with 64 searchable
+- The research inventory contains 79 independent identities, with 74 searchable
   historical profiles and five restricted or unidentified profiles.
 - Eight subjects have matched personal obituary/death-notice citations. Candidate
   locators, absent matches and unsearched scopes remain distinct.
-- Seventeen focused tests cover household traversal, strict input permissions,
+- Thirty-one focused tests cover household traversal, strict input permissions,
   incomplete archive responses, ignored search parameters, local scanning,
-  restricted profiles, atomic writes and idempotent rendering.
+  restricted profiles, atomic writes, idempotent rendering, travel image custody,
+  bounded 25-hop routes, correct in-law traversal, public-file validation,
+  download receipts and preservation of earlier downloaded versions.
 - New research modules pass strict mypy and documentation-contract checks.
   All Python files pass the configured Ruff checks.
-- The graph retains 58 individuals and eight household junctions. Six household
-  pages cover all 46 tree entries; five lifetime pages retain all graph people.
+- The graph retains 76 individuals and 13 household junctions. Ten household
+  pages cover all 59 tree entries and explicit parentage links; six lifetime pages retain all graph people.
   The compact pedigree and complete aligned graph serve different reading scales.
 - Diagram generators check label collisions. Rendered pages were inspected;
   a lifetime-axis/footer collision found by the guard was corrected.
 - Local validation checks source references, profile links, graph integrity,
-  retained census files and generated research freshness.
+  retained image checksums and generated research freshness.
+- Six travel observations concerning five people retain two candidate manifest
+  matches and four census-reported migration years. Five manifest images and four
+  newspaper/directory page images were added, including one rejected namesake.
+  No unique voyage count is inferred.
+- All person/country node labels use the shared 11-point size. Full-graph viewing
+  requires zoom; household pages provide readable local views. Person coverage
+  alone had missed some explicit parental links in household panels; the renderer
+  now joins those links and checks edge coverage.
+- The public acquisition command retrieved three NARA finding aids and two FHFA
+  housing datasets into its ignored cache. The county deed index and assessment
+  report supplied concrete instrument references; conflicting parcel acreage
+  and deed pages remain explicitly unresolved.
 
 ## Remaining work
 
@@ -36,6 +50,7 @@ work. It does not certify complete research, full standards compliance or hosted
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
 No package, container, hosted service or release was created by this work.
-The archive uses public citations and short paraphrases. Downloaded newspaper
-files remain in ignored local storage; living-person profiles retain the existing
-name/relationship limits.
+The archive uses public citations and short paraphrases. Selected original page images are retained with citations and checksums;
+working downloads remain outside the repository. Living-person profiles retain
+the existing name/relationship limits. The Italian birth-image download remains
+blocked by its archive; its original viewer and partial translation are linked.

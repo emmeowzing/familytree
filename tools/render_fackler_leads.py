@@ -7,7 +7,7 @@ from pathlib import Path
 import matplotlib
 import matplotlib.pyplot as plt
 import networkx as nx
-from plot_labels import check_labels, save_figure
+from plot_labels import NODE_FONT_SIZE, check_labels, save_figure
 
 matplotlib.use("Agg")
 matplotlib.rcParams["svg.hashsalt"] = "fackler-leads"
@@ -23,25 +23,26 @@ for key, node in data["nodes"].items():
 for a, b, relation, confidence, sources in data["edges"]:
     assert a in graph and b in graph
     graph.add_edge(a, b, relation=relation, confidence=confidence, sources=sources)
-assert graph.degree("john-fackler") == 0, "Main-tree identity needs direct evidence"
+assert set(graph["john-fackler"]) == {"jonathan-jr", "mary-cook"}, "Retain the cited parental bridge"
 assert all(node["next"] for _, node in graph.nodes(data=True))
 nx.write_graphml(graph, folder / "fackler-leads.graphml")
 
 positions = {
-    "jonathan-sr": (1.1, 4.4),
-    "elizabeth-older": (3.1, 4.4),
-    "charles-dayworker": (5.4, 4.4),
-    "hannah-fisher": (7.5, 4.4),
-    "mary-cook": (0.2, 2.5),
-    "jonathan-jr": (2.0, 2.5),
-    "leonard": (4.2, 2.5),
-    "elizabeth-dayworker": (6.6, 2.5),
-    "john-1903": (0.2, 0.5),
-    "john-p-1903": (2.1, 0.5),
-    "dorothy": (4.6, 0.5),
-    "john-fackler": (7.1, 0.5),
+    "jonathan-sr": (2.0, 5.5),
+    "elizabeth-older": (4.0, 5.5),
+    "charles-dayworker": (7.3, 5.5),
+    "hannah-fisher": (9.3, 5.5),
+    "mary-cook": (3.5, 3.3),
+    "jonathan-jr": (1.5, 3.3),
+    "leonard": (6.5, 3.3),
+    "elizabeth-dayworker": (8.5, 3.3),
+    "john-1903": (6.3, 1.2),
+    "john-p-1903": (8.5, 1.2),
+    "dorothy": (1.5, 1.2),
+    "john-fackler": (3.5, 1.2),
+    "j-arthur-elson": (10.7, 1.2),
 }
-fig, ax = plt.subplots(figsize=(13, 7))
+fig, ax = plt.subplots(figsize=(21, 9))
 fig.patch.set_facecolor("#f7f9fc")
 ax.set_facecolor("#f7f9fc")
 for confidence, color, style in [
@@ -61,7 +62,7 @@ for confidence, color, style in [
         positions,
         edge_labels=labels,
         rotate=False,
-        font_size=8,
+        font_size=NODE_FONT_SIZE,
         font_color="#405267",
         bbox={"alpha": 0.95, "color": "#f7f9fc", "pad": 2},
         ax=ax,
@@ -72,8 +73,18 @@ for key, (x, y) in positions.items():
     ax.scatter(x, y, s=110, color=color, zorder=4)
     # Use two short lines on directory labels.
     label = node["label"].replace(" (1903 directory)", "\n(1903 directory)").replace(" (surname unknown)", "\n(surname unknown)")
-    ax.annotate(label, (x, y), xytext=(0, 10), textcoords="offset points", ha="center", fontsize=9, color="#182b40")
-ax.set(xlim=(-0.6, 8.3), ylim=(-0.35, 5.05))
+    ax.annotate(
+        label,
+        (x, y),
+        xytext=(0, 10),
+        textcoords="offset points",
+        ha="center",
+        fontsize=NODE_FONT_SIZE,
+        color="#182b40",
+        bbox={"facecolor": "#f7f9fc", "edgecolor": "none", "pad": 2},
+        zorder=5,
+    )
+ax.set(xlim=(0, 12.2), ylim=(0.3, 6.2))
 ax.axis("off")
 fig.text(0.08, 0.94, "Albion Fackler leads", fontsize=22, weight="bold", color="#183049")
 fig.text(0.08, 0.891, "Which Fackler identities have sourced links, and which remain unconnected?", fontsize=11, color="#405267")

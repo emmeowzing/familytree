@@ -1,0 +1,140 @@
+[
+  {
+    "id": "fackler-1854-manifest",
+    "person_id": "jonathan-sr",
+    "recorded_name": "Fackler Johann",
+    "kind": "manifest",
+    "identity": "candidate",
+    "origin": "Bavaria",
+    "origin_role": "recorded-country",
+    "departure": "Havre",
+    "departure_country": "France",
+    "destination": "United States",
+    "arrival": "New York",
+    "date": "1854-03-31 (declaration)",
+    "vessel": "Mary Elizabeth",
+    "direction": "inbound",
+    "language": "English",
+    "sources": [
+      "S58"
+    ],
+    "images": [
+      "sources/fackler-1854-m237-136-593.jpg",
+      "sources/fackler-1854-m237-136-595.jpg"
+    ],
+    "note": "Passenger 97, age 23. The country-of-belonging column is not a birthplace field. The compilation supplies this locator; the original does not identify Albion, his parents or Elizabeth. Identity with John Philip Sr. remains unproved."
+  },
+  {
+    "id": "misso-1911-manifest",
+    "person_id": "john-misso",
+    "recorded_name": "Giovanni Misso",
+    "kind": "manifest",
+    "identity": "candidate",
+    "origin": "Italy",
+    "origin_role": "last-residence",
+    "departure": "Naples (original); Genoa (index)",
+    "departure_country": "Italy",
+    "destination": "United States",
+    "arrival": "New York",
+    "date": "1911-08-29",
+    "vessel": "Duca di Genova",
+    "direction": "inbound",
+    "language": "English",
+    "sources": [
+      "S57"
+    ],
+    "images": [
+      "sources/misso-1911-1738-107.jpg",
+      "sources/misso-1911-1738-109.jpg"
+    ],
+    "note": "Line 20, age 24, married, peasant; Centola for residence and birthplace. No prior U.S. stay reported. New York friend is not securely transcribed. No Medina or independently known family bridge; departure-port disagreement retained."
+  },
+  {
+    "id": "fackler-1900-reported-1854",
+    "person_id": "jonathan-sr",
+    "recorded_name": "John Fackler",
+    "kind": "reported-migration",
+    "identity": "matched",
+    "origin": "Germany",
+    "origin_role": "birthplace",
+    "departure": "Unknown",
+    "departure_country": "Unknown",
+    "destination": "United States",
+    "arrival": "Unknown",
+    "date": "1854 (reported in 1900)",
+    "vessel": "Unknown",
+    "direction": "inbound",
+    "language": "English",
+    "sources": [
+      "S49"
+    ],
+    "images": [],
+    "note": "Albion D96 visit 18 census transcription. Reported immigration year, not a verified ship or entry port. May describe the same migration as the candidate manifest; these observations are not counted as two trips."
+  },
+  {
+    "id": "spies-1900-reported-1853",
+    "person_id": "elizabeth-older",
+    "recorded_name": "Elizabeth Fackler",
+    "kind": "reported-migration",
+    "identity": "matched",
+    "origin": "Germany",
+    "origin_role": "birthplace",
+    "departure": "Unknown",
+    "departure_country": "Unknown",
+    "destination": "United States",
+    "arrival": "Unknown",
+    "date": "1853 (reported in 1900)",
+    "vessel": "Unknown",
+    "direction": "inbound",
+    "language": "English",
+    "sources": [
+      "S49"
+    ],
+    "images": [],
+    "note": "Albion D96 visit 18 census transcription; maiden name Spies supported separately by S52. German birthplace does not establish an embarkation port or the physical route."
+  },
+  {
+    "id": "dayworker-1900-reported-1885",
+    "person_id": "elizabeth-dayworker",
+    "recorded_name": "Elizabeth D. Fackler",
+    "kind": "reported-migration",
+    "identity": "matched",
+    "origin": "Canada",
+    "origin_role": "birthplace",
+    "departure": "Unknown",
+    "departure_country": "Unknown",
+    "destination": "United States",
+    "arrival": "Unknown",
+    "date": "1885 (reported in 1900)",
+    "vessel": "Unknown",
+    "direction": "inbound",
+    "language": "English",
+    "sources": [
+      "S49"
+    ],
+    "images": [],
+    "note": "Albion D96 visit 20 census transcription; wife of Leonard. CAN/GER retained in the transcription. Canadian birth and immigration year do not establish a maritime journey, a border station or a prior German voyage."
+  },
+  {
+    "id": "elson-1900-reported-1895",
+    "person_id": "j-arthur-elson",
+    "recorded_name": "J. Arthur Elson",
+    "kind": "reported-migration",
+    "identity": "matched",
+    "origin": "Canada",
+    "origin_role": "birthplace",
+    "departure": "Unknown",
+    "departure_country": "Unknown",
+    "destination": "United States",
+    "arrival": "Unknown",
+    "date": "1895 (reported in 1900)",
+    "vessel": "Unknown",
+    "direction": "inbound",
+    "language": "English",
+    "sources": [
+      "S49"
+    ],
+    "images": [],
+    "note": "Albion D96 visit 20, Leonard Fackler household nephew, age 17, December 1882 birth. CAN/GER retained in transcription. Exact parentage and U.S. border crossing remain unresolved."
+  }
+]

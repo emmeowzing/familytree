@@ -18,6 +18,10 @@ Own obituary: **candidate**.
 
 Next records: Read Brockport Republic, May 3, 1888, p. 2 col. 3 and p. 3 col. 5; reconcile May 1 versus May 2 death dates.
 
+Breadcrumb endpoint: Clarendon farmer in the 1875 census. A library index locates two May 3, 1888 newspaper notices; the original pages still need review.
+
+Research remains open; this is not an exhausted trail.
+
 ### Sarah E. Wheeler
 
 Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
@@ -26,6 +30,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+Breadcrumb endpoint: Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

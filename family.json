@@ -480,6 +480,201 @@
               "description": "Original West Barre census sheet 1B, family continues"
             }
           ]
+        },
+        {
+          "id": "fackler-sr-household",
+          "label": "John Philip Fackler Sr. & Elizabeth Spies",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies",
+          "parent": null,
+          "status": "transcription-supported",
+          "detail": "Bavaria to New York; municipality unknown",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "fackler-jr-household",
+          "label": "John Philip Fackler Jr. & Mary A. Cook",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook",
+          "parent": "fackler-sr-household",
+          "status": "transcription-supported",
+          "detail": "Married 1903; parents of J. Edward",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "leonard-household",
+          "label": "Leonard Fackler & Elizabeth Dayworker",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker",
+          "parent": "fackler-sr-household",
+          "status": "transcription-supported",
+          "detail": "Married 1891; New York and Canada",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "william-cook-household",
+          "label": "William Cook & Augusta Lindke",
+          "folder": "trees/maternal-misso-paolini/william-cook-and-augusta-lindke",
+          "parent": null,
+          "status": "transcription-supported",
+          "detail": "Parents named in Mary Cook marriage transcription",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "dayworker-household",
+          "label": "Charles Dayworker & Hannah Fisher",
+          "folder": "trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher",
+          "parent": null,
+          "status": "transcription-supported",
+          "detail": "Parents named in Elizabeth Dayworker marriage transcription",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "dorothy",
+          "label": "Dorothy Elizabeth Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/dorothy-elizabeth-fackler",
+          "parent": "fackler-jr-household",
+          "status": "transcription-supported",
+          "detail": "1904-1927; parentage transcribed",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "ruth-fackler",
+          "label": "Ruth W. Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/ruth-w-fackler",
+          "parent": "fackler-jr-household",
+          "status": "transcription-supported",
+          "detail": "1906-1922; parentage transcribed",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "helen-m-fackler",
+          "label": "Helen M. Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/helen-m-fackler",
+          "parent": "fackler-jr-household",
+          "status": "transcription-supported",
+          "detail": "1910-1934; Helena in censuses",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "lizzie-fackler",
+          "label": "Lizzie Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/lizzie-fackler",
+          "parent": "fackler-sr-household",
+          "status": "transcription-supported",
+          "detail": "1855-1886; cemetery parentage",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "robert-fackler",
+          "label": "Robert P. Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/robert-p-fackler",
+          "parent": "fackler-sr-household",
+          "status": "transcription-supported",
+          "detail": "1867-1895; cemetery parentage",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "carl-fackler",
+          "label": "Carl Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/carl-fackler",
+          "parent": "leonard-household",
+          "status": "transcription-supported",
+          "detail": "1892-1894; cemetery parentage",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "helen-infant-fackler",
+          "label": "Helen Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/helen-fackler",
+          "parent": "leonard-household",
+          "status": "transcription-supported",
+          "detail": "1894-1895; distinct from Helen M.",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "id": "herbert-fackler",
+          "label": "Herbert L. Fackler",
+          "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/herbert-l-fackler",
+          "parent": "leonard-household",
+          "status": "transcription-supported",
+          "detail": "Son in 1900 household",
+          "sources": [
+            "S32",
+            "S49",
+            "S50",
+            "S51",
+            "S52"
+          ]
         }
       ]
     },

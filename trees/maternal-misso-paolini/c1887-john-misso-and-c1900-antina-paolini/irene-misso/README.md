@@ -17,6 +17,10 @@ Own obituary: **not-located**.
 
 Next records: Find a married-name record; reject the 1939-born Irene Misso as incompatible with age 15 in 1940.
 
+Breadcrumb endpoint: 1940: Age 15 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

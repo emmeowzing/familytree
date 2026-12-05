@@ -9,7 +9,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 import networkx as nx
 from matplotlib.patches import Rectangle
-from plot_labels import check_labels, save_figure
+from plot_labels import NODE_FONT_SIZE, check_labels, save_figure
 
 matplotlib.use("Agg")
 matplotlib.rcParams["svg.hashsalt"] = "family-lifetimes"
@@ -81,7 +81,7 @@ for branch, (title, edge, fill) in branches.items():
         fig, ax = plt.subplots(figsize=(11.5, height), facecolor="#F7F9FC")
         ax.set_facecolor("#F7F9FC")
         ax.set(xlim=(lo, hi), ylim=(len(selected) - 0.5, -0.5), xlabel="Calendar year")
-        ax.set_yticks(range(len(selected)), [people[key]["label"] for key in selected], fontsize=10)
+        ax.set_yticks(range(len(selected)), [people[key]["label"] for key in selected], fontsize=NODE_FONT_SIZE)
         ax.set_xticks(range(lo, hi + 1, 40))
         ax.tick_params(length=0, pad=8, labelcolor="#41546A")
         ax.spines[:].set_visible(False)
@@ -90,7 +90,7 @@ for branch, (title, edge, fill) in branches.items():
         for y, key in enumerate(selected):
             span = spans[key]
             if span is None:
-                ax.text(lo + 3, y, "No dates recorded", va="center", fontsize=9, color="#657386")
+                ax.text(lo + 3, y, "No dates recorded", va="center", fontsize=NODE_FONT_SIZE, color="#657386")
                 continue
             start, end = span
             state = kind(key)

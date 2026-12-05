@@ -8,14 +8,18 @@ Their deceased children’s obituaries (S09, S10) call the parents John and Pear
 <!-- RESEARCH_START -->
 ## Research and obituaries
 
-### John Fackler
+### John Edward Fackler
 
-Farmed in Albion in 1950 as J. Edward Fackler. His own parents and obituary remain unresolved; older Albion Facklers are separate research candidates. [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg)
+John Edward, son of John Philip Jr. and Mary A. Cook in the cemetery compilation, agrees with the 1915 and 1930 child. Farm laborer in 1930; farmer and Pearl Allis's husband by 1950. Reported death May 4, 1977. [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg) [S48](https://orleans.nygenweb.net/census/sh1930f.htm) [S50](https://orleans.nygenweb.net/census/sh1915f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
 
 Own obituary: **not-located**.
 
 
-Next records: Find a childhood household or birth/marriage/death record that names his parents.
+Next records: Verify the 1920 Shelby ED 183 sheet 10A original and the 1930 ED 37-29 household 205. Read the May 1977 Medina obituary and John-Pearl marriage application.
+
+Breadcrumb endpoint: John Edward, son of John Philip Jr. and Mary A. Cook in the cemetery compilation, agrees with the 1915 and 1930 child. Farm laborer in 1930; farmer and Pearl Allis's husband by 1950. Reported death May 4, 1977.
+
+Research remains open; this is not an exhausted trail.
 
 ### Pearl Allis
 
@@ -27,6 +31,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Born in Holley in April 1919; documented with her parents in Barre and with John and their children in Albion. Died in Medina in October 2001.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
@@ -34,12 +42,15 @@ Next records: Search dated local newspaper issues and civil/church records, chec
 
 \* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
 
-### John Fackler
+### John Edward Fackler
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1950 | Age 36, New York–born, farming in Albion; listed as J. Edward Fackler. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg) |
 | Before 2020 | Predeceased his son James. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler); Exact death date not yet established.; [James L. Fackler](james-l-fackler/README.md) |
+| 1915 \* | John E., age two, appears as John and Mary Fackler's son in Shelby. | [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm); Transcription and cemetery family linkage agree; original census remains to verify.; [John Philip Fackler Jr.](../../../../../john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/README.md), [Mary A. Cook](../../../../../john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/README.md) |
+| 1930 \* | J. Edward, age 17, is Jonathan's son and a farm laborer in Shelby. | [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm); Name, age and parent agree with the linked family.; [John Philip Fackler Jr.](../../../../../john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/README.md) |
+| 1977-05-04 \* | Death date reported in the Mount Albion cemetery compilation. | [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm); Husband of Pearl and named parents agree; obituary and certificate not yet read. |
 
 ### Pearl Allis
 

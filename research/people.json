@@ -63,11 +63,13 @@
       "S01",
       "S02",
       "S04",
-      "S13"
+      "S13",
+      "S53"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md.",
       "Search Medina papers May 8-22, 1953, using maiden and married names."
     ]
   },
@@ -88,6 +90,29 @@
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "augusta-lindke",
+    "aliases": [
+      "Augusta Koch",
+      "Augusta Cook"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Mary A. Cook's mother. The German-born Augusta Koch, 67, in John and Mary's 1915 household is a candidate match; the label mother alone does not establish whose mother.",
+    "sources": [
+      "S50",
+      "S51",
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Resolve the 1915 Augusta Koch identity using earlier Cook/Koch households and vital records."
     ]
   },
   {
@@ -117,6 +142,24 @@
     ]
   },
   {
+    "person_id": "carl-fackler",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery compilation names him as son of Leonard and Elizabeth, July 2, 1892 to December 12, 1894.",
+    "sources": [
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the 1894 death register or funeral record."
+    ]
+  },
+  {
     "person_id": "celeste",
     "aliases": [
       "Celeste Rossi",
@@ -141,20 +184,23 @@
   },
   {
     "person_id": "charles-dayworker",
-    "aliases": [],
+    "aliases": [
+      "Charles Daywarker"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as Elizabeth's father in her 1891 marriage transcription. Canadian locality and occupation remain unresolved.",
+    "summary": "Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked.",
     "sources": [
-      "S33"
+      "S33",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Check Niagara, Ontario records and distinguish the same-name directory listing."
+      "Find Charles, Hannah and Elizabeth together in Canadian census or church records."
     ]
   },
   {
@@ -203,20 +249,24 @@
   },
   {
     "person_id": "dorothy",
-    "aliases": [],
+    "aliases": [
+      "Dorothy E. Fackler"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "A state index records Dorothy E. Fackler's death in Shelby in 1927. Parentage is unknown; an East Bloomfield census index is a candidate locator only.",
+    "summary": "Daughter of John Philip Jr. and Mary Cook in the 1915 household and cemetery transcription. Reported birth September 10, 1904; the original state index records death November 26, 1927 in Shelby.",
     "sources": [
-      "S36"
+      "S36",
+      "S50",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Check East Bloomfield 1925 census district 1 p. 20 against the Shelby 1927 death certificate; do not merge on name alone."
+      "Read the 1927 obituary or death certificate; verify the 1925 East Bloomfield candidate."
     ]
   },
   {
@@ -361,41 +411,47 @@
   },
   {
     "person_id": "elizabeth-dayworker",
-    "aliases": [],
+    "aliases": [
+      "Elizabeth D. Fackler"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "An 1891 Albion marriage transcription gives Canadian birth and parents Charles Dayworker and Hannah Fisher. Original corroboration is pending.",
+    "summary": "Canadian-born wife of Leonard and daughter of Charles Dayworker and Hannah Fisher in marriage/cemetery transcriptions. Her birth year differs between 1861 and the 1900 census's March 1862; death is reported April 12, 1928.",
     "sources": [
-      "S33"
+      "S33",
+      "S49",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Look for Charles and Hannah Fisher in Canadian census and church records."
+      "Identify the family in Canadian census and church records; the Ontario directory namesake remains unmerged."
     ]
   },
   {
     "person_id": "elizabeth-older",
     "aliases": [
-      "Lizzie Fackler",
-      "Elizabeth Fackler"
+      "Elizabeth Fackler",
+      "Elisabeth Spies"
     ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as mother in Fackler marriage transcriptions. A Lizzie Fackler death-index entry in Albion in 1886 is a candidate only.",
+    "summary": "Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914.",
     "sources": [
-      "S32"
+      "S47",
+      "S49",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Compare the 1886 Albion Lizzie death entry against the family\u2019s 1870/1880 household."
+      "Obtain the 1914 obituary, marriage or church record identifying her parents and municipality."
     ]
   },
   {
@@ -496,20 +552,67 @@
   },
   {
     "person_id": "hannah-fisher",
-    "aliases": [],
+    "aliases": [
+      "Hannah Dayworker",
+      "Hannah Fischer"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as Elizabeth Dayworker's mother in the 1891 marriage transcription. Her own household and life dates remain unresolved.",
+    "summary": "Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified.",
     "sources": [
-      "S33"
+      "S33",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Search Canadian spouse and daughter records before assigning birthplace."
+      "Find the Canadian family household and the Charles-Hannah marriage."
+    ]
+  },
+  {
+    "person_id": "helen-infant-fackler",
+    "aliases": [
+      "Helen Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery compilation names her as daughter of Leonard and Elizabeth Dayworker, May 27, 1894 to April 7, 1895. Distinct from John Philip Jr.'s daughter Helen M.",
+    "sources": [
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the 1895 death register or funeral record."
+    ]
+  },
+  {
+    "person_id": "helen-m-fackler",
+    "aliases": [
+      "Helena Fackler",
+      "Helena M. Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Daughter Helena in the 1915/1930 transcriptions; the cemetery names Helen M., daughter of John Philip Jr. and Mary Cook, 1910 to November 1, 1934. Distinct from Leonard's infant daughter Helen.",
+    "sources": [
+      "S48",
+      "S50",
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the 1934 obituary and original census entries."
     ]
   },
   {
@@ -528,6 +631,26 @@
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "herbert-fackler",
+    "aliases": [
+      "Herbert L. Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Son of Leonard and Elizabeth D. in the 1900 census transcription, born September 1896 in New York. His adult life and death remain unverified.",
+    "sources": [
+      "S49"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Follow the household in 1910/1920 and seek a personally matched obituary."
     ]
   },
   {
@@ -662,6 +785,28 @@
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
+  },
+  {
+    "person_id": "j-arthur-elson",
+    "aliases": [
+      "Arthur Elson"
+    ],
+    "places": [
+      "Albion, New York",
+      "Canada"
+    ],
+    "search_allowed": true,
+    "reason": "Historical census subject; parent connecting him to the family remains unknown.",
+    "summary": "The 1900 Albion transcription lists J. Arthur Elson, born December 1882 in Canada, as a nephew in Leonard Fackler's household; immigration is reported as 1895. The particular uncle/aunt and his parents remain unresolved.",
+    "sources": [
+      "S49"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the 1900 original and Canadian census or birth records; use the 1895 immigration year to search border manifests."
+    ],
+    "breadcrumb": "Leonard Fackler household -> named nephew in 1900 -> parents and Canadian locality unknown."
   },
   {
     "person_id": "james-allis",
@@ -803,15 +948,18 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Farmed in Albion in 1950 as J. Edward Fackler. His own parents and obituary remain unresolved; older Albion Facklers are separate research candidates.",
+    "summary": "John Edward, son of John Philip Jr. and Mary A. Cook in the cemetery compilation, agrees with the 1915 and 1930 child. Farm laborer in 1930; farmer and Pearl Allis's husband by 1950. Reported death May 4, 1977.",
     "sources": [
-      "S10",
-      "S12"
+      "S12",
+      "S48",
+      "S50",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Find a childhood household or birth/marriage/death record that names his parents."
+      "Verify the 1920 Shelby ED 183 sheet 10A original and the 1930 ED 37-29 household 205.",
+      "Read the May 1977 Medina obituary and John-Pearl marriage application."
     ]
   },
   {
@@ -898,57 +1046,98 @@
   },
   {
     "person_id": "jonathan-jr",
-    "aliases": [],
+    "aliases": [
+      "Jonathan Phillip Fackler",
+      "Jonathan P. Fackler",
+      "John P. Fackler"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "A marriage transcription identifies a 1903 marriage to Mary A. Cook and names his parents. His later household and own obituary remain unlocated.",
+    "summary": "John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents.",
     "sources": [
-      "S32"
+      "S32",
+      "S48",
+      "S50",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Request the 1903 Shelby marriage original if approved; search 1910\u20131930 household."
+      "Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict."
     ]
   },
   {
     "person_id": "jonathan-sr",
-    "aliases": [],
+    "aliases": [
+      "Jonathan P. Fackler",
+      "John Philip Fackler",
+      "Johann Fackler"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as father in marriage transcriptions for Jonathan Phillip and Leonard. Identity with directory residents remains unproven.",
+    "summary": "Bavaria-born husband of Elizabeth; 1900 records farming and 1854 immigration. The cemetery gives 1830-1910. His parents and German municipality remain unknown; the proposed 1854 passenger is unverified.",
     "sources": [
-      "S32"
+      "S47",
+      "S49",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Check the 1870/1880 household and Elizabeth\u2019s death entry."
+      "Match the Mary Elizabeth passenger arriving March 31, 1854 in an original manifest.",
+      "Find a naturalization, marriage, church or death record naming a German municipality."
     ]
   },
   {
     "person_id": "leonard",
-    "aliases": [],
+    "aliases": [
+      "Leonard Fackler"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "An 1891 marriage transcription names Elizabeth Dayworker; a candidate 1940 return records a 75-year-old widower at Niagara County Infirmary, formerly in Royalton.",
+    "summary": "Son of John Philip Sr. and Elizabeth; married Elizabeth Dayworker in 1891. Cigar-making appears in 1892, farm labor in 1900 and farming in 1903. The cemetery reports 1865-1941; the 1900 transcription gives February 1864.",
     "sources": [
+      "S30",
       "S32",
-      "S35"
+      "S47",
+      "S49",
+      "S52",
+      "S59"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Search Royalton\u2019s 1930 returns and 1935-era records; confirm 1891 marriage in original."
+      "Read the 1941 Lockport obituary and Royalton census originals; inspect deeds and business notices.",
+      "Trace the mortgage sale reported July 4, 1900: Albert Sanderson 60-acre Barre farm, purchasers Leonard and John Fackler; resolve which John and locate the deed."
+    ]
+  },
+  {
+    "person_id": "lizzie-fackler",
+    "aliases": [
+      "Elizabeth Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery compilation names her as daughter of John Philip Sr. and Elizabeth, February 17, 1855 to January 17, 1886. Do not identify her with a younger Elizabeth in a later census without evidence.",
+    "sources": [
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Find the 1886 obituary/death record and childhood household."
     ]
   },
   {
@@ -1014,20 +1203,26 @@
   },
   {
     "person_id": "mary-cook",
-    "aliases": [],
+    "aliases": [
+      "Mary Koch",
+      "Maria Koch",
+      "Mary A. Fackler"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named in the 1903 Shelby marriage transcription with Jonathan Phillip Fackler. Her maiden household and later life remain unresolved.",
+    "summary": "Mary A. Cook, also Koch, was born in Barre around 1878. Her 1903 marriage transcription names William Cook and Augusta Lindke. She appears with four children in 1915; the cemetery reports death November 26, 1923.",
     "sources": [
-      "S32"
+      "S50",
+      "S51",
+      "S52"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Find her maiden household and the couple\u2019s children."
+      "Find the original 1903 marriage and an earlier Barre Cook/Koch household."
     ]
   },
   {
@@ -1245,6 +1440,26 @@
     ]
   },
   {
+    "person_id": "robert-fackler",
+    "aliases": [
+      "Robert Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery compilation names him as son of John Philip Sr. and Elizabeth, February 5, 1867 to March 8, 1895.",
+    "sources": [
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Find the 1895 obituary and original 1892 household."
+    ]
+  },
+  {
     "person_id": "roger",
     "aliases": [],
     "places": [
@@ -1288,6 +1503,27 @@
     "obituaries": [],
     "next_steps": [
       "Read the October 4, 1883 Brockport marriage notice for Ruth E. Allis and Herbert A. French; verify parentage."
+    ]
+  },
+  {
+    "person_id": "ruth-fackler",
+    "aliases": [
+      "Ruth Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Daughter of John and Mary in the 1915 census transcription. The cemetery gives 1906 to September 20, 1922.",
+    "sources": [
+      "S50",
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Read a September 1922 death notice and the original 1915 household."
     ]
   },
   {
@@ -1421,6 +1657,27 @@
     "obituaries": [],
     "next_steps": [
       "Check the candidate January 10, 2011 Batavia death date against parent/sibling names in a primary obituary."
+    ]
+  },
+  {
+    "person_id": "william-cook",
+    "aliases": [
+      "William Koch"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Mary A. Cook's father in her marriage and cemetery transcriptions. His birthplace, occupation and parents are not yet established.",
+    "sources": [
+      "S51",
+      "S52"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Locate the Cook/Koch family in Barre before 1903; verify Mary's original marriage application."
     ]
   },
   {

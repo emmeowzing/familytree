@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Read Democrat and Chronicle July 2, 1939 clippings in RVF Bio Men V.5, scrapbook p. 12; match Jay E. to the 1875 initials.
 
+Breadcrumb endpoint: Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

@@ -29,17 +29,30 @@ trees
 │   │       │   └── may-allis
 │   │       ├── ruth-allis
 │   │       └── seth-allis
-│   └── c1887-john-misso-and-c1900-antina-paolini
-│       ├── anna-bernice-misso-piazza
-│       ├── celeste-misso-rossi
-│       ├── irene-misso
-│       ├── john-misso-jr
-│       ├── mildred-misso-princiavelli
-│       ├── nelson-c-misso
-│       ├── norman-misso
-│       ├── otto-misso
-│       └── roger-l-misso
-│           └── patricia-ann-doyle
+│   ├── c1887-john-misso-and-c1900-antina-paolini
+│   │   ├── anna-bernice-misso-piazza
+│   │   ├── celeste-misso-rossi
+│   │   ├── irene-misso
+│   │   ├── john-misso-jr
+│   │   ├── mildred-misso-princiavelli
+│   │   ├── nelson-c-misso
+│   │   ├── norman-misso
+│   │   ├── otto-misso
+│   │   └── roger-l-misso
+│   │       └── patricia-ann-doyle
+│   ├── charles-dayworker-and-hannah-fisher
+│   ├── john-philip-fackler-and-elizabeth-spies
+│   │   ├── john-philip-fackler-and-mary-cook
+│   │   │   ├── dorothy-elizabeth-fackler
+│   │   │   ├── helen-m-fackler
+│   │   │   └── ruth-w-fackler
+│   │   ├── leonard-fackler-and-elizabeth-dayworker
+│   │   │   ├── carl-fackler
+│   │   │   ├── helen-fackler
+│   │   │   └── herbert-l-fackler
+│   │   ├── lizzie-fackler
+│   │   └── robert-p-fackler
+│   └── william-cook-and-augusta-lindke
 └── paternal-doyle
     ├── c1886-john-m-doyle-and-c1894-frances-e-doyle
     │   ├── 1926-earl-james-doyle

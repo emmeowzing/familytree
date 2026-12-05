@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: 1950: Age 11 in the Fackler household. Before 2026: Named as a sister who predeceased Bonnie. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
@@ -26,7 +30,7 @@ Next records: Search dated local newspaper issues and civil/church records, chec
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| 1950 | Age 11 in the Fackler household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Fackler](../README.md), [Pearl Allis](../README.md) |
+| 1950 | Age 11 in the Fackler household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Edward Fackler](../README.md), [Pearl Allis](../README.md) |
 | Before 2026 | Named as a sister who predeceased Bonnie. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) |
 <!-- LIFE_TIMELINES_END -->
 

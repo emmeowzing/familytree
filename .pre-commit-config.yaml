@@ -49,3 +49,9 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: travel-evidence
+        name: Travel evidence and retained originals
+        entry: poetry run python -m scripts.research travel --check
+        language: system
+        pass_filenames: false
+        always_run: true

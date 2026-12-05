@@ -757,6 +757,42 @@
       "related": [
         "james-f"
       ]
+    },
+    {
+      "date": "1915",
+      "event": "John E., age two, appears as John and Mary Fackler's son in Shelby.",
+      "status": "inferred",
+      "sources": [
+        "S50",
+        "S52"
+      ],
+      "basis": "Transcription and cemetery family linkage agree; original census remains to verify.",
+      "related": [
+        "jonathan-jr",
+        "mary-cook"
+      ]
+    },
+    {
+      "date": "1930",
+      "event": "J. Edward, age 17, is Jonathan's son and a farm laborer in Shelby.",
+      "status": "inferred",
+      "sources": [
+        "S48",
+        "S52"
+      ],
+      "basis": "Name, age and parent agree with the linked family.",
+      "related": [
+        "jonathan-jr"
+      ]
+    },
+    {
+      "date": "1977-05-04",
+      "event": "Death date reported in the Mount Albion cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S52"
+      ],
+      "basis": "Husband of Pearl and named parents agree; obituary and certificate not yet read."
     }
   ],
   "pearl-allis": [
@@ -1632,6 +1668,237 @@
       "sources": [
         "S38"
       ]
+    }
+  ],
+  "jonathan-sr": [
+    {
+      "date": "See cited records",
+      "event": "Bavaria-born husband of Elizabeth; 1900 records farming and 1854 immigration. The cemetery gives 1830-1910. His parents and German municipality remain unknown; the proposed 1854 passenger is unverified.",
+      "status": "inferred",
+      "sources": [
+        "S47",
+        "S49",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "elizabeth-older": [
+    {
+      "date": "See cited records",
+      "event": "Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914.",
+      "status": "inferred",
+      "sources": [
+        "S47",
+        "S49",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "jonathan-jr": [
+    {
+      "date": "See cited records",
+      "event": "John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents.",
+      "status": "inferred",
+      "sources": [
+        "S32",
+        "S48",
+        "S50",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "mary-cook": [
+    {
+      "date": "See cited records",
+      "event": "Mary A. Cook, also Koch, was born in Barre around 1878. Her 1903 marriage transcription names William Cook and Augusta Lindke. She appears with four children in 1915; the cemetery reports death November 26, 1923.",
+      "status": "inferred",
+      "sources": [
+        "S50",
+        "S51",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "william-cook": [
+    {
+      "date": "See cited records",
+      "event": "Named as Mary A. Cook's father in her marriage and cemetery transcriptions. His birthplace, occupation and parents are not yet established.",
+      "status": "inferred",
+      "sources": [
+        "S51",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "augusta-lindke": [
+    {
+      "date": "See cited records",
+      "event": "Named as Mary A. Cook's mother. The German-born Augusta Koch, 67, in John and Mary's 1915 household is a candidate match; the label mother alone does not establish whose mother.",
+      "status": "inferred",
+      "sources": [
+        "S50",
+        "S51",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "leonard": [
+    {
+      "date": "See cited records",
+      "event": "Son of John Philip Sr. and Elizabeth; married Elizabeth Dayworker in 1891. Cigar-making appears in 1892, farm labor in 1900 and farming in 1903. The cemetery reports 1865-1941; the 1900 transcription gives February 1864.",
+      "status": "inferred",
+      "sources": [
+        "S30",
+        "S32",
+        "S47",
+        "S49",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    },
+    {
+      "date": "1900-07-04",
+      "event": "A newspaper reports Leonard and John Fackler purchasing a 60-acre Barre farm at mortgage sale for $1,500. Leonard is a likely local match; the identity of John and the deed remain unverified.",
+      "status": "inferred",
+      "sources": [
+        "S59"
+      ]
+    }
+  ],
+  "elizabeth-dayworker": [
+    {
+      "date": "See cited records",
+      "event": "Canadian-born wife of Leonard and daughter of Charles Dayworker and Hannah Fisher in marriage/cemetery transcriptions. Her birth year differs between 1861 and the 1900 census's March 1862; death is reported April 12, 1928.",
+      "status": "inferred",
+      "sources": [
+        "S33",
+        "S49",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "charles-dayworker": [
+    {
+      "date": "See cited records",
+      "event": "Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked.",
+      "status": "inferred",
+      "sources": [
+        "S33",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "hannah-fisher": [
+    {
+      "date": "See cited records",
+      "event": "Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified.",
+      "status": "inferred",
+      "sources": [
+        "S33",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "dorothy": [
+    {
+      "date": "See cited records",
+      "event": "Daughter of John Philip Jr. and Mary Cook in the 1915 household and cemetery transcription. Reported birth September 10, 1904; the original state index records death November 26, 1927 in Shelby.",
+      "status": "inferred",
+      "sources": [
+        "S36",
+        "S50",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "ruth-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Daughter of John and Mary in the 1915 census transcription. The cemetery gives 1906 to September 20, 1922.",
+      "status": "inferred",
+      "sources": [
+        "S50",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "helen-m-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Daughter Helena in the 1915/1930 transcriptions; the cemetery names Helen M., daughter of John Philip Jr. and Mary Cook, 1910 to November 1, 1934. Distinct from Leonard's infant daughter Helen.",
+      "status": "inferred",
+      "sources": [
+        "S48",
+        "S50",
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "lizzie-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery compilation names her as daughter of John Philip Sr. and Elizabeth, February 17, 1855 to January 17, 1886. Do not identify her with a younger Elizabeth in a later census without evidence.",
+      "status": "inferred",
+      "sources": [
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "robert-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery compilation names him as son of John Philip Sr. and Elizabeth, February 5, 1867 to March 8, 1895.",
+      "status": "inferred",
+      "sources": [
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "carl-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery compilation names him as son of Leonard and Elizabeth, July 2, 1892 to December 12, 1894.",
+      "status": "inferred",
+      "sources": [
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "helen-infant-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery compilation names her as daughter of Leonard and Elizabeth Dayworker, May 27, 1894 to April 7, 1895. Distinct from John Philip Jr.'s daughter Helen M.",
+      "status": "inferred",
+      "sources": [
+        "S52"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "herbert-fackler": [
+    {
+      "date": "See cited records",
+      "event": "Son of Leonard and Elizabeth D. in the 1900 census transcription, born September 1896 in New York. His adult life and death remain unverified.",
+      "status": "inferred",
+      "sources": [
+        "S49"
+      ],
+      "basis": "Transcription-supported identity and relationships; original records remain to verify."
     }
   ]
 }

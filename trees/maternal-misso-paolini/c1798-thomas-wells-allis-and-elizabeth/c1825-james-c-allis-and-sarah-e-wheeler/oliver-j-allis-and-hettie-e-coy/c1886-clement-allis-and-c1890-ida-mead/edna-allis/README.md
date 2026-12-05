@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record.
 
+Breadcrumb endpoint: 1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

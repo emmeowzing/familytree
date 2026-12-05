@@ -20,6 +20,18 @@ Which children are linked to each parent or household? All branch entries appear
 
 [![Household page 4](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/plots/maternal-misso-paolini-04.png)](maternal-misso-paolini-04.svg)
 
+### Page 5
+
+[![Household page 5](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/plots/maternal-misso-paolini-05.png)](maternal-misso-paolini-05.svg)
+
+### Page 6
+
+[![Household page 6](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/plots/maternal-misso-paolini-06.png)](maternal-misso-paolini-06.svg)
+
+### Page 7
+
+[![Household page 7](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/plots/maternal-misso-paolini-07.png)](maternal-misso-paolini-07.svg)
+
 ## Paternal tree · Doyle
 
 ### Page 1
@@ -29,3 +41,7 @@ Which children are linked to each parent or household? All branch entries appear
 ### Page 2
 
 [![Household page 2](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/plots/paternal-doyle-02.png)](paternal-doyle-02.svg)
+
+### Page 3
+
+[![Household page 3](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/plots/paternal-doyle-03.png)](paternal-doyle-03.svg)

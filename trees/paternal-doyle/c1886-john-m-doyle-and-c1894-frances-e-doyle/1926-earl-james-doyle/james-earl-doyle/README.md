@@ -15,6 +15,10 @@ Own obituary: **restricted**.
 
 Next records: Resolve identity or obtain family-approved historical evidence before expanding this profile.
 
+Breadcrumb endpoint: Family-confirmed son of Earl and Janet. Only approved relationship information is retained.
+
+Living person: retain approved name and relationships only.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

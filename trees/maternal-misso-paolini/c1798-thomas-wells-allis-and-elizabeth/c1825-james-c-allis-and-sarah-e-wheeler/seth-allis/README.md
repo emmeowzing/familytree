@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Read Brockport Republic October 21, 1886, p. 2 col. 4 and Clarendon directory 1903, printed p. 138.
 
+Breadcrumb endpoint: 1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

@@ -17,6 +17,7 @@ from cattrs.errors import BaseValidationError
 
 from scripts import research
 from scripts.archive_scan import extract_pages, matching_pages
+from scripts.travel import load_records
 
 
 @pytest.fixture
@@ -78,6 +79,60 @@ def test_every_couple_member_is_separate_and_traversal_terminates(archive: Path)
     assert len(research.inventory(archive, "parent-b")) == len(expected)
     with pytest.raises(ValueError, match="Unknown person"):
         research.inventory(archive, "missing")
+
+
+def test_research_routes_reach_inlaws_through_their_partner(archive: Path) -> None:
+    """
+    Keep a shared folder from assigning the child's parents to their spouse.
+
+    Args:
+        archive (Path): Synthetic family archive.
+
+    Returns:
+        None: Checks the extra spouse hop and rejects an invalid lineage binding.
+    """
+    family = json.loads((archive / "family.json").read_text())
+    family["branches"][0]["people"][1]["id"] = "young-household"
+    research.write_json(archive / "family.json", family)
+    path = archive / "studies/network-overrides.json"
+    extra = json.loads(path.read_text())
+    extra["couples"]["young-household"] = [["child", "Casey Example"], ["partner", "Taylor Example"]]
+    extra["lineage_person"] = {"young-household": "child"}
+    research.write_json(path, extra)
+    _, adjacent = research.inventory_graph(archive)
+    assert "partner" not in adjacent["parent-a"]
+    assert research.research_routes(adjacent, "parent-a", 25)["partner"] == ["parent-a", "child", "partner"]
+    extra["lineage_person"]["young-household"] = "missing"
+    research.write_json(path, extra)
+    with pytest.raises(ValueError, match="Lineage person"):
+        research.inventory_graph(archive)
+
+
+def test_frontier_bounds_cycles_without_claiming_exhaustion(archive: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """
+    Preserve every reachable identity and distinguish a depth boundary from research completion.
+
+    Args:
+        archive (Path): Synthetic family archive with cyclic household navigation.
+        capsys (pytest.CaptureFixture[str]): Captured structured command output.
+
+    Returns:
+        None: Checks bounded routes, stable inputs and explicit unfinished status.
+    """
+    graph = {"a": {"b", "c"}, "b": {"a", "c"}, "c": {"a", "b", "d"}, "d": {"c"}}
+    before = {key: set(neighbors) for key, neighbors in graph.items()}
+    assert research.research_routes(graph, "a", 0) == {"a": ["a"]}
+    assert research.research_routes(graph, "a", 1) == {"a": ["a"], "b": ["a", "b"], "c": ["a", "c"]}
+    assert research.research_routes(graph, "a", 25)["d"] == ["a", "c", "d"]
+    assert graph == before
+    with pytest.raises(ValueError, match="max-depth"):
+        research.research_routes(graph, "a", 26)
+    with pytest.raises(ValueError, match="Dangling"):
+        research.research_routes({"a": {"missing"}}, "a", 25)
+    assert research.main(["--root", str(archive), "frontier", "--start", "child", "--max-depth", "0"]) == 0
+    rows = json.loads(capsys.readouterr().out)["people"]
+    assert all(row["exhausted"] is False for row in rows)
+    assert {row["person_id"] for row in rows if row["scope"] == "within-depth"} == {"child"}
 
 
 @pytest.mark.parametrize("response", [{}, {"results": [], "pagination": {}}, {"results": [], "pagination": {"next": False}}])
@@ -363,3 +418,56 @@ def test_failed_atomic_replace_keeps_source_and_cleans_temporary_file(archive: P
         research.write_json(path, {"changed": True})
     assert path.read_bytes() == before
     assert not list(archive.glob(".research-*"))
+
+
+def test_travel_retains_candidate_identity_and_requires_original_images(archive: Path) -> None:
+    """
+    Reject unretained manifests and keep duplicate observations distinct from trips.
+
+    Args:
+        archive (Path): Synthetic archive root.
+
+    Returns:
+        None: Checks image custody, source references and unchanged candidate status.
+    """
+    row = {
+        "id": "example-manifest",
+        "person_id": "child",
+        "recorded_name": "Casey Example",
+        "kind": "manifest",
+        "identity": "candidate",
+        "origin": "Example country",
+        "origin_role": "recorded-country",
+        "departure": "Example port",
+        "departure_country": "Example country",
+        "destination": "Other country",
+        "arrival": "Other port",
+        "date": "1900",
+        "vessel": "Example ship",
+        "direction": "inbound",
+        "language": "English",
+        "sources": ["S01"],
+        "images": [],
+        "note": "No family identity bridge established.",
+    }
+    path = archive / "research/travel.json"
+    research.write_json(path, [row])
+    with pytest.raises(ValueError, match="retained original"):
+        load_records(archive)
+    row["images"] = ["../outside.jpg"]
+    research.write_json(path, [row])
+    with pytest.raises(ValueError, match="under sources"):
+        load_records(archive)
+    (archive / "sources/example.jpg").write_bytes(b"synthetic image fixture")
+    row["images"] = ["sources/example.jpg"]
+    research.write_json(path, [row])
+    before = path.read_bytes()
+    assert load_records(archive)[0].identity == "candidate"
+    assert path.read_bytes() == before
+    research.write_json(path, [row, row])
+    with pytest.raises(ValueError, match="unique"):
+        load_records(archive)
+    row["sources"] = ["S999"]
+    research.write_json(path, [row])
+    with pytest.raises(ValueError, match="Unregistered"):
+        load_records(archive)

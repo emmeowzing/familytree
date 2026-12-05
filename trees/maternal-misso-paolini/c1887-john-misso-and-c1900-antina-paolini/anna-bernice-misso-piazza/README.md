@@ -16,6 +16,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Born in Medina in 1927; married Joseph Piazza in 1946 and raised her family in Brooklyn. Died in 2020.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

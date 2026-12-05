@@ -13,7 +13,7 @@
     "fackler-allis": [
       [
         "john-fackler",
-        "John Fackler"
+        "John Edward Fackler"
       ],
       [
         "pearl-allis",
@@ -78,6 +78,56 @@
       [
         "pauline-lewis",
         "Pauline Lewis"
+      ]
+    ],
+    "fackler-sr-household": [
+      [
+        "jonathan-sr",
+        "John Philip Fackler Sr."
+      ],
+      [
+        "elizabeth-older",
+        "Elizabeth Spies"
+      ]
+    ],
+    "fackler-jr-household": [
+      [
+        "jonathan-jr",
+        "John Philip Fackler Jr."
+      ],
+      [
+        "mary-cook",
+        "Mary A. Cook"
+      ]
+    ],
+    "leonard-household": [
+      [
+        "leonard",
+        "Leonard Fackler"
+      ],
+      [
+        "elizabeth-dayworker",
+        "Elizabeth Dayworker"
+      ]
+    ],
+    "william-cook-household": [
+      [
+        "william-cook",
+        "William Cook"
+      ],
+      [
+        "augusta-lindke",
+        "Augusta Lindke"
+      ]
+    ],
+    "dayworker-household": [
+      [
+        "charles-dayworker",
+        "Charles Dayworker"
+      ],
+      [
+        "hannah-fisher",
+        "Hannah Fisher"
       ]
     ]
   },
@@ -158,6 +208,67 @@
       "sources": [
         "S38"
       ]
+    },
+    {
+      "a": "jonathan-jr",
+      "b": "john-fackler",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S48",
+        "S50",
+        "S52"
+      ]
+    },
+    {
+      "a": "mary-cook",
+      "b": "john-fackler",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S50",
+        "S52"
+      ]
+    },
+    {
+      "a": "william-cook",
+      "b": "mary-cook",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S51",
+        "S52"
+      ]
+    },
+    {
+      "a": "augusta-lindke",
+      "b": "mary-cook",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S51",
+        "S52"
+      ]
+    },
+    {
+      "a": "charles-dayworker",
+      "b": "elizabeth-dayworker",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S33",
+        "S52"
+      ]
+    },
+    {
+      "a": "hannah-fisher",
+      "b": "elizabeth-dayworker",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S33",
+        "S52"
+      ]
     }
   ],
   "relationship_nodes": [
@@ -172,6 +283,8 @@
     "james-allis-household": "james-allis",
     "oliver-allis-household": "oliver-allis",
     "clement-allis-household": "clement-allis",
-    "fackler-allis": "pearl-allis"
+    "fackler-allis": "pearl-allis",
+    "fackler-jr-household": "jonathan-jr",
+    "leonard-household": "leonard"
   }
 }

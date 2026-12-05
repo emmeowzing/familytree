@@ -64,6 +64,8 @@ root_docs = [
     "",
     "[Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.",
     "",
+    "[Travel and migration](studies/travel/README.md) connects countries and travellers with retained manifest images, census-reported migration years and explicit candidate identities. [Port coverage](research/immigration.md) includes U.S. and Canadian arrivals, land borders, departures and returns.",
+    "",
     "## Branches and sources",
     "",
 ]
@@ -121,6 +123,7 @@ root_docs += [
     "poetry run python tools/render_studies.py",
     "poetry run python tools/render_lifetimes.py",
     "poetry run python tools/render_fackler_leads.py",
+    "poetry run python -m tools.render_travel",
     "poetry run python tools/index_readmes.py",
     "poetry run python tools/timelines.py",
     "poetry run python -m scripts.research render",

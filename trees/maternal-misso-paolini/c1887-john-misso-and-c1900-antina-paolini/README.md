@@ -18,12 +18,16 @@ On the 1940 census John is marked U in question 25, with no job or occupation re
 
 ### Antina Paolini
 
-Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S02](https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017) [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S02](https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017) [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg) [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it)
 
 Own obituary: **not-located**.
 
 
-Next records: Search Medina papers May 8-22, 1953, using maiden and married names.
+Next records: Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md. Search Medina papers May 8-22, 1953, using maiden and married names.
+
+Breadcrumb endpoint: Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953.
+
+Research remains open; this is not an exhausted trail.
 
 ### John Misso
 
@@ -33,6 +37,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search Medina papers May 17-31, 1963, and naturalization indexes.
+
+Breadcrumb endpoint: Italian-born Medina resident; naturalized by 1940. That census records him as unable to work, without identifying a specific cause. Died in 1963.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

@@ -11,7 +11,7 @@ from collections import defaultdict, deque
 
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
-from plot_labels import check_labels, save_figure
+from plot_labels import NODE_FONT_SIZE, check_labels, save_figure
 
 ROOT = "tree-proband"
 LEFT = "maternal-link"
@@ -96,7 +96,7 @@ def render_kinship_tree(graph, destination, generation_links):
             )
         )
         label = textwrap.fill(data["label"], 20, break_long_words=False)
-        ax.text(x, y, label, ha="center", va="center", color=color, fontsize=11, weight="bold", zorder=3)
+        ax.text(x, y, label, ha="center", va="center", color=color, fontsize=NODE_FONT_SIZE, weight="bold", zorder=3)
     fig.text(0.055, 0.95, "Kinship", fontsize=24, weight="bold", color="#183049")
     fig.text(0.055, 0.893, "How do the maternal and paternal branches connect through three generations?", fontsize=11, color="#41546A")
     fig.text(0.055, 0.065, "Solid: sourced link   |   Dashed: family-reported link   |   Violet: spouse link", fontsize=10, color="#41546A")

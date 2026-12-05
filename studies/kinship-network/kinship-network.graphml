@@ -92,7 +92,7 @@
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
     </node>
     <node id="john-fackler">
-      <data key="d0">John Fackler</data>
+      <data key="d0">John Edward Fackler</data>
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
@@ -288,6 +288,144 @@
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis</data>
+    </node>
+    <node id="fackler-sr-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
+    </node>
+    <node id="jonathan-sr">
+      <data key="d0">John Philip Fackler Sr.</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
+    </node>
+    <node id="elizabeth-older">
+      <data key="d0">Elizabeth Spies</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
+    </node>
+    <node id="fackler-jr-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
+    </node>
+    <node id="jonathan-jr">
+      <data key="d0">John Philip Fackler Jr.</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
+    </node>
+    <node id="mary-cook">
+      <data key="d0">Mary A. Cook</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
+    </node>
+    <node id="leonard-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker</data>
+    </node>
+    <node id="leonard">
+      <data key="d0">Leonard Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker</data>
+    </node>
+    <node id="elizabeth-dayworker">
+      <data key="d0">Elizabeth Dayworker</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker</data>
+    </node>
+    <node id="william-cook-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
+    </node>
+    <node id="william-cook">
+      <data key="d0">William Cook</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
+    </node>
+    <node id="augusta-lindke">
+      <data key="d0">Augusta Lindke</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
+    </node>
+    <node id="dayworker-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher</data>
+    </node>
+    <node id="charles-dayworker">
+      <data key="d0">Charles Dayworker</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher</data>
+    </node>
+    <node id="hannah-fisher">
+      <data key="d0">Hannah Fisher</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher</data>
+    </node>
+    <node id="dorothy">
+      <data key="d0">Dorothy Elizabeth Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/dorothy-elizabeth-fackler</data>
+    </node>
+    <node id="ruth-fackler">
+      <data key="d0">Ruth W. Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/ruth-w-fackler</data>
+    </node>
+    <node id="helen-m-fackler">
+      <data key="d0">Helen M. Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/helen-m-fackler</data>
+    </node>
+    <node id="lizzie-fackler">
+      <data key="d0">Lizzie Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/lizzie-fackler</data>
+    </node>
+    <node id="robert-fackler">
+      <data key="d0">Robert P. Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/robert-p-fackler</data>
+    </node>
+    <node id="carl-fackler">
+      <data key="d0">Carl Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/carl-fackler</data>
+    </node>
+    <node id="helen-infant-fackler">
+      <data key="d0">Helen Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/helen-fackler</data>
+    </node>
+    <node id="herbert-fackler">
+      <data key="d0">Herbert L. Fackler</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/herbert-l-fackler</data>
     </node>
     <node id="doyle-parents">
       <data key="d0" />
@@ -491,6 +629,14 @@
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
     </edge>
+    <edge source="john-fackler" target="jonathan-jr">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="john-fackler" target="mary-cook">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
     <edge source="pearl-allis" target="clement-allis-household">
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
@@ -602,6 +748,102 @@
     <edge source="clement-allis-household" target="edna-allis">
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-sr-household" target="jonathan-sr">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="fackler-sr-household" target="elizabeth-older">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="fackler-sr-household" target="jonathan-jr">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-sr-household" target="leonard">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-sr-household" target="lizzie-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-sr-household" target="robert-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-jr-household" target="jonathan-jr">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="fackler-jr-household" target="mary-cook">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="fackler-jr-household" target="dorothy">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-jr-household" target="ruth-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-jr-household" target="helen-m-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="mary-cook" target="william-cook">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="mary-cook" target="augusta-lindke">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="leonard-household" target="leonard">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="leonard-household" target="elizabeth-dayworker">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="leonard-household" target="carl-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="leonard-household" target="helen-infant-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="leonard-household" target="herbert-fackler">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="elizabeth-dayworker" target="charles-dayworker">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="elizabeth-dayworker" target="hannah-fisher">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="william-cook-household" target="william-cook">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="william-cook-household" target="augusta-lindke">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="dayworker-household" target="charles-dayworker">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="dayworker-household" target="hannah-fisher">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
     </edge>
     <edge source="doyle-parents" target="john-m-doyle">
       <data key="d4">documented</data>

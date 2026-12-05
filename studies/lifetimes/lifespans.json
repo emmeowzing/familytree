@@ -247,14 +247,16 @@
   "john-fackler": {
     "sources": [
       "S12",
-      "S10"
+      "S10",
+      "S52"
     ],
     "birth_year": 1914,
     "observed_years": [
       1950
     ],
     "estimated_birth": true,
-    "note": "Reported to have died before James in 2020; death year unknown."
+    "note": "Reported to have died before James in 2020; death year unknown.",
+    "death_year": 1977
   },
   "pearl-allis": {
     "sources": [
@@ -640,5 +642,191 @@
     "sources": [
       "S38"
     ]
+  },
+  "jonathan-sr": {
+    "sources": [
+      "S47",
+      "S49",
+      "S52"
+    ],
+    "observed_years": [
+      1892,
+      1900
+    ],
+    "birth_year": 1830,
+    "death_year": 1910
+  },
+  "elizabeth-older": {
+    "sources": [
+      "S47",
+      "S49",
+      "S52"
+    ],
+    "observed_years": [
+      1892,
+      1900
+    ],
+    "death_year": 1914
+  },
+  "jonathan-jr": {
+    "sources": [
+      "S32",
+      "S48",
+      "S50",
+      "S52"
+    ],
+    "observed_years": [
+      1903,
+      1915,
+      1930
+    ],
+    "death_year": 1944
+  },
+  "mary-cook": {
+    "sources": [
+      "S50",
+      "S51",
+      "S52"
+    ],
+    "observed_years": [
+      1903,
+      1915
+    ],
+    "birth_year": 1878,
+    "death_year": 1923
+  },
+  "leonard": {
+    "sources": [
+      "S30",
+      "S32",
+      "S47",
+      "S49",
+      "S52"
+    ],
+    "observed_years": [
+      1892,
+      1900,
+      1903,
+      1940
+    ],
+    "death_year": 1941
+  },
+  "elizabeth-dayworker": {
+    "sources": [
+      "S33",
+      "S49",
+      "S52"
+    ],
+    "observed_years": [
+      1891,
+      1900
+    ],
+    "death_year": 1928
+  },
+  "dorothy": {
+    "sources": [
+      "S36",
+      "S50",
+      "S52"
+    ],
+    "observed_years": [
+      1915
+    ],
+    "birth_year": 1904,
+    "death_year": 1927
+  },
+  "ruth-fackler": {
+    "sources": [
+      "S50",
+      "S52"
+    ],
+    "observed_years": [
+      1915
+    ],
+    "birth_year": 1906,
+    "death_year": 1922
+  },
+  "helen-m-fackler": {
+    "sources": [
+      "S48",
+      "S50",
+      "S52"
+    ],
+    "observed_years": [
+      1915,
+      1930
+    ],
+    "birth_year": 1910,
+    "death_year": 1934
+  },
+  "lizzie-fackler": {
+    "sources": [
+      "S52"
+    ],
+    "observed_years": [],
+    "birth_year": 1855,
+    "death_year": 1886
+  },
+  "robert-fackler": {
+    "sources": [
+      "S52"
+    ],
+    "observed_years": [],
+    "birth_year": 1867,
+    "death_year": 1895
+  },
+  "carl-fackler": {
+    "sources": [
+      "S52"
+    ],
+    "observed_years": [],
+    "birth_year": 1892,
+    "death_year": 1894
+  },
+  "helen-infant-fackler": {
+    "sources": [
+      "S52"
+    ],
+    "observed_years": [],
+    "birth_year": 1894,
+    "death_year": 1895
+  },
+  "herbert-fackler": {
+    "sources": [
+      "S49"
+    ],
+    "observed_years": [
+      1900
+    ],
+    "birth_year": 1896
+  },
+  "william-cook": {
+    "sources": [
+      "S51",
+      "S52"
+    ],
+    "observed_years": []
+  },
+  "augusta-lindke": {
+    "sources": [
+      "S50",
+      "S51",
+      "S52"
+    ],
+    "observed_years": []
+  },
+  "charles-dayworker": {
+    "sources": [
+      "S33",
+      "S52"
+    ],
+    "observed_years": []
+  },
+  "hannah-fisher": {
+    "sources": [
+      "S33",
+      "S52"
+    ],
+    "observed_years": []
   }
 }

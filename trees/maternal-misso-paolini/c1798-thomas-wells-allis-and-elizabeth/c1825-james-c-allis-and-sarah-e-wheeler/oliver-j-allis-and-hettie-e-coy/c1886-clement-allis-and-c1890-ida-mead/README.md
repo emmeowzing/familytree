@@ -17,6 +17,10 @@ Own obituary: **not-located**.
 
 Next records: Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet.
 
+Breadcrumb endpoint: Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958.
+
+Research remains open; this is not an exhausted trail.
+
 ### Ida Pearl Mead
 
 Married Clement in 1906 and raised the Allis household in Clarendon and Barre. Her 1930 return gives Ohio birth; her parents remain unnamed. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S21](https://orleans.nygenweb.net/census/cl1915a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) [S26](https://archive.org/details/New_York_State_Death_Index_1954/page/n20/mode/1up)
@@ -25,6 +29,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search Albion/Medina papers December 10-24, 1954; obtain the 1906 marriage or death record to identify parents.
+
+Breadcrumb endpoint: Married Clement in 1906 and raised the Allis household in Clarendon and Barre. Her 1930 return gives Ohio birth; her parents remain unnamed.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

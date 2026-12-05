@@ -98,6 +98,7 @@ class Profile:
         obituary_status (Literal["matched", "candidate", "not-located", "not-searched", "restricted"]): Search disposition.
         obituaries (list[Obituary]): Subject-specific obituary citations.
         next_steps (list[str]): Concrete record requests or searches still needed.
+        breadcrumb (str): Last supported record and the unresolved link beyond it.
     """
 
     person_id: str
@@ -110,6 +111,7 @@ class Profile:
     obituary_status: Literal["matched", "candidate", "not-located", "not-searched", "restricted"] = "not-searched"
     obituaries: list[Obituary] = field(factory=list)
     next_steps: list[str] = field(factory=list)
+    breadcrumb: str = ""
 
 
 @define(frozen=True)
@@ -277,23 +279,23 @@ def is_list_type(target: object) -> bool:
 CONVERTER.register_structure_hook_func(is_list_type, strict_list)
 
 
-def inventory(root: Path, start: str | None = None) -> list[Person]:
+def inventory_graph(root: Path) -> tuple[dict[str, Person], dict[str, set[str]]]:
     """
-    Traverse all connected relatives once, expanding couples into individuals.
+    Expand household and research links into a person-level navigation graph.
 
     Args:
         root (Path): Existing archive root.
-        start (str | None): Optional person to restrict traversal to its component.
 
     Returns:
-        list[Person]: Deterministically ordered people, including unlinked leads.
+        tuple[dict[str, Person], dict[str, set[str]]]: People and undirected research neighbors.
 
     Raises:
-        ValueError: IDs are duplicated, a relationship is dangling, or start is unknown.
+        ValueError: IDs are duplicated or a relationship is dangling.
     """
     family = object_map(read_json(root / "family.json"))
     extra = object_map(read_json(root / "studies/network-overrides.json"))
     couples = object_map(extra["couples"])
+    lineage = object_map(extra.get("lineage_person", {}))
     people: dict[str, Person] = {}
     groups: dict[str, list[str]] = {}
     links: list[tuple[str, str]] = []
@@ -316,7 +318,12 @@ def inventory(root: Path, start: str | None = None) -> list[Person]:
                 people[person_id] = Person(person_id, name, text(branch["id"]), text(node["folder"]), text(node["status"]))
                 groups[node_id].append(person_id)
             if node.get("parent"):
-                links.append((text(node["parent"]), node_id))
+                # A folder's ancestral edge belongs to its identified child,
+                # while the spouse remains reachable through their union.
+                child = text(lineage.get(node_id, node_id))
+                if node_id in lineage and child not in groups[node_id]:
+                    raise ValueError(f"Lineage person is not a household member: {node_id}")
+                links.append((text(node["parent"]), child))
     for kind in ("candidate_nodes", "relationship_nodes"):
         for raw_node in array(extra.get(kind, [])):
             node = object_map(raw_node)
@@ -330,7 +337,7 @@ def inventory(root: Path, start: str | None = None) -> list[Person]:
         edge = object_map(raw_edge)
         links.append((text(edge["a"]), text(edge["b"])))
     adjacent: dict[str, set[str]] = {key: set() for key in people}
-    # The unlinked Fackler cluster is retained as candidate research, not ancestry.
+    # Keep unresolved directory identities alongside the now-linked Fackler people.
     cluster = object_map(read_json(root / "studies/fackler-leads/relationships.json"))
     for person_id, raw_node in object_map(cluster["nodes"]).items():
         if person_id in people:
@@ -351,6 +358,58 @@ def inventory(root: Path, start: str | None = None) -> list[Person]:
                     raise ValueError(f"Dangling relationship: {left}, {right}")
                 adjacent[a].add(b)
                 adjacent[b].add(a)
+    return people, adjacent
+
+
+def research_routes(adjacent: dict[str, set[str]], start: str, max_depth: int) -> dict[str, list[str]]:
+    """
+    Find one shortest research route per reachable person, preserving cycles safely.
+
+    Args:
+        adjacent (dict[str, set[str]]): Explicit undirected neighbors, unchanged by this function.
+        start (str): Known starting person.
+        max_depth (int): Maximum number of relationship hops, from zero to 25.
+
+    Returns:
+        dict[str, list[str]]: Stable shortest routes including the starting person.
+
+    Raises:
+        ValueError: The start, graph endpoints, or depth are invalid.
+    """
+    if start not in adjacent:
+        raise ValueError(f"Unknown person: {start}")
+    if not 0 <= max_depth <= 25:
+        raise ValueError("max-depth must be between 0 and 25")
+    if any(not neighbors.issubset(adjacent) for neighbors in adjacent.values()):
+        raise ValueError("Dangling research relationship")
+    routes = {start: [start]}
+    pending = deque([start])
+    while pending:
+        current = pending.popleft()
+        if len(routes[current]) - 1 >= max_depth:
+            continue
+        for neighbor in sorted(adjacent[current]):
+            if neighbor not in routes:
+                routes[neighbor] = [*routes[current], neighbor]
+                pending.append(neighbor)
+    return routes
+
+
+def inventory(root: Path, start: str | None = None) -> list[Person]:
+    """
+    Traverse connected relatives once, expanding couples into individuals.
+
+    Args:
+        root (Path): Existing archive root.
+        start (str | None): Optional person restricting traversal to its component.
+
+    Returns:
+        list[Person]: Deterministically ordered people, including unlinked leads by default.
+
+    Raises:
+        ValueError: IDs are duplicated, relationships dangle, or start is unknown.
+    """
+    people, adjacent = inventory_graph(root)
     if start is not None and start not in people:
         raise ValueError(f"Unknown person: {start}")
     pending = deque([start] if start else sorted(people))
@@ -753,6 +812,41 @@ def command_inventory(args: argparse.Namespace) -> int:
     return 0
 
 
+def command_frontier(args: argparse.Namespace) -> int:
+    """
+    Emit bounded research routes and unresolved records without contacting archives.
+
+    Args:
+        args (argparse.Namespace): Root, starting person and maximum relationship depth.
+
+    Returns:
+        int: Zero after writing the route inventory to stdout.
+    """
+    people, adjacent = inventory_graph(args.root)
+    records = profiles(args.root)
+    routes = research_routes(adjacent, args.start, args.max_depth)
+    result = []
+    for person_id in sorted(people):
+        row = records[person_id]
+        route = routes.get(person_id)
+        result.append(
+            {
+                "person_id": person_id,
+                "route": route,
+                "hops": len(route) - 1 if route is not None else None,
+                "scope": "within-depth" if route is not None else "outside-depth-or-unlinked",
+                "search_allowed": row.search_allowed,
+                "evidence_status": people[person_id].status,
+                "breadcrumb": row.breadcrumb or row.summary,
+                "next_steps": row.next_steps,
+                "exhausted": False,
+            }
+        )
+    print(json.dumps({"start": args.start, "max_depth": args.max_depth, "people": result}, indent=2))
+    LOGGER.info("Mapped %d reachable people; %d outside the selected depth/component", len(routes), len(people) - len(routes))
+    return 0
+
+
 def command_plan(args: argparse.Namespace) -> int:
     """
     Print reproducible search queries without submitting them.
@@ -983,6 +1077,9 @@ def command_render(args: argparse.Namespace) -> int:
             block.extend(f"- [{item.title}]({item.url}): {item.match}" for item in row.obituaries)
             if row.next_steps:
                 block.extend(["", "Next records: " + " ".join(row.next_steps)])
+            endpoint = row.breadcrumb or row.summary
+            state = "Research remains open; this is not an exhausted trail." if row.search_allowed else row.reason
+            block.extend(["", "Breadcrumb endpoint: " + endpoint, "", state])
             block.append("")
         block.append(RESEARCH_END)
         rendered = "\n".join(block)
@@ -1075,6 +1172,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     inspect = commands.add_parser("inventory", help="Recursively list individuals, including couple members")
     inspect.add_argument("--start", help="Restrict traversal to this person's connected component")
     inspect.set_defaults(handler=command_inventory)
+    frontier = commands.add_parser("frontier", help="Show research routes up to 25 relationship hops, without searching")
+    frontier.add_argument("--start", default="tree-proband")
+    frontier.add_argument("--max-depth", type=int, default=25)
+    frontier.set_defaults(handler=command_frontier)
     plan = commands.add_parser("plan", help="Print search terms without network requests")
     plan.add_argument("--person", action="append")
     plan.set_defaults(handler=command_plan)
@@ -1106,6 +1207,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     event.add_argument("--input", type=Path, required=True)
     event.add_argument("--apply", action="store_true")
     event.set_defaults(handler=command_event)
+    from scripts.acquire import register_parser as register_acquire
+    from scripts.travel import register_parser
+
+    register_acquire(commands)
+    register_parser(commands)
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.debug else logging.INFO, format="%(levelname)s %(message)s")
     LOGGER.info("Starting %s", args.command)

@@ -19,6 +19,10 @@ Own obituary: **not-located**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Raised the Doyle household in Albion. The 1950 supplement reports an English-born father and U.S.-born mother; their names remain unknown.
+
+Research remains open; this is not an exhausted trail.
+
 ### John M. Doyle
 
 Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767)
@@ -27,6 +31,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+Breadcrumb endpoint: Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records.
 
+Breadcrumb endpoint: A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

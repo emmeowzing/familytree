@@ -17,6 +17,10 @@ Own obituary: **not-located**.
 
 Next records: Search Medina papers February 9-23, 1888, with Clements and Allis variants.
 
+Breadcrumb endpoint: Elizabeth Clements of Queensbury married Thomas in 1824. The compiled genealogy reports 1805-1888; her own obituary is not located.
+
+Research remains open; this is not an exhausted trail.
+
 ### Thomas W. Allis
 
 Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
@@ -25,6 +29,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir.
+
+Breadcrumb endpoint: Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

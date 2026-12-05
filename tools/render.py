@@ -13,7 +13,7 @@ from pathlib import Path
 import matplotlib
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
-from plot_labels import check_labels, save_figure
+from plot_labels import NODE_FONT_SIZE, check_labels, save_figure
 
 matplotlib.use("Agg")
 matplotlib.rcParams["svg.hashsalt"] = "kinship-households"
@@ -28,14 +28,44 @@ labels = {key: name for members in extra["couples"].values() for key, name in me
 manifest = {}
 for branch in data["branches"]:
     nodes = {node["id"]: node for node in branch["people"]}
-    groups = [
-        (node, [child for child in nodes.values() if child.get("parent") == node["id"]])
-        for node in nodes.values()
-        if any(child.get("parent") == node["id"] for child in nodes.values())
-    ]
-    # Every folder must appear as a parent or child; coverage is checked before rendering.
+    # Join both folder ancestry and explicit person-level parentage. A person
+    # already shown as somebody's child can still be a parent in another panel.
+    member_nodes = {
+        member_id: node for node in nodes.values() for member_id, _ in extra["couples"].get(node["id"], [[node["id"], node["label"]]])
+    }
+    visible_people = member_nodes | {node["id"]: node for node in extra.get("relationship_nodes", [])}
+    groups = []
+    expected_edges = set()
+    rendered_edges = set()
+    for node in nodes.values():
+        parent_ids = {key for key, _ in extra["couples"].get(node["id"], [[node["id"], node["label"]]])}
+        children_by_person = {}
+        for child in nodes.values():
+            if child.get("parent") == node["id"]:
+                person = extra.get("lineage_person", {}).get(child["id"], child["id"])
+                children_by_person[person] = {**child, "display_person": person}
+        explicit = {}
+        for edge in extra["extra_edges"]:
+            if edge["kind"] == "parent-child" and edge["a"] in parent_ids and edge["b"] in visible_people:
+                explicit.setdefault(edge["b"], []).append(edge)
+                expected_edges.add((edge["a"], edge["b"]))
+        for person, edges in explicit.items():
+            # A couple panel must never imply an unsourced second parent.
+            if {edge["a"] for edge in edges} != parent_ids:
+                raise ValueError(f"Partial-couple parentage needs an individual panel: {node['id']} -> {person}")
+            statuses = {edge["status"] for edge in edges}
+            status = next(iter(statuses)) if len(statuses) == 1 else "unresolved"
+            children_by_person[person] = {**visible_people[person], "display_person": person, "status": status}
+            rendered_edges.update((edge["a"], person) for edge in edges)
+        if children_by_person:
+            groups.append((node, list(children_by_person.values())))
     shown = {node["id"] for node, children in groups} | {child["id"] for node, children in groups for child in children}
-    assert shown == set(nodes), set(nodes) - shown
+    for node in nodes.values():
+        if node["id"] not in shown:
+            groups.append((node, []))
+            shown.add(node["id"])
+    assert set(nodes) <= shown, set(nodes) - shown
+    assert rendered_edges == expected_edges, expected_edges - rendered_edges
     pages = []
     for page, offset in enumerate(range(0, len(groups), 2), 1):
         selected = groups[offset : offset + 2]
@@ -51,10 +81,10 @@ for branch in data["branches"]:
             parent_label = "\n".join(name for key, name in members)
             color = "#227D6A" if branch["id"] == "maternal-misso-paolini" else "#4668A2"
             ax.add_patch(FancyBboxPatch((0.2, center - 0.55), 3.35, 1.1, boxstyle="round,pad=.04", facecolor="white", edgecolor=color))
-            ax.text(1.88, center, parent_label, ha="center", va="center", fontsize=11, weight="bold", color=color)
+            ax.text(1.88, center, parent_label, ha="center", va="center", fontsize=NODE_FONT_SIZE, weight="bold", color=color)
             for index, child in enumerate(children):
                 y = top + 0.6 + index * 0.62
-                child_id = extra.get("lineage_person", {}).get(child["id"], child["id"])
+                child_id = child.get("display_person", extra.get("lineage_person", {}).get(child["id"], child["id"]))
                 name = labels.get(child_id, child["label"])
                 ax.plot(
                     [3.6, 4.1, 4.1, 4.55],
@@ -64,7 +94,7 @@ for branch in data["branches"]:
                     linestyle="-" if child["status"] == "documented" else "--",
                     zorder=0,
                 )
-                ax.text(4.68, y, textwrap.fill(name, 40), va="center", fontsize=11, color="#183049")
+                ax.text(4.68, y, textwrap.fill(name, 40), va="center", fontsize=NODE_FONT_SIZE, color="#183049")
             top += panel_height
             if top < sum(heights):
                 ax.axhline(top, color="#DCE5EF", linewidth=0.8)
@@ -73,7 +103,7 @@ for branch in data["branches"]:
         fig.text(
             0.06,
             0.55 / height,
-            f"Page {page} of {(len(groups) + 1) // 2}   |   Solid: sourced   |   Dashed: family-reported or unresolved",
+            f"Page {page} of {(len(groups) + 1) // 2}   |   Solid: documented   |   Dashed: transcription, family report or unresolved",
             fontsize=10,
             color="#41546A",
         )

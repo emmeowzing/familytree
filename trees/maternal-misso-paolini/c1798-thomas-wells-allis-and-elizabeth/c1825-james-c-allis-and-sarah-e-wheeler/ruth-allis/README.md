@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Read the October 4, 1883 Brockport marriage notice for Ruth E. Allis and Herbert A. French; verify parentage.
 
+Breadcrumb endpoint: 1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

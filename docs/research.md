@@ -11,6 +11,7 @@ send requests to librarians, or accept a search hit as a family relationship.
 ```sh
 python -m scripts.research inventory
 python -m scripts.research inventory --start tree-proband
+python -m scripts.research frontier --start tree-proband --max-depth 25
 python -m scripts.research plan --person janet-barry
 ```
 
@@ -18,6 +19,15 @@ The full inventory includes every individual in a couple, graph-only ancestors,
 and the separate Fackler research cluster. `--start` returns only the connected
 component. Unlinked candidates remain visible in the full inventory. Namesakes
 are not automatically merged.
+
+`frontier` follows the currently recorded relationships for at most 25 hops and
+returns one shortest route per person. Household, spouse, ancestry and research
+association links are navigation aids; a route does not prove descent. Cycles do
+not cause repeated searches. The output retains unlinked or out-of-range people,
+the last evidence, next records and an explicit `exhausted: false` value. This
+inventory neither searches new records nor certifies that 25 generations have
+been researched. Each generated profile shows its current breadcrumb endpoint;
+an unresolved birthplace or unavailable record keeps the trail open.
 
 `research/people.json` stores each person's short life summary, supporting source
 IDs, aliases, search restrictions, obituary status, and next records. Search
@@ -165,3 +175,19 @@ contracts for the new research module, synthetic archive-boundary tests, local
 links, graph integrity, and generated research freshness. Legacy plotting and
 timeline modules do not yet have complete strict typing or docstring contracts.
 Hosted CI and complete nested README contents automation remain audit findings.
+
+## Travel observations
+
+`poetry run python -m scripts.research travel` validates and prints
+`research/travel.json`; add `--person jonathan-sr` for one individual or `--check`
+for validation without record output. This read-only command does not refresh
+archives. Manifest observations require retained original images under `sources/`.
+All records require a known person and registered source. Candidate identity,
+reported migration, country wording and unknown ports remain explicit.
+
+Run `poetry run python -m tools.render_travel` after reviewing travel data to
+regenerate the country/person graph, GraphML and evidence table. Add `--debug`
+for diagnostic logs on stderr. Six current observations concern five people;
+observations are not a count of distinct voyages. The
+[immigration scope](../research/immigration.md) records the actual port searches
+and unresolved outbound, return and land-border checks.

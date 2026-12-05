@@ -15,6 +15,10 @@ Own obituary: **restricted**.
 
 Next records: Resolve identity or obtain family-approved historical evidence before expanding this profile.
 
+Breadcrumb endpoint: Named as a daughter in the Fackler household and as Roger's wife in his obituary. Further public biographical research is restricted.
+
+No death established; retain approved historical family references only.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
@@ -26,7 +30,7 @@ Next records: Resolve identity or obtain family-approved historical evidence bef
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| 1950 | Recorded as Phyllis in her parents’ farm household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Fackler](../README.md), [Pearl Allis](../README.md) |
+| 1950 | Recorded as Phyllis in her parents’ farm household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Edward Fackler](../README.md), [Pearl Allis](../README.md) |
 | 2018 | Identified in Roger’s obituary as his wife. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso); [Roger L. Misso](../../../../../../c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/README.md) |
 <!-- LIFE_TIMELINES_END -->
 

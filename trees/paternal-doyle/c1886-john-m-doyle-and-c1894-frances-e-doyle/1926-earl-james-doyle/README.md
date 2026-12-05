@@ -17,6 +17,10 @@ Own obituary: **not-located**.
 
 Next records: Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records.
 
+Breadcrumb endpoint: World War II Army veteran, buried at Mount Albion in 1999. A likely 1950 census entry records farm work; the age discrepancy remains qualified.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

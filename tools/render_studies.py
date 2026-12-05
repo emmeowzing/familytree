@@ -9,7 +9,7 @@ from pathlib import Path
 import matplotlib
 import matplotlib.pyplot as plt
 import networkx as nx
-from plot_labels import check_labels
+from plot_labels import NODE_FONT_SIZE, check_labels
 from render_complete_kinship import render_complete_kinship
 from render_kinship_tree import render_kinship_tree
 
@@ -38,18 +38,24 @@ for branch, color in branches.items():
         ax.barh(countries, vals, left=left, color=color, label=branch.title(), height=0.46)
     left = [a + b for a, b in zip(left, vals)]
 for y, x in enumerate(left):
-    ax.text(x + 0.13, y, str(x), va="center", color="#172841", weight="bold")
+    ax.text(x + 0.13, y, str(x), va="center", color="#172841", weight="bold", fontsize=NODE_FONT_SIZE)
 ax.set_xlim(0, max(left) + 2)
 ax.invert_yaxis()
 ax.set_xlabel("Identified people with a sourced birthplace")
-ax.tick_params(length=0)
+ax.tick_params(length=0, labelsize=NODE_FONT_SIZE)
 ax.spines[:].set_visible(False)
 ax.grid(axis="x", alpha=0.21)
 ax.set_axisbelow(True)
 fig.legend(frameon=False, loc="upper right", bbox_to_anchor=(0.94, 0.86), ncol=2)
 fig.text(0.1, 0.96, "Recorded family birthplaces", fontsize=19, weight="bold", va="top", color="#172841")
 fig.text(0.1, 0.88, "Where were the people with sourced birthplaces born?", fontsize=10, va="top", color="#526178")
-fig.text(0.1, 0.04, "Record counts, not ancestry percentages. Uncounted clues: Ireland, England and Germany.", fontsize=8, color="#526178")
+fig.text(
+    0.1,
+    0.04,
+    "Record counts, not ancestry percentages. Original and transcribed birthplaces; unresolved candidates excluded.",
+    fontsize=8,
+    color="#526178",
+)
 fig.subplots_adjust(left=0.20, right=0.94, top=0.79, bottom=0.20)
 check_labels(fig)
 for ext in ("png", "svg"):
@@ -71,8 +77,8 @@ for branch in data["branches"]:
         if id in couples["couples"]:
             G.nodes[id].update(label="", status="junction")
             for child, label in couples["couples"][id]:
-                G.add_node(child, label=label, status="documented", branch=branch["id"], folder=n.get("folder", ""))
-                G.add_edge(child, id, status="documented", kind="household")
+                G.add_node(child, label=label, status=n["status"], branch=branch["id"], folder=n.get("folder", ""))
+                G.add_edge(child, id, status=n["status"], kind="household")
                 generation_links.append((child, id, 0))
     for n in branch["people"]:
         if n.get("parent"):

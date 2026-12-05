@@ -15,6 +15,10 @@ Own obituary: **not-located**.
 
 Next records: Compare the candidate Monroe County probate index for Mariea J. Draper (death July 28, 2013) with her family and the original probate file; then search Rochester papers around that date.
 
+Breadcrumb endpoint: 1950: Age 9 in the Fackler household. Before 2020: Named as a sister who predeceased James. Adult work and an individual obituary remain to be established.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
@@ -26,7 +30,7 @@ Next records: Compare the candidate Monroe County probate index for Mariea J. Dr
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| 1950 | Age 9 in the Fackler household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Fackler](../README.md), [Pearl Allis](../README.md) |
+| 1950 | Age 9 in the Fackler household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Edward Fackler](../README.md), [Pearl Allis](../README.md) |
 | Before 2020 | Named as a sister who predeceased James. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |
 <!-- LIFE_TIMELINES_END -->
 

@@ -4,6 +4,8 @@ from itertools import combinations
 
 from matplotlib.text import Text
 
+NODE_FONT_SIZE = 11
+
 
 def save_figure(figure, path, dpi=160):
     """

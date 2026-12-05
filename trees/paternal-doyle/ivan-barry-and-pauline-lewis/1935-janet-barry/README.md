@@ -17,6 +17,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Medina-born nurse's aide at Orleans County Nursing Home. Her obituary distinguishes first husband Earl from second husband James Wooldridge. Lived 1935-2021.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

@@ -16,6 +16,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Medina High School graduate who worked as a certified nursing assistant for 46 years in Brockport and Spencerport. Died in October 2026.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
@@ -27,7 +31,7 @@ Next records: Search dated local newspaper issues and civil/church records, chec
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| 1950-12-28 | Born in Medina. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich); [John Fackler](../README.md), [Pearl Allis](../README.md) |
+| 1950-12-28 | Born in Medina. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich); [John Edward Fackler](../README.md), [Pearl Allis](../README.md) |
 | 2026-10-15 | Died at age 75. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) |
 | Date not stated | Worked as a certified nursing assistant for 46 years in Brockport and Spencerport. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) |
 <!-- LIFE_TIMELINES_END -->

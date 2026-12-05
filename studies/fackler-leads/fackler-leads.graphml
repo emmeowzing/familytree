@@ -8,44 +8,44 @@
   <key id="d0" for="node" attr.name="label" attr.type="string" />
   <graph edgedefault="undirected">
     <node id="jonathan-sr">
-      <data key="d0">Jonathan P. Fackler</data>
+      <data key="d0">John Philip Fackler Sr.</data>
       <data key="d1">record-named</data>
-      <data key="d2">Check the 1870/1880 household and Elizabeth’s death entry.</data>
+      <data key="d2">Match the Mary Elizabeth passenger arriving March 31, 1854 in an original manifest. Find a naturalization, marriage, church or death record naming a German municipality.</data>
     </node>
     <node id="elizabeth-older">
-      <data key="d0">Elizabeth (surname unknown)</data>
+      <data key="d0">Elizabeth Spies</data>
       <data key="d1">record-named</data>
-      <data key="d2">Compare the 1886 Albion Lizzie death entry against the family’s 1870/1880 household.</data>
+      <data key="d2">Obtain the 1914 obituary, marriage or church record identifying her parents and municipality.</data>
     </node>
     <node id="jonathan-jr">
-      <data key="d0">Jonathan Phillip Fackler</data>
+      <data key="d0">John Philip Fackler Jr.</data>
       <data key="d1">record-named</data>
-      <data key="d2">Request the 1903 Shelby marriage original if approved; search 1910–1930 household.</data>
+      <data key="d2">Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict.</data>
     </node>
     <node id="mary-cook">
       <data key="d0">Mary A. Cook</data>
       <data key="d1">record-named</data>
-      <data key="d2">Find her maiden household and the couple’s children.</data>
+      <data key="d2">Find the original 1903 marriage and an earlier Barre Cook/Koch household.</data>
     </node>
     <node id="leonard">
       <data key="d0">Leonard Fackler</data>
       <data key="d1">record-named</data>
-      <data key="d2">Search Royalton’s 1930 returns and 1935-era records; confirm 1891 marriage in original.</data>
+      <data key="d2">Read the 1941 Lockport obituary and Royalton census originals; inspect deeds and business notices.</data>
     </node>
     <node id="elizabeth-dayworker">
       <data key="d0">Elizabeth Dayworker</data>
       <data key="d1">record-named</data>
-      <data key="d2">Look for Charles and Hannah Fisher in Canadian census and church records.</data>
+      <data key="d2">Identify the family in Canadian census and church records; the Ontario directory namesake remains unmerged.</data>
     </node>
     <node id="charles-dayworker">
       <data key="d0">Charles Dayworker</data>
       <data key="d1">record-named</data>
-      <data key="d2">Check Niagara, Ontario records and distinguish the same-name directory listing.</data>
+      <data key="d2">Find Charles, Hannah and Elizabeth together in Canadian census or church records.</data>
     </node>
     <node id="hannah-fisher">
       <data key="d0">Hannah Fisher</data>
       <data key="d1">record-named</data>
-      <data key="d2">Search Canadian spouse and daughter records before assigning birthplace.</data>
+      <data key="d2">Find the Canadian family household and the Charles-Hannah marriage.</data>
     </node>
     <node id="john-1903">
       <data key="d0">John Fackler (1903 directory)</data>
@@ -59,13 +59,18 @@
     </node>
     <node id="dorothy">
       <data key="d0">Dorothy E. Fackler</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">Use the 1927 death certificate or obituary to identify her parents.</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Read the 1927 obituary or death certificate; verify the 1925 East Bloomfield candidate.</data>
     </node>
     <node id="john-fackler">
       <data key="d0">J. Edward Fackler</data>
       <data key="d1">tree-anchor</data>
-      <data key="d2">Find a childhood household or birth/marriage/death record that names his parents.</data>
+      <data key="d2">Verify original 1915/1930 census and 1977 obituary; the transcription bridge is now recorded.</data>
+    </node>
+    <node id="j-arthur-elson">
+      <data key="d0">J. Arthur Elson</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Find the original 1900 Albion household, then identify his parent connecting him to Leonard or Elizabeth. Reported Canadian birth and 1895 immigration do not identify a border station.</data>
     </node>
     <edge source="jonathan-sr" target="jonathan-jr">
       <data key="d3">reported father</data>
@@ -97,10 +102,35 @@
       <data key="d4">unresolved</data>
       <data key="d5">S30 S32</data>
     </edge>
+    <edge source="jonathan-jr" target="john-fackler">
+      <data key="d3">reported parent</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S48 S50 S52</data>
+    </edge>
+    <edge source="jonathan-jr" target="dorothy">
+      <data key="d3">reported father</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S50 S52</data>
+    </edge>
+    <edge source="mary-cook" target="john-fackler">
+      <data key="d3">reported parent</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S50 S52</data>
+    </edge>
+    <edge source="mary-cook" target="dorothy">
+      <data key="d3">reported mother</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S50 S52</data>
+    </edge>
     <edge source="leonard" target="elizabeth-dayworker">
       <data key="d3">marriage 1891</data>
       <data key="d4">transcription</data>
       <data key="d5">S32 S33</data>
+    </edge>
+    <edge source="leonard" target="j-arthur-elson">
+      <data key="d3">nephew in household</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S49</data>
     </edge>
     <edge source="elizabeth-dayworker" target="charles-dayworker">
       <data key="d3">reported father</data>

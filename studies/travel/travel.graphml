@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d10" for="edge" attr.name="port" attr.type="string" />
+  <key id="d9" for="edge" attr.name="recorded_country" attr.type="string" />
+  <key id="d8" for="edge" attr.name="sources" attr.type="string" />
+  <key id="d7" for="edge" attr.name="date" attr.type="string" />
+  <key id="d6" for="edge" attr.name="identity" attr.type="string" />
+  <key id="d5" for="edge" attr.name="observation" attr.type="string" />
+  <key id="d4" for="edge" attr.name="arrival" attr.type="string" />
+  <key id="d3" for="edge" attr.name="vessel" attr.type="string" />
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="kind" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="jonathan-sr">
+      <data key="d0">person</data>
+      <data key="d1">John Philip Fackler Sr.</data>
+    </node>
+    <node id="country:Germany">
+      <data key="d0">country</data>
+      <data key="d1">Germany</data>
+    </node>
+    <node id="country:United States">
+      <data key="d0">country</data>
+      <data key="d1">United States</data>
+    </node>
+    <node id="country:France">
+      <data key="d0">country</data>
+      <data key="d1">France</data>
+    </node>
+    <node id="john-misso">
+      <data key="d0">person</data>
+      <data key="d1">John Misso</data>
+    </node>
+    <node id="country:Italy">
+      <data key="d0">country</data>
+      <data key="d1">Italy</data>
+    </node>
+    <node id="elizabeth-older">
+      <data key="d0">person</data>
+      <data key="d1">Elizabeth Spies</data>
+    </node>
+    <node id="elizabeth-dayworker">
+      <data key="d0">person</data>
+      <data key="d1">Elizabeth Dayworker</data>
+    </node>
+    <node id="country:Canada">
+      <data key="d0">country</data>
+      <data key="d1">Canada</data>
+    </node>
+    <node id="j-arthur-elson">
+      <data key="d0">person</data>
+      <data key="d1">J. Arthur Elson</data>
+    </node>
+    <edge source="jonathan-sr" target="country:United States" id="0">
+      <data key="d2">manifest</data>
+      <data key="d3">Mary Elizabeth</data>
+      <data key="d4">New York</data>
+      <data key="d5">fackler-1854-manifest</data>
+      <data key="d6">candidate</data>
+      <data key="d7">1854-03-31 (declaration)</data>
+      <data key="d8">S58</data>
+    </edge>
+    <edge source="jonathan-sr" target="country:United States" id="1">
+      <data key="d2">reported-migration</data>
+      <data key="d3">Unknown</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">fackler-1900-reported-1854</data>
+      <data key="d6">matched</data>
+      <data key="d7">1854 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="country:Germany" target="jonathan-sr" id="0">
+      <data key="d2">recorded-country</data>
+      <data key="d9">Bavaria</data>
+      <data key="d5">fackler-1854-manifest</data>
+      <data key="d6">candidate</data>
+      <data key="d7">1854-03-31 (declaration)</data>
+      <data key="d8">S58</data>
+    </edge>
+    <edge source="country:Germany" target="jonathan-sr" id="1">
+      <data key="d2">birthplace</data>
+      <data key="d9">Germany</data>
+      <data key="d5">fackler-1900-reported-1854</data>
+      <data key="d6">matched</data>
+      <data key="d7">1854 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="country:Germany" target="elizabeth-older" id="0">
+      <data key="d2">birthplace</data>
+      <data key="d9">Germany</data>
+      <data key="d5">spies-1900-reported-1853</data>
+      <data key="d6">matched</data>
+      <data key="d7">1853 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="country:France" target="jonathan-sr" id="0">
+      <data key="d2">embarkation</data>
+      <data key="d10">Havre</data>
+      <data key="d5">fackler-1854-manifest</data>
+      <data key="d6">candidate</data>
+      <data key="d7">1854-03-31 (declaration)</data>
+      <data key="d8">S58</data>
+    </edge>
+    <edge source="john-misso" target="country:United States" id="0">
+      <data key="d2">manifest</data>
+      <data key="d3">Duca di Genova</data>
+      <data key="d4">New York</data>
+      <data key="d5">misso-1911-manifest</data>
+      <data key="d6">candidate</data>
+      <data key="d7">1911-08-29</data>
+      <data key="d8">S57</data>
+    </edge>
+    <edge source="country:Italy" target="john-misso" id="0">
+      <data key="d2">last-residence</data>
+      <data key="d9">Italy</data>
+      <data key="d5">misso-1911-manifest</data>
+      <data key="d6">candidate</data>
+      <data key="d7">1911-08-29</data>
+      <data key="d8">S57</data>
+    </edge>
+    <edge source="country:Italy" target="john-misso" id="1">
+      <data key="d2">embarkation</data>
+      <data key="d10">Naples (original); Genoa (index)</data>
+      <data key="d5">misso-1911-manifest</data>
+      <data key="d6">candidate</data>
+      <data key="d7">1911-08-29</data>
+      <data key="d8">S57</data>
+    </edge>
+    <edge source="elizabeth-older" target="country:United States" id="0">
+      <data key="d2">reported-migration</data>
+      <data key="d3">Unknown</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">spies-1900-reported-1853</data>
+      <data key="d6">matched</data>
+      <data key="d7">1853 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="elizabeth-dayworker" target="country:United States" id="0">
+      <data key="d2">reported-migration</data>
+      <data key="d3">Unknown</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">dayworker-1900-reported-1885</data>
+      <data key="d6">matched</data>
+      <data key="d7">1885 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="country:Canada" target="elizabeth-dayworker" id="0">
+      <data key="d2">birthplace</data>
+      <data key="d9">Canada</data>
+      <data key="d5">dayworker-1900-reported-1885</data>
+      <data key="d6">matched</data>
+      <data key="d7">1885 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="country:Canada" target="j-arthur-elson" id="0">
+      <data key="d2">birthplace</data>
+      <data key="d9">Canada</data>
+      <data key="d5">elson-1900-reported-1895</data>
+      <data key="d6">matched</data>
+      <data key="d7">1895 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+    <edge source="j-arthur-elson" target="country:United States" id="0">
+      <data key="d2">reported-migration</data>
+      <data key="d3">Unknown</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">elson-1900-reported-1895</data>
+      <data key="d6">matched</data>
+      <data key="d7">1895 (reported in 1900)</data>
+      <data key="d8">S49</data>
+    </edge>
+  </graph>
+</graphml>

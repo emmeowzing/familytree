@@ -16,6 +16,10 @@ Own obituary: **matched**.
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
+Breadcrumb endpoint: Medina-born Marine Corps veteran (1959-1963), Eastman Kodak employee, and active parish volunteer. His obituary also records hunting and a 56-year marriage.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->

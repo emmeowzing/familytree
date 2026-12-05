@@ -18,6 +18,10 @@ Own obituary: **candidate**.
 
 Next records: Read Brockport Republic, May 1, 1924, p. 5 col. 3.
 
+Breadcrumb endpoint: Recorded as Oliver's wife in 1900. A death-index entry for Hattie Coy Allis points to the May 1, 1924 Brockport newspaper.
+
+Research remains open; this is not an exhausted trail.
+
 ### Oliver J. Allis
 
 Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S42](https://upload.wikimedia.org/wikipedia/commons/a/a8/History_of_Clarendon_from_1810_to_1888%3B_%28IA_historyofclarend00copel%29.pdf#page=141)
@@ -26,6 +30,10 @@ Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+Breadcrumb endpoint: Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed.
+
+Research remains open; this is not an exhausted trail.
 
 <!-- RESEARCH_END -->
 

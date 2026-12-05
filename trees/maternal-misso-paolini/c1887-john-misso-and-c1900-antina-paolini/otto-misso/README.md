@@ -18,6 +18,10 @@ Own obituary: **matched**.
 
 Next records: Confirm the reported World War II service in an original military record and the planned Holy Sepulchre burial in a register.
 
+Breadcrumb endpoint: Medina-born Otto Misso (1923-1974) worked at Harrison Radiator in Lockport. His obituary reports World War II service and names John and Antina as his parents.
+
+Research remains open; this is not an exhausted trail.
+
 <!-- RESEARCH_END -->
 
 <!-- LIFE_TIMELINES_START -->
