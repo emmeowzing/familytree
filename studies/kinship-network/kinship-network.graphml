@@ -371,6 +371,12 @@
   <data key="d2">maternal-misso-paolini</data>
   <data key="d3"></data>
 </node>
+<node id="tree-proband">
+  <data key="d0">You · shared descendant</data>
+  <data key="d1">family-reported</data>
+  <data key="d2">both</data>
+  <data key="d3"></data>
+</node>
 <edge source="misso-paolini" target="john-misso">
   <data key="d4">documented</data>
   <data key="d5">household</data>
@@ -424,6 +430,10 @@
   <data key="d5">spouse</data>
 </edge>
 <edge source="maternal-link" target="grandmother-link">
+  <data key="d4">family-reported</data>
+  <data key="d5">parent-child</data>
+</edge>
+<edge source="maternal-link" target="tree-proband">
   <data key="d4">family-reported</data>
   <data key="d5">parent-child</data>
 </edge>
@@ -608,6 +618,10 @@
   <data key="d5">reported father</data>
 </edge>
 <edge source="earl-james-doyle" target="doyle-start">
+  <data key="d4">family-reported</data>
+  <data key="d5">parent-child</data>
+</edge>
+<edge source="doyle-start" target="tree-proband">
   <data key="d4">family-reported</data>
   <data key="d5">parent-child</data>
 </edge>

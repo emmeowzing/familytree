@@ -65,6 +65,9 @@ for branch in data['branches']:
             G.add_edge(n['parent'],n['id'],status=n['status'],kind='parent-child')
 for n in couples.get('candidate_nodes',[]):
     G.add_node(n['id'],label=n['label'],status='unresolved',branch=n['branch'],folder='')
+for n in couples.get('relationship_nodes',[]):
+    assert n['id'] not in G, n
+    G.add_node(n['id'], label=n['label'], status=n['status'], branch=n['branch'], folder='')
 for e in couples.get('extra_edges',[]):
     assert e['a'] in G and e['b'] in G,e
     G.add_edge(e['a'],e['b'],status=e['status'],kind=e['kind'])
@@ -73,12 +76,18 @@ fig,ax=plt.subplots(figsize=(16,10))
 fig.patch.set_facecolor('#F7F9FC')
 ax.set_facecolor('#F7F9FC')
 layout={}
-components=sorted(nx.connected_components(G),key=lambda x: (-len(x),min(x)))
+join_ids={n['id'] for n in couples.get('relationship_nodes',[])}
+branch_graph=G.subgraph(set(G) - join_ids)
+components=sorted(nx.connected_components(branch_graph),key=lambda x: (-len(x),min(x)))
 for i,component in enumerate(components):
     component_graph=G.subgraph(component)
     coords=nx.spring_layout(component_graph, seed=20261205, iterations=120)
     for key,(x,y) in coords.items():
         layout[key]=(x*.82+(i%2)*2.3,y*.78-(i//2)*2.08)
+for join_id in join_ids:
+    adjacent=[layout[k] for k in G[join_id]]
+    assert adjacent, join_id
+    layout[join_id]=tuple(sum(p[i] for p in adjacent)/len(adjacent) for i in (0,1))
 for status in ('documented','family-reported','unresolved'):
     subset=[(a,b) for a,b,e in G.edges(data=True) if e['status']==status]
     nx.draw_networkx_edges(G,layout,edgelist=subset,ax=ax,edge_color='#698098',style='solid' if status=='documented' else 'dashed',width=1.4,alpha=.85)

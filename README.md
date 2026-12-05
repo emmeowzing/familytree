@@ -1,6 +1,6 @@
 # Family history archive
 
-Two independent branch trees. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.
+Two browsable branch trees join through the shared descendant in the kinship graph. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.
 
 ## Start here
 

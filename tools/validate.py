@@ -32,6 +32,9 @@ with root.joinpath('studies/country-density/birthplaces.csv').open() as f:
 assert len(ids)==len(set(ids))
 G=nx.read_graphml(root/'studies/kinship-network/kinship-network.graphml')
 assert all(id in G for id in people)
+assert set(G['tree-proband'])=={'maternal-link','doyle-start'}
+assert all(G['tree-proband'][p]['kind']=='parent-child' for p in G['tree-proband'])
+assert nx.has_path(G,'misso-paolini','doyle-parents')
 assert all(e.get('status') in {'documented','family-reported','unresolved'} for *_,e in G.edges(data=True))
 outline=subprocess.check_output(['tree','-d','--noreport','trees'],text=True,cwd=root).strip()
 assert outline in root.joinpath('README.md').read_text()

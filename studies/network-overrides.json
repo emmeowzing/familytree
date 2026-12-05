@@ -118,6 +118,26 @@
       "b": "thomas-allis-household",
       "kind": "possible parent of Thomas",
       "status": "unresolved"
+    },
+    {
+      "a": "maternal-link",
+      "b": "tree-proband",
+      "kind": "parent-child",
+      "status": "family-reported"
+    },
+    {
+      "a": "doyle-start",
+      "b": "tree-proband",
+      "kind": "parent-child",
+      "status": "family-reported"
+    }
+  ],
+  "relationship_nodes": [
+    {
+      "id": "tree-proband",
+      "label": "You · shared descendant",
+      "branch": "both",
+      "status": "family-reported"
     }
   ]
 }

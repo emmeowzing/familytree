@@ -10,7 +10,7 @@ def append(path, tail, initial=None):
     path.write_text(old+'\n'+marker+'\n\n'+tail.rstrip()+'\n')
 def rel(src,dst): return os.path.relpath(root/dst,(root/src).parent)
 def link(src,dst,label): return f'[{label}]({rel(src,dst)})'
-root_docs=['# Family history archive','', 'Two independent branch trees. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.','',
+root_docs=['# Family history archive','', 'Two browsable branch trees join through the shared descendant in the kinship graph. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.','',
 '## Start here','']
 for b in data['branches']:
     folder=f"trees/{b['id']}/README.md"
