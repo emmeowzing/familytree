@@ -23,7 +23,7 @@ The present graph does not substantiate more than one marriage for Earl James Do
 | --- | --- | --- |
 | Thomas Wells Allis and Elizabeth Clements | James C. Allis | Oliver J. Allis, through James |
 | Clement Coy Allis and Ida Pearl Mead | Pearl Allis and siblings | The Fackler children shown on the graph, through Pearl |
-| John M. Doyle and Frances E. Doyle | Earl James Doyle and siblings | James Early Doyle, whose relationship to Earl is family-reported |
+| John M. Doyle and Frances E. Doyle | Earl James Doyle and siblings | James Earl Doyle, whose relationship to Earl is family-reported |
 | John Edward Fackler and Pearl Allis | The Fackler children shown on the graph | Patricia Ann Doyle, through Phyllis Fackler Misso |
 
 These rows illustrate linked descendants, not a count of everyone in each family. Other linked relatives remain visible in the graph or branch folders.

@@ -1,0 +1,621 @@
+{
+  "john-misso": {
+    "sources": [
+      "S13",
+      "S01",
+      "S02"
+    ],
+    "birth_year": 1887,
+    "death_year": 1963,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "antina-paolini": {
+    "sources": [
+      "S13",
+      "S01",
+      "S02"
+    ],
+    "birth_year": 1900,
+    "death_year": 1953,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "roger": {
+    "sources": [
+      "S03",
+      "S01"
+    ],
+    "birth_year": 1940,
+    "death_year": 2018,
+    "observed_years": [
+      1950
+    ]
+  },
+  "celeste": {
+    "sources": [
+      "S13",
+      "S01"
+    ],
+    "birth_year": 1923,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "otto": {
+    "sources": [
+      "S24",
+      "S13"
+    ],
+    "birth_year": 1923,
+    "observed_years": [
+      1940
+    ]
+  },
+  "irene": {
+    "sources": [
+      "S13"
+    ],
+    "birth_year": 1925,
+    "observed_years": [
+      1940
+    ],
+    "estimated_birth": true
+  },
+  "anna": {
+    "sources": [
+      "S04",
+      "S13"
+    ],
+    "birth_year": 1927,
+    "death_year": 2020,
+    "observed_years": [
+      1940
+    ]
+  },
+  "mildred": {
+    "sources": [
+      "S13",
+      "S01"
+    ],
+    "birth_year": 1928,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "norman": {
+    "sources": [
+      "S13"
+    ],
+    "birth_year": 1931,
+    "observed_years": [
+      1940
+    ],
+    "estimated_birth": true
+  },
+  "john-jr": {
+    "sources": [
+      "S13",
+      "S01"
+    ],
+    "birth_year": 1932,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "nelson": {
+    "sources": [
+      "S13",
+      "S01"
+    ],
+    "birth_year": 1935,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "earl-james-doyle": {
+    "sources": [
+      "S07",
+      "S14"
+    ],
+    "birth_year": 1926,
+    "death_year": 1999,
+    "observed_years": [
+      1940
+    ]
+  },
+  "john-m-doyle": {
+    "sources": [
+      "S14",
+      "S06"
+    ],
+    "birth_year": 1886,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "frances-e-doyle": {
+    "sources": [
+      "S14",
+      "S06"
+    ],
+    "birth_year": 1894,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "william-doyle": {
+    "sources": [
+      "S14",
+      "S06",
+      "S08"
+    ],
+    "birth_year": 1913,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before Jay in 2004; death year unknown."
+  },
+  "irene-doyle": {
+    "sources": [
+      "S14",
+      "S08"
+    ],
+    "birth_year": 1914,
+    "observed_years": [
+      1940
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before Jay in 2004; death year unknown."
+  },
+  "stanley-doyle": {
+    "sources": [
+      "S14",
+      "S06",
+      "S08"
+    ],
+    "birth_year": 1916,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before Jay in 2004; death year unknown."
+  },
+  "edward-doyle": {
+    "sources": [
+      "S14",
+      "S06",
+      "S08"
+    ],
+    "birth_year": 1922,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before Jay in 2004; death year unknown."
+  },
+  "thomas-doyle": {
+    "sources": [
+      "S14",
+      "S06",
+      "S08"
+    ],
+    "birth_year": 1929,
+    "observed_years": [
+      1940,
+      1950
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before Jay in 2004; death year unknown."
+  },
+  "jay-doyle": {
+    "sources": [
+      "S06",
+      "S08"
+    ],
+    "birth_year": 1934,
+    "death_year": 2004,
+    "observed_years": [
+      1950
+    ],
+    "estimated_birth": true
+  },
+  "john-fackler": {
+    "sources": [
+      "S12",
+      "S10"
+    ],
+    "birth_year": 1914,
+    "observed_years": [
+      1950
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before James in 2020; death year unknown."
+  },
+  "pearl-allis": {
+    "sources": [
+      "S11",
+      "S25",
+      "S12"
+    ],
+    "birth_year": 1919,
+    "death_year": 2001,
+    "observed_years": [
+      1930,
+      1950
+    ]
+  },
+  "marguerite": {
+    "sources": [
+      "S12",
+      "S11",
+      "S09"
+    ],
+    "birth_year": 1939,
+    "observed_years": [
+      1950,
+      2001
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before Bonnie in 2026; death year unknown."
+  },
+  "mariea": {
+    "sources": [
+      "S12",
+      "S11",
+      "S10"
+    ],
+    "birth_year": 1941,
+    "observed_years": [
+      1950,
+      2001
+    ],
+    "estimated_birth": true,
+    "note": "Reported to have died before James in 2020; death year unknown."
+  },
+  "bonnie": {
+    "sources": [
+      "S09",
+      "S11"
+    ],
+    "birth_year": 1950,
+    "death_year": 2026,
+    "observed_years": [
+      2001
+    ]
+  },
+  "james-f": {
+    "sources": [
+      "S10",
+      "S11"
+    ],
+    "birth_year": 1953,
+    "death_year": 2020,
+    "observed_years": [
+      2001
+    ]
+  },
+  "grandmother-link": {
+    "sources": [
+      "S12",
+      "S03"
+    ],
+    "observed_years": [
+      1950,
+      2018
+    ],
+    "note": "Dates of public records only; no birth or death year plotted."
+  },
+  "maternal-link": {
+    "sources": [
+      "S03"
+    ],
+    "observed_years": [
+      2018
+    ],
+    "note": "Dated obituary mention only; no birth or death year plotted."
+  },
+  "doyle-start": {
+    "sources": [],
+    "note": "No lifespan dates plotted."
+  },
+  "tree-proband": {
+    "sources": [],
+    "note": "No lifespan dates plotted."
+  },
+  "thomas-allis": {
+    "sources": [
+      "S27",
+      "S22"
+    ],
+    "birth_year": 1798,
+    "death_year": 1875,
+    "observed_years": [
+      1824,
+      1863
+    ],
+    "note": "Sources disagree on day in November, not the year."
+  },
+  "elizabeth-allis": {
+    "sources": [
+      "S22",
+      "S27"
+    ],
+    "birth_year": 1805,
+    "death_year": 1888,
+    "observed_years": [
+      1824
+    ],
+    "estimated_birth": true,
+    "estimated_death": true,
+    "note": "The endpoints are from the compiled genealogy."
+  },
+  "james-allis": {
+    "sources": [
+      "S19",
+      "S18"
+    ],
+    "birth_year": 1825,
+    "death_year": 1888,
+    "observed_years": [
+      1875
+    ],
+    "estimated_birth": true
+  },
+  "sarah-wheeler": {
+    "sources": [
+      "S18"
+    ],
+    "birth_year": 1830,
+    "observed_years": [
+      1875
+    ],
+    "estimated_birth": true
+  },
+  "oliver-allis": {
+    "sources": [
+      "S18",
+      "S17"
+    ],
+    "birth_year": 1856,
+    "observed_years": [
+      1875,
+      1900
+    ],
+    "estimated_birth": true
+  },
+  "hettie-coy": {
+    "sources": [
+      "S17",
+      "S19"
+    ],
+    "birth_year": 1856,
+    "death_year": 1924,
+    "observed_years": [
+      1900
+    ]
+  },
+  "clement-allis": {
+    "sources": [
+      "S17",
+      "S20",
+      "S21",
+      "S25",
+      "S23"
+    ],
+    "birth_year": 1886,
+    "death_year": 1958,
+    "observed_years": [
+      1900,
+      1906,
+      1915,
+      1930
+    ],
+    "estimated_birth": true,
+    "note": "The 1958 index age implies a somewhat later birth year."
+  },
+  "ida-mead": {
+    "sources": [
+      "S20",
+      "S21",
+      "S25",
+      "S26"
+    ],
+    "birth_year": 1890,
+    "death_year": 1954,
+    "observed_years": [
+      1906,
+      1915,
+      1930
+    ],
+    "estimated_birth": true
+  },
+  "frances-father": {
+    "sources": [],
+    "note": "Reported father; no dates or identity established."
+  },
+  "elijah-allis": {
+    "sources": [],
+    "note": "Provisional parent candidate; not given a lifespan bar."
+  },
+  "lydia-warren": {
+    "sources": [],
+    "note": "Provisional parent candidate; not given a lifespan bar."
+  },
+  "ruth-allis": {
+    "sources": [
+      "S18"
+    ],
+    "birth_year": 1853,
+    "observed_years": [
+      1875
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "ej-allis": {
+    "sources": [
+      "S18"
+    ],
+    "birth_year": 1858,
+    "observed_years": [
+      1875
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "seth-allis": {
+    "sources": [
+      "S18"
+    ],
+    "birth_year": 1861,
+    "observed_years": [
+      1875
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "clark-allis": {
+    "sources": [
+      "S18"
+    ],
+    "birth_year": 1866,
+    "observed_years": [
+      1875
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "herbert-allis": {
+    "sources": [
+      "S17"
+    ],
+    "birth_year": 1885,
+    "observed_years": [
+      1900
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "may-allis": {
+    "sources": [
+      "S17"
+    ],
+    "birth_year": 1890,
+    "observed_years": [
+      1900
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "morris-allis": {
+    "sources": [
+      "S21"
+    ],
+    "birth_year": 1908,
+    "observed_years": [
+      1915
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "irvin-allis": {
+    "sources": [
+      "S21"
+    ],
+    "birth_year": 1910,
+    "observed_years": [
+      1915
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "viola-allis": {
+    "sources": [
+      "S21"
+    ],
+    "birth_year": 1913,
+    "observed_years": [
+      1915
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "albert-allis": {
+    "sources": [
+      "S25"
+    ],
+    "birth_year": 1910,
+    "observed_years": [
+      1930
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "gordon-allis": {
+    "sources": [
+      "S25"
+    ],
+    "birth_year": 1911,
+    "observed_years": [
+      1930
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "erma-allis": {
+    "sources": [
+      "S25"
+    ],
+    "birth_year": 1921,
+    "observed_years": [
+      1930
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "arlene-allis": {
+    "sources": [
+      "S25"
+    ],
+    "birth_year": 1923,
+    "observed_years": [
+      1930
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  },
+  "edna-allis": {
+    "sources": [
+      "S25"
+    ],
+    "birth_year": 1926,
+    "observed_years": [
+      1930
+    ],
+    "estimated_birth": true,
+    "note": "Birth year estimated from reported age."
+  }
+}

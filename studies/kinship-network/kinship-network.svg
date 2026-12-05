@@ -18,7 +18,7 @@
 <!-- tree&#45;proband&#45;&gt;doyle&#45;start -->
 <g id="edge2" class="edge">
 <title>tree&#45;proband&#45;&gt;doyle&#45;start</title>
-<path fill="none" stroke="#687e95" stroke-width="1.25" stroke-dasharray="5,2" d="M1692.06,-2192.73C1706.23,-2144.4 1746.19,-2008.1 1760.67,-1958.68"/>
+<path fill="none" stroke="#687e95" stroke-width="1.25" stroke-dasharray="5,2" d="M1691.87,-2192.73C1705.5,-2144.4 1743.94,-2008.1 1757.87,-1958.68"/>
 </g>
 <!-- tree&#45;proband&#45;&gt;layout&#45;divider&#45;1 -->
 <!-- maternal&#45;link&#45;&gt;grandmother&#45;link -->
@@ -35,7 +35,7 @@
 <!-- doyle&#45;start&#45;&gt;earl&#45;james&#45;doyle -->
 <g id="edge5" class="edge">
 <title>doyle&#45;start&#45;&gt;earl&#45;james&#45;doyle</title>
-<path fill="none" stroke="#687e95" stroke-width="1.25" stroke-dasharray="5,2" d="M1765.8,-1920.4C1765.25,-1871.07 1763.73,-1734.72 1763.19,-1686.32"/>
+<path fill="none" stroke="#687e95" stroke-width="1.25" stroke-dasharray="5,2" d="M1763,-1920.4C1763,-1871.07 1763,-1734.72 1763,-1686.32"/>
 </g>
 <!-- anna&#45;&gt;celeste -->
 <!-- anna&#45;&gt;misso&#45;paolini -->
@@ -406,9 +406,9 @@
 <!-- doyle&#45;start -->
 <g id="node3" class="node">
 <title>doyle&#45;start</title>
-<path fill="#fff3db" stroke="#c79a4d" stroke-width="1.15" d="M1819.5,-1958.5C1819.5,-1958.5 1712.5,-1958.5 1712.5,-1958.5 1706.5,-1958.5 1700.5,-1952.5 1700.5,-1946.5 1700.5,-1946.5 1700.5,-1932.5 1700.5,-1932.5 1700.5,-1926.5 1706.5,-1920.5 1712.5,-1920.5 1712.5,-1920.5 1819.5,-1920.5 1819.5,-1920.5 1825.5,-1920.5 1831.5,-1926.5 1831.5,-1932.5 1831.5,-1932.5 1831.5,-1946.5 1831.5,-1946.5 1831.5,-1952.5 1825.5,-1958.5 1819.5,-1958.5"/>
-<text text-anchor="middle" x="1766" y="-1942.9" font-family="DejaVu Sans" font-size="12.00" fill="#182c44">James Early Doyle</text>
-<text text-anchor="middle" x="1766" y="-1929.9" font-family="DejaVu Sans" font-size="12.00" fill="#182c44">Paternal branch</text>
+<path fill="#fff3db" stroke="#c79a4d" stroke-width="1.15" d="M1813,-1958.5C1813,-1958.5 1713,-1958.5 1713,-1958.5 1707,-1958.5 1701,-1952.5 1701,-1946.5 1701,-1946.5 1701,-1932.5 1701,-1932.5 1701,-1926.5 1707,-1920.5 1713,-1920.5 1713,-1920.5 1813,-1920.5 1813,-1920.5 1819,-1920.5 1825,-1926.5 1825,-1932.5 1825,-1932.5 1825,-1946.5 1825,-1946.5 1825,-1952.5 1819,-1958.5 1813,-1958.5"/>
+<text text-anchor="middle" x="1763" y="-1942.9" font-family="DejaVu Sans" font-size="12.00" fill="#182c44">James Earl Doyle</text>
+<text text-anchor="middle" x="1763" y="-1929.9" font-family="DejaVu Sans" font-size="12.00" fill="#182c44">Paternal branch</text>
 </g>
 <!-- anna -->
 <g id="node4" class="node">

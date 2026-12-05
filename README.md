@@ -8,6 +8,12 @@ Two browsable branch trees join through Emma Doyle in the kinship graph. The mat
 
 Select the image for the zoomable SVG. Each row is one generation.
 
+## Lifetimes by calendar year
+
+[![Family lifetimes: vertical boxes on a calendar-year axis](studies/lifetimes/family-lifetimes.png)](studies/lifetimes/family-lifetimes.svg)
+
+Scroll downward to go back in time. A dashed box is only the portion supported by available records. See the [timeline notes and sources](studies/lifetimes/README.md).
+
 ## Start here
 
 - [Maternal tree · Misso–Paolini and Fackler–Allis](trees/maternal-misso-paolini/README.md) · [chart PNG](plots/maternal-misso-paolini.png) · [chart SVG](plots/maternal-misso-paolini.svg)
@@ -62,7 +68,7 @@ trees
 └── paternal-doyle
     └── c1886-john-m-doyle-and-c1894-frances-e-doyle
         ├── 1926-earl-james-doyle
-        │   └── james-early-doyle
+        │   └── james-earl-doyle
         ├── edward-doyle
         ├── irene-doyle
         ├── jay-doyle
@@ -77,6 +83,7 @@ trees
 python -m pip install -r requirements.txt
 python tools/render.py
 python tools/render_studies.py
+python tools/render_lifetimes.py
 python tools/index_readmes.py
 python tools/timelines.py
 python tools/validate.py
