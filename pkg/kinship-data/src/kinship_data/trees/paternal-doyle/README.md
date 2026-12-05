@@ -26,4 +26,4 @@
 
 - [Source register](../../sources/README.md): originals, citations and image rights.
 - [Open leads](../../../../../../SKILL.md): competing identities and next evidence.
-- [Household diagrams](../../../../../../studies/households/README.md): complete numbered pages and evidence status.
+- [Household diagrams](../../../../../../studies/households/README.md): one complete chart with evidence status.

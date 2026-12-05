@@ -40,12 +40,12 @@ class PublicFile:
     Attributes:
         title (str): Human-readable description of the dataset or finding aid.
         url (str): Direct public HTTPS URL from the custodian's own catalog.
-        format (Literal["pdf", "xlsx", "csv"]): Expected content format.
+        format (Literal["pdf", "xlsx", "csv", "zip", "tsv"]): Expected content format.
     """
 
     title: str
     url: str
-    format: Literal["pdf", "xlsx", "csv"]
+    format: Literal["pdf", "xlsx", "csv", "zip", "tsv"]
 
 
 FILES = {
@@ -73,6 +73,41 @@ FILES = {
         "FHFA quarterly state all-transactions house-price indexes, not seasonally adjusted",
         "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_state.csv",
         "csv",
+    ),
+    "natural-earth-land-50m": PublicFile(
+        "Natural Earth 1:50m land polygons, public domain",
+        "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip",
+        "zip",
+    ),
+    "natural-earth-lakes-50m": PublicFile(
+        "Natural Earth 1:50m lakes, public domain",
+        "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip",
+        "zip",
+    ),
+    "natural-earth-countries-110m": PublicFile(
+        "Natural Earth 1:110m country labels, public domain",
+        "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+        "zip",
+    ),
+    "census-places-2026": PublicFile(
+        "U.S. Census 2026 national place representative coordinates",
+        "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+        "zip",
+    ),
+    "census-states-2026": PublicFile(
+        "U.S. Census 2026 state representative coordinates",
+        "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip",
+        "zip",
+    ),
+    "census-ny-towns-2026": PublicFile(
+        "U.S. Census 2026 New York county subdivisions",
+        "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+        "tsv",
+    ),
+    "census-ma-counties-2026": PublicFile(
+        "U.S. Census 2026 Massachusetts counties",
+        "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_counties_25.txt",
+        "tsv",
     ),
 }
 
@@ -107,7 +142,7 @@ def validate_payload(body: bytes, format: str) -> None:
 
     Args:
         body (bytes): Complete bounded response, left unchanged.
-        format (str): Catalog format: pdf, xlsx or csv.
+        format (str): Catalog format: pdf, xlsx, csv, zip or tsv.
 
     Returns:
         None: Structural checks passed; authenticity and record identity are not inferred.
@@ -127,6 +162,30 @@ def validate_payload(body: bytes, format: str) -> None:
                     raise ValueError("Expected an XLSX workbook container")
         except BadZipFile as error:
             raise ValueError("Expected an XLSX workbook, not a login/challenge page") from error
+    elif format == "zip":
+        try:
+            with ZipFile(io.BytesIO(body)) as archive:
+                entries = archive.infolist()
+                if not entries or sum(entry.file_size for entry in entries) > 100_000_000:
+                    raise ValueError("Public ZIP is empty or exceeds the unpacked size limit")
+                if any(
+                    Path(entry.filename).is_absolute()
+                    or ".." in Path(entry.filename).parts
+                    or "\\" in entry.filename
+                    or ":" in entry.filename
+                    for entry in entries
+                ):
+                    raise ValueError("Public ZIP contains an unsafe member path")
+                if archive.testzip() is not None:
+                    raise ValueError("Public ZIP failed its member checksum check")
+        except BadZipFile as error:
+            raise ValueError("Expected a ZIP dataset, not a login/challenge page") from error
+    elif format == "tsv":
+        text = body.decode("utf-8-sig")
+        lines = text.splitlines()
+        fields = {field.strip() for field in lines[0].split("\t")} if lines else set()
+        if not {"GEOID", "NAME", "INTPTLAT", "INTPTLONG"} <= fields:
+            raise ValueError("Expected a Census gazetteer header")
     elif format == "csv":
         # FHFA publishes this file without a header: state, year, quarter, index.
         rows = list(csv.reader(io.StringIO(body.decode("utf-8-sig"))))

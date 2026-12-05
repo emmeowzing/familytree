@@ -26,8 +26,10 @@ cousin's parents.
 Patricia's siblings named in [Roger's notice](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso)
 are Sharon Miller, Roger Misso II and Colleen Lathrop. [Janet's notice](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge)
 names James Earl Doyle and John Doyle as her children. It separately identifies
-her stepchildren Darlene Cooper, Donna Dilcher and James Wooldridge. Stepchildren
-remain a distinct relationship; their parents are not assigned from that wording.
+her stepchildren Darlene Cooper, Donna Dilcher and James Wooldridge. Those later
+remarriage-only branches and their listed companions are outside the active
+research scope. Janet's marriage and James Wooldridge Sr. remain; see the
+[scope decision](scope.md).
 
 | Branch | Named descendants and next evidence |
 | --- | --- |
@@ -35,7 +37,7 @@ remain a distinct relationship; their parents are not assigned from that wording
 | Roger Misso II | Roger III is a family-confirmed son. Josh and Erica are confirmed cousins; S03's order and shared surnames do not independently assign them to Roger II. Seek a direct family announcement. |
 | Colleen / Lathrop | S03 names Cathleen Mastrodicasa and Jackson Lathrop among Roger's grandchildren without identifying their parents. Retain the grandparent links and seek a direct parent-child statement. |
 | John / Doyle | S38 names Shane and Kayla among Janet's grandchildren without giving their surnames or parents. They remain separate, qualified identities. |
-| Wooldridge stepfamily | S38 names Cooper, Ricci, Fatta, Kleinbach and Wooldridge grandchildren in a combined list. Their direct parents and biological versus step relationships remain unassigned. |
+| Janet's unallocated grandchildren | S38 names Cooper, Ricci, Fatta, Kleinbach and Wooldridge grandchildren in a combined list. Their direct parents and biological versus step relationships remain unassigned. Further expansion is paused until parentage or an independent blood relationship is documented. |
 
 ## Recursive expansion already supported
 
@@ -47,7 +49,7 @@ children, grandchildren and great-grandchildren (S88). This is a connection by
 partnership, not a claim that every Panek is Emma's blood relative.
 
 Each named person has a stable record in [the research register](README.md).
-The [relationship pages](../../../../../studies/current-relatives/README.md) show
+The [single relationship chart](../../../../../studies/current-relatives/README.md) shows
 the exact relationship types and sources. A parent-child edge is different from
 a grandparent link, a stepchild, or a companion merely named in parentheses.
 First-name-only descendants are labelled by their source family. For example,

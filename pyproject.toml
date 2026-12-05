@@ -11,6 +11,8 @@ networkx = "3.5"
 attrs = "26.1.0"
 cattrs = "26.2.1"
 jsonschema = "4.26.0"
+graphviz = "0.21"
+cartopy = "0.26.0"
 kinship = { path = "pkg/kinship", develop = true }
 kinship-data = { path = "pkg/kinship-data", develop = true }
 

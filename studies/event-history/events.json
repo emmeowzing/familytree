@@ -9478,6 +9478,32 @@
     "input": "studies/lifetimes/lifespans.json#lillian-plummer/birth_year"
   },
   {
+    "id": "timeline:thomas-allis:11",
+    "person": {
+      "id": "thomas-allis",
+      "name": "Thomas W. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth",
+      "status": "documented"
+    },
+    "record": {
+      "date": "By 1871",
+      "event": "The county history describes service as a justice of the peace and in other Kendall town offices.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "Editorial account following his memoir, printed p. 152; exact offices and terms are not stated.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": 1872.0,
+      "kind": "by"
+    },
+    "input": "timelines.json#thomas-allis/11"
+  },
+  {
     "id": "lifespan:edward-barry-infant:death_year",
     "person": {
       "id": "edward-barry-infant",
@@ -10599,6 +10625,32 @@
     "input": "timelines.json#daniel-ganson-aber/0"
   },
   {
+    "id": "timeline:thomas-allis:10",
+    "person": {
+      "id": "thomas-allis",
+      "name": "Thomas W. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1840",
+      "event": "Reported building a frame house for $2,000.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "First-person account, printed p. 151. Historical construction cost, not property sale value.",
+      "related": []
+    },
+    "window": {
+      "start": 1840.0,
+      "end": 1841.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#thomas-allis/10"
+  },
+  {
     "id": "lifespan:wesley-barry:birth_year",
     "person": {
       "id": "wesley-barry",
@@ -10625,6 +10677,32 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#wesley-barry/birth_year"
+  },
+  {
+    "id": "timeline:thomas-allis:9",
+    "person": {
+      "id": "thomas-allis",
+      "name": "Thomas W. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1837",
+      "event": "Reported purchasing a 48-acre timber lot.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "First-person account, printed p. 151; no original deed or price retained.",
+      "related": []
+    },
+    "window": {
+      "start": 1837.0,
+      "end": 1838.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#thomas-allis/9"
   },
   {
     "id": "lifespan:jonathan-sr:birth_year",
@@ -12305,32 +12383,6 @@
     "input": "timelines.json#courtney-kleinbach/0"
   },
   {
-    "id": "timeline:darlene-cooper:0",
-    "person": {
-      "id": "darlene-cooper",
-      "name": "Darlene Cooper",
-      "branch": "paternal-doyle",
-      "folder": "",
-      "status": "record-named"
-    },
-    "record": {
-      "date": "Date not stated",
-      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ],
-      "basis": "",
-      "related": []
-    },
-    "window": {
-      "start": null,
-      "end": null,
-      "kind": "undated"
-    },
-    "input": "timelines.json#darlene-cooper/0"
-  },
-  {
     "id": "timeline:david-g-pratt:0",
     "person": {
       "id": "david-g-pratt",
@@ -12463,32 +12515,6 @@
     "input": "timelines.json#diane-fackler/0"
   },
   {
-    "id": "timeline:donna-dilcher:0",
-    "person": {
-      "id": "donna-dilcher",
-      "name": "Donna Dilcher",
-      "branch": "paternal-doyle",
-      "folder": "",
-      "status": "record-named"
-    },
-    "record": {
-      "date": "Date not stated",
-      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ],
-      "basis": "",
-      "related": []
-    },
-    "window": {
-      "start": null,
-      "end": null,
-      "kind": "undated"
-    },
-    "input": "timelines.json#donna-dilcher/0"
-  },
-  {
     "id": "timeline:dorothy-allen:0",
     "person": {
       "id": "dorothy-allen",
@@ -12567,32 +12593,6 @@
       "kind": "undated"
     },
     "input": "timelines.json#dudley-panek/0"
-  },
-  {
-    "id": "timeline:ed-cooper:0",
-    "person": {
-      "id": "ed-cooper",
-      "name": "Ed (Cooper family)",
-      "branch": "paternal-doyle",
-      "folder": "",
-      "status": "record-named"
-    },
-    "record": {
-      "date": "Date not stated",
-      "event": "Named alongside Janet's stepchild in her obituary.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ],
-      "basis": "",
-      "related": []
-    },
-    "window": {
-      "start": null,
-      "end": null,
-      "kind": "undated"
-    },
-    "input": "timelines.json#ed-cooper/0"
   },
   {
     "id": "timeline:edward-barry-infant:0",
@@ -13871,32 +13871,6 @@
       "kind": "undated"
     },
     "input": "timelines.json#james-wooldridge-sr/0"
-  },
-  {
-    "id": "timeline:james-wooldridge-stepchild:0",
-    "person": {
-      "id": "james-wooldridge-stepchild",
-      "name": "James Wooldridge (Janet's stepchild)",
-      "branch": "paternal-doyle",
-      "folder": "",
-      "status": "record-named"
-    },
-    "record": {
-      "date": "Date not stated",
-      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ],
-      "basis": "",
-      "related": []
-    },
-    "window": {
-      "start": null,
-      "end": null,
-      "kind": "undated"
-    },
-    "input": "timelines.json#james-wooldridge-stepchild/0"
   },
   {
     "id": "timeline:janet-barry:1",
@@ -15594,32 +15568,6 @@
     "input": "timelines.json#michele-panek/0"
   },
   {
-    "id": "timeline:mike-dilcher:0",
-    "person": {
-      "id": "mike-dilcher",
-      "name": "Mike (Dilcher family)",
-      "branch": "paternal-doyle",
-      "folder": "",
-      "status": "record-named"
-    },
-    "record": {
-      "date": "Date not stated",
-      "event": "Named alongside Janet's stepchild in her obituary.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ],
-      "basis": "",
-      "related": []
-    },
-    "window": {
-      "start": null,
-      "end": null,
-      "kind": "undated"
-    },
-    "input": "timelines.json#mike-dilcher/0"
-  },
-  {
     "id": "timeline:mildred-robertson:0",
     "person": {
       "id": "mildred-robertson",
@@ -16758,6 +16706,32 @@
       "kind": "undated"
     },
     "input": "timelines.json#sylvester-lewis/0"
+  },
+  {
+    "id": "timeline:thomas-allis:8",
+    "person": {
+      "id": "thomas-allis",
+      "name": "Thomas W. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Between 1820 and 1824",
+      "event": "Walked from the Kendall settlement to Gaines with neighbors to buy a plow.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "First-person account, printed p. 151. The route is described generally; no exact path or purchase date is inferred.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#thomas-allis/8"
   },
   {
     "id": "timeline:tim-fackler:0",

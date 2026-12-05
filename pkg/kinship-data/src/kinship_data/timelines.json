@@ -1,7 +1,7 @@
 {
   "john-misso": [
     {
-      "date": "c. 1886–1887",
+      "date": "c. 1886\u20131887",
       "event": "Born in Italy.",
       "status": "approximate",
       "sources": [
@@ -73,7 +73,7 @@
   ],
   "antina-paolini": [
     {
-      "date": "c. 1900–1901",
+      "date": "c. 1900\u20131901",
       "event": "Born in Italy.",
       "status": "approximate",
       "sources": [
@@ -88,7 +88,7 @@
     },
     {
       "date": "1927",
-      "event": "Daughter Anna born in Medina; her obituary identifies Antina’s maiden name.",
+      "event": "Daughter Anna born in Medina; her obituary identifies Antina\u2019s maiden name.",
       "status": "recorded",
       "sources": [
         "S04"
@@ -104,7 +104,7 @@
       "sources": [
         "S13"
       ],
-      "basis": "The 1940 census reports “Same House.”"
+      "basis": "The 1940 census reports \u201cSame House.\u201d"
     },
     {
       "date": "1940",
@@ -161,14 +161,14 @@
     },
     {
       "date": "1950",
-      "event": "Age 10 at the family’s South Main Street address.",
+      "event": "Age 10 at the family\u2019s South Main Street address.",
       "status": "recorded",
       "sources": [
         "S01"
       ]
     },
     {
-      "date": "1959–1963",
+      "date": "1959\u20131963",
       "event": "Served in the U.S. Marine Corps.",
       "status": "recorded",
       "sources": [
@@ -189,7 +189,7 @@
     },
     {
       "date": "2018-10-11",
-      "event": "Died at home in Albion; obituary records a burial service at St. Joseph’s Cemetery.",
+      "event": "Died at home in Albion; obituary records a burial service at St. Joseph\u2019s Cemetery.",
       "status": "recorded",
       "sources": [
         "S03"
@@ -452,7 +452,7 @@
     },
     {
       "date": "1950",
-      "event": "Likely listed as a New York–born farm helper in Albion.",
+      "event": "Likely listed as a New York\u2013born farm helper in Albion.",
       "status": "inferred",
       "sources": [
         "S05"
@@ -549,12 +549,12 @@
     },
     {
       "date": "1950",
-      "event": "Census supplement gives father’s birthplace as England, mother’s as U.S.",
+      "event": "Census supplement gives father\u2019s birthplace as England, mother\u2019s as U.S.",
       "status": "recorded",
       "sources": [
         "S06"
       ],
-      "basis": "This is a birthplace report; the father’s name and town are unknown."
+      "basis": "This is a birthplace report; the father\u2019s name and town are unknown."
     },
     {
       "date": "See cited records",
@@ -591,7 +591,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -615,7 +615,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -647,7 +647,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -679,7 +679,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -711,7 +711,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -749,7 +749,7 @@
   "john-fackler": [
     {
       "date": "1950",
-      "event": "Age 36, New York–born, farming in Albion; listed as J. Edward Fackler.",
+      "event": "Age 36, New York\u2013born, farming in Albion; listed as J. Edward Fackler.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -852,14 +852,14 @@
     },
     {
       "date": "2026-12-05",
-      "event": "The family identified Pearl Allis as the maternal grandmother of the next generation (Phyllis’s mother).",
+      "event": "The family identified Pearl Allis as the maternal grandmother of the next generation (Phyllis\u2019s mother).",
       "status": "family-reported",
       "sources": [
         "S09",
         "S12",
         "S25"
       ],
-      "basis": "Family recollection corroborates the 1950 household and sibling obituaries. The 1930 census separately places Pearle as Ida Pearl Mead’s daughter.",
+      "basis": "Family recollection corroborates the 1950 household and sibling obituaries. The 1930 census separately places Pearle as Ida Pearl Mead\u2019s daughter.",
       "related": [
         "grandmother-link",
         "ida-mead"
@@ -981,7 +981,7 @@
   "grandmother-link": [
     {
       "date": "1950",
-      "event": "Recorded as Phyllis in her parents’ farm household.",
+      "event": "Recorded as Phyllis in her parents\u2019 farm household.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -993,7 +993,7 @@
     },
     {
       "date": "2018",
-      "event": "Identified in Roger’s obituary as his wife.",
+      "event": "Identified in Roger\u2019s obituary as his wife.",
       "status": "recorded",
       "sources": [
         "S03"
@@ -1011,7 +1011,7 @@
       "sources": [
         "S03"
       ],
-      "basis": "Roger’s obituary identifies her as Patti Doyle.",
+      "basis": "Roger\u2019s obituary identifies her as Patti Doyle.",
       "related": [
         "roger",
         "grandmother-link"
@@ -1021,10 +1021,10 @@
   "doyle-start": [
     {
       "date": "Undated",
-      "event": "Family confirmation identifies James Earl Doyle as Earl James Doyle’s son.",
+      "event": "Family confirmation identifies James Earl Doyle as Earl James Doyle\u2019s son.",
       "status": "family-reported",
       "sources": [],
-      "basis": "No living person’s date or location retained.",
+      "basis": "No living person\u2019s date or location retained.",
       "related": [
         "earl-james-doyle"
       ]
@@ -1047,7 +1047,7 @@
       "sources": [
         "S27"
       ],
-      "basis": "Thomas’s own 1863 account; no contemporaneous registration located. Distinguish the same-name man associated with Conway."
+      "basis": "Thomas\u2019s own 1863 account; no contemporaneous registration located. Distinguish the same-name man associated with Conway."
     },
     {
       "date": "1805",
@@ -1115,6 +1115,46 @@
         "S22"
       ],
       "basis": "Book gives November 18; some member trees give November 28."
+    },
+    {
+      "date": "Between 1820 and 1824",
+      "event": "Walked from the Kendall settlement to Gaines with neighbors to buy a plow.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "First-person account, printed p. 151. The route is described generally; no exact path or purchase date is inferred.",
+      "related": []
+    },
+    {
+      "date": "1837",
+      "event": "Reported purchasing a 48-acre timber lot.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "First-person account, printed p. 151; no original deed or price retained.",
+      "related": []
+    },
+    {
+      "date": "1840",
+      "event": "Reported building a frame house for $2,000.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "First-person account, printed p. 151. Historical construction cost, not property sale value.",
+      "related": []
+    },
+    {
+      "date": "By 1871",
+      "event": "The county history describes service as a justice of the peace and in other Kendall town offices.",
+      "status": "recorded",
+      "sources": [
+        "S27"
+      ],
+      "basis": "Editorial account following his memoir, printed p. 152; exact offices and terms are not stated.",
+      "related": []
     }
   ],
   "elizabeth-allis": [
@@ -1234,7 +1274,7 @@
   "hettie-coy": [
     {
       "date": "1900",
-      "event": "Age 43, wife in Oliver’s household; June 1856 birth month recorded.",
+      "event": "Age 43, wife in Oliver\u2019s household; June 1856 birth month recorded.",
       "status": "recorded",
       "sources": [
         "S17"
@@ -2906,56 +2946,6 @@
     {
       "date": "Date not stated",
       "event": "Janet's second husband, kept distinct from the two younger James Wooldridge identities in the same notice.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ]
-    }
-  ],
-  "darlene-cooper": [
-    {
-      "date": "Date not stated",
-      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ]
-    }
-  ],
-  "donna-dilcher": [
-    {
-      "date": "Date not stated",
-      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ]
-    }
-  ],
-  "james-wooldridge-stepchild": [
-    {
-      "date": "Date not stated",
-      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ]
-    }
-  ],
-  "ed-cooper": [
-    {
-      "date": "Date not stated",
-      "event": "Named alongside Janet's stepchild in her obituary.",
-      "status": "recorded",
-      "sources": [
-        "S38"
-      ]
-    }
-  ],
-  "mike-dilcher": [
-    {
-      "date": "Date not stated",
-      "event": "Named alongside Janet's stepchild in her obituary.",
       "status": "recorded",
       "sources": [
         "S38"

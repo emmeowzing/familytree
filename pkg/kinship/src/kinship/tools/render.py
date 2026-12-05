@@ -1,8 +1,5 @@
 """
-Render every branch as paginated household diagrams with readable labels.
-
-Households are navigation groups. Only the identified child is connected to an
-ancestral household; a child's spouse is never silently assigned those parents.
+Render all household and individual parentage panels on one complete canvas.
 """
 
 from __future__ import annotations
@@ -14,134 +11,117 @@ from pathlib import Path
 
 import matplotlib
 import matplotlib.pyplot as plt
+from attrs import asdict
 from matplotlib.patches import FancyBboxPatch
 
-from kinship.paths import data_root, repository_root
+from kinship.households import household_panels
+from kinship.paths import repository_root
 from kinship.tools.plot_labels import NODE_FONT_SIZE, check_labels, save_figure
+from kinship.topology import load_topology
 
 
 def main(root: Path | None = None, debug: bool = False) -> int:
     """
-    Run render in an explicitly located source workspace.
+    Regenerate one household plot with exact person and parentage coverage.
 
     Args:
-        root (Path | None): Workspace directory, defaulting to the current directory.
-        debug (bool): Whether to emit diagnostic logs on stderr.
+        root (Path | None): Explicit workspace, or the current source checkout.
+        debug (bool): Whether to enable diagnostic audit logging on stderr.
 
     Returns:
-        int: Zero after writing or validating the requested archive output.
+        int: Zero after writing the complete plot and coverage manifest.
     """
     matplotlib.use("Agg")
     matplotlib.rcParams["svg.hashsalt"] = "kinship-households"
     matplotlib.rcParams["svg.fonttype"] = "none"
-
-    ROOT = repository_root(root)
-    archive = data_root(ROOT)
-    (ROOT / "studies/households").mkdir(parents=True, exist_ok=True)
     logging.basicConfig(level=logging.DEBUG if debug else logging.INFO, format="%(levelname)s %(message)s")
-    data = json.loads((archive / "family.json").read_text())
-    extra = json.loads((archive / "studies/network-overrides.json").read_text())
-    labels = {key: name for members in extra["couples"].values() for key, name in members}
-    manifest = {}
-    for branch in data["branches"]:
-        nodes = {node["id"]: node for node in branch["people"]}
-        # Join both folder ancestry and explicit person-level parentage. A person
-        # already shown as somebody's child can still be a parent in another panel.
-        member_nodes = {
-            member_id: node for node in nodes.values() for member_id, _ in extra["couples"].get(node["id"], [[node["id"], node["label"]]])
-        }
-        visible_people = member_nodes | {node["id"]: node for node in extra.get("relationship_nodes", [])}
-        groups = []
-        expected_edges = set()
-        rendered_edges = set()
-        for node in nodes.values():
-            parent_ids = {key for key, _ in extra["couples"].get(node["id"], [[node["id"], node["label"]]])}
-            children_by_person = {}
-            for child in nodes.values():
-                if child.get("parent") == node["id"]:
-                    person = extra.get("lineage_person", {}).get(child["id"], child["id"])
-                    children_by_person[person] = {**child, "display_person": person}
-            explicit = {}
-            for edge in extra["extra_edges"]:
-                if edge["kind"] == "parent-child" and edge["a"] in parent_ids and edge["b"] in visible_people:
-                    explicit.setdefault(edge["b"], []).append(edge)
-                    expected_edges.add((edge["a"], edge["b"]))
-            for person, edges in explicit.items():
-                # A couple panel must never imply an unsourced second parent.
-                if {edge["a"] for edge in edges} != parent_ids:
-                    raise ValueError(f"Partial-couple parentage needs an individual panel: {node['id']} -> {person}")
-                statuses = {edge["status"] for edge in edges}
-                status = next(iter(statuses)) if len(statuses) == 1 else "unresolved"
-                children_by_person[person] = {**visible_people[person], "display_person": person, "status": status}
-                rendered_edges.update((edge["a"], person) for edge in edges)
-            if children_by_person:
-                groups.append((node, list(children_by_person.values())))
-        shown = {node["id"] for node, children in groups} | {child["id"] for node, children in groups for child in children}
-        for node in nodes.values():
-            if node["id"] not in shown:
-                groups.append((node, []))
-                shown.add(node["id"])
-        assert set(nodes) <= shown, set(nodes) - shown
-        assert rendered_edges == expected_edges, expected_edges - rendered_edges
-        pages = []
-        for page, offset in enumerate(range(0, len(groups), 2), 1):
-            selected = groups[offset : offset + 2]
-            heights = [max(2.3, len(children) * 0.62 + 0.9) for _, children in selected]
-            height = sum(heights) + 2.2
-            fig, ax = plt.subplots(figsize=(10.5, height), facecolor="#F7F9FC")
-            ax.set(xlim=(0, 10), ylim=(sum(heights), 0))
-            ax.axis("off")
-            top = 0
-            for (parent, children), panel_height in zip(selected, heights):
-                center = top + panel_height / 2
-                members = extra["couples"].get(parent["id"], [[parent["id"], parent["label"]]])
-                parent_label = "\n".join(name for key, name in members)
-                color = "#227D6A" if branch["id"] == "maternal-misso-paolini" else "#4668A2"
-                ax.add_patch(FancyBboxPatch((0.2, center - 0.55), 3.35, 1.1, boxstyle="round,pad=.04", facecolor="white", edgecolor=color))
-                ax.text(1.88, center, parent_label, ha="center", va="center", fontsize=NODE_FONT_SIZE, weight="bold", color=color)
-                for index, child in enumerate(children):
-                    y = top + 0.6 + index * 0.62
-                    child_id = child.get("display_person", extra.get("lineage_person", {}).get(child["id"], child["id"]))
-                    name = labels.get(child_id, child["label"])
-                    ax.plot(
-                        [3.6, 4.1, 4.1, 4.55],
-                        [center, center, y, y],
-                        color=color,
-                        linewidth=1.1,
-                        linestyle="-" if child["status"] == "documented" else "--",
-                        zorder=0,
-                    )
-                    ax.text(4.68, y, textwrap.fill(name, 40), va="center", fontsize=NODE_FONT_SIZE, color="#183049")
-                top += panel_height
-                if top < sum(heights):
-                    ax.axhline(top, color="#DCE5EF", linewidth=0.8)
-            fig.text(0.06, 1 - 0.42 / height, branch["title"], fontsize=19, weight="bold", color="#183049")
-            fig.text(0.06, 1 - 0.83 / height, "Which children are linked to each parent or household?", fontsize=11, color="#41546A")
-            fig.text(
-                0.06,
-                0.55 / height,
-                f"Page {page} of {(len(groups) + 1) // 2}   |   Solid: documented   |   Dashed: transcription, family report or unresolved",
-                fontsize=10,
-                color="#41546A",
-            )
-            fig.text(
-                0.06,
-                0.23 / height,
-                "Only the identified child is connected. See profiles for spouses, dates, sources and disputed identities.",
-                fontsize=9,
-                color="#41546A",
-            )
-            fig.subplots_adjust(left=0.035, right=0.965, top=1 - 1.2 / height, bottom=1 / height)
-            check_labels(fig)
-            stem = branch["id"] + (f"-{page:02d}" if page > 1 else "")
-            for ext in ("png", "svg"):
-                save_figure(fig, ROOT / "studies/households" / f"{stem}.{ext}")
-            plt.close(fig)
-            pages.append(stem)
-        manifest[branch["id"]] = pages
-        logging.info("Rendered %s: %d household pages covering %d entries", branch["id"], len(pages), len(shown))
-    (ROOT / "studies/households/pages.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    workspace = repository_root(root)
+    topology = load_topology(workspace)
+    panels = household_panels(topology)
+    names = {person.id: person.name for person in topology.people}
+    destination = workspace / "studies/households"
+    destination.mkdir(parents=True, exist_ok=True)
+    logging.info("Rendering %d household panels covering all %d people on one canvas", len(panels), len(names))
 
+    # Pack complete panels into three columns within one figure. No family or
+    # source claim is split across files, and individual parentage stays explicit.
+    columns = 3
+    width = columns * 10.5
+    occupied = [0.0] * columns
+    positions = []
+    for panel in panels:
+        panel_height = max(1.6, len(panel.children) * 0.72 + 0.9)
+        column = min(range(columns), key=lambda index: (occupied[index], index))
+        positions.append((panel, column * 10.5, occupied[column], panel_height))
+        occupied[column] += panel_height + 0.25
+    body_height = max(occupied, default=2.0)
+    height = body_height + 2.2
+    fig, ax = plt.subplots(figsize=(width, height), facecolor="#F7F9FC")
+    try:
+        ax.set(xlim=(0, width), ylim=(body_height, 0))
+        ax.axis("off")
+        colors = {"maternal-misso-paolini": "#227D6A", "paternal-doyle": "#4668A2", "both": "#665987"}
+        for panel, left, top, panel_height in positions:
+            center = top + panel_height / 2
+            color = colors.get(panel.branch, "#986623")
+            parent_label = "\n".join(textwrap.fill(names[person], 28) for person in panel.members)
+            ax.add_patch(
+                FancyBboxPatch((left + 0.2, center - 0.55), 3.35, 1.1, boxstyle="round,pad=.04", facecolor="white", edgecolor=color)
+            )
+            ax.text(left + 1.88, center, parent_label, ha="center", va="center", fontsize=NODE_FONT_SIZE, weight="bold", color=color)
+            if not panel.children:
+                ax.text(left + 4.68, center, "No child or ward link recorded", va="center", fontsize=10, color="#657386")
+            for index, child in enumerate(panel.children):
+                y = top + 0.6 + index * 0.72
+                ax.plot(
+                    [left + 3.6, left + 4.1, left + 4.1, left + 4.55],
+                    [center, center, y, y],
+                    color=color,
+                    linewidth=1.1,
+                    linestyle="-" if child.status == "documented" else "--",
+                    zorder=0,
+                )
+                label = textwrap.fill(names[child.person_id], 38)
+                if child.wording != "parent-child":
+                    label += "\n" + textwrap.fill(child.wording, 42)
+                ax.text(left + 4.68, y, label, va="center", fontsize=NODE_FONT_SIZE, color="#183049")
+            ax.plot([left + 0.2, left + 10], [top + panel_height + 0.12] * 2, color="#DCE5EF", linewidth=0.8)
+        fig.text(0.02, 1 - 0.42 / height, "Complete family households and parentage", fontsize=22, weight="bold", color="#183049")
+        fig.text(
+            0.02, 1 - 0.83 / height, "Which people and households have recorded child or care relationships?", fontsize=11, color="#41546A"
+        )
+        fig.text(
+            0.02,
+            0.55 / height,
+            "Green: maternal | Blue: paternal | Purple: shared branch | Amber: unlinked research identity",
+            fontsize=10,
+            color="#41546A",
+        )
+        fig.text(
+            0.02,
+            0.23 / height,
+            "Solid: documented | Dashed: qualified evidence. A person-specific claim never assigns their partner the same parentage.",
+            fontsize=10,
+            color="#41546A",
+        )
+        fig.subplots_adjust(left=0.01, right=0.99, top=1 - 1.2 / height, bottom=1 / height)
+        check_labels(fig)
+        for extension in ("png", "svg"):
+            save_figure(fig, destination / f"households.{extension}")
+    finally:
+        plt.close(fig)
+    manifest = {"stem": "households", "people": sorted(names), "panels": [asdict(panel) for panel in panels]}
+    (destination / "coverage.json").write_text(json.dumps(manifest, indent=2) + "\n")
+
+    # Remove only superseded generated pages after the replacement passed its
+    # source-coverage and geometry checks.
+    for branch in ("maternal-misso-paolini", "paternal-doyle"):
+        for extension in ("png", "svg"):
+            (destination / f"{branch}.{extension}").unlink(missing_ok=True)
+            for previous in destination.glob(f"{branch}-[0-9][0-9].{extension}"):
+                previous.unlink()
+    (destination / "pages.json").unlink(missing_ok=True)
+    logging.info("Wrote one household plot with complete coverage")
     return 0
 
 

@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 import logging
 import os
-import re
 import subprocess
 from pathlib import Path
 
@@ -44,9 +43,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         return f"[{label}]({rel(src, dst)})"
 
     asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/"
-    pages = json.loads((root / "studies/households/pages.json").read_text())
+    households = json.loads((root / "studies/households/coverage.json").read_text())
     relatives = json.loads((root / "studies/current-relatives/relationships.json").read_text())
-    research_people = json.loads((archive / "research/people.json").read_text())
     root_docs = [
         "# Kinship",
         "",
@@ -74,9 +72,9 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "## Family tree",
         "",
-        f"[![Three-generation family pedigree]({asset}studies/kinship-network/kinship-network.png)](studies/kinship-network/kinship-network.svg)",
+        f"[![Historical ancestry]({asset}studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)",
         "",
-        "The overview shows parents and grandparents. [Ancestral household diagrams](studies/households/README.md) and [descendant relationship pages](studies/current-relatives/README.md) provide readable local views. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.",
+        "The ancestry view follows the recorded ancestral line with approved name-only current anchors. [The complete network, including current relatives](studies/kinship-network/kinship-network.svg), uses the same top-down hierarchy. [One household chart](studies/households/README.md) and [one relationship chart](studies/current-relatives/README.md) retain the complete active inventory. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.",
         "",
         "## Life and work",
         "",
@@ -95,20 +93,20 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "[Every person's research and obituary status](pkg/kinship-data/src/kinship_data/research/README.md) links life summaries, individual profiles, sources and next records. A notice mentioning a relative is not that relative's own obituary. Searches and archive failures are retained in [bounded receipts](pkg/kinship-data/src/kinship_data/research/searches.jsonl).",
         "",
-        "[Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](pkg/kinship-data/src/kinship_data/research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.",
+        "[One lifetime chart](studies/lifetimes/README.md) retains every active identity, including people with no dates. [Archive coverage](pkg/kinship-data/src/kinship_data/research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.",
         "",
         "[Travel and migration](studies/travel/README.md) connects countries and travellers with retained manifest images, census-reported migration years and explicit candidate identities. [Port coverage](pkg/kinship-data/src/kinship_data/research/immigration.md) includes U.S. and Canadian arrivals, land borders, departures and returns.",
         "",
         "## Current relatives",
         "",
         "[The descendant register](pkg/kinship-data/src/kinship_data/research/current-relatives.md) includes Emma's sisters Lindsey, Serena and Jillian Doyle; confirmed cousins; both parents' named siblings; and the wider families reached through the cited notices. "
-        f"[{len(relatives['pages'])} relationship pages](studies/current-relatives/README.md) retain {len(relatives['selected_people'])} additional identities and {len(relatives['rows'])} statements, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.",
+        f"[One relationship chart](studies/current-relatives/README.md) retains {len(relatives['selected_people'])} active identities and {len(relatives['rows'])} relationship or unlinked-person rows, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.",
         "",
-        "The complete GraphML includes these relationships. The seven-person pedigree and ancestral household layout keep their narrower scope. Missing parents, step relationships and named companions remain explicit; a shared surname or property does not supply a parent-child link.",
+        "The complete network plot and GraphML include these relationships. The historical ancestry view follows only the recorded ancestral line. Later-life spouses remain, but their separate families are not expanded without an independent blood connection; [scope decisions](pkg/kinship-data/src/kinship_data/research/scope.md) preserve the uncertainty. Missing parents, step relationships and named companions remain explicit; a shared surname or property does not supply a parent-child link.",
         "",
         "## Data contracts",
         "",
-        "Typed attrs records and strict cattrs conversion define every person, research profile, life record and relationship. Eleven JSON schemas are generated from those declarations. Validation checks identity coverage, source references and relationship endpoints while keeping household layout separate from genealogical claims.",
+        "Typed attrs records and strict cattrs conversion define every person, research profile, life record and relationship. Thirteen JSON schemas are generated from those declarations. Validation checks identity coverage, source references and relationship endpoints while keeping household layout separate from genealogical claims.",
         "",
         "```sh",
         "poetry run kinship --root . contracts check",
@@ -124,7 +122,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     for b in data["branches"]:
         folder = f"trees/{b['id']}/README.md"
         root_docs += [
-            f"- {link('README.md', folder, b['title'])} · {link('README.md', f'studies/households/{b["id"]}.png', 'chart PNG')} · {link('README.md', f'studies/households/{b["id"]}.svg', 'chart SVG')}"
+            f"- {link('README.md', folder, b['title'])} · {link('README.md', 'studies/households/households.png', 'chart PNG')} · {link('README.md', 'studies/households/households.svg', 'chart SVG')}"
         ]
         content = [f"# {b['title']}", "", "## Earliest documented or family-confirmed people", ""]
         for n in b["people"]:
@@ -136,7 +134,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             "",
             f"- {link(folder, 'sources/README.md', 'Source register')}: originals, citations and image rights.",
             f"- {link(folder, 'SKILL.md', 'Open leads')}: competing identities and next evidence.",
-            f"- {link(folder, 'studies/households/README.md', 'Household diagrams')}: complete numbered pages and evidence status.",
+            f"- {link(folder, 'studies/households/README.md', 'Household diagrams')}: one complete chart with evidence status.",
         ]
         source_path(root, folder).write_text("\n".join(content) + "\n")
         for n in b["people"]:
@@ -160,7 +158,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     outline = subprocess.check_output(["tree", "-d", "--noreport", "trees"], cwd=archive, text=True).strip()
     root_docs += [
         "",
-        "[Country birthplace study](studies/country-density/README.md) · [NetworkX kinship graph](studies/kinship-network/README.md) · [Press and land records](studies/press-and-land/README.md)",
+        "[All studies](studies/README.md) · [World map](studies/world-map/README.md) · [Country birthplace study](studies/country-density/README.md) · [NetworkX kinship graph](studies/kinship-network/README.md) · [Press and land records](studies/press-and-land/README.md)",
     ]
     root_docs += [
         "",
@@ -171,16 +169,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "The `kinship` package owns research and rendering code. `kinship-data` owns the bundled evidence under `pkg/kinship-data/src/kinship_data/`. Generated figures stay under `studies/`. Edit the data package in this checkout, then run the offline generators:",
         "",
         "```sh",
-        "poetry run kinship-study households",
-        "poetry run kinship-study network",
-        "poetry run kinship-study lifetimes",
-        "poetry run kinship-study fackler",
-        "poetry run kinship-study travel",
-        "poetry run kinship-study history",
-        "poetry run kinship-study index",
-        "poetry run kinship-study timelines",
-        "poetry run kinship --root . render",
-        "poetry run kinship-study validate",
+        "poetry run kinship-study all",
         "poetry run pytest",
         "```",
         "",
@@ -198,36 +187,69 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     chart_docs = [
         "# Household diagrams",
         "",
-        "Which children are linked to each parent or household? All branch entries appear on these numbered pages. Spouses retain their own identities; only the identified child is linked to an ancestral household.",
+        "Which children are linked to each parent or household?",
+        "",
+        f"[![All household panels]({asset}studies/households/households.png)](households.svg)",
+        "",
+        f"One plot retains all {len(households['people'])} active people. Each panel preserves the stated parent or household owner; a partner is not silently made the parent of another person's child. Unlinked identities remain visible.",
+        "",
+        "[Coverage and panel ownership](coverage.json) | [Complete relationship chart](../current-relatives/README.md)",
         "",
     ]
-    for branch in data["branches"]:
-        chart_docs.extend(["## " + branch["title"], ""])
-        for number, stem in enumerate(pages[branch["id"]], 1):
-            chart_docs.extend(
-                [f"### Page {number}", "", f"[![Household page {number}]({asset}studies/households/{stem}.png)]({stem}.svg)", ""]
-            )
     (root / "studies/households/README.md").write_text("\n".join(chart_docs))
     graph = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml")
-    individuals = sum(node["status"] != "junction" for _, node in graph.nodes(data=True))
+    individuals = sum(node["node_type"] == "person" for _, node in graph.nodes(data=True))
     junctions = len(graph) - individuals
-    household_pages = sum(map(len, pages.values()))
-    entries = sum(len(branch["people"]) for branch in data["branches"])
-    coverage = (
-        f"The GraphML contains {individuals} individual people and {junctions} household junctions. "
-        f"The overview shows seven people across three generations; [{household_pages} household pages](../households/README.md) "
-        f"retain all {entries} branch entries and explicit parental links. "
-        f"The {len(relatives['selected_people'])} additional identities have [{len(relatives['pages'])} relationship pages](../current-relatives/README.md). "
-        f"The [lifetime pages](../lifetimes/README.md) retain all {len(research_people)} research entries, including the separate unlinked identities. "
-        "First-name-only identities are not assumed to be distinct real people after all future matches are resolved. "
-        "The Fackler research cluster keeps candidate identities distinct from the linked ancestry."
+    ancestry = json.loads((root / "studies/kinship-network/kinship-ancestors-coverage.json").read_text())
+    network_docs = [
+        "# Kinship network",
+        "",
+        "How do current relatives and earlier generations connect?",
+        "",
+        "Both plots run top-down, from current family toward earlier generations, using the original evidence colors and person cards. The ancestry view includes name-only current anchors. Canvas width grows to preserve full-size names; SVG is scalable and PNG is exported at 240 dpi.",
+        "",
+        "## Historical ancestry",
+        "",
+        f"[![Historical ancestry]({asset}studies/kinship-network/kinship-ancestors.png)](kinship-ancestors.svg)",
+        "",
+        f"{len(ancestry['people'])} people in the recorded ancestral closure. Provisional links remain qualified. [SVG](kinship-ancestors.svg) | [PNG](kinship-ancestors.png) | [GraphML](kinship-ancestors.graphml) | [Coverage](kinship-ancestors-coverage.json)",
+        "",
+        "## All current and historical relatives",
+        "",
+        f"[![Complete family network]({asset}studies/kinship-network/kinship-network.png)](kinship-network.svg)",
+        "",
+        f"The GraphML contains {individuals} individual people, {junctions} household connectors and {graph.number_of_edges()} source-bound edges. Every active identity appears in this plot, including unlinked research identities. A household connector is not a person or a separate parent assertion.",
+        "",
+        "[SVG](kinship-network.svg) | [PNG](kinship-network.png) | [Complete GraphML](kinship-network.graphml) | [DOT](kinship-network.dot) | [Coverage and line accounting](coverage.json)",
+        "",
+        "Repeated claims share drawing lines. Sibling or grandparent claims already represented by an explicit ancestral path remain in the [complete statement register](statements.md). Groups marked Parents not assigned are layout connectors, never invented ancestors. The GraphML retains every original claim, including multiplicity, direction, source, status and wording.",
+        "",
+        "Missing parents, late-remarriage scope and uncertain identities remain explicit. [Research scope](../../pkg/kinship-data/src/kinship_data/research/scope.md) | [One household plot](../households/README.md) | [One relationship plot](../current-relatives/README.md) | [One lifetime plot](../lifetimes/README.md)",
+        "",
+    ]
+    (root / "studies/kinship-network/README.md").write_text("\n".join(network_docs))
+    studies = [
+        (
+            "kinship-network",
+            "Historical ancestry and complete family network",
+            "Every active identity and all source-bound relationship claims",
+        ),
+        ("households", "Households", "One complete chart with parent and household ownership"),
+        ("current-relatives", "Relationships", "One complete relationship and unlinked-person chart"),
+        ("lifetimes", "Lifetimes", "One calendar for every identity, including unknown dates"),
+        ("event-history", "Merged event history", "Every retained dated and undated life observation"),
+        ("world-map", "World map", "Reviewed physical presence, property, document origins and explicit movements"),
+        ("country-density", "Birthplace coverage", "Known, candidate, unknown and restricted birthplace evidence"),
+        ("press-and-land", "Historical documents, work and property", "Dated press, land, business, civil, census and memoir evidence"),
+        ("travel", "Travel and migration", "Retained manifest and census migration evidence"),
+        ("fackler-leads", "Fackler research cluster", "Separate sourced links and unresolved identities"),
+    ]
+    (root / "studies/README.md").write_text(
+        "# Family-history studies\n\nEach study has a rendered figure and a stated evidence scope. Domain-specific studies include only people with relevant retained evidence; they do not invent travel or employment for unknown lives.\n\n| Study | Evidence scope |\n| --- | --- |\n"
+        + "\n".join(f"| [{title}]({folder}/README.md) | {scope} |" for folder, title, scope in studies)
+        + "\n"
     )
-    network_readme = root / "studies/kinship-network/README.md"
-    before = network_readme.read_text()
-    after, count = re.subn(r"The GraphML contains [^\n]+", coverage, before, count=1)
-    assert count == 1, "Network README must retain its generated coverage paragraph"
-    network_readme.write_text(after)
-    logging.info("Regenerated branch navigation and household page index")
+    logging.info("Regenerated branch navigation and complete study index")
 
     return 0
 

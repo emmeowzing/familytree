@@ -67,3 +67,23 @@ def test_catalog_is_offline(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, cap
     assert main(["--root", str(tmp_path), "acquire", "--list"]) == 0
     assert set(json.loads(capsys.readouterr().out)) == set(FILES)
     assert not list(tmp_path.iterdir())
+
+
+@pytest.mark.parametrize("name", ["../escape.txt", "/absolute.txt", "windows\\escape.txt", "C:escape.txt"])
+def test_public_zip_rejects_unsafe_member_paths(name: str) -> None:
+    stream = io.BytesIO()
+    with ZipFile(stream, "w") as archive:
+        archive.writestr(name, "synthetic")
+    with pytest.raises(ValueError, match="unsafe member"):
+        validate_payload(stream.getvalue(), "zip")
+
+
+def test_public_zip_and_gazetteer_validation() -> None:
+    stream = io.BytesIO()
+    with ZipFile(stream, "w") as archive:
+        archive.writestr("data/places.txt", "synthetic")
+    validate_payload(stream.getvalue(), "zip")
+    validate_payload(b"GEOID\tNAME\tINTPTLAT\tINTPTLONG\n01\tExample\t10\t20\n", "tsv")
+    for payload in (b"\n", b"not GEOID NAME INTPTLAT INTPTLONG", b"<html>login</html>"):
+        with pytest.raises(ValueError):
+            validate_payload(payload, "tsv")

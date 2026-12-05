@@ -5,54 +5,37 @@ work. It does not certify complete research, full standards compliance or hosted
 
 ## Verified locally
 
-- The research inventory contains 270 independently registered identities, including
-  147 newly retained relatives and people connected through cited notices.
-  First-name-only identities may eventually resolve to already named people.
-- Seventeen subjects have matched personal obituary/death-notice citations. Candidate
-  locators, absent matches and unsearched scopes remain distinct.
-- Seventy-five focused tests cover household traversal, strict input permissions,
-  incomplete archive responses, ignored search parameters, local scanning,
-  restricted profiles, atomic writes, idempotent rendering, travel image custody,
-  bounded 25-hop routes, correct in-law traversal, public-file validation,
-  download receipts, preservation of earlier downloaded versions, and exact
-  relationship types, direction, evidence and unlinked-person coverage.
-- Attrs person, profile, event and relationship contracts generate eleven shipped
-  JSON schemas. Strict cattrs conversion and semantic checks validate all 270
-  identities, 239 relationship claims, 23 household connectors and 69 lineage
-  links. Seven existing claims have no citation IDs; the report retains that gap.
-  Property tests cover deterministic construction, round trips and input ownership;
-  regressions distinguish biological ancestry cycles from ordinary family cycles.
-- All eleven repository pre-commit checks pass, including schema freshness,
-  generated outputs and archive integrity.
-- New research modules pass strict mypy and documentation-contract checks.
-  All Python files pass the configured Ruff checks.
-- The graph retains 267 individuals and 23 household junctions. Nineteen household
-  pages cover all 93 tree entries and explicit parentage links. Thirty relationship
-  pages retain 177 statements involving the 147 additional identities. Twenty
-  lifetime pages retain all 270 identities, including three unlinked research records.
-  The seven-person pedigree and 120-person ancestral layout retain their stated
-  scopes; the relationship pages preserve missing generations and step links.
-- The merged event history retains 625 observations: 407 dated and 218 unplaced.
-  These are source observations, not a count of unique events. All study generators
-  ran with the expanded archive; collision, bounds, coverage and freshness checks passed.
-- Diagram generators check label collisions and bounds. The refreshed figures passed
-  those mechanical guards; no new visual inspection is claimed. Infant lifespans
-  with birth and death in one calendar year are retained, with a regression test.
-- Local validation checks source references, profile links, graph integrity,
-  retained image checksums and generated research freshness.
-- Six travel observations concerning five people retain two candidate manifest
-  matches and four census-reported migration years. Five manifest images and four
-  newspaper/directory page images were added, including one rejected namesake.
-  No unique voyage count is inferred.
-- The ancestral diagrams use the shared 11-point person-label size; relationship
-  pages use their own bounded row layout. Full-graph viewing requires zoom;
-  household pages provide local views. Person coverage
-  alone had missed some explicit parental links in household panels; the renderer
-  now joins those links and checks edge coverage.
-- The public acquisition command retrieved three NARA finding aids and two FHFA
-  housing datasets into its ignored cache. The county deed index and assessment
-  report supplied concrete instrument references; conflicting parcel acreage
-  and deed pages remain explicitly unresolved.
+- The active research inventory contains 265 independent identities. The five
+  excluded later-remarriage-only stepfamily records remain in repository history;
+  the spouse and unallocated grandchildren retain their stated scope.
+- Seventeen subjects have matched personal obituary/death-notice citations.
+  Candidate locators, absent matches and unsearched scopes remain distinct.
+- Eighty-seven tests pass, covering existing research boundaries plus generation
+  constraints, preserved parent ownership, disconnected identities, geographic
+  evidence roles, restricted subjects, duplicate births and archive containers.
+- Thirteen generated JSON schemas validate 265 identities, 234 relationship
+  claims, 23 household connectors and 69 lineage links. Seven legacy claims lack
+  citation IDs; this remains explicit. The complete directed GraphML retains
+  all 349 source edges, including repeated claims and memberships.
+- The ancestry plot retains 55 identities with name-only current anchors. The
+  complete plot retains all 265 active identities. Both run top-down and use the
+  original Matplotlib evidence palette and person cards, with 240-dpi PNG and SVG.
+- Households, relationships and lifetimes each render on one complete plot.
+  The relationship figure has 297 relationship or unlinked-person rows.
+- The world map covers 38 places, 242 observations and 13 explicit movements for
+  93 historical identities. Coverage receipts classify every active person.
+  Physical presence, property, document origin and candidate identity remain
+  distinct. The press/property figure contains 23 retained dated records.
+- The merged event history retains 624 observations: 410 dated and 214 unplaced.
+  These are source observations, not unique life events. Every study regenerated.
+- Node bounds, top-down generation order, text fit, plot-specific label collision,
+  source checksums, local links and complete inventory checks passed. No new
+  visual inspection or hosted CI pass is claimed.
+- Core modules pass strict mypy and documentation checks. All Python files pass
+  the configured Ruff lint and format checks. The eleven repository hooks are
+  run against the final candidate before publication.
+- Both local distributions build as wheels and source archives. New schemas and
+  pinned geographic assets are included; tests and caches are excluded.
 
 ## Remaining work
 
@@ -68,7 +51,7 @@ work. It does not certify complete research, full standards compliance or hosted
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
 Both local distributions were rebuilt as wheels and source archives. The installed
-wheels validate all 270 identities, 239 relationship claims and eleven schemas
+wheels validate all 265 identities, 234 relationship claims and thirteen schemas
 outside the checkout, using the locked development environment's dependencies.
 Contents checks exclude tests and caches. Builds ran from each package directory;
 the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no

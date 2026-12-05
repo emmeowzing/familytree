@@ -1,0 +1,4266 @@
+{
+  "places": [
+    {
+      "id": "albion",
+      "name": "Albion, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.246024,
+      "longitude": -78.1902,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3601033; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "barre",
+      "name": "Barre, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.179026,
+      "longitude": -78.211392,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607304572; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "bavaria",
+      "name": "Bavaria, Germany",
+      "country": "Germany",
+      "precision": "region",
+      "latitude": 49.0,
+      "longitude": 11.5,
+      "coordinate_source": "https://www.geonames.org/2951839/bavaria.html",
+      "coordinate_locator": "GeoNames 2951839",
+      "note": "Broad regional marker; historical borders and municipality unknown. GeoNames CC BY 4.0."
+    },
+    {
+      "id": "brockport",
+      "name": "Brockport, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.213297,
+      "longitude": -77.940824,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3608466; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "country": "Canada",
+      "precision": "country",
+      "latitude": 60.324287,
+      "longitude": -101.9107,
+      "coordinate_source": "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+      "coordinate_locator": "Natural Earth ISO_A3 CAN; LABEL_X/LABEL_Y",
+      "note": "Country label point only; no town or port is inferred."
+    },
+    {
+      "id": "carlton",
+      "name": "Carlton, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.338899,
+      "longitude": -78.211096,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607312496; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "centola",
+      "name": "Centola, Salerno, Italy",
+      "country": "Italy",
+      "precision": "locality",
+      "latitude": 40.0675,
+      "longitude": 15.3128,
+      "coordinate_source": "https://www.comune.centola.sa.it/it-it/vivere-il-comune/scheda",
+      "coordinate_locator": "Municipal geographic data: 40 4 3 N, 15 18 46.08 E",
+      "note": "Candidate manifest identity only; no match to the Medina family is established."
+    },
+    {
+      "id": "clarence",
+      "name": "Clarence, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.024726,
+      "longitude": -78.645844,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3602915825; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "clarendon",
+      "name": "Clarendon, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.174402,
+      "longitude": -78.056338,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607315880; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "cold-harbor",
+      "name": "Cold Harbor battlefield, Virginia",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 37.58534,
+      "longitude": -77.286877,
+      "coordinate_source": "https://www.nps.gov/planyourvisit/event-details.htm?id=B61FD525-CD4B-9008-F00FD0156E2ABD50",
+      "coordinate_locator": "National Park Service battlefield visitor-center coordinates",
+      "note": "Battlefield-area marker, not the location of the individual wound."
+    },
+    {
+      "id": "conway",
+      "name": "Conway, Massachusetts",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 42.5085673,
+      "longitude": -72.7071592,
+      "coordinate_source": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_cousub_ma.html",
+      "coordinate_locator": "GEOID 2501115200; INTPTLAT/INTPTLON",
+      "note": "Representative modern town; historical Hampshire boundaries differed."
+    },
+    {
+      "id": "elmira",
+      "name": "Elmira, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 42.093388,
+      "longitude": -76.80961,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3624229; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "england",
+      "name": "England",
+      "country": "United Kingdom",
+      "precision": "region",
+      "latitude": 52.16045,
+      "longitude": -0.70312,
+      "coordinate_source": "https://www.geonames.org/6269131",
+      "coordinate_locator": "GeoNames 6269131",
+      "note": "Broad regional marker; no municipality inferred. GeoNames CC BY 4.0."
+    },
+    {
+      "id": "gaines",
+      "name": "Gaines, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.275759,
+      "longitude": -78.19805,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607327958; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "genoa",
+      "name": "Genoa, Italy",
+      "country": "Italy",
+      "precision": "locality",
+      "latitude": 44.40478,
+      "longitude": 8.94439,
+      "coordinate_source": "https://www.geonames.org/3176219/genoa.html",
+      "coordinate_locator": "GeoNames 3176219",
+      "note": "Alternative index departure, conflicting with the original Naples entry. GeoNames CC BY 4.0."
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "country": "Germany",
+      "precision": "country",
+      "latitude": 50.961733,
+      "longitude": 9.678348,
+      "coordinate_source": "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+      "coordinate_locator": "Natural Earth ISO_A3 DEU; LABEL_X/LABEL_Y",
+      "note": "Country label point only; no town or port is inferred."
+    },
+    {
+      "id": "gorham",
+      "name": "Gorham, Ontario County, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 42.79723,
+      "longitude": -77.19831,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3606929531; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "hampshire",
+      "name": "Hampshire County, Massachusetts",
+      "country": "United States",
+      "precision": "county",
+      "latitude": 42.33946,
+      "longitude": -72.663692,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_counties_25.txt",
+      "coordinate_locator": "GEOID 25015; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "holley",
+      "name": "Holley, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.224657,
+      "longitude": -78.029194,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3635155; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "indiana",
+      "name": "Indiana",
+      "country": "United States",
+      "precision": "region",
+      "latitude": 39.901314,
+      "longitude": -86.291913,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip",
+      "coordinate_locator": "GEOID 18; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "country": "Italy",
+      "precision": "country",
+      "latitude": 44.732482,
+      "longitude": 11.076907,
+      "coordinate_source": "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+      "coordinate_locator": "Natural Earth ISO_A3 ITA; LABEL_X/LABEL_Y",
+      "note": "Country label point only; no town or port is inferred."
+    },
+    {
+      "id": "kendall",
+      "name": "Kendall, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.329778,
+      "longitude": -78.051347,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607339188; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "le-havre",
+      "name": "Le Havre, France",
+      "country": "France",
+      "precision": "locality",
+      "latitude": 49.5,
+      "longitude": 0.133333,
+      "coordinate_source": "https://ungegn.un.org/dashboard/cities/details?id=1122",
+      "coordinate_locator": "UNGEGN/NGA GNS city point",
+      "note": "City marker, not a historical berth."
+    },
+    {
+      "id": "lockport",
+      "name": "Lockport, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.16946,
+      "longitude": -78.695807,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3643082; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "medina",
+      "name": "Medina, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.219742,
+      "longitude": -78.387874,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3646415; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "michigan",
+      "name": "Michigan",
+      "country": "United States",
+      "precision": "region",
+      "latitude": 44.844178,
+      "longitude": -85.660488,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip",
+      "coordinate_locator": "GEOID 26; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "naples",
+      "name": "Naples, Italy",
+      "country": "Italy",
+      "precision": "locality",
+      "latitude": 40.85216,
+      "longitude": 14.26811,
+      "coordinate_source": "https://www.geonames.org/3172394/naples.html",
+      "coordinate_locator": "GeoNames 3172394",
+      "note": "City marker, not a historical berth. GeoNames CC BY 4.0."
+    },
+    {
+      "id": "new-york-city",
+      "name": "New York City, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 40.662712,
+      "longitude": -73.938677,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3651000; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "new-york-state",
+      "name": "New York State",
+      "country": "United States",
+      "precision": "region",
+      "latitude": 42.913397,
+      "longitude": -75.596272,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip",
+      "coordinate_locator": "GEOID 36; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "ohio",
+      "name": "Ohio",
+      "country": "United States",
+      "precision": "region",
+      "latitude": 40.41493,
+      "longitude": -82.711997,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip",
+      "coordinate_locator": "GEOID 39; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "palmyra",
+      "name": "Palmyra, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.080171,
+      "longitude": -77.189141,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3611756198; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix, Arizona",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 33.572154,
+      "longitude": -112.090132,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 0455000; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "queensbury",
+      "name": "Queensbury, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.368207,
+      "longitude": -73.673872,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3611360356; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "rochester",
+      "name": "Rochester, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.169927,
+      "longitude": -77.616891,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3663000; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "shelby",
+      "name": "Shelby, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.173342,
+      "longitude": -78.386811,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607366751; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "spencerport",
+      "name": "Spencerport, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.188142,
+      "longitude": -77.809007,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "coordinate_locator": "GEOID 3670189; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    },
+    {
+      "id": "united-states",
+      "name": "United States",
+      "country": "United States",
+      "precision": "country",
+      "latitude": 39.538479,
+      "longitude": -97.482602,
+      "coordinate_source": "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+      "coordinate_locator": "Natural Earth ISO_A3 USA; LABEL_X/LABEL_Y",
+      "note": "Country label point only; no town or port is inferred."
+    },
+    {
+      "id": "yates",
+      "name": "Yates, Orleans County, New York",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 43.339463,
+      "longitude": -78.388285,
+      "coordinate_source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt",
+      "coordinate_locator": "GEOID 3607383448; coordinate-rows.json",
+      "note": "Representative modern geographic unit, not a historical street or exact event site."
+    }
+  ],
+  "observations": [
+    {
+      "id": "john-misso-italy-birth-001",
+      "person_id": "john-misso",
+      "place_id": "italy",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#john-misso",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "antina-paolini-italy-birth-002",
+      "person_id": "antina-paolini",
+      "place_id": "italy",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#antina-paolini",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "celeste-united-states-birth-003",
+      "person_id": "celeste",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#celeste",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "otto-united-states-birth-004",
+      "person_id": "otto",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#otto",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "irene-united-states-birth-005",
+      "person_id": "irene",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#irene",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "anna-united-states-birth-006",
+      "person_id": "anna",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S04",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#anna",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "mildred-united-states-birth-007",
+      "person_id": "mildred",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#mildred",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "john-jr-united-states-birth-008",
+      "person_id": "john-jr",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#john-jr",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "norman-united-states-birth-009",
+      "person_id": "norman",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#norman",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "nelson-united-states-birth-010",
+      "person_id": "nelson",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#nelson",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "roger-united-states-birth-011",
+      "person_id": "roger",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S01",
+        "S03",
+        "S13"
+      ],
+      "input": "studies/country-density/birthplaces.csv#roger",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "john-fackler-united-states-birth-012",
+      "person_id": "john-fackler",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S12"
+      ],
+      "input": "studies/country-density/birthplaces.csv#john-fackler",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "pearl-allis-united-states-birth-013",
+      "person_id": "pearl-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S11",
+        "S12"
+      ],
+      "input": "studies/country-density/birthplaces.csv#pearl-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "marguerite-united-states-birth-014",
+      "person_id": "marguerite",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S12"
+      ],
+      "input": "studies/country-density/birthplaces.csv#marguerite",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "mariea-united-states-birth-015",
+      "person_id": "mariea",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S12"
+      ],
+      "input": "studies/country-density/birthplaces.csv#mariea",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "bonnie-united-states-birth-016",
+      "person_id": "bonnie",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S09"
+      ],
+      "input": "studies/country-density/birthplaces.csv#bonnie",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "james-f-united-states-birth-017",
+      "person_id": "james-f",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S10"
+      ],
+      "input": "studies/country-density/birthplaces.csv#james-f",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "earl-james-doyle-united-states-birth-018",
+      "person_id": "earl-james-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#earl-james-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "john-m-doyle-united-states-birth-019",
+      "person_id": "john-m-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06",
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#john-m-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "frances-e-doyle-united-states-birth-020",
+      "person_id": "frances-e-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06",
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#frances-e-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "william-doyle-united-states-birth-021",
+      "person_id": "william-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06",
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#william-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "irene-doyle-united-states-birth-022",
+      "person_id": "irene-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#irene-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "stanley-doyle-united-states-birth-023",
+      "person_id": "stanley-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06",
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#stanley-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "edward-doyle-united-states-birth-024",
+      "person_id": "edward-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06",
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#edward-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "thomas-doyle-united-states-birth-025",
+      "person_id": "thomas-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06",
+        "S14"
+      ],
+      "input": "studies/country-density/birthplaces.csv#thomas-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "jay-doyle-united-states-birth-026",
+      "person_id": "jay-doyle",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S06"
+      ],
+      "input": "studies/country-density/birthplaces.csv#jay-doyle",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "clement-allis-united-states-birth-027",
+      "person_id": "clement-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16",
+        "S17"
+      ],
+      "input": "studies/country-density/birthplaces.csv#clement-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "ida-mead-united-states-birth-028",
+      "person_id": "ida-mead",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16"
+      ],
+      "input": "studies/country-density/birthplaces.csv#ida-mead",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "oliver-allis-united-states-birth-029",
+      "person_id": "oliver-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17",
+        "S18"
+      ],
+      "input": "studies/country-density/birthplaces.csv#oliver-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "hettie-coy-united-states-birth-030",
+      "person_id": "hettie-coy",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "studies/country-density/birthplaces.csv#hettie-coy",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "ruth-allis-united-states-birth-031",
+      "person_id": "ruth-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "studies/country-density/birthplaces.csv#ruth-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "ej-allis-united-states-birth-032",
+      "person_id": "ej-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "studies/country-density/birthplaces.csv#ej-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "seth-allis-united-states-birth-033",
+      "person_id": "seth-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "studies/country-density/birthplaces.csv#seth-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "clark-allis-united-states-birth-034",
+      "person_id": "clark-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "studies/country-density/birthplaces.csv#clark-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "herbert-allis-united-states-birth-035",
+      "person_id": "herbert-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "studies/country-density/birthplaces.csv#herbert-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "may-allis-united-states-birth-036",
+      "person_id": "may-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "studies/country-density/birthplaces.csv#may-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "morris-allis-united-states-birth-037",
+      "person_id": "morris-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "studies/country-density/birthplaces.csv#morris-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "albert-allis-united-states-birth-038",
+      "person_id": "albert-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16"
+      ],
+      "input": "studies/country-density/birthplaces.csv#albert-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "irvin-allis-united-states-birth-039",
+      "person_id": "irvin-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "studies/country-density/birthplaces.csv#irvin-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "gordon-allis-united-states-birth-040",
+      "person_id": "gordon-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16"
+      ],
+      "input": "studies/country-density/birthplaces.csv#gordon-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "viola-allis-united-states-birth-041",
+      "person_id": "viola-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "studies/country-density/birthplaces.csv#viola-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "erma-allis-united-states-birth-042",
+      "person_id": "erma-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16"
+      ],
+      "input": "studies/country-density/birthplaces.csv#erma-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "arlene-allis-united-states-birth-043",
+      "person_id": "arlene-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16"
+      ],
+      "input": "studies/country-density/birthplaces.csv#arlene-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "edna-allis-united-states-birth-044",
+      "person_id": "edna-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S16"
+      ],
+      "input": "studies/country-density/birthplaces.csv#edna-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "thomas-allis-united-states-birth-045",
+      "person_id": "thomas-allis",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S27"
+      ],
+      "input": "studies/country-density/birthplaces.csv#thomas-allis",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "jonathan-sr-germany-birth-046",
+      "person_id": "jonathan-sr",
+      "place_id": "germany",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S47",
+        "S49"
+      ],
+      "input": "studies/country-density/birthplaces.csv#jonathan-sr",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "elizabeth-older-germany-birth-047",
+      "person_id": "elizabeth-older",
+      "place_id": "germany",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S47",
+        "S49"
+      ],
+      "input": "studies/country-density/birthplaces.csv#elizabeth-older",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "jonathan-jr-united-states-birth-048",
+      "person_id": "jonathan-jr",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S32",
+        "S48"
+      ],
+      "input": "studies/country-density/birthplaces.csv#jonathan-jr",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "mary-cook-united-states-birth-049",
+      "person_id": "mary-cook",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S51"
+      ],
+      "input": "studies/country-density/birthplaces.csv#mary-cook",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "elizabeth-dayworker-canada-birth-050",
+      "person_id": "elizabeth-dayworker",
+      "place_id": "canada",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S33",
+        "S49"
+      ],
+      "input": "studies/country-density/birthplaces.csv#elizabeth-dayworker",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "leonard-united-states-birth-051",
+      "person_id": "leonard",
+      "place_id": "united-states",
+      "date": "Date in cited birth/census record",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S32",
+        "S49"
+      ],
+      "input": "studies/country-density/birthplaces.csv#leonard",
+      "note": "Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred."
+    },
+    {
+      "id": "john-misso-medina-residence-052",
+      "person_id": "john-misso",
+      "place_id": "medina",
+      "date": "1935",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#john-misso",
+      "note": "1940 census retrospective same-house answer."
+    },
+    {
+      "id": "antina-paolini-medina-residence-053",
+      "person_id": "antina-paolini",
+      "place_id": "medina",
+      "date": "1935",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#antina-paolini",
+      "note": "1940 census retrospective same-house answer."
+    },
+    {
+      "id": "john-misso-medina-residence-054",
+      "person_id": "john-misso",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#john-misso",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "antina-paolini-medina-residence-055",
+      "person_id": "antina-paolini",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#antina-paolini",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "roger-medina-residence-056",
+      "person_id": "roger",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#roger",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "celeste-medina-residence-057",
+      "person_id": "celeste",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#celeste",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "otto-medina-residence-058",
+      "person_id": "otto",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#otto",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "irene-medina-residence-059",
+      "person_id": "irene",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#irene",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "anna-medina-residence-060",
+      "person_id": "anna",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#anna",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "mildred-medina-residence-061",
+      "person_id": "mildred",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#mildred",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "norman-medina-residence-062",
+      "person_id": "norman",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#norman",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "john-jr-medina-residence-063",
+      "person_id": "john-jr",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#john-jr",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "nelson-medina-residence-064",
+      "person_id": "nelson",
+      "place_id": "medina",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S13"
+      ],
+      "input": "research/people.json#nelson",
+      "note": "Named in the 1940 South Main Street household."
+    },
+    {
+      "id": "john-misso-medina-residence-065",
+      "person_id": "john-misso",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#john-misso",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "antina-paolini-medina-residence-066",
+      "person_id": "antina-paolini",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#antina-paolini",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "roger-medina-residence-067",
+      "person_id": "roger",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#roger",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "celeste-medina-residence-068",
+      "person_id": "celeste",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#celeste",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "mildred-medina-residence-069",
+      "person_id": "mildred",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#mildred",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "john-jr-medina-residence-070",
+      "person_id": "john-jr",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#john-jr",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "nelson-medina-residence-071",
+      "person_id": "nelson",
+      "place_id": "medina",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S01"
+      ],
+      "input": "research/people.json#nelson",
+      "note": "Named in the 1950 South Main Street household."
+    },
+    {
+      "id": "john-m-doyle-albion-residence-072",
+      "person_id": "john-m-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#john-m-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "frances-e-doyle-albion-residence-073",
+      "person_id": "frances-e-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#frances-e-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "william-doyle-albion-residence-074",
+      "person_id": "william-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#william-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "irene-doyle-albion-residence-075",
+      "person_id": "irene-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#irene-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "stanley-doyle-albion-residence-076",
+      "person_id": "stanley-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#stanley-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "edward-doyle-albion-residence-077",
+      "person_id": "edward-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#edward-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "earl-james-doyle-albion-residence-078",
+      "person_id": "earl-james-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#earl-james-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "thomas-doyle-albion-residence-079",
+      "person_id": "thomas-doyle",
+      "place_id": "albion",
+      "date": "1940",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S14"
+      ],
+      "input": "research/people.json#thomas-doyle",
+      "note": "Named in the 1940 McKinstry Street household."
+    },
+    {
+      "id": "john-m-doyle-albion-residence-080",
+      "person_id": "john-m-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#john-m-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "frances-e-doyle-albion-residence-081",
+      "person_id": "frances-e-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#frances-e-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "william-doyle-albion-residence-082",
+      "person_id": "william-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#william-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "stanley-doyle-albion-residence-083",
+      "person_id": "stanley-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#stanley-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "edward-doyle-albion-residence-084",
+      "person_id": "edward-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#edward-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "thomas-doyle-albion-residence-085",
+      "person_id": "thomas-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#thomas-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "jay-doyle-albion-residence-086",
+      "person_id": "jay-doyle",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S06"
+      ],
+      "input": "research/people.json#jay-doyle",
+      "note": "Named in the 1950 Doyle household."
+    },
+    {
+      "id": "john-m-doyle-albion-residence-087",
+      "person_id": "john-m-doyle",
+      "place_id": "albion",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S68"
+      ],
+      "input": "research/people.json#john-m-doyle",
+      "note": "Named in the 1930 Albion household; age and maiden-name qualifications retained."
+    },
+    {
+      "id": "frances-e-doyle-albion-residence-088",
+      "person_id": "frances-e-doyle",
+      "place_id": "albion",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S68"
+      ],
+      "input": "research/people.json#frances-e-doyle",
+      "note": "Named in the 1930 Albion household; age and maiden-name qualifications retained."
+    },
+    {
+      "id": "david-g-pratt-albion-residence-089",
+      "person_id": "david-g-pratt",
+      "place_id": "albion",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S68"
+      ],
+      "input": "research/people.json#david-g-pratt",
+      "note": "Named in the 1930 Albion household; age and maiden-name qualifications retained."
+    },
+    {
+      "id": "john-fackler-albion-residence-090",
+      "person_id": "john-fackler",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S12"
+      ],
+      "input": "research/people.json#john-fackler",
+      "note": "Named in the 1950 Albion farm household."
+    },
+    {
+      "id": "pearl-allis-albion-residence-091",
+      "person_id": "pearl-allis",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S12"
+      ],
+      "input": "research/people.json#pearl-allis",
+      "note": "Named in the 1950 Albion farm household."
+    },
+    {
+      "id": "marguerite-albion-residence-092",
+      "person_id": "marguerite",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S12"
+      ],
+      "input": "research/people.json#marguerite",
+      "note": "Named in the 1950 Albion farm household."
+    },
+    {
+      "id": "mariea-albion-residence-093",
+      "person_id": "mariea",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S12"
+      ],
+      "input": "research/people.json#mariea",
+      "note": "Named in the 1950 Albion farm household."
+    },
+    {
+      "id": "james-allis-clarendon-residence-094",
+      "person_id": "james-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#james-allis",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "sarah-wheeler-clarendon-residence-095",
+      "person_id": "sarah-wheeler",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#sarah-wheeler",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "oliver-allis-clarendon-residence-096",
+      "person_id": "oliver-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#oliver-allis",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "ruth-allis-clarendon-residence-097",
+      "person_id": "ruth-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#ruth-allis",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "ej-allis-clarendon-residence-098",
+      "person_id": "ej-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#ej-allis",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "seth-allis-clarendon-residence-099",
+      "person_id": "seth-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#seth-allis",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "clark-allis-clarendon-residence-100",
+      "person_id": "clark-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#clark-allis",
+      "note": "Named in the 1875 Clarendon household."
+    },
+    {
+      "id": "oliver-allis-clarendon-residence-101",
+      "person_id": "oliver-allis",
+      "place_id": "clarendon",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "research/people.json#oliver-allis",
+      "note": "Named in the 1900 Clarendon household."
+    },
+    {
+      "id": "hettie-coy-clarendon-residence-102",
+      "person_id": "hettie-coy",
+      "place_id": "clarendon",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "research/people.json#hettie-coy",
+      "note": "Named in the 1900 Clarendon household."
+    },
+    {
+      "id": "clement-allis-clarendon-residence-103",
+      "person_id": "clement-allis",
+      "place_id": "clarendon",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "research/people.json#clement-allis",
+      "note": "Named in the 1900 Clarendon household."
+    },
+    {
+      "id": "herbert-allis-clarendon-residence-104",
+      "person_id": "herbert-allis",
+      "place_id": "clarendon",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "research/people.json#herbert-allis",
+      "note": "Named in the 1900 Clarendon household."
+    },
+    {
+      "id": "may-allis-clarendon-residence-105",
+      "person_id": "may-allis",
+      "place_id": "clarendon",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "research/people.json#may-allis",
+      "note": "Named in the 1900 Clarendon household."
+    },
+    {
+      "id": "clement-allis-clarendon-residence-106",
+      "person_id": "clement-allis",
+      "place_id": "clarendon",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "research/people.json#clement-allis",
+      "note": "Named in the 1915 Clarendon household."
+    },
+    {
+      "id": "ida-mead-clarendon-residence-107",
+      "person_id": "ida-mead",
+      "place_id": "clarendon",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "research/people.json#ida-mead",
+      "note": "Named in the 1915 Clarendon household."
+    },
+    {
+      "id": "morris-allis-clarendon-residence-108",
+      "person_id": "morris-allis",
+      "place_id": "clarendon",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "research/people.json#morris-allis",
+      "note": "Named in the 1915 Clarendon household."
+    },
+    {
+      "id": "irvin-allis-clarendon-residence-109",
+      "person_id": "irvin-allis",
+      "place_id": "clarendon",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "research/people.json#irvin-allis",
+      "note": "Named in the 1915 Clarendon household."
+    },
+    {
+      "id": "viola-allis-clarendon-residence-110",
+      "person_id": "viola-allis",
+      "place_id": "clarendon",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "research/people.json#viola-allis",
+      "note": "Named in the 1915 Clarendon household."
+    },
+    {
+      "id": "clement-allis-barre-residence-111",
+      "person_id": "clement-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#clement-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "ida-mead-barre-residence-112",
+      "person_id": "ida-mead",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#ida-mead",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "pearl-allis-barre-residence-113",
+      "person_id": "pearl-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#pearl-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "albert-allis-barre-residence-114",
+      "person_id": "albert-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#albert-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "gordon-allis-barre-residence-115",
+      "person_id": "gordon-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#gordon-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "erma-allis-barre-residence-116",
+      "person_id": "erma-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#erma-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "arlene-allis-barre-residence-117",
+      "person_id": "arlene-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#arlene-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "edna-allis-barre-residence-118",
+      "person_id": "edna-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#edna-allis",
+      "note": "Named in the original 1930 Barre household."
+    },
+    {
+      "id": "jonathan-sr-albion-residence-119",
+      "person_id": "jonathan-sr",
+      "place_id": "albion",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#jonathan-sr",
+      "note": "Named in the Albion census transcription, households 18 and 20."
+    },
+    {
+      "id": "elizabeth-older-albion-residence-120",
+      "person_id": "elizabeth-older",
+      "place_id": "albion",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#elizabeth-older",
+      "note": "Named in the Albion census transcription, households 18 and 20."
+    },
+    {
+      "id": "leonard-albion-residence-121",
+      "person_id": "leonard",
+      "place_id": "albion",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#leonard",
+      "note": "Named in the Albion census transcription, households 18 and 20."
+    },
+    {
+      "id": "elizabeth-dayworker-albion-residence-122",
+      "person_id": "elizabeth-dayworker",
+      "place_id": "albion",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#elizabeth-dayworker",
+      "note": "Named in the Albion census transcription, households 18 and 20."
+    },
+    {
+      "id": "herbert-fackler-albion-residence-123",
+      "person_id": "herbert-fackler",
+      "place_id": "albion",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#herbert-fackler",
+      "note": "Named in the Albion census transcription, households 18 and 20."
+    },
+    {
+      "id": "j-arthur-elson-albion-residence-124",
+      "person_id": "j-arthur-elson",
+      "place_id": "albion",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#j-arthur-elson",
+      "note": "Named in the Albion census transcription, households 18 and 20."
+    },
+    {
+      "id": "jonathan-jr-shelby-residence-125",
+      "person_id": "jonathan-jr",
+      "place_id": "shelby",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50"
+      ],
+      "input": "research/people.json#jonathan-jr",
+      "note": "Named in the Shelby census transcription, D1 p. 27."
+    },
+    {
+      "id": "mary-cook-shelby-residence-126",
+      "person_id": "mary-cook",
+      "place_id": "shelby",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50"
+      ],
+      "input": "research/people.json#mary-cook",
+      "note": "Named in the Shelby census transcription, D1 p. 27."
+    },
+    {
+      "id": "dorothy-shelby-residence-127",
+      "person_id": "dorothy",
+      "place_id": "shelby",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50"
+      ],
+      "input": "research/people.json#dorothy",
+      "note": "Named in the Shelby census transcription, D1 p. 27."
+    },
+    {
+      "id": "ruth-fackler-shelby-residence-128",
+      "person_id": "ruth-fackler",
+      "place_id": "shelby",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50"
+      ],
+      "input": "research/people.json#ruth-fackler",
+      "note": "Named in the Shelby census transcription, D1 p. 27."
+    },
+    {
+      "id": "helen-m-fackler-shelby-residence-129",
+      "person_id": "helen-m-fackler",
+      "place_id": "shelby",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50"
+      ],
+      "input": "research/people.json#helen-m-fackler",
+      "note": "Named in the Shelby census transcription, D1 p. 27."
+    },
+    {
+      "id": "john-fackler-shelby-residence-130",
+      "person_id": "john-fackler",
+      "place_id": "shelby",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50"
+      ],
+      "input": "research/people.json#john-fackler",
+      "note": "Named in the Shelby census transcription, D1 p. 27."
+    },
+    {
+      "id": "jonathan-jr-shelby-residence-131",
+      "person_id": "jonathan-jr",
+      "place_id": "shelby",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S48"
+      ],
+      "input": "research/people.json#jonathan-jr",
+      "note": "Named in the Shelby census transcription."
+    },
+    {
+      "id": "helen-m-fackler-shelby-residence-132",
+      "person_id": "helen-m-fackler",
+      "place_id": "shelby",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S48"
+      ],
+      "input": "research/people.json#helen-m-fackler",
+      "note": "Named in the Shelby census transcription."
+    },
+    {
+      "id": "john-fackler-shelby-residence-133",
+      "person_id": "john-fackler",
+      "place_id": "shelby",
+      "date": "1930",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S48"
+      ],
+      "input": "research/people.json#john-fackler",
+      "note": "Named in the Shelby census transcription."
+    },
+    {
+      "id": "wesley-barry-yates-residence-134",
+      "person_id": "wesley-barry",
+      "place_id": "yates",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#wesley-barry",
+      "note": "Named in Yates household 400; Louis initial and birth-year conflict retained."
+    },
+    {
+      "id": "jeanette-aber-yates-residence-135",
+      "person_id": "jeanette-aber",
+      "place_id": "yates",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#jeanette-aber",
+      "note": "Named in Yates household 400; Louis initial and birth-year conflict retained."
+    },
+    {
+      "id": "melvin-barry-yates-residence-136",
+      "person_id": "melvin-barry",
+      "place_id": "yates",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#melvin-barry",
+      "note": "Named in Yates household 400; Louis initial and birth-year conflict retained."
+    },
+    {
+      "id": "arthur-barry-yates-residence-137",
+      "person_id": "arthur-barry",
+      "place_id": "yates",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#arthur-barry",
+      "note": "Named in Yates household 400; Louis initial and birth-year conflict retained."
+    },
+    {
+      "id": "louis-lorenzo-barry-yates-residence-138",
+      "person_id": "louis-lorenzo-barry",
+      "place_id": "yates",
+      "date": "1875",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#louis-lorenzo-barry",
+      "note": "Named in Yates household 400; Louis initial and birth-year conflict retained."
+    },
+    {
+      "id": "arthur-barry-yates-residence-139",
+      "person_id": "arthur-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#arthur-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "lillian-plummer-yates-residence-140",
+      "person_id": "lillian-plummer",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#lillian-plummer",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "lola-barry-yates-residence-141",
+      "person_id": "lola-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#lola-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "floyd-barry-yates-residence-142",
+      "person_id": "floyd-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#floyd-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "byron-barry-yates-residence-143",
+      "person_id": "byron-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#byron-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "margie-barry-yates-residence-144",
+      "person_id": "margie-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#margie-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "jeanette-barry-yates-residence-145",
+      "person_id": "jeanette-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#jeanette-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "david-laverne-barry-yates-residence-146",
+      "person_id": "david-laverne-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#david-laverne-barry",
+      "note": "Named in the Arthur and Lillian Barry household; Ivan is enumerated separately."
+    },
+    {
+      "id": "ivan-barry-yates-residence-147",
+      "person_id": "ivan-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S79"
+      ],
+      "input": "research/people.json#ivan-barry",
+      "note": "Farm laborer in the Edgar Maines household; name, age and locality align."
+    },
+    {
+      "id": "abijah-lewis-yates-residence-148",
+      "person_id": "abijah-lewis",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#abijah-lewis",
+      "note": "Named in the Abija Lewis household, D2 p. 14."
+    },
+    {
+      "id": "harriet-blissett-yates-residence-149",
+      "person_id": "harriet-blissett",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#harriet-blissett",
+      "note": "Named in the Abija Lewis household, D2 p. 14."
+    },
+    {
+      "id": "pauline-lewis-yates-residence-150",
+      "person_id": "pauline-lewis",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#pauline-lewis",
+      "note": "Named in the Abija Lewis household, D2 p. 14."
+    },
+    {
+      "id": "marjorie-lewis-yates-residence-151",
+      "person_id": "marjorie-lewis",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#marjorie-lewis",
+      "note": "Named in the Abija Lewis household, D2 p. 14."
+    },
+    {
+      "id": "laverne-lewis-yates-residence-152",
+      "person_id": "laverne-lewis",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#laverne-lewis",
+      "note": "Named in the Abija Lewis household, D2 p. 14."
+    },
+    {
+      "id": "walter-lewis-yates-residence-153",
+      "person_id": "walter-lewis",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#walter-lewis",
+      "note": "Named in the Abija Lewis household, D2 p. 14."
+    },
+    {
+      "id": "walter-lewis-yates-residence-154",
+      "person_id": "walter-lewis",
+      "place_id": "yates",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#walter-lewis",
+      "note": "Named in the Walter Lewis household; Annaliza (Heler) is compared with the Hile cemetery entry."
+    },
+    {
+      "id": "ann-hile-yates-residence-155",
+      "person_id": "ann-hile",
+      "place_id": "yates",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#ann-hile",
+      "note": "Named in the Walter Lewis household; Annaliza (Heler) is compared with the Hile cemetery entry."
+    },
+    {
+      "id": "sylvester-lewis-yates-residence-156",
+      "person_id": "sylvester-lewis",
+      "place_id": "yates",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#sylvester-lewis",
+      "note": "Named in the Walter Lewis household; Annaliza (Heler) is compared with the Hile cemetery entry."
+    },
+    {
+      "id": "delphia-lewis-yates-residence-157",
+      "person_id": "delphia-lewis",
+      "place_id": "yates",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#delphia-lewis",
+      "note": "Named in the Walter Lewis household; Annaliza (Heler) is compared with the Hile cemetery entry."
+    },
+    {
+      "id": "charles-blissett-carlton-residence-158",
+      "person_id": "charles-blissett",
+      "place_id": "carlton",
+      "date": "1892",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S73"
+      ],
+      "input": "research/people.json#charles-blissett",
+      "note": "Named in the Carlton census; proposed relationship to Harriet remains provisional."
+    },
+    {
+      "id": "hannah-talbot-carlton-residence-159",
+      "person_id": "hannah-talbot",
+      "place_id": "carlton",
+      "date": "1892",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S73"
+      ],
+      "input": "research/people.json#hannah-talbot",
+      "note": "Named in the Carlton census; proposed relationship to Harriet remains provisional."
+    },
+    {
+      "id": "charles-blissett-carlton-residence-160",
+      "person_id": "charles-blissett",
+      "place_id": "carlton",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S74"
+      ],
+      "input": "research/people.json#charles-blissett",
+      "note": "Named in the Carlton household; reported immigration in 1875 is not a port or ship record."
+    },
+    {
+      "id": "hannah-talbot-carlton-residence-161",
+      "person_id": "hannah-talbot",
+      "place_id": "carlton",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S74"
+      ],
+      "input": "research/people.json#hannah-talbot",
+      "note": "Named in the Carlton household; reported immigration in 1875 is not a port or ship record."
+    },
+    {
+      "id": "roger-medina-birth-162",
+      "person_id": "roger",
+      "place_id": "medina",
+      "date": "1940-02-19",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S03"
+      ],
+      "input": "research/people.json#roger",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "otto-medina-birth-163",
+      "person_id": "otto",
+      "place_id": "medina",
+      "date": "1923-09-27",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S24",
+        "S45"
+      ],
+      "input": "research/people.json#otto",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "anna-medina-birth-164",
+      "person_id": "anna",
+      "place_id": "medina",
+      "date": "1927-04-12",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S04"
+      ],
+      "input": "research/people.json#anna",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "bonnie-medina-birth-165",
+      "person_id": "bonnie",
+      "place_id": "medina",
+      "date": "1950-12-28",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S09"
+      ],
+      "input": "research/people.json#bonnie",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "janet-barry-medina-birth-166",
+      "person_id": "janet-barry",
+      "place_id": "medina",
+      "date": "1935-01-16",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S38"
+      ],
+      "input": "research/people.json#janet-barry",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "pearl-allis-holley-birth-167",
+      "person_id": "pearl-allis",
+      "place_id": "holley",
+      "date": "1919-04",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S11"
+      ],
+      "input": "research/people.json#pearl-allis",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "james-f-albion-birth-168",
+      "person_id": "james-f",
+      "place_id": "albion",
+      "date": "1953-08-12",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S10"
+      ],
+      "input": "research/people.json#james-f",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "richard-miller-albion-birth-169",
+      "person_id": "richard-miller",
+      "place_id": "albion",
+      "date": "1952",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S87"
+      ],
+      "input": "research/people.json#richard-miller",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "thomas-allis-gorham-birth-170",
+      "person_id": "thomas-allis",
+      "place_id": "gorham",
+      "date": "1798-11-01",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S27"
+      ],
+      "input": "research/people.json#thomas-allis",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "martha-bullock-palmyra-birth-171",
+      "person_id": "martha-bullock",
+      "place_id": "palmyra",
+      "date": "1806",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S63"
+      ],
+      "input": "research/people.json#martha-bullock",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "ivan-barry-yates-birth-172",
+      "person_id": "ivan-barry",
+      "place_id": "yates",
+      "date": "1899",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S63"
+      ],
+      "input": "research/people.json#ivan-barry",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "harriet-blissett-yates-birth-173",
+      "person_id": "harriet-blissett",
+      "place_id": "yates",
+      "date": "1876",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S67"
+      ],
+      "input": "research/people.json#harriet-blissett",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "mary-cook-barre-birth-174",
+      "person_id": "mary-cook",
+      "place_id": "barre",
+      "date": "c. 1878",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S51"
+      ],
+      "input": "research/people.json#mary-cook",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "ida-mead-ohio-birth-175",
+      "person_id": "ida-mead",
+      "place_id": "ohio",
+      "date": "c. 1890",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#ida-mead",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "ann-hile-ohio-birth-176",
+      "person_id": "ann-hile",
+      "place_id": "ohio",
+      "date": "1846",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#ann-hile",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "sylvester-lewis-indiana-birth-177",
+      "person_id": "sylvester-lewis",
+      "place_id": "indiana",
+      "date": "1880",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#sylvester-lewis",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "melvin-barry-michigan-birth-178",
+      "person_id": "melvin-barry",
+      "place_id": "michigan",
+      "date": "c. 1867-1868",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#melvin-barry",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "delphia-lewis-new-york-state-birth-179",
+      "person_id": "delphia-lewis",
+      "place_id": "new-york-state",
+      "date": "1886-12",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#delphia-lewis",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "j-arthur-elson-canada-birth-180",
+      "person_id": "j-arthur-elson",
+      "place_id": "canada",
+      "date": "1882-12",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/people.json#j-arthur-elson",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "charles-blissett-england-birth-181",
+      "person_id": "charles-blissett",
+      "place_id": "england",
+      "date": "1845",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S74",
+        "S76"
+      ],
+      "input": "research/people.json#charles-blissett",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "hannah-talbot-england-birth-182",
+      "person_id": "hannah-talbot",
+      "place_id": "england",
+      "date": "1853",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S74",
+        "S76"
+      ],
+      "input": "research/people.json#hannah-talbot",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "jonathan-sr-bavaria-birth-183",
+      "person_id": "jonathan-sr",
+      "place_id": "bavaria",
+      "date": "c. 1830",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S47"
+      ],
+      "input": "research/people.json#jonathan-sr",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "elizabeth-older-bavaria-birth-184",
+      "person_id": "elizabeth-older",
+      "place_id": "bavaria",
+      "date": "c. 1825-1826",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S47"
+      ],
+      "input": "research/people.json#elizabeth-older",
+      "note": "Birthplace explicitly stated in the cited record; dates and family-link qualifications remain as in the person profile."
+    },
+    {
+      "id": "elijah-allis-conway-birth-185",
+      "person_id": "elijah-allis",
+      "place_id": "conway",
+      "date": "1773-12-05",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "compiled",
+      "sources": [
+        "S22"
+      ],
+      "input": "research/people.json#elijah-allis",
+      "note": "Compiled entry 161; identification as Thomas Wells Allis's father remains provisional."
+    },
+    {
+      "id": "elijah-allis-gorham-residence-186",
+      "person_id": "elijah-allis",
+      "place_id": "gorham",
+      "date": "By 1805",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "compiled",
+      "sources": [
+        "S22"
+      ],
+      "input": "research/people.json#elijah-allis",
+      "note": "Compiled account describes a move from Conway to Gorham; the father-to-Thomas link remains provisional."
+    },
+    {
+      "id": "thomas-allis-hampshire-residence-187",
+      "person_id": "thomas-allis",
+      "place_id": "hampshire",
+      "date": "1805 to adulthood",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S27"
+      ],
+      "input": "sources/README.md#thomas-allis",
+      "note": "First-person memoir says an uncle in Hampshire, Massachusetts raised him; no town is named."
+    },
+    {
+      "id": "thomas-allis-kendall-residence-188",
+      "person_id": "thomas-allis",
+      "place_id": "kendall",
+      "date": "1820-03 to 1860-03",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S27"
+      ],
+      "input": "sources/README.md#thomas-allis",
+      "note": "Memoir names the portion of Murray that became Kendall; town marker preserves the stated modern identification."
+    },
+    {
+      "id": "thomas-allis-gaines-visit-189",
+      "person_id": "thomas-allis",
+      "place_id": "gaines",
+      "date": "During early Kendall settlement, before 1824",
+      "role": "presence",
+      "kind": "visit",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S27"
+      ],
+      "input": "sources/README.md#thomas-allis",
+      "note": "Memoir p. 151 explicitly describes walking to Gaines with neighbors to buy a plow; the purchase was not a residence."
+    },
+    {
+      "id": "thomas-allis-albion-residence-190",
+      "person_id": "thomas-allis",
+      "place_id": "albion",
+      "date": "1860-03 to 1863-01",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S27"
+      ],
+      "input": "sources/README.md#thomas-allis",
+      "note": "Memoir says he sold the Kendall farm and bought a home with fifteen acres in Albion, where he wrote the account."
+    },
+    {
+      "id": "elizabeth-allis-queensbury-residence-191",
+      "person_id": "elizabeth-allis",
+      "place_id": "queensbury",
+      "date": "By 1824-11-18",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S27",
+        "S22"
+      ],
+      "input": "research/people.json#elizabeth-allis",
+      "note": "Thomas calls his bride Elizabeth Clements of Queensbury; no wedding location is inferred."
+    },
+    {
+      "id": "elizabeth-allis-medina-death-192",
+      "person_id": "elizabeth-allis",
+      "place_id": "medina",
+      "date": "1888-02-09",
+      "role": "presence",
+      "kind": "death",
+      "identity": "matched",
+      "evidence": "compiled",
+      "sources": [
+        "S22"
+      ],
+      "input": "research/people.json#elizabeth-allis",
+      "note": "Compiled death location; original death record remains to obtain."
+    },
+    {
+      "id": "anna-new-york-city-residence-193",
+      "person_id": "anna",
+      "place_id": "new-york-city",
+      "date": "After 1946",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S04"
+      ],
+      "input": "research/people.json#anna",
+      "note": "Raised her family in Brooklyn. City-level marker only."
+    },
+    {
+      "id": "bonnie-brockport-work-194",
+      "person_id": "bonnie",
+      "place_id": "brockport",
+      "date": "Dates not stated",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S09"
+      ],
+      "input": "research/people.json#bonnie",
+      "note": "Obituary names Brockport nursing work; no exact workplace or employment dates inferred."
+    },
+    {
+      "id": "bonnie-spencerport-work-195",
+      "person_id": "bonnie",
+      "place_id": "spencerport",
+      "date": "Dates not stated",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S09"
+      ],
+      "input": "research/people.json#bonnie",
+      "note": "Obituary names Spencerport nursing work."
+    },
+    {
+      "id": "otto-lockport-work-196",
+      "person_id": "otto",
+      "place_id": "lockport",
+      "date": "By 1974",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S45"
+      ],
+      "input": "research/people.json#otto",
+      "note": "Harrison Radiator employment explicitly placed in Lockport."
+    },
+    {
+      "id": "otto-lockport-death-197",
+      "person_id": "otto",
+      "place_id": "lockport",
+      "date": "1974-08-28",
+      "role": "presence",
+      "kind": "death",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S45"
+      ],
+      "input": "research/people.json#otto",
+      "note": "Obituary reports Lockport Memorial Hospital."
+    },
+    {
+      "id": "roger-albion-death-198",
+      "person_id": "roger",
+      "place_id": "albion",
+      "date": "2018-10-11",
+      "role": "presence",
+      "kind": "death",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S03"
+      ],
+      "input": "research/people.json#roger",
+      "note": "Obituary reports death at home in Albion; no current address recorded."
+    },
+    {
+      "id": "pearl-allis-medina-death-199",
+      "person_id": "pearl-allis",
+      "place_id": "medina",
+      "date": "2001-10-15",
+      "role": "presence",
+      "kind": "death",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S11"
+      ],
+      "input": "research/people.json#pearl-allis",
+      "note": "Personal death notice names Medina."
+    },
+    {
+      "id": "james-f-medina-death-200",
+      "person_id": "james-f",
+      "place_id": "medina",
+      "date": "2020-03-28",
+      "role": "presence",
+      "kind": "death",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S10"
+      ],
+      "input": "research/people.json#james-f",
+      "note": "Personal obituary names Medina."
+    },
+    {
+      "id": "james-f-albion-residence-201",
+      "person_id": "james-f",
+      "place_id": "albion",
+      "date": "During life",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S10"
+      ],
+      "input": "research/people.json#james-f",
+      "note": "Obituary states lifelong Albion-area residence; farm parcel not inferred."
+    },
+    {
+      "id": "clement-allis-clarence-visit-202",
+      "person_id": "clement-allis",
+      "place_id": "clarence",
+      "date": "1906-09-27",
+      "role": "presence",
+      "kind": "visit",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S20"
+      ],
+      "input": "research/people.json#clement-allis",
+      "note": "Indexed contemporary marriage notice names Clarence; exact venue unknown."
+    },
+    {
+      "id": "ida-mead-clarence-visit-203",
+      "person_id": "ida-mead",
+      "place_id": "clarence",
+      "date": "1906-09-27",
+      "role": "presence",
+      "kind": "visit",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S20"
+      ],
+      "input": "research/people.json#ida-mead",
+      "note": "Indexed contemporary marriage notice names Clarence; exact venue unknown."
+    },
+    {
+      "id": "byron-barry-phoenix-residence-204",
+      "person_id": "byron-barry",
+      "place_id": "phoenix",
+      "date": "1950",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S63"
+      ],
+      "input": "research/people.json#byron-barry",
+      "note": "Ivan's personal obituary places his brother Byron in Phoenix, Arizona."
+    },
+    {
+      "id": "clark-allis-medina-work-205",
+      "person_id": "clark-allis",
+      "place_id": "medina",
+      "date": "1912-03-08",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S43"
+      ],
+      "input": "research/people.json#clark-allis",
+      "note": "Newspaper describes local peach-crop damage work; the proposed parentage rests on secondary evidence."
+    },
+    {
+      "id": "john-1903-albion-work-206",
+      "person_id": "john-1903",
+      "place_id": "albion",
+      "date": "1903",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S30"
+      ],
+      "input": "research/people.json#john-1903",
+      "note": "Directory identity remains separate from John Philip Sr.; no identity merge from shared address."
+    },
+    {
+      "id": "john-p-1903-albion-work-207",
+      "person_id": "john-p-1903",
+      "place_id": "albion",
+      "date": "1903",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S30"
+      ],
+      "input": "research/people.json#john-p-1903",
+      "note": "Directory identity remains separate from John Philip Jr."
+    },
+    {
+      "id": "leonard-albion-work-208",
+      "person_id": "leonard",
+      "place_id": "albion",
+      "date": "1892",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S47"
+      ],
+      "input": "research/people.json#leonard",
+      "note": "Census transcription records cigar making."
+    },
+    {
+      "id": "jonathan-sr-albion-work-209",
+      "person_id": "jonathan-sr",
+      "place_id": "albion",
+      "date": "1892",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S47"
+      ],
+      "input": "research/people.json#jonathan-sr",
+      "note": "Census transcription records cigar making."
+    },
+    {
+      "id": "jonathan-jr-shelby-work-210",
+      "person_id": "jonathan-jr",
+      "place_id": "shelby",
+      "date": "1915 and 1930",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S50",
+        "S48"
+      ],
+      "input": "research/people.json#jonathan-jr",
+      "note": "Census transcriptions record farming."
+    },
+    {
+      "id": "john-fackler-shelby-work-211",
+      "person_id": "john-fackler",
+      "place_id": "shelby",
+      "date": "1930",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S48"
+      ],
+      "input": "research/people.json#john-fackler",
+      "note": "Census transcription records farm labor."
+    },
+    {
+      "id": "john-fackler-albion-work-212",
+      "person_id": "john-fackler",
+      "place_id": "albion",
+      "date": "1950",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S12"
+      ],
+      "input": "research/people.json#john-fackler",
+      "note": "Original census records farming."
+    },
+    {
+      "id": "clement-allis-clarendon-work-213",
+      "person_id": "clement-allis",
+      "place_id": "clarendon",
+      "date": "1915",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S21"
+      ],
+      "input": "research/people.json#clement-allis",
+      "note": "Census transcription records farm labor."
+    },
+    {
+      "id": "clement-allis-barre-work-214",
+      "person_id": "clement-allis",
+      "place_id": "barre",
+      "date": "1930",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S25"
+      ],
+      "input": "research/people.json#clement-allis",
+      "note": "Original census records farm labor."
+    },
+    {
+      "id": "oliver-allis-clarendon-work-215",
+      "person_id": "oliver-allis",
+      "place_id": "clarendon",
+      "date": "1900",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S17"
+      ],
+      "input": "research/people.json#oliver-allis",
+      "note": "Census transcription records farming."
+    },
+    {
+      "id": "james-allis-clarendon-work-216",
+      "person_id": "james-allis",
+      "place_id": "clarendon",
+      "date": "1875",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S18"
+      ],
+      "input": "research/people.json#james-allis",
+      "note": "Census transcription records farming."
+    },
+    {
+      "id": "john-m-doyle-albion-work-217",
+      "person_id": "john-m-doyle",
+      "place_id": "albion",
+      "date": "1930",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S68"
+      ],
+      "input": "research/people.json#john-m-doyle",
+      "note": "Census transcription records carpenter."
+    },
+    {
+      "id": "david-g-pratt-albion-work-218",
+      "person_id": "david-g-pratt",
+      "place_id": "albion",
+      "date": "1930",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S68"
+      ],
+      "input": "research/people.json#david-g-pratt",
+      "note": "Census transcription records carpenter."
+    },
+    {
+      "id": "abijah-lewis-yates-work-219",
+      "person_id": "abijah-lewis",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S71"
+      ],
+      "input": "research/people.json#abijah-lewis",
+      "note": "Census transcription records carpenter."
+    },
+    {
+      "id": "arthur-barry-yates-work-220",
+      "person_id": "arthur-barry",
+      "place_id": "yates",
+      "date": "1915",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S70"
+      ],
+      "input": "research/people.json#arthur-barry",
+      "note": "Census transcription records carpenter."
+    },
+    {
+      "id": "wesley-barry-yates-work-221",
+      "person_id": "wesley-barry",
+      "place_id": "yates",
+      "date": "1875",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S72"
+      ],
+      "input": "research/people.json#wesley-barry",
+      "note": "Census transcription records mechanic."
+    },
+    {
+      "id": "walter-lewis-yates-work-222",
+      "person_id": "walter-lewis",
+      "place_id": "yates",
+      "date": "1900",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#walter-lewis",
+      "note": "Census transcription records farmer."
+    },
+    {
+      "id": "sylvester-lewis-yates-work-223",
+      "person_id": "sylvester-lewis",
+      "place_id": "yates",
+      "date": "1900",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S77"
+      ],
+      "input": "research/people.json#sylvester-lewis",
+      "note": "Census transcription records farm labor."
+    },
+    {
+      "id": "charles-blissett-carlton-work-224",
+      "person_id": "charles-blissett",
+      "place_id": "carlton",
+      "date": "1900",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": [
+        "S74"
+      ],
+      "input": "research/people.json#charles-blissett",
+      "note": "Census transcription records farmer; family link remains provisional."
+    },
+    {
+      "id": "george-n-aber-yates-birth-225",
+      "person_id": "george-n-aber",
+      "place_id": "yates",
+      "date": "1842-09-10",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S80"
+      ],
+      "input": "research/people.json#george-n-aber",
+      "note": "Official report identifies the soldier and Yates birth; proposed relationship to Jeanette remains unproved."
+    },
+    {
+      "id": "daniel-ganson-aber-yates-birth-226",
+      "person_id": "daniel-ganson-aber",
+      "place_id": "yates",
+      "date": "1840-12-24",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S80"
+      ],
+      "input": "research/people.json#daniel-ganson-aber",
+      "note": "Official report identifies the soldier and Yates birth; proposed relationship to Jeanette remains unproved."
+    },
+    {
+      "id": "wesley-alpheus-aber-yates-birth-227",
+      "person_id": "wesley-alpheus-aber",
+      "place_id": "yates",
+      "date": "1846-12-22",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S80"
+      ],
+      "input": "research/people.json#wesley-alpheus-aber",
+      "note": "Official report identifies the soldier and Yates birth; proposed relationship to Jeanette remains unproved."
+    },
+    {
+      "id": "george-n-aber-cold-harbor-military-service-228",
+      "person_id": "george-n-aber",
+      "place_id": "cold-harbor",
+      "date": "1864-06-03",
+      "role": "presence",
+      "kind": "military-service",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S80"
+      ],
+      "input": "research/people.json#george-n-aber",
+      "note": "Official report records wounding at Cold Harbor; marker denotes battlefield area only."
+    },
+    {
+      "id": "daniel-ganson-aber-rochester-enlistment-229",
+      "person_id": "daniel-ganson-aber",
+      "place_id": "rochester",
+      "date": "1864-09-02",
+      "role": "presence",
+      "kind": "enlistment",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S81"
+      ],
+      "input": "research/people.json#daniel-ganson-aber",
+      "note": "Official regimental register explicitly places enlistment in Rochester; family linkage remains provisional."
+    },
+    {
+      "id": "daniel-ganson-aber-elmira-muster-out-230",
+      "person_id": "daniel-ganson-aber",
+      "place_id": "elmira",
+      "date": "1865-06-20",
+      "role": "presence",
+      "kind": "muster-out",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S81"
+      ],
+      "input": "research/people.json#daniel-ganson-aber",
+      "note": "Official register names Elmira. Daniel's June 20 muster-out differs from S80 June 23 discharge."
+    },
+    {
+      "id": "wesley-alpheus-aber-rochester-enlistment-231",
+      "person_id": "wesley-alpheus-aber",
+      "place_id": "rochester",
+      "date": "1864-09-02",
+      "role": "presence",
+      "kind": "enlistment",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S81"
+      ],
+      "input": "research/people.json#wesley-alpheus-aber",
+      "note": "Official regimental register explicitly places enlistment in Rochester; family linkage remains provisional."
+    },
+    {
+      "id": "wesley-alpheus-aber-elmira-muster-out-232",
+      "person_id": "wesley-alpheus-aber",
+      "place_id": "elmira",
+      "date": "1865-06-16",
+      "role": "presence",
+      "kind": "muster-out",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S81"
+      ],
+      "input": "research/people.json#wesley-alpheus-aber",
+      "note": "Official register names Elmira. Daniel's June 20 muster-out differs from S80 June 23 discharge."
+    },
+    {
+      "id": "clark-allis-new-york-state-publication-233",
+      "person_id": "clark-allis",
+      "place_id": "new-york-state",
+      "date": "1912-03-08",
+      "role": "document-origin",
+      "kind": "publication",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S43"
+      ],
+      "input": "sources/README.md#clark-allis",
+      "note": "The Genoa Tribune is the publication, while the article concerns Medina. The broad state marker locates document origin only."
+    },
+    {
+      "id": "leonard-barre-property-234",
+      "person_id": "leonard",
+      "place_id": "barre",
+      "date": "1900-07-04",
+      "role": "property",
+      "kind": "property",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S59"
+      ],
+      "input": "research/people.json#leonard",
+      "note": "Newspaper reports a 60-acre mortgage-sale purchase by Leonard and John Fackler. John's identity and legal deed remain unverified."
+    },
+    {
+      "id": "roger-albion-property-235",
+      "person_id": "roger",
+      "place_id": "albion",
+      "date": "2003 and 2020",
+      "role": "property",
+      "kind": "property",
+      "identity": "matched",
+      "evidence": "index",
+      "sources": [
+        "S60"
+      ],
+      "input": "research/property-records.md#roger",
+      "note": "County index names historical Misso transactions, books 572/48 and 862/1469. Images unavailable; ownership is not residence and the 2020 index is after Roger's death."
+    },
+    {
+      "id": "jonathan-sr-rochester-work-236",
+      "person_id": "jonathan-sr",
+      "place_id": "rochester",
+      "date": "1875",
+      "role": "presence",
+      "kind": "work",
+      "identity": "candidate",
+      "evidence": "original",
+      "sources": [
+        "S54"
+      ],
+      "input": "research/people.json#jonathan-sr",
+      "note": "John Fackler cigar manufacturer/dealer at printed Luke Avenue. Identity with the Albion father is unproved."
+    },
+    {
+      "id": "jonathan-sr-le-havre-departure-237",
+      "person_id": "jonathan-sr",
+      "place_id": "le-havre",
+      "date": "1854-03-31 (declaration)",
+      "role": "presence",
+      "kind": "departure",
+      "identity": "candidate",
+      "evidence": "original",
+      "sources": [
+        "S58"
+      ],
+      "input": "research/travel.json#jonathan-sr",
+      "note": "Passenger 97, age 23. The country-of-belonging column is not a birthplace field. The compilation supplies this locator; the original does not identify Albion, his parents or Elizabeth. Identity with John Philip Sr. remains unproved."
+    },
+    {
+      "id": "jonathan-sr-new-york-city-arrival-238",
+      "person_id": "jonathan-sr",
+      "place_id": "new-york-city",
+      "date": "1854-03-31 (declaration)",
+      "role": "presence",
+      "kind": "arrival",
+      "identity": "candidate",
+      "evidence": "original",
+      "sources": [
+        "S58"
+      ],
+      "input": "research/travel.json#jonathan-sr",
+      "note": "Passenger 97, age 23. The country-of-belonging column is not a birthplace field. The compilation supplies this locator; the original does not identify Albion, his parents or Elizabeth. Identity with John Philip Sr. remains unproved."
+    },
+    {
+      "id": "john-misso-naples-departure-239",
+      "person_id": "john-misso",
+      "place_id": "naples",
+      "date": "1911-08-29",
+      "role": "presence",
+      "kind": "departure",
+      "identity": "candidate",
+      "evidence": "original",
+      "sources": [
+        "S57"
+      ],
+      "input": "research/travel.json#john-misso",
+      "note": "Line 20, age 24, married, peasant; Centola for residence and birthplace. No prior U.S. stay reported. New York friend is not securely transcribed. No Medina or independently known family bridge; departure-port disagreement retained."
+    },
+    {
+      "id": "john-misso-new-york-city-arrival-240",
+      "person_id": "john-misso",
+      "place_id": "new-york-city",
+      "date": "1911-08-29",
+      "role": "presence",
+      "kind": "arrival",
+      "identity": "candidate",
+      "evidence": "original",
+      "sources": [
+        "S57"
+      ],
+      "input": "research/travel.json#john-misso",
+      "note": "Line 20, age 24, married, peasant; Centola for residence and birthplace. No prior U.S. stay reported. New York friend is not securely transcribed. No Medina or independently known family bridge; departure-port disagreement retained."
+    },
+    {
+      "id": "john-misso-centola-residence-241",
+      "person_id": "john-misso",
+      "place_id": "centola",
+      "date": "1911",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "candidate",
+      "evidence": "original",
+      "sources": [
+        "S57"
+      ],
+      "input": "research/travel.json#john-misso",
+      "note": "Candidate Giovanni Misso manifest reports last residence and birthplace Centola; no Medina or independently known family bridge."
+    },
+    {
+      "id": "john-misso-genoa-departure-242",
+      "person_id": "john-misso",
+      "place_id": "genoa",
+      "date": "1911",
+      "role": "presence",
+      "kind": "departure",
+      "identity": "candidate",
+      "evidence": "index",
+      "sources": [
+        "S57"
+      ],
+      "input": "research/travel.json#john-misso",
+      "note": "Index says Genoa while the original says Naples. Retained as a conflicting candidate observation, not an additional voyage."
+    }
+  ],
+  "journeys": [
+    {
+      "id": "elijah-allis-conway-gorham-01",
+      "person_id": "elijah-allis",
+      "origin": "conway",
+      "destination": "gorham",
+      "date": "By 1805",
+      "kind": "move",
+      "identity": "matched",
+      "sources": [
+        "S22"
+      ],
+      "input": "research/people.json#elijah-allis",
+      "note": "Compiled relocation; relationship to Thomas remains provisional, no itinerary supplied."
+    },
+    {
+      "id": "thomas-allis-gorham-hampshire-02",
+      "person_id": "thomas-allis",
+      "origin": "gorham",
+      "destination": "hampshire",
+      "date": "After 1805",
+      "kind": "move",
+      "identity": "matched",
+      "sources": [
+        "S27"
+      ],
+      "input": "research/people.json#thomas-allis",
+      "note": "He describes being raised in his uncle's Hampshire family after his father died; route and town unknown."
+    },
+    {
+      "id": "thomas-allis-hampshire-kendall-03",
+      "person_id": "thomas-allis",
+      "origin": "hampshire",
+      "destination": "kendall",
+      "date": "1820-03",
+      "kind": "move",
+      "identity": "matched",
+      "sources": [
+        "S27"
+      ],
+      "input": "research/people.json#thomas-allis",
+      "note": "First-person move with his younger brother to the part of Murray that became Kendall; no intermediate stops invented."
+    },
+    {
+      "id": "thomas-allis-kendall-gaines-04",
+      "person_id": "thomas-allis",
+      "origin": "kendall",
+      "destination": "gaines",
+      "date": "Before 1824",
+      "kind": "visit",
+      "identity": "matched",
+      "sources": [
+        "S27"
+      ],
+      "input": "research/people.json#thomas-allis",
+      "note": "Explicit walk to buy a plow. The line is a place connection, not the historical footpath."
+    },
+    {
+      "id": "thomas-allis-kendall-albion-05",
+      "person_id": "thomas-allis",
+      "origin": "kendall",
+      "destination": "albion",
+      "date": "1860-03",
+      "kind": "move",
+      "identity": "matched",
+      "sources": [
+        "S27"
+      ],
+      "input": "research/people.json#thomas-allis",
+      "note": "Explicit sale of the Kendall farm and move to an Albion home."
+    },
+    {
+      "id": "jonathan-sr-le-havre-new-york-city-06",
+      "person_id": "jonathan-sr",
+      "origin": "le-havre",
+      "destination": "new-york-city",
+      "date": "1854-03-31 (declaration)",
+      "kind": "voyage",
+      "identity": "candidate",
+      "sources": [
+        "S58"
+      ],
+      "input": "research/travel.json#jonathan-sr",
+      "note": "Passenger 97, age 23. The country-of-belonging column is not a birthplace field. The compilation supplies this locator; the original does not identify Albion, his parents or Elizabeth. Identity with John Philip Sr. remains unproved."
+    },
+    {
+      "id": "john-misso-naples-new-york-city-07",
+      "person_id": "john-misso",
+      "origin": "naples",
+      "destination": "new-york-city",
+      "date": "1911-08-29",
+      "kind": "voyage",
+      "identity": "candidate",
+      "sources": [
+        "S57"
+      ],
+      "input": "research/travel.json#john-misso",
+      "note": "Line 20, age 24, married, peasant; Centola for residence and birthplace. No prior U.S. stay reported. New York friend is not securely transcribed. No Medina or independently known family bridge; departure-port disagreement retained."
+    },
+    {
+      "id": "jonathan-sr-germany-united-states-08",
+      "person_id": "jonathan-sr",
+      "origin": "germany",
+      "destination": "united-states",
+      "date": "1854 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/travel.json#jonathan-sr",
+      "note": "Albion D96 visit 18 census transcription. Reported immigration year, not a verified ship or entry port. May describe the same migration as the candidate manifest; these observations are not counted as two trips."
+    },
+    {
+      "id": "elizabeth-older-germany-united-states-09",
+      "person_id": "elizabeth-older",
+      "origin": "germany",
+      "destination": "united-states",
+      "date": "1853 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/travel.json#elizabeth-older",
+      "note": "Albion D96 visit 18 census transcription; maiden name Spies supported separately by S52. German birthplace does not establish an embarkation port or the physical route."
+    },
+    {
+      "id": "elizabeth-dayworker-canada-united-states-10",
+      "person_id": "elizabeth-dayworker",
+      "origin": "canada",
+      "destination": "united-states",
+      "date": "1885 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/travel.json#elizabeth-dayworker",
+      "note": "Albion D96 visit 20 census transcription; wife of Leonard. CAN/GER retained in the transcription. Canadian birth and immigration year do not establish a maritime journey, a border station or a prior German voyage."
+    },
+    {
+      "id": "j-arthur-elson-canada-united-states-11",
+      "person_id": "j-arthur-elson",
+      "origin": "canada",
+      "destination": "united-states",
+      "date": "1895 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": [
+        "S49"
+      ],
+      "input": "research/travel.json#j-arthur-elson",
+      "note": "Albion D96 visit 20, Leonard Fackler household nephew, age 17, December 1882 birth. CAN/GER retained in transcription. Exact parentage and U.S. border crossing remain unresolved."
+    },
+    {
+      "id": "charles-blissett-england-united-states-12",
+      "person_id": "charles-blissett",
+      "origin": "england",
+      "destination": "united-states",
+      "date": "1875 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": [
+        "S74"
+      ],
+      "input": "research/people.json#charles-blissett",
+      "note": "Census transcription reports English birth and 1875 immigration. Entry port, vessel and exact path unknown; family link to Harriet remains provisional."
+    },
+    {
+      "id": "hannah-talbot-england-united-states-13",
+      "person_id": "hannah-talbot",
+      "origin": "england",
+      "destination": "united-states",
+      "date": "1875 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": [
+        "S74"
+      ],
+      "input": "research/people.json#hannah-talbot",
+      "note": "Census transcription reports English birth and 1875 immigration. Entry port, vessel and exact path unknown; family link to Harriet remains provisional."
+    }
+  ]
+}

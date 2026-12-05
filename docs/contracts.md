@@ -137,7 +137,7 @@ Processing does not mutate the inputs.
 
 ## Schemas and changes
 
-The package ships eleven generated schemas, including the
+The package ships thirteen generated schemas, including the
 [complete archive schema](../pkg/kinship/src/kinship/schemas/archive.schema.json):
 person, person record, research profiles, relationship, timeline events, lifespans,
 family layout, network input, research cluster, topology and complete archive.
@@ -175,3 +175,7 @@ The current archive already uses the normalized format.
 Authoritative references: [attrs type annotations](https://www.attrs.org/en/stable/types.html),
 [cattrs conversion hooks](https://catt.rs/en/stable/customizing.html), and
 [jsonschema validation](https://python-jsonschema.readthedocs.io/en/stable/validate/).
+
+Historical place and document records also use generated contracts. The locations
+schema keeps presence, property and document-origin roles separate, and journeys
+require explicit source-supported endpoints. See [study generation](studies.md).

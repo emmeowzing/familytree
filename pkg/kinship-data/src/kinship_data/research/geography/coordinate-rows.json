@@ -1,0 +1,490 @@
+[
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3646415",
+      "GEOIDFQ": "1600000US3646415",
+      "ANSICODE": "02390975",
+      "NAME": "Medina village",
+      "LSAD": "47",
+      "FUNCSTAT": "A",
+      "ALAND": "8543805",
+      "AWATER": "201006",
+      "ALAND_SQMI": "3.299",
+      "AWATER_SQMI": "0.078",
+      "INTPTLAT": "43.219742",
+      "INTPTLONG": "-78.387874"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3601033",
+      "GEOIDFQ": "1600000US3601033",
+      "ANSICODE": "02391504",
+      "NAME": "Albion village",
+      "LSAD": "47",
+      "FUNCSTAT": "A",
+      "ALAND": "7561710",
+      "AWATER": "0",
+      "ALAND_SQMI": "2.92",
+      "AWATER_SQMI": "0.",
+      "INTPTLAT": "43.246024",
+      "INTPTLONG": "-78.1902"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3635155",
+      "GEOIDFQ": "1600000US3635155",
+      "ANSICODE": "02390901",
+      "NAME": "Holley village",
+      "LSAD": "47",
+      "FUNCSTAT": "A",
+      "ALAND": "3284407",
+      "AWATER": "0",
+      "ALAND_SQMI": "1.268",
+      "AWATER_SQMI": "0.",
+      "INTPTLAT": "43.224657",
+      "INTPTLONG": "-78.029194"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3608466",
+      "GEOIDFQ": "1600000US3608466",
+      "ANSICODE": "02391562",
+      "NAME": "Brockport village",
+      "LSAD": "47",
+      "FUNCSTAT": "A",
+      "ALAND": "5631326",
+      "AWATER": "122683",
+      "ALAND_SQMI": "2.174",
+      "AWATER_SQMI": "0.047",
+      "INTPTLAT": "43.213297",
+      "INTPTLONG": "-77.940824"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3670189",
+      "GEOIDFQ": "1600000US3670189",
+      "ANSICODE": "02391154",
+      "NAME": "Spencerport village",
+      "LSAD": "47",
+      "FUNCSTAT": "A",
+      "ALAND": "3580011",
+      "AWATER": "83464",
+      "ALAND_SQMI": "1.382",
+      "AWATER_SQMI": "0.032",
+      "INTPTLAT": "43.188142",
+      "INTPTLONG": "-77.809007"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3643082",
+      "GEOIDFQ": "1600000US3643082",
+      "ANSICODE": "00979164",
+      "NAME": "Lockport city",
+      "LSAD": "25",
+      "FUNCSTAT": "A",
+      "ALAND": "21755324",
+      "AWATER": "118485",
+      "ALAND_SQMI": "8.4",
+      "AWATER_SQMI": "0.046",
+      "INTPTLAT": "43.16946",
+      "INTPTLONG": "-78.695807"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3624229",
+      "GEOIDFQ": "1600000US3624229",
+      "ANSICODE": "00978938",
+      "NAME": "Elmira city",
+      "LSAD": "25",
+      "FUNCSTAT": "A",
+      "ALAND": "18775358",
+      "AWATER": "845558",
+      "ALAND_SQMI": "7.249",
+      "AWATER_SQMI": "0.326",
+      "INTPTLAT": "42.093388",
+      "INTPTLONG": "-76.80961"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3663000",
+      "GEOIDFQ": "1600000US3663000",
+      "ANSICODE": "00979426",
+      "NAME": "Rochester city",
+      "LSAD": "25",
+      "FUNCSTAT": "A",
+      "ALAND": "92621737",
+      "AWATER": "3650731",
+      "ALAND_SQMI": "35.761",
+      "AWATER_SQMI": "1.41",
+      "INTPTLAT": "43.169927",
+      "INTPTLONG": "-77.616891"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "AZ",
+      "GEOID": "0455000",
+      "GEOIDFQ": "1600000US0455000",
+      "ANSICODE": "02411414",
+      "NAME": "Phoenix city",
+      "LSAD": "25",
+      "FUNCSTAT": "A",
+      "ALAND": "1342825889",
+      "AWATER": "2566814",
+      "ALAND_SQMI": "518.468",
+      "AWATER_SQMI": "0.991",
+      "INTPTLAT": "33.572154",
+      "INTPTLONG": "-112.090132"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3643918",
+      "GEOIDFQ": "1600000US3643918",
+      "ANSICODE": "02390952",
+      "NAME": "Lyndonville village",
+      "LSAD": "47",
+      "FUNCSTAT": "A",
+      "ALAND": "2653414",
+      "AWATER": "0",
+      "ALAND_SQMI": "1.024",
+      "AWATER_SQMI": "0.",
+      "INTPTLAT": "43.321345",
+      "INTPTLONG": "-78.388869"
+    }
+  },
+  {
+    "source": "census-places-2026",
+    "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3651000",
+      "GEOIDFQ": "1600000US3651000",
+      "ANSICODE": "02395220",
+      "NAME": "New York city",
+      "LSAD": "25",
+      "FUNCSTAT": "A",
+      "ALAND": "778246958",
+      "AWATER": "445342187",
+      "ALAND_SQMI": "300.483",
+      "AWATER_SQMI": "171.948",
+      "INTPTLAT": "40.662712",
+      "INTPTLONG": "-73.938677"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3606929531",
+      "GEOIDFQ": "0600000US3606929531",
+      "ANSICODE": "00979007",
+      "NAME": "Gorham town",
+      "FUNCSTAT": "A",
+      "ALAND": "126458417",
+      "AWATER": "11166986",
+      "ALAND_SQMI": "48.826",
+      "AWATER_SQMI": "4.312",
+      "INTPTLAT": "42.79723",
+      "INTPTLONG": "-77.19831"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607304572",
+      "GEOIDFQ": "0600000US3607304572",
+      "ANSICODE": "00978710",
+      "NAME": "Barre town",
+      "FUNCSTAT": "A",
+      "ALAND": "142553464",
+      "AWATER": "28182",
+      "ALAND_SQMI": "55.04",
+      "AWATER_SQMI": "0.011",
+      "INTPTLAT": "43.179026",
+      "INTPTLONG": "-78.211392"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607312496",
+      "GEOIDFQ": "0600000US3607312496",
+      "ANSICODE": "00978792",
+      "NAME": "Carlton town",
+      "FUNCSTAT": "A",
+      "ALAND": "112939734",
+      "AWATER": "2076067",
+      "ALAND_SQMI": "43.606",
+      "AWATER_SQMI": "0.802",
+      "INTPTLAT": "43.338899",
+      "INTPTLONG": "-78.211096"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607315880",
+      "GEOIDFQ": "0600000US3607315880",
+      "ANSICODE": "00978830",
+      "NAME": "Clarendon town",
+      "FUNCSTAT": "A",
+      "ALAND": "91215525",
+      "AWATER": "0",
+      "ALAND_SQMI": "35.219",
+      "AWATER_SQMI": "0.",
+      "INTPTLAT": "43.174402",
+      "INTPTLONG": "-78.056338"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607327958",
+      "GEOIDFQ": "0600000US3607327958",
+      "ANSICODE": "00978981",
+      "NAME": "Gaines town",
+      "FUNCSTAT": "A",
+      "ALAND": "89145077",
+      "AWATER": "103039",
+      "ALAND_SQMI": "34.419",
+      "AWATER_SQMI": "0.04",
+      "INTPTLAT": "43.275759",
+      "INTPTLONG": "-78.19805"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607339188",
+      "GEOIDFQ": "0600000US3607339188",
+      "ANSICODE": "00979114",
+      "NAME": "Kendall town",
+      "FUNCSTAT": "A",
+      "ALAND": "85106081",
+      "AWATER": "156916",
+      "ALAND_SQMI": "32.86",
+      "AWATER_SQMI": "0.061",
+      "INTPTLAT": "43.329778",
+      "INTPTLONG": "-78.051347"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607366751",
+      "GEOIDFQ": "0600000US3607366751",
+      "ANSICODE": "00979487",
+      "NAME": "Shelby town",
+      "FUNCSTAT": "A",
+      "ALAND": "120148189",
+      "AWATER": "877210",
+      "ALAND_SQMI": "46.389",
+      "AWATER_SQMI": "0.339",
+      "INTPTLAT": "43.173342",
+      "INTPTLONG": "-78.386811"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3607383448",
+      "GEOIDFQ": "0600000US3607383448",
+      "ANSICODE": "00979659",
+      "NAME": "Yates town",
+      "FUNCSTAT": "A",
+      "ALAND": "96831043",
+      "AWATER": "0",
+      "ALAND_SQMI": "37.387",
+      "AWATER_SQMI": "0.",
+      "INTPTLAT": "43.339463",
+      "INTPTLONG": "-78.388285"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3611360356",
+      "GEOIDFQ": "0600000US3611360356",
+      "ANSICODE": "00979405",
+      "NAME": "Queensbury town",
+      "FUNCSTAT": "A",
+      "ALAND": "161489739",
+      "AWATER": "13735538",
+      "ALAND_SQMI": "62.352",
+      "AWATER_SQMI": "5.303",
+      "INTPTLAT": "43.368207",
+      "INTPTLONG": "-73.673872"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3611756198",
+      "GEOIDFQ": "0600000US3611756198",
+      "ANSICODE": "00979339",
+      "NAME": "Palmyra town",
+      "FUNCSTAT": "A",
+      "ALAND": "86612145",
+      "AWATER": "607090",
+      "ALAND_SQMI": "33.441",
+      "AWATER_SQMI": "0.234",
+      "INTPTLAT": "43.080171",
+      "INTPTLONG": "-77.189141"
+    }
+  },
+  {
+    "source": "census-ny-towns-2026",
+    "sha256": "b746ad526e40970fb736b5fdc913da0684a050a7772e274f36ae136e3333adae",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "3602915825",
+      "GEOIDFQ": "0600000US3602915825",
+      "ANSICODE": "00978829",
+      "NAME": "Clarence town",
+      "FUNCSTAT": "A",
+      "ALAND": "138585892",
+      "AWATER": "313978",
+      "ALAND_SQMI": "53.508",
+      "AWATER_SQMI": "0.121",
+      "INTPTLAT": "43.024726",
+      "INTPTLONG": "-78.645844"
+    }
+  },
+  {
+    "source": "census-states-2026",
+    "sha256": "54352ca34f869b4deca03a65da72cccb8e9f0c2702340061949b63c76c63f852",
+    "row": {
+      "USPS": "NY",
+      "GEOID": "36",
+      "GEOIDFQ": "0400000US36",
+      "NAME": "New York",
+      "ALAND": "122049230845",
+      "AWATER": "19256680224",
+      "ALAND_SQMI": "47123.473",
+      "AWATER_SQMI": "7435.046",
+      "INTPTLAT": "42.913397",
+      "INTPTLONG": "-75.596272"
+    }
+  },
+  {
+    "source": "census-states-2026",
+    "sha256": "54352ca34f869b4deca03a65da72cccb8e9f0c2702340061949b63c76c63f852",
+    "row": {
+      "USPS": "OH",
+      "GEOID": "39",
+      "GEOIDFQ": "0400000US39",
+      "NAME": "Ohio",
+      "ALAND": "105824555281",
+      "AWATER": "10273801409",
+      "ALAND_SQMI": "40859.091",
+      "AWATER_SQMI": "3966.737",
+      "INTPTLAT": "40.41493",
+      "INTPTLONG": "-82.711997"
+    }
+  },
+  {
+    "source": "census-states-2026",
+    "sha256": "54352ca34f869b4deca03a65da72cccb8e9f0c2702340061949b63c76c63f852",
+    "row": {
+      "USPS": "MI",
+      "GEOID": "26",
+      "GEOIDFQ": "0400000US26",
+      "NAME": "Michigan",
+      "ALAND": "146625951684",
+      "AWATER": "103860203105",
+      "ALAND_SQMI": "56612.599",
+      "AWATER_SQMI": "40100.65",
+      "INTPTLAT": "44.844178",
+      "INTPTLONG": "-85.660488"
+    }
+  },
+  {
+    "source": "census-states-2026",
+    "sha256": "54352ca34f869b4deca03a65da72cccb8e9f0c2702340061949b63c76c63f852",
+    "row": {
+      "USPS": "IN",
+      "GEOID": "18",
+      "GEOIDFQ": "0400000US18",
+      "NAME": "Indiana",
+      "ALAND": "92786794385",
+      "AWATER": "1543803678",
+      "ALAND_SQMI": "35825.183",
+      "AWATER_SQMI": "596.066",
+      "INTPTLAT": "39.901314",
+      "INTPTLONG": "-86.291913"
+    }
+  },
+  {
+    "source": "census-ma-counties-2026",
+    "sha256": "b1dc83459fb5a317fe2a8f314598ea170d43eff1084428b73de317aae2f9f2b9",
+    "row": {
+      "USPS": "MA",
+      "GEOID": "25015",
+      "GEOIDFQ": "0500000US25015",
+      "ANSICODE": "00606934",
+      "NAME": "Hampshire County",
+      "ALAND": "1365533871",
+      "AWATER": "46625896",
+      "ALAND_SQMI": "527.236",
+      "AWATER_SQMI": "18.002",
+      "INTPTLAT": "42.33946",
+      "INTPTLONG": "-72.663692"
+    }
+  }
+]

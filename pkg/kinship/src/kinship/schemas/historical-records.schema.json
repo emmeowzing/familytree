@@ -1,0 +1,65 @@
+{
+  "$defs": {
+    "HistoricalRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "press",
+            "land",
+            "business",
+            "census",
+            "civil",
+            "memoir"
+          ]
+        },
+        "date": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "people": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "title": {
+          "type": "string"
+        },
+        "year": {
+          "maximum": 2100,
+          "minimum": 1400,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "year",
+        "date",
+        "category",
+        "title",
+        "people",
+        "sources",
+        "note"
+      ],
+      "title": "HistoricalRecord",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "items": {
+    "$ref": "#/$defs/HistoricalRecord"
+  },
+  "type": "array"
+}

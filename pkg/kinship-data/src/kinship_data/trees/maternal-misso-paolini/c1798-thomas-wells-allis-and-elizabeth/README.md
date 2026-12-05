@@ -23,14 +23,14 @@ Research remains open; this is not an exhausted trail.
 
 ### Thomas W. Allis
 
-Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
+Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
 
 Own obituary: **not-located**.
 
 
 Next records: Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir.
 
-Breadcrumb endpoint: Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained.
+Breadcrumb endpoint: Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown.
 
 Research remains open; this is not an exhausted trail.
 
@@ -53,6 +53,10 @@ Research remains open; this is not an exhausted trail.
 | 1860-03 | Sold his Kendall farm and bought a home with fifteen acres in Albion. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up) |
 | 1863-01 | Wrote his account for the Pioneer Association while living in Albion. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up) |
 | 1875 \* | Died in Albion according to the compiled account. | [S22](https://archive.org/details/genealogyofwilli00alli); Book gives November 18; some member trees give November 28. |
+| Between 1820 and 1824 | Walked from the Kendall settlement to Gaines with neighbors to buy a plow. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); First-person account, printed p. 151. The route is described generally; no exact path or purchase date is inferred. |
+| 1837 | Reported purchasing a 48-acre timber lot. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); First-person account, printed p. 151; no original deed or price retained. |
+| 1840 | Reported building a frame house for $2,000. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); First-person account, printed p. 151. Historical construction cost, not property sale value. |
+| By 1871 | The county history describes service as a justice of the peace and in other Kendall town offices. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); Editorial account following his memoir, printed p. 152; exact offices and terms are not stated. |
 
 ### Elizabeth Allis
 

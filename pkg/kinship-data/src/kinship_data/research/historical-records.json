@@ -1,0 +1,336 @@
+[
+  {
+    "id": "allis-1801-deed-index",
+    "year": 1801,
+    "date": "1801",
+    "category": "land",
+    "title": "Elijah Allis and John Warren deed-index lead",
+    "people": [
+      "elijah-allis"
+    ],
+    "sources": [
+      "S29"
+    ],
+    "note": "Liber 7, folio 203; index only. The original and identity connection to Thomas remain unverified."
+  },
+  {
+    "id": "allis-1820-contract",
+    "year": 1820,
+    "date": "1820",
+    "category": "memoir",
+    "title": "Thomas Allis: 100-acre land contract",
+    "people": [
+      "thomas-allis"
+    ],
+    "sources": [
+      "S27"
+    ],
+    "note": "Memoir p. 150 reports $300 for improvements and $600 for the soil. These historical amounts are not modern valuations."
+  },
+  {
+    "id": "allis-1824-marriage",
+    "year": 1824,
+    "date": "1824-11-18",
+    "category": "civil",
+    "title": "Thomas Allis and Elizabeth Clements marriage",
+    "people": [
+      "thomas-allis",
+      "elizabeth-allis"
+    ],
+    "sources": [
+      "S27",
+      "S22"
+    ],
+    "note": "First-person date with compiled corroboration; Queensbury is the bride's stated origin, not an established wedding venue."
+  },
+  {
+    "id": "allis-1826-fire",
+    "year": 1826,
+    "date": "1826-01-09",
+    "category": "memoir",
+    "title": "Allis home fire and rebuilding in Kendall",
+    "people": [
+      "thomas-allis"
+    ],
+    "sources": [
+      "S27"
+    ],
+    "note": "Memoir pp. 151-152 describes the loss and neighbor assistance; no insurer or court claim is established."
+  },
+  {
+    "id": "allis-1837-timber",
+    "year": 1837,
+    "date": "1837",
+    "category": "land",
+    "title": "Thomas Allis: 48-acre timber-lot purchase",
+    "people": [
+      "thomas-allis"
+    ],
+    "sources": [
+      "S27"
+    ],
+    "note": "First-person account; no deed or purchase price retained for this transaction."
+  },
+  {
+    "id": "allis-1840-house",
+    "year": 1840,
+    "date": "1840",
+    "category": "land",
+    "title": "Thomas Allis: frame house built for $2,000",
+    "people": [
+      "thomas-allis"
+    ],
+    "sources": [
+      "S27"
+    ],
+    "note": "Historical construction cost in the memoir, not a property sale or inflation-adjusted value."
+  },
+  {
+    "id": "allis-1860-sale",
+    "year": 1860,
+    "date": "1860-03",
+    "category": "land",
+    "title": "Kendall farm sold; home and 15 acres in Albion",
+    "people": [
+      "thomas-allis"
+    ],
+    "sources": [
+      "S27"
+    ],
+    "note": "First-person account reports both actions but gives no sale prices."
+  },
+  {
+    "id": "allis-1863-memoir",
+    "year": 1863,
+    "date": "1863-01",
+    "category": "memoir",
+    "title": "Thomas Allis writes his pioneer account in Albion",
+    "people": [
+      "thomas-allis"
+    ],
+    "sources": [
+      "S27"
+    ],
+    "note": "The book also describes service as a justice of the peace and other town offices; exact terms are unstated."
+  },
+  {
+    "id": "fackler-1875-business",
+    "year": 1875,
+    "date": "1875",
+    "category": "business",
+    "title": "Rochester John Fackler cigar-manufacturer listing",
+    "people": [
+      "jonathan-sr"
+    ],
+    "sources": [
+      "S54"
+    ],
+    "note": "Original directory prints 132 Luke Avenue. Identity with the Albion father remains a hypothesis; no company ownership link inferred."
+  },
+  {
+    "id": "fackler-1892-census",
+    "year": 1892,
+    "date": "1892",
+    "category": "census",
+    "title": "Albion Fackler cigar-making occupations",
+    "people": [
+      "jonathan-sr",
+      "leonard"
+    ],
+    "sources": [
+      "S47"
+    ],
+    "note": "Census transcription identifies occupations; it is not a partnership filing."
+  },
+  {
+    "id": "fackler-1900-farm",
+    "year": 1900,
+    "date": "1900-07-04",
+    "category": "press",
+    "title": "Leonard and John Fackler: 60-acre Barre mortgage sale",
+    "people": [
+      "leonard"
+    ],
+    "sources": [
+      "S59"
+    ],
+    "note": "Newspaper reports $1,500 after Albert Sanderson's farm sale. John's identity and the deed remain unresolved."
+  },
+  {
+    "id": "fackler-1902-firm",
+    "year": 1902,
+    "date": "1902",
+    "category": "business",
+    "title": "J. & L. Fackler in cigar-manufacturers directory",
+    "people": [
+      "leonard",
+      "jonathan-sr",
+      "jonathan-jr"
+    ],
+    "sources": [
+      "S34"
+    ],
+    "note": "Initials are not expanded. The named people are research candidates for the firm, not established partners."
+  },
+  {
+    "id": "fackler-1903-directory",
+    "year": 1903,
+    "date": "1903",
+    "category": "business",
+    "title": "Albion directory: John, John P. and Leonard Fackler",
+    "people": [
+      "john-1903",
+      "john-p-1903",
+      "leonard"
+    ],
+    "sources": [
+      "S30"
+    ],
+    "note": "John and John P. remain independent directory identities; shared address does not prove equivalence or kinship."
+  },
+  {
+    "id": "allis-1906-marriage",
+    "year": 1906,
+    "date": "1906-09-27",
+    "category": "civil",
+    "title": "Clement Allis and Ida Mead marriage in Clarence",
+    "people": [
+      "clement-allis",
+      "ida-mead"
+    ],
+    "sources": [
+      "S20"
+    ],
+    "note": "Contemporary notice index; original civil certificate remains to obtain."
+  },
+  {
+    "id": "allis-1912-crops",
+    "year": 1912,
+    "date": "1912-03-08",
+    "category": "press",
+    "title": "Clark Allis reports peach-crop damage near Medina",
+    "people": [
+      "clark-allis"
+    ],
+    "sources": [
+      "S43"
+    ],
+    "note": "Original Genoa Tribune page. Proposed parentage is supported separately by secondary evidence."
+  },
+  {
+    "id": "misso-1935-residence",
+    "year": 1935,
+    "date": "1935-04-01 (reported in 1940)",
+    "category": "census",
+    "title": "Misso household: same Medina house",
+    "people": [
+      "john-misso",
+      "antina-paolini"
+    ],
+    "sources": [
+      "S13"
+    ],
+    "note": "Retrospective census answer; not a deed or proof of title form."
+  },
+  {
+    "id": "misso-1940-home",
+    "year": 1940,
+    "date": "1940",
+    "category": "census",
+    "title": "Misso census: owned home, reported value $4,000",
+    "people": [
+      "john-misso",
+      "antina-paolini"
+    ],
+    "sources": [
+      "S13"
+    ],
+    "note": "Census-reported tenure and value; no acquisition date, title form or sale price inferred."
+  },
+  {
+    "id": "doyle-1940-residence",
+    "year": 1940,
+    "date": "1940",
+    "category": "census",
+    "title": "Doyle household at McKinstry Street, Albion",
+    "people": [
+      "john-m-doyle",
+      "frances-e-doyle"
+    ],
+    "sources": [
+      "S14"
+    ],
+    "note": "Documented household location; no land ownership or current occupancy claim."
+  },
+  {
+    "id": "fackler-1950-farm",
+    "year": 1950,
+    "date": "1950-04-20",
+    "category": "census",
+    "title": "John Edward and Pearl Fackler farm household",
+    "people": [
+      "john-fackler",
+      "pearl-allis"
+    ],
+    "sources": [
+      "S12"
+    ],
+    "note": "Census farm household; not proof of a particular legal parcel or of Roger Misso ownership."
+  },
+  {
+    "id": "otto-1974-obituary",
+    "year": 1974,
+    "date": "1974-08-29",
+    "category": "press",
+    "title": "Otto Misso: Lockport employer and veteran notice",
+    "people": [
+      "otto"
+    ],
+    "sources": [
+      "S45"
+    ],
+    "note": "Personal obituary identifies Harrison Radiator; military branch and service dates remain unknown."
+  },
+  {
+    "id": "misso-2003-deed-index",
+    "year": 2003,
+    "date": "2003",
+    "category": "land",
+    "title": "Historical Misso deed index: book 572, page 48",
+    "people": [
+      "roger"
+    ],
+    "sources": [
+      "S60"
+    ],
+    "note": "Document 2003-00026725; images unavailable in anonymous access. No purchase price or legal parcel boundary verified."
+  },
+  {
+    "id": "misso-2020-deed-index",
+    "year": 2020,
+    "date": "2020",
+    "category": "land",
+    "title": "Historical Misso conveyance index: book 862, page 1469",
+    "people": [
+      "roger"
+    ],
+    "sources": [
+      "S60"
+    ],
+    "note": "Document 2020-00105928 postdates Roger's death. Index association does not mean he executed the deed; assessment references 1475 and 863/705 differ."
+  },
+  {
+    "id": "parcel-2026-assessment",
+    "year": 2026,
+    "date": "2025-2026 assessment, reviewed 2026-12-05",
+    "category": "land",
+    "title": "Historical Eagle Harbor parcel: assessment evidence",
+    "people": [
+      "roger"
+    ],
+    "sources": [
+      "S61"
+    ],
+    "note": "Current report shows 3.9 acres and $173,800 total assessment. Assessment is not sale price; unusable $0 non-arm's-length entries are excluded as prices. Current occupants are not cataloged."
+  }
+]

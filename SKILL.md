@@ -107,4 +107,11 @@ For each identified person, follow the parents, children, siblings, spouses and 
 
 Marriage links two people without merging their identities. A divorce, if documented, ends the marriage relation without deleting that historical link or changing parentage. Only the directed ancestry layer would normally be expected to be acyclic; the whole kinship and association graph need not be. This is a distinction for reading evidence, not a graph-shape requirement.
 
+For a later-life remarriage, retain the relative's marriage and new spouse, but do
+not expand into that spouse's children or ancestors unless an independent blood
+relationship connects them to the subject. This exception narrows the recursive
+rule above. An obituary's unallocated grandchildren remain uncertain; pause their
+branch expansion until parentage or another blood relationship is established.
+See the [scope decisions](pkg/kinship-data/src/kinship_data/research/scope.md).
+
 See the separate [Albion Fackler research cluster](studies/fackler-leads/README.md) for the first pass.

@@ -420,7 +420,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -468,7 +468,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -558,7 +558,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -945,7 +945,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -971,22 +971,6 @@
       "Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching."
     ],
     "breadcrumb": "Enlistment and battery agree; age and end-of-service dates conflict. Next: muster roll and household bridge to Jeanette."
-  },
-  {
-    "person_id": "darlene-cooper",
-    "aliases": [],
-    "places": [],
-    "search_allowed": false,
-    "reason": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
-    "summary": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-    "sources": [
-      "S38"
-    ],
-    "obituary_status": "restricted",
-    "obituaries": [],
-    "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
-    ]
   },
   {
     "person_id": "david-g-pratt",
@@ -1072,22 +1056,6 @@
     "sources": [
       "S09",
       "S10"
-    ],
-    "obituary_status": "restricted",
-    "obituaries": [],
-    "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
-    ]
-  },
-  {
-    "person_id": "donna-dilcher",
-    "aliases": [],
-    "places": [],
-    "search_allowed": false,
-    "reason": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
-    "summary": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
-    "sources": [
-      "S38"
     ],
     "obituary_status": "restricted",
     "obituaries": [],
@@ -1185,22 +1153,6 @@
     "obituaries": [],
     "next_steps": [
       "Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records."
-    ]
-  },
-  {
-    "person_id": "ed-cooper",
-    "aliases": [],
-    "places": [],
-    "search_allowed": false,
-    "reason": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
-    "summary": "Named alongside Janet's stepchild in her obituary.",
-    "sources": [
-      "S38"
-    ],
-    "obituary_status": "restricted",
-    "obituaries": [],
-    "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
     ]
   },
   {
@@ -2110,7 +2062,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay’s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay\u2019s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
     "sources": [
       "S08",
       "S14"
@@ -2424,7 +2376,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -2434,22 +2386,6 @@
     "search_allowed": false,
     "reason": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
     "summary": "Janet's second husband, kept distinct from the two younger James Wooldridge identities in the same notice.",
-    "sources": [
-      "S38"
-    ],
-    "obituary_status": "restricted",
-    "obituaries": [],
-    "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
-    ]
-  },
-  {
-    "person_id": "james-wooldridge-stepchild",
-    "aliases": [],
-    "places": [],
-    "search_allowed": false,
-    "reason": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
-    "summary": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
     "sources": [
       "S38"
     ],
@@ -2907,7 +2843,7 @@
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Match the 1903 directory entry against Jonathan Phillip’s marriage original."
+      "Match the 1903 directory entry against Jonathan Phillip\u2019s marriage original."
     ]
   },
   {
@@ -3192,7 +3128,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -3872,22 +3808,6 @@
     "summary": "Named alongside a grandchild in John Francis Panek's obituary.",
     "sources": [
       "S88"
-    ],
-    "obituary_status": "restricted",
-    "obituaries": [],
-    "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
-    ]
-  },
-  {
-    "person_id": "mike-dilcher",
-    "aliases": [],
-    "places": [],
-    "search_allowed": false,
-    "reason": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
-    "summary": "Named alongside Janet's stepchild in her obituary.",
-    "sources": [
-      "S38"
     ],
     "obituary_status": "restricted",
     "obituaries": [],
@@ -4646,7 +4566,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -4662,7 +4582,7 @@
     "obituary_status": "restricted",
     "obituaries": [],
     "next_steps": [
-      "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      "Pause branch expansion until a parent or independent blood relationship is documented. The obituary does not allocate this grandchild to a biological or stepfamily branch."
     ]
   },
   {
@@ -4874,7 +4794,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained.",
+    "summary": "Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown.",
     "sources": [
       "S22",
       "S27"

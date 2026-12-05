@@ -1028,9 +1028,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     event.set_defaults(handler=command_event)
     from kinship.acquire import register_parser as register_acquire
     from kinship.contracts import register_parser as register_contracts
+    from kinship.geography import register_parser as register_geography
     from kinship.travel import register_parser
 
     register_acquire(commands)
+    register_geography(commands)
     register_contracts(commands)
     register_parser(commands)
     args = parser.parse_args(argv)

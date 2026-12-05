@@ -4,51 +4,23 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 
 [Family-confirmed names and open links](../../pkg/kinship-data/src/kinship_data/research/current-relatives.md) | [All research profiles](../../pkg/kinship-data/src/kinship_data/research/README.md) | [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
 
-147 registered identities and 177 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
+265 registered identities and 297 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
 
-## Relationship pages
+## Complete relationship plot
 
-| Page | Statements | Images |
-| --- | --- | --- |
-| 1 | 1-6 | [PNG](relationships-001.png) / [SVG](relationships-001.svg) |
-| 2 | 7-12 | [PNG](relationships-002.png) / [SVG](relationships-002.svg) |
-| 3 | 13-18 | [PNG](relationships-003.png) / [SVG](relationships-003.svg) |
-| 4 | 19-24 | [PNG](relationships-004.png) / [SVG](relationships-004.svg) |
-| 5 | 25-30 | [PNG](relationships-005.png) / [SVG](relationships-005.svg) |
-| 6 | 31-36 | [PNG](relationships-006.png) / [SVG](relationships-006.svg) |
-| 7 | 37-42 | [PNG](relationships-007.png) / [SVG](relationships-007.svg) |
-| 8 | 43-48 | [PNG](relationships-008.png) / [SVG](relationships-008.svg) |
-| 9 | 49-54 | [PNG](relationships-009.png) / [SVG](relationships-009.svg) |
-| 10 | 55-60 | [PNG](relationships-010.png) / [SVG](relationships-010.svg) |
-| 11 | 61-66 | [PNG](relationships-011.png) / [SVG](relationships-011.svg) |
-| 12 | 67-72 | [PNG](relationships-012.png) / [SVG](relationships-012.svg) |
-| 13 | 73-78 | [PNG](relationships-013.png) / [SVG](relationships-013.svg) |
-| 14 | 79-84 | [PNG](relationships-014.png) / [SVG](relationships-014.svg) |
-| 15 | 85-90 | [PNG](relationships-015.png) / [SVG](relationships-015.svg) |
-| 16 | 91-96 | [PNG](relationships-016.png) / [SVG](relationships-016.svg) |
-| 17 | 97-102 | [PNG](relationships-017.png) / [SVG](relationships-017.svg) |
-| 18 | 103-108 | [PNG](relationships-018.png) / [SVG](relationships-018.svg) |
-| 19 | 109-114 | [PNG](relationships-019.png) / [SVG](relationships-019.svg) |
-| 20 | 115-120 | [PNG](relationships-020.png) / [SVG](relationships-020.svg) |
-| 21 | 121-126 | [PNG](relationships-021.png) / [SVG](relationships-021.svg) |
-| 22 | 127-132 | [PNG](relationships-022.png) / [SVG](relationships-022.svg) |
-| 23 | 133-138 | [PNG](relationships-023.png) / [SVG](relationships-023.svg) |
-| 24 | 139-144 | [PNG](relationships-024.png) / [SVG](relationships-024.svg) |
-| 25 | 145-150 | [PNG](relationships-025.png) / [SVG](relationships-025.svg) |
-| 26 | 151-156 | [PNG](relationships-026.png) / [SVG](relationships-026.svg) |
-| 27 | 157-162 | [PNG](relationships-027.png) / [SVG](relationships-027.svg) |
-| 28 | 163-168 | [PNG](relationships-028.png) / [SVG](relationships-028.svg) |
-| 29 | 169-174 | [PNG](relationships-029.png) / [SVG](relationships-029.svg) |
-| 30 | 175-177 | [PNG](relationships-030.png) / [SVG](relationships-030.svg) |
+[PNG](relationships.png) | [Zoomable SVG](relationships.svg)
 
 ## Complete statement register
 
 | Subject | Relationship | Object | Evidence |
 | --- | --- | --- | --- |
+| Abijah M. Lewis | parent-child | Pauline Lillian Lewis | transcription-supported; S64, S67, S71 |
 | Alan Miller | listed companion | Susie (Miller family) | documented; S87 |
 | Alan Panek | listed companion | Guinevere (Panek family) | documented; S88 |
+| Albert Allis | No recorded relationship | No recorded relationship | unresolved |
 | Albert Panek (John's father) | parent-child | John Francis Panek | documented; S88 |
 | Andrew Fackler | listed companion | Gina Yaskivich | documented; S10 |
+| Ann Elizabeth Hile | parent-child | Abijah M. Lewis | transcription-supported; S66 |
 | Anna Bernice Misso Piazza | grandparent-grandchild | Joseph (Anna's grandson) | documented; S04 |
 | Anna Bernice Misso Piazza | spouse | Joseph Piazza | documented; S04 |
 | Anna Bernice Misso Piazza | parent-child | Joseph Piazza Jr. | documented; S04 |
@@ -61,6 +33,9 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Anna Bernice Misso Piazza | parent-child | Stephen Piazza | documented; S04 |
 | Anna Bernice Misso Piazza | grandparent-grandchild | Valerie (Anna's grandchild) | documented; S04 |
 | Anna Polak | parent-child | John Francis Panek | documented; S88 |
+| Antina Paolini | No recorded relationship | No recorded relationship | unresolved |
+| Arlene Allis | No recorded relationship | No recorded relationship | unresolved |
+| Augusta Lindke | parent-child | Mary A. Cook | transcription-supported; S51, S52 |
 | Barbara Ann Shuler | parent-child | James Panek | documented; S88 |
 | Barbara Ann Shuler | parent-child | Peter Panek | documented; S88 |
 | Barbara Ann Shuler | parent-child | Todd Panek | documented; S88 |
@@ -79,13 +54,34 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Bonnie Fackler Stremich | sibling | Roger Fackler | documented; S09, S10 |
 | Bonnie Fackler Stremich | parent-child | Scott Stremich | documented; S09 |
 | Bonnie Fackler Stremich | listed companion | Spence (Stremich family) | documented; S11 |
+| Byron A. Barry | No recorded relationship | No recorded relationship | unresolved |
+| Carl Fackler | No recorded relationship | No recorded relationship | unresolved |
+| Catherine Lewis | parent-child | Walter M. Lewis | transcription-supported; S66 |
+| Celeste M. Misso Rossi | No recorded relationship | No recorded relationship | unresolved |
+| Charles C. Blissett * | parent-child | Harriet Emma Blissett | unresolved; S67, S73, S74 |
+| Charles Dayworker | reported father | Elizabeth Dayworker | transcription-supported; S33 |
+| Charles Dayworker | parent-child | Elizabeth Dayworker | transcription-supported; S33, S52 |
 | Christopher Panek | listed companion | Kim (Panek family) | documented; S88 |
+| Clark Allis | No recorded relationship | No recorded relationship | unresolved |
+| Clement Coy Allis | No recorded relationship | No recorded relationship | unresolved |
 | Colleen Lathrop | listed companion | Jason (Lathrop family) | documented; S03 |
 | Courtney Kleinbach | listed companion | Derek (Kleinbach family) | documented; S38 |
-| Darlene Cooper | listed companion | Ed (Cooper family) | documented; S38 |
-| Donna Dilcher | listed companion | Mike (Dilcher family) | documented; S38 |
+| David G. Pratt | possible sibling | Frances Ellen Pratt | unresolved; S68 |
+| David G. Pratt | recorded brother-in-law | John Martin Doyle | transcription-supported; S68 |
+| David Laverne Barry | No recorded relationship | No recorded relationship | unresolved |
+| Delphia Lewis | No recorded relationship | No recorded relationship | unresolved |
 | Dorothy Allen | listed companion | Bernard (Allen family) | documented; S88 |
+| E. J. Allis | No recorded relationship | No recorded relationship | unresolved |
+| Earl James Doyle | spouse | Janet Barry Doyle Wooldridge | documented; S38 |
+| Edna Allis | No recorded relationship | No recorded relationship | unresolved |
+| Edward A. Doyle | No recorded relationship | No recorded relationship | unresolved |
+| Edward Barry | No recorded relationship | No recorded relationship | unresolved |
 | Edward Fackler | listed companion | Diane (Fackler family) | documented; S09, S10 |
+| Elijah Allis | possible parent of Thomas | Thomas W. Allis | unresolved;  |
+| Elisabeth Hannah Talbot * | parent-child | Harriet Emma Blissett | unresolved; S67, S73, S74 |
+| Elizabeth Allis | No recorded relationship | No recorded relationship | unresolved |
+| Elizabeth Spies | reported mother | John Philip Fackler Jr. | transcription-supported; S32 |
+| Elizabeth Spies | reported mother | Leonard Fackler | transcription-supported; S32 |
 | Emma Doyle | cousin | Erica Gardner | family-reported; S86 |
 | Emma Doyle | sibling | Jillian Doyle | family-reported; S86 |
 | Emma Doyle | cousin | Josh Misso | family-reported; S86 |
@@ -94,7 +90,31 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Emma Doyle | sibling | Serena Doyle | family-reported; S86 |
 | Emma Doyle | niece-aunt | Sharon Miller | family-reported; S86 |
 | Erica Gardner | listed companion | Matt (Gardner family) | documented; S03 |
+| Erma Allis | No recorded relationship | No recorded relationship | unresolved |
 | Florence Rodon | listed companion | Richard (Rodon family) | documented; S88 |
+| Floyd W. Barry | No recorded relationship | No recorded relationship | unresolved |
+| Francis Blissett * | parent-child | Charles C. Blissett * | unresolved; S75, S76 |
+| Gordon Allis | No recorded relationship | No recorded relationship | unresolved |
+| Hannah Anne Tilling * | parent-child | Charles C. Blissett * | unresolved; S75, S76 |
+| Hannah Fisher | reported mother | Elizabeth Dayworker | transcription-supported; S33 |
+| Hannah Fisher | parent-child | Elizabeth Dayworker | transcription-supported; S33, S52 |
+| Harriet Emma Blissett | parent-child | Pauline Lillian Lewis | transcription-supported; S64, S67, S71 |
+| Helen Fackler | No recorded relationship | No recorded relationship | unresolved |
+| Helen M. Fackler | No recorded relationship | No recorded relationship | unresolved |
+| Herbert Coy Allis | No recorded relationship | No recorded relationship | unresolved |
+| Herbert L. Fackler | No recorded relationship | No recorded relationship | unresolved |
+| Hettie E. Coy | No recorded relationship | No recorded relationship | unresolved |
+| Hezekiah Bullock | parent-child | Martha Bullock | transcription-supported; S65 |
+| Hezekiah Bullock | spouse | Patience Irons * | unresolved; S83, S85 |
+| Ida Pearl Mead | No recorded relationship | No recorded relationship | unresolved |
+| Irene Doyle Brown | No recorded relationship | No recorded relationship | unresolved |
+| Irene Misso | No recorded relationship | No recorded relationship | unresolved |
+| Irvin Allis | No recorded relationship | No recorded relationship | unresolved |
+| Ishiah Lewis | parent-child | Walter M. Lewis | transcription-supported; S66 |
+| James Arthur Barry | parent-child | Ivan Hugh Barry | transcription-supported; S63, S64 |
+| James Barry | parent-child | Wesley F. Barry | transcription-supported; S65 |
+| James C. Allis | No recorded relationship | No recorded relationship | unresolved |
+| James Earl Doyle | parent-child | Emma Doyle | family-reported;  |
 | James Earl Doyle | sibling | John Doyle | documented; S38 |
 | James L. Fackler | parent-child | Andrew Fackler | documented; S10 |
 | James L. Fackler | grandparent-grandchild | Andrew Jr. (James Fackler's grandson) | documented; S10 |
@@ -105,15 +125,14 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | James L. Fackler | sibling | Roger Fackler | documented; S09, S10 |
 | James L. Fackler | parent-child | Tim Fackler | documented; S10 |
 | James Panek | listed companion | Kerry (Panek family) | documented; S88 |
+| James Talbot * | parent-child | Elisabeth Hannah Talbot * | unresolved; S75, S76 |
 | Janet Barry Doyle Wooldridge | listed grandchild | Ben Cooper | documented; S38 |
 | Janet Barry Doyle Wooldridge | listed grandchild | Bethany Ricci | documented; S38 |
 | Janet Barry Doyle Wooldridge | listed grandchild | Breianna Fatta | documented; S38 |
 | Janet Barry Doyle Wooldridge | listed grandchild | Courtney Kleinbach | documented; S38 |
-| Janet Barry Doyle Wooldridge | step-parent-stepchild | Darlene Cooper | documented; S38 |
-| Janet Barry Doyle Wooldridge | step-parent-stepchild | Donna Dilcher | documented; S38 |
+| Janet Barry Doyle Wooldridge | parent-child | James Earl Doyle | documented; S38 |
 | Janet Barry Doyle Wooldridge | listed grandchild | James Wooldridge (Janet's grandchild) | documented; S38 |
 | Janet Barry Doyle Wooldridge | spouse | James Wooldridge (Janet's husband) | documented; S38 |
-| Janet Barry Doyle Wooldridge | step-parent-stepchild | James Wooldridge (Janet's stepchild) | documented; S38 |
 | Janet Barry Doyle Wooldridge | grandparent-grandchild | Jillian Doyle | documented; S38 |
 | Janet Barry Doyle Wooldridge | parent-child | John Doyle | documented; S38 |
 | Janet Barry Doyle Wooldridge | sibling | Kathy Gabby | documented; S38 |
@@ -124,9 +143,16 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Janet Barry Doyle Wooldridge | listed grandchild | Shane (Janet's grandchild) | documented; S38 |
 | Janet Barry Doyle Wooldridge | listed grandchild | Shane Cooper | documented; S38 |
 | Jason Stremich | listed companion | Jennifer Rose | documented; S09 |
+| Jay B. Doyle | No recorded relationship | No recorded relationship | unresolved |
+| Jean Catherine Doyle | No recorded relationship | No recorded relationship | unresolved |
+| Jeanette Aber | parent-child | James Arthur Barry | transcription-supported; S64, S65, S72 |
+| Jeanette S. Barry | No recorded relationship | No recorded relationship | unresolved |
 | Jennifer Ratajczak | listed companion | Raymond (Ratajczak family) | documented; S09 |
+| Jerry Vernon Doyle | No recorded relationship | No recorded relationship | unresolved |
 | Jesse Miller | parent-child | Richard S. Miller | documented; S87 |
 | John Doyle | listed companion | Stephanie (Doyle family) | documented; S38 |
+| John F. Doyle | No recorded relationship | No recorded relationship | unresolved |
+| John Fackler (1903 directory) | shared address 1903 | John P. Fackler (1903 directory) | documented; S30 |
 | John Francis Panek | grandparent-grandchild | Alan Panek | documented; S88 |
 | John Francis Panek | sibling | Albert Panek (John's brother) | documented; S88 |
 | John Francis Panek | great-grandparent-great-grandchild | Alice Panek | documented; S88 |
@@ -157,23 +183,70 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | John Francis Panek | grandparent-grandchild | Shaun Panek | documented; S88 |
 | John Francis Panek | sibling | Susan Coffey | documented; S88 |
 | John Francis Panek | parent-child | Todd Panek | documented; S88 |
+| John Misso | No recorded relationship | No recorded relationship | unresolved |
+| John Misso Jr. | No recorded relationship | No recorded relationship | unresolved |
+| John P. Fackler (1903 directory) | possible same person | John Philip Fackler Jr. | unresolved; S30, S32 |
+| John Philip Fackler Jr. | reported father | Dorothy Elizabeth Fackler | transcription-supported; S50, S52 |
+| John Philip Fackler Jr. | parent-child | John Edward Fackler | transcription-supported; S48, S50, S52 |
+| John Philip Fackler Jr. | reported parent | John Edward Fackler | transcription-supported; S48, S50, S52 |
+| John Philip Fackler Jr. | marriage 1903 | Mary A. Cook | transcription-supported; S32 |
+| John Philip Fackler Sr. | reported father | John Philip Fackler Jr. | transcription-supported; S32 |
+| John Philip Fackler Sr. | reported father | Leonard Fackler | transcription-supported; S32 |
 | Joseph Piazza | parent-child | Joseph Piazza Jr. | documented; S04 |
 | Joseph Piazza | parent-child | Sandra Messina | documented; S04 |
 | Joseph Piazza | parent-child | Stephen Piazza | documented; S04 |
+| Joseph Raver Hile | parent-child | Ann Elizabeth Hile | transcription-supported; S66 |
 | Judy Maines | listed companion | Jack (Maines family) | documented; S09, S10 |
 | Kaitlyn Panek | listed companion | Philip Panek | documented; S03, S87, S88 |
 | Kathryn Klotzbach | listed companion | Ryan (Klotzbach family) | documented; S88 |
 | Kevin Miller | listed companion | Christine (Miller family) | documented; S87 |
 | Kristin Will | listed companion | Sean Maher | documented; S88 |
+| Laverne A. Lewis | No recorded relationship | No recorded relationship | unresolved |
+| Leonard Fackler | marriage 1891 | Elizabeth Dayworker | transcription-supported; S32, S33 |
+| Leonard Fackler | nephew in household | J. Arthur Elson | transcription-supported; S49 |
+| Lillian F. Plummer | parent-child | Ivan Hugh Barry | transcription-supported; S63, S64 |
 | Lindsey Doyle | listed companion | Jeff (Rybicki family) | documented; S03 |
+| Lizzie Fackler | No recorded relationship | No recorded relationship | unresolved |
+| Lola Barry | No recorded relationship | No recorded relationship | unresolved |
+| Lorenzo C. Aber | parent-child | Daniel Ganson Aber * | unresolved; S65, S80, S82 |
+| Lorenzo C. Aber | parent-child | George N. Aber * | unresolved; S65, S80, S82 |
+| Lorenzo C. Aber | parent-child | Jeanette Aber | transcription-supported; S65 |
+| Lorenzo C. Aber | parent-child | Wesley Alpheus Aber * | unresolved; S65, S80, S82 |
+| Louis Lorenzo Barry | No recorded relationship | No recorded relationship | unresolved |
+| Lydia Ann Aber | parent-child | Daniel Ganson Aber * | unresolved; S65, S80, S82 |
+| Lydia Ann Aber | parent-child | George N. Aber * | unresolved; S65, S80, S82 |
+| Lydia Ann Aber | parent-child | Jeanette Aber | transcription-supported; S65 |
+| Lydia Ann Aber | parent-child | Wesley Alpheus Aber * | unresolved; S65, S80, S82 |
+| Lydia Warren | possible parent of Thomas | Thomas W. Allis | unresolved;  |
+| Margie Barry | No recorded relationship | No recorded relationship | unresolved |
+| Marguerite Fackler Churchill | No recorded relationship | No recorded relationship | unresolved |
+| Mariea Fackler Draper | No recorded relationship | No recorded relationship | unresolved |
+| Marjorie Lewis | No recorded relationship | No recorded relationship | unresolved |
+| Marriet Tucker | parent-child | Ann Elizabeth Hile | transcription-supported; S66 |
+| Martha Bullock | parent-child | Wesley F. Barry | transcription-supported; S65 |
+| Mary A. Cook | reported mother | Dorothy Elizabeth Fackler | transcription-supported; S50, S52 |
+| Mary A. Cook | parent-child | John Edward Fackler | transcription-supported; S50, S52 |
+| Mary A. Cook | reported parent | John Edward Fackler | transcription-supported; S50, S52 |
 | Matthew Panek | listed companion | Jessica (Panek family) | documented; S88 |
+| May Coy Allis | No recorded relationship | No recorded relationship | unresolved |
+| Melvin F. Barry | No recorded relationship | No recorded relationship | unresolved |
+| Mildred Misso Princiavelli | No recorded relationship | No recorded relationship | unresolved |
 | Mildred Robertson | parent-child | Richard S. Miller | documented; S87 |
+| Morris Allis | No recorded relationship | No recorded relationship | unresolved |
+| Nelson C. Misso | No recorded relationship | No recorded relationship | unresolved |
+| Norman Misso | No recorded relationship | No recorded relationship | unresolved |
+| Oliver J. Allis | No recorded relationship | No recorded relationship | unresolved |
+| Otto Misso | No recorded relationship | No recorded relationship | unresolved |
+| Patience Irons * | parent-child | Martha Bullock | unresolved; S83 |
 | Patricia Ann Doyle | sibling | Colleen Lathrop | documented; S03 |
+| Patricia Ann Doyle | parent-child | Emma Doyle | family-reported;  |
 | Patricia Ann Doyle | sibling | Roger Misso II | documented; S03, S86 |
 | Patricia Ann Doyle | sibling | Sharon Miller | documented; S03, S86 |
+| Pearl Allis | No recorded relationship | No recorded relationship | unresolved |
 | Peter Panek | listed companion | Lorijean (Panek family) | documented; S88 |
 | Phyllis Fackler Misso | sibling | Edward Fackler | documented; S09, S10 |
 | Phyllis Fackler Misso | sibling | Judy Maines | documented; S09, S10 |
+| Phyllis Fackler Misso | parent-child | Patricia Ann Doyle | family-reported;  |
 | Phyllis Fackler Misso | sibling | Roger Fackler | documented; S09, S10 |
 | Richard S. Miller | sibling | Alan Miller | documented; S87 |
 | Richard S. Miller | grandparent-grandchild | Anna (Richard Miller's grandchild) | documented; S87 |
@@ -192,6 +265,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Richard S. Miller | grandparent-grandchild | Sadie (Richard Miller's grandchild) | documented; S87 |
 | Richard S. Miller | parent-child | Scott Miller | documented; S87 |
 | Richard S. Miller | parent-child | Steven Miller | documented; S87 |
+| Robert P. Fackler | No recorded relationship | No recorded relationship | unresolved |
 | Roger Fackler | listed companion | Marilyn (Fackler family) | documented; S09, S10 |
 | Roger L. Misso | great-grandparent-great-grandchild | Amelia Ruth Misso | documented; S03 |
 | Roger L. Misso | great-grandparent-great-grandchild | Carson James Gardner | documented; S03 |
@@ -203,6 +277,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Roger L. Misso | grandparent-grandchild | Josh Misso | documented; S03 |
 | Roger L. Misso | grandparent-grandchild | Kaitlyn Panek | documented; S03 |
 | Roger L. Misso | grandparent-grandchild | Lindsey Doyle | documented; S03 |
+| Roger L. Misso | spouse | Phyllis Fackler Misso | documented;  |
 | Roger L. Misso | great-grandparent-great-grandchild | Preston Alan Panek | documented; S03 |
 | Roger L. Misso | parent-child | Roger Misso II | documented; S03, S86 |
 | Roger L. Misso | grandparent-grandchild | Roger Misso III | documented; S03 |
@@ -213,22 +288,38 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Roger Misso II | listed companion | Sandra (Misso family) | documented; S03 |
 | Roger Misso III | listed companion | Christy (Misso family) | documented; S03 |
 | Ronnie Barry | listed companion | Mary (Barry family) | documented; S38 |
+| Ruth Allis | No recorded relationship | No recorded relationship | unresolved |
+| Ruth W. Fackler | No recorded relationship | No recorded relationship | unresolved |
+| Sarah E. Wheeler | No recorded relationship | No recorded relationship | unresolved |
 | Scott Miller | listed companion | Megan (Miller family) | documented; S87 |
+| Seth A. Allis | No recorded relationship | No recorded relationship | unresolved |
 | Shane Cooper | listed companion | Emily (Cooper family) | documented; S38 |
 | Sharon Miller | possible parent-child | Kaitlyn Panek | unresolved; S03, S87 |
 | Sharon Miller | possible parent-child | Scott Miller | unresolved; S03, S87 |
 | Shaun Panek | listed companion | Michele (Panek family) | documented; S88 |
+| Stanley H. Doyle | No recorded relationship | No recorded relationship | unresolved |
 | Steven Miller | listed companion | Carla (Miller family) | documented; S87 |
 | Susan Coffey | listed companion | Jack (Coffey family) | documented; S88 |
+| Sylvester S. Lewis | No recorded relationship | No recorded relationship | unresolved |
+| Thomas Doyle | No recorded relationship | No recorded relationship | unresolved |
 | Tim Fackler | listed companion | Bethany Bentivegna | documented; S10 |
 | Todd Panek | listed companion | Gary Will | documented; S88 |
+| Unnamed English-born father | reported father | Frances Ellen Pratt | unresolved;  |
+| Viola Allis | No recorded relationship | No recorded relationship | unresolved |
+| Walter Aber | No recorded relationship | No recorded relationship | unresolved |
+| Walter M. Lewis | parent-child | Abijah M. Lewis | transcription-supported; S66, S71 |
+| Wesley F. Barry | parent-child | James Arthur Barry | transcription-supported; S64, S65, S72 |
+| William Cook | parent-child | Mary A. Cook | transcription-supported; S51, S52 |
+| William M. Doyle | No recorded relationship | No recorded relationship | unresolved |
 
 ## Identity index
 
 | Identity | Name |
 | --- | --- |
+| `abijah-lewis` | Abijah M. Lewis |
 | `alan-miller` | Alan Miller |
 | `alan-panek` | Alan Panek |
+| `albert-allis` | Albert Allis |
 | `albert-panek-brother` | Albert Panek (John's brother) |
 | `albert-panek-sr` | Albert Panek (John's father) |
 | `alice-panek` | Alice Panek |
@@ -236,77 +327,147 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `amelia-misso` | Amelia Ruth Misso |
 | `andrew-fackler` | Andrew Fackler |
 | `andrew-jr-fackler-grandchild` | Andrew Jr. (James Fackler's grandson) |
+| `ann-hile` | Ann Elizabeth Hile |
 | `anna-richard-grandchild` | Anna (Richard Miller's grandchild) |
+| `anna` | Anna Bernice Misso Piazza |
 | `anna-panek-sister` | Anna Panek (John's sister) |
 | `anna-polak` | Anna Polak |
+| `antina-paolini` | Antina Paolini |
+| `arlene-allis` | Arlene Allis |
+| `augusta-lindke` | Augusta Lindke |
 | `barbara-shuler` | Barbara Ann Shuler |
 | `ben-cooper` | Ben Cooper |
 | `bernard-allen` | Bernard (Allen family) |
 | `bethany-bentivegna` | Bethany Bentivegna |
 | `bethany-ricci` | Bethany Ricci |
 | `beverly-fackler` | Beverly (Fackler family) |
+| `bonnie` | Bonnie Fackler Stremich |
 | `bradley-klotzbach` | Bradley Klotzbach |
 | `brandon-ricci` | Brandon (Ricci family) |
 | `breianna-fatta` | Breianna Fatta |
+| `byron-barry` | Byron A. Barry |
+| `carl-fackler` | Carl Fackler |
 | `carla-miller` | Carla (Miller family) |
 | `carson-gardner` | Carson James Gardner |
+| `catherine-lewis` | Catherine Lewis |
 | `cathleen-mastrodicasa` | Cathleen Mastrodicasa |
+| `celeste` | Celeste M. Misso Rossi |
+| `charles-blissett` | Charles C. Blissett * |
+| `charles-dayworker` | Charles Dayworker |
 | `charlie-bonnie-grandchild` | Charlie (Bonnie's grandchild) |
 | `christine-miller` | Christine (Miller family) |
 | `christopher-panek` | Christopher Panek |
 | `christy-misso` | Christy (Misso family) |
+| `clark-allis` | Clark Allis |
+| `clement-allis` | Clement Coy Allis |
 | `colleen-lathrop` | Colleen Lathrop |
 | `collin-fackler-grandchild` | Collin (James Fackler's grandson) |
 | `colson-richard-grandchild` | Colson (Richard Miller's grandchild) |
 | `cora-bonnie-grandchild` | Cora (Bonnie's grandchild) |
 | `cory-will` | Cory Will |
 | `courtney-kleinbach` | Courtney Kleinbach |
-| `darlene-cooper` | Darlene Cooper |
+| `daniel-ganson-aber` | Daniel Ganson Aber * |
+| `david-g-pratt` | David G. Pratt |
+| `david-laverne-barry` | David Laverne Barry |
+| `delphia-lewis` | Delphia Lewis |
 | `derek-kleinbach` | Derek (Kleinbach family) |
 | `diane-fackler` | Diane (Fackler family) |
-| `donna-dilcher` | Donna Dilcher |
 | `dorothy-allen` | Dorothy Allen |
+| `dorothy` | Dorothy Elizabeth Fackler |
 | `dudley-panek` | Dudley Panek |
-| `ed-cooper` | Ed (Cooper family) |
+| `ej-allis` | E. J. Allis |
+| `earl-james-doyle` | Earl James Doyle |
+| `edna-allis` | Edna Allis |
+| `edward-doyle` | Edward A. Doyle |
+| `edward-barry-infant` | Edward Barry |
 | `edward-fackler-later` | Edward Fackler |
+| `elijah-allis` | Elijah Allis |
+| `hannah-talbot` | Elisabeth Hannah Talbot * |
+| `elizabeth-allis` | Elizabeth Allis |
+| `elizabeth-dayworker` | Elizabeth Dayworker |
 | `elizabeth-jayne-klotzbach` | Elizabeth Jayne Klotzbach |
+| `elizabeth-older` | Elizabeth Spies |
 | `ellie-panek` | Ellie Panek |
 | `emily-cooper` | Emily (Cooper family) |
 | `emma-bonnie-grandchild` | Emma (Bonnie's grandchild) |
+| `tree-proband` | Emma Doyle |
 | `erica-gardner` | Erica Gardner |
+| `erma-allis` | Erma Allis |
 | `ethan-stremich` | Ethan Stremich |
 | `eulalie-panek` | Eulalie Panek |
 | `florence-rodon` | Florence Rodon |
+| `floyd-barry` | Floyd W. Barry |
+| `frances-e-doyle` | Frances Ellen Pratt |
+| `francis-blissett` | Francis Blissett * |
 | `frank-panek` | Frank Panek |
 | `gary-will` | Gary Will |
+| `george-n-aber` | George N. Aber * |
 | `gina-yaskivich` | Gina Yaskivich |
+| `gordon-allis` | Gordon Allis |
 | `grace-richard-grandchild` | Grace (Richard Miller's grandchild) |
 | `grady-panek` | Grady Panek |
 | `guinevere-panek` | Guinevere (Panek family) |
 | `hannah-richard-grandchild` | Hannah (Richard Miller's grandchild) |
+| `hannah-tilling` | Hannah Anne Tilling * |
+| `hannah-fisher` | Hannah Fisher |
+| `harriet-blissett` | Harriet Emma Blissett |
+| `helen-infant-fackler` | Helen Fackler |
+| `helen-m-fackler` | Helen M. Fackler |
 | `henry-bonnie-grandchild` | Henry (Bonnie's grandchild) |
+| `herbert-allis` | Herbert Coy Allis |
+| `herbert-fackler` | Herbert L. Fackler |
+| `hettie-coy` | Hettie E. Coy |
+| `hezekiah-bullock` | Hezekiah Bullock |
+| `ida-mead` | Ida Pearl Mead |
+| `irene-doyle` | Irene Doyle Brown |
+| `irene` | Irene Misso |
+| `irvin-allis` | Irvin Allis |
+| `ishiah-lewis` | Ishiah Lewis |
+| `ivan-barry` | Ivan Hugh Barry |
+| `j-arthur-elson` | J. Arthur Elson |
 | `jack-coffey` | Jack (Coffey family) |
 | `jack-maines` | Jack (Maines family) |
 | `jackson-bonnie-grandchild` | Jackson (Bonnie's grandchild) |
 | `jackson-lathrop` | Jackson Lathrop |
 | `jaiden-richard-grandchild` | Jaiden (Richard Miller's grandchild) |
+| `arthur-barry` | James Arthur Barry |
+| `james-barry-1799` | James Barry |
+| `james-allis` | James C. Allis |
+| `doyle-start` | James Earl Doyle |
+| `james-f` | James L. Fackler |
 | `james-panek` | James Panek |
+| `james-talbot` | James Talbot * |
 | `james-wooldridge-grandchild` | James Wooldridge (Janet's grandchild) |
 | `james-wooldridge-sr` | James Wooldridge (Janet's husband) |
-| `james-wooldridge-stepchild` | James Wooldridge (Janet's stepchild) |
+| `janet-barry` | Janet Barry Doyle Wooldridge |
 | `jason-lathrop` | Jason (Lathrop family) |
 | `jason-stremich` | Jason Stremich |
+| `jay-doyle` | Jay B. Doyle |
+| `jean-catherine-doyle` | Jean Catherine Doyle |
+| `jeanette-aber` | Jeanette Aber |
+| `jeanette-barry` | Jeanette S. Barry |
 | `jeff-rybicki` | Jeff (Rybicki family) |
 | `jennifer-ratajczak` | Jennifer Ratajczak |
 | `jennifer-rose` | Jennifer Rose |
+| `jerry-vernon-doyle` | Jerry Vernon Doyle |
 | `jesse-miller` | Jesse Miller |
 | `jessica-panek` | Jessica (Panek family) |
 | `jillian-doyle` | Jillian Doyle |
 | `john-doyle-uncle` | John Doyle |
+| `john-fackler` | John Edward Fackler |
+| `john-f-doyle` | John F. Doyle |
+| `john-1903` | John Fackler (1903 directory) |
 | `john-francis-panek` | John Francis Panek |
+| `john-m-doyle` | John Martin Doyle |
+| `john-misso` | John Misso |
+| `john-jr` | John Misso Jr. |
+| `john-p-1903` | John P. Fackler (1903 directory) |
+| `jonathan-jr` | John Philip Fackler Jr. |
+| `jonathan-sr` | John Philip Fackler Sr. |
 | `joseph-anna-grandchild` | Joseph (Anna's grandson) |
 | `joseph-piazza-sr` | Joseph Piazza |
 | `joseph-piazza-jr` | Joseph Piazza Jr. |
+| `joseph-hile` | Joseph Raver Hile |
 | `josephine-panek` | Josephine Panek |
 | `josh-misso` | Josh Misso |
 | `judy-maines` | Judy Maines |
@@ -321,58 +482,104 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `kevin-miller` | Kevin Miller |
 | `kim-panek` | Kim (Panek family) |
 | `kristin-will` | Kristin Will |
+| `laverne-lewis` | Laverne A. Lewis |
 | `lena-richard-grandchild` | Lena (Richard Miller's grandchild) |
+| `leonard` | Leonard Fackler |
+| `lillian-plummer` | Lillian F. Plummer |
 | `lindsey-doyle` | Lindsey Doyle |
+| `lizzie-fackler` | Lizzie Fackler |
+| `lola-barry` | Lola Barry |
+| `lorenzo-aber` | Lorenzo C. Aber |
 | `lorijean-panek` | Lorijean (Panek family) |
+| `louis-lorenzo-barry` | Louis Lorenzo Barry |
 | `lydia-richard-grandchild` | Lydia (Richard Miller's grandchild) |
+| `lydia-ann-aber` | Lydia Ann Aber |
+| `lydia-warren` | Lydia Warren |
 | `madelyn-richard-grandchild` | Madelyn (Richard Miller's grandchild) |
+| `margie-barry` | Margie Barry |
+| `marguerite` | Marguerite Fackler Churchill |
+| `mariea` | Mariea Fackler Draper |
 | `marilyn-fackler` | Marilyn (Fackler family) |
 | `marina-anna-grandchild` | Marina (Anna's grandchild) |
+| `marjorie-lewis` | Marjorie Lewis |
+| `marriet-tucker` | Marriet Tucker |
+| `martha-bullock` | Martha Bullock |
 | `mary-barry` | Mary (Barry family) |
+| `mary-cook` | Mary A. Cook |
 | `mary-sumeriski` | Mary Sumeriski |
 | `matt-gardner` | Matt (Gardner family) |
 | `matthew-panek` | Matthew Panek |
+| `may-allis` | May Coy Allis |
 | `megan-miller` | Megan (Miller family) |
+| `melvin-barry` | Melvin F. Barry |
 | `michele-panek` | Michele (Panek family) |
-| `mike-dilcher` | Mike (Dilcher family) |
+| `mildred` | Mildred Misso Princiavelli |
 | `mildred-robertson` | Mildred Robertson |
+| `morris-allis` | Morris Allis |
 | `nellie-panek` | Nellie Panek |
+| `nelson` | Nelson C. Misso |
+| `norman` | Norman Misso |
+| `oliver-allis` | Oliver J. Allis |
+| `otto` | Otto Misso |
+| `patience-irons` | Patience Irons * |
+| `maternal-link` | Patricia Ann Doyle |
 | `paula-miller` | Paula Miller |
+| `pauline-lewis` | Pauline Lillian Lewis |
+| `pearl-allis` | Pearl Allis |
 | `peter-panek` | Peter Panek |
 | `philip-panek` | Philip Panek |
+| `grandmother-link` | Phyllis Fackler Misso |
 | `preston-richard-grandchild` | Preston (Richard Miller's grandchild) |
 | `preston-panek` | Preston Alan Panek |
 | `raymond-ratajczak` | Raymond (Ratajczak family) |
 | `rebecca-grillo` | Rebecca Grillo |
 | `richard-rodon` | Richard (Rodon family) |
 | `richard-miller` | Richard S. Miller |
+| `robert-fackler` | Robert P. Fackler |
 | `roger-fackler` | Roger Fackler |
+| `roger` | Roger L. Misso |
 | `roger-misso-ii` | Roger Misso II |
 | `roger-misso-iii` | Roger Misso III |
 | `ronnie-barry` | Ronnie Barry |
+| `ruth-allis` | Ruth Allis |
+| `ruth-fackler` | Ruth W. Fackler |
 | `ryan-klotzbach` | Ryan (Klotzbach family) |
 | `sabrina-goodyear` | Sabrina Goodyear |
 | `sadie-richard-grandchild` | Sadie (Richard Miller's grandchild) |
 | `sandra-misso` | Sandra (Misso family) |
 | `sandra-messina` | Sandra Messina |
+| `sarah-wheeler` | Sarah E. Wheeler |
 | `scott-miller` | Scott Miller |
 | `scott-stremich` | Scott Stremich |
 | `sean-maher` | Sean Maher |
 | `serena-doyle` | Serena Doyle |
+| `seth-allis` | Seth A. Allis |
 | `shane-janet-grandchild` | Shane (Janet's grandchild) |
 | `shane-cooper` | Shane Cooper |
 | `sharon-miller` | Sharon Miller |
 | `shaun-panek` | Shaun Panek |
 | `sophia-anna-greatgrandchild` | Sophia (Anna's great-grandchild) |
 | `spence-stremich` | Spence (Stremich family) |
+| `stanley-doyle` | Stanley H. Doyle |
 | `stephanie-doyle` | Stephanie (Doyle family) |
 | `stephen-anna-grandchild` | Stephen (Anna's grandson) |
 | `stephen-piazza` | Stephen Piazza |
 | `steven-miller` | Steven Miller |
 | `susan-coffey` | Susan Coffey |
 | `susie-miller` | Susie (Miller family) |
+| `sylvester-lewis` | Sylvester S. Lewis |
+| `thomas-doyle` | Thomas Doyle |
+| `thomas-allis` | Thomas W. Allis |
 | `tim-fackler` | Tim Fackler |
 | `todd-panek` | Todd Panek |
+| `frances-father` | Unnamed English-born father |
 | `valerie-anna-grandchild` | Valerie (Anna's grandchild) |
+| `viola-allis` | Viola Allis |
+| `walter-aber-infant` | Walter Aber |
+| `walter-lewis` | Walter M. Lewis |
+| `wesley-alpheus-aber` | Wesley Alpheus Aber * |
+| `wesley-barry` | Wesley F. Barry |
+| `william-cook` | William Cook |
+| `william-doyle` | William M. Doyle |
 
 Regenerate with `poetry run kinship-study network`. [Machine-readable statement receipt](relationships.json).

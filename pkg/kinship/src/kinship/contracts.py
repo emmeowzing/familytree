@@ -13,6 +13,7 @@ from typing import Literal
 from attrs import frozen
 
 from kinship.exceptions import ContractError
+from kinship.geography import Geography, HistoricalRecord, load_geography
 from kinship.layout import Family, NetworkOverrides, ResearchCluster
 from kinship.models import LifeEvent, Lifespan, Person, Profile, Relationship
 from kinship.paths import CODE_DIRECTORY, data_root, repository_root
@@ -75,6 +76,8 @@ SCHEMA_TYPES: dict[str, object] = {
     "research-cluster": ResearchCluster,
     "topology": Topology,
     "archive": ArchiveContract,
+    "locations": Geography,
+    "historical-records": tuple[HistoricalRecord, ...],
 }
 
 
@@ -150,6 +153,21 @@ def command_check(args: argparse.Namespace) -> int:
         ContractError: A committed schema is missing or stale.
     """
     result = load_contract(args.root)
+    archive = data_root(args.root)
+    if (archive / "research/geography/locations.json").exists():
+        load_geography(args.root)
+    records_path = archive / "research/historical-records.json"
+    if records_path.exists():
+        from kinship.research import source_urls
+
+        records = Codec(tuple[HistoricalRecord, ...]).read(records_path)
+        known_people = {record.person.id for record in result.people}
+        source_ids = set(source_urls(args.root))
+        if len({record.id for record in records}) != len(records):
+            raise ContractError("Duplicate historical-record identifier")
+        for record in records:
+            if not set(record.people) <= known_people or not record.sources or not set(record.sources) <= source_ids:
+                raise ContractError("Historical records require known subjects and registered citations")
     directory = Path(__file__).with_name("schemas")
     expected = schema_documents()
     if {path.name for path in directory.glob("*.schema.json")} != set(expected):

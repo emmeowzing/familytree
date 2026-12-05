@@ -1,0 +1,29 @@
+[
+  {
+    "source": "natural-earth-land-50m",
+    "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip",
+    "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+    "bytes": 457183,
+    "retrieved_at": "2026-12-05T22:48:43.653251+00:00",
+    "file": "assets/natural-earth-land-50m.zip",
+    "license": "Public domain; Natural Earth"
+  },
+  {
+    "source": "natural-earth-lakes-50m",
+    "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip",
+    "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+    "bytes": 252615,
+    "retrieved_at": "2026-12-05T22:48:44.183100+00:00",
+    "file": "assets/natural-earth-lakes-50m.zip",
+    "license": "Public domain; Natural Earth"
+  },
+  {
+    "source": "natural-earth-countries-110m",
+    "url": "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+    "sha256": "0f243aeac8ac6cf26f0417285b0bd33ac47f1b5bdb719fd3e0df37d03ea37110",
+    "bytes": 214976,
+    "retrieved_at": "2026-12-05T22:48:44.739165+00:00",
+    "file": "assets/natural-earth-countries-110m.zip",
+    "license": "Public domain; Natural Earth"
+  }
+]

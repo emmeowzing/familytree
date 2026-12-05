@@ -1,0 +1,1078 @@
+digraph "kinship-network" {
+	bgcolor="#F7F9FC" dpi=240 fontcolor="#183049" fontname="DejaVu Sans" fontsize=22 labelloc=t newrank=true nodesep=0.28 outputorder=edgesfirst pad=0.45 rankdir=BT ranksep=1.05 splines=ortho
+	node [fillcolor=white fontname="DejaVu Sans" fontsize=14 margin="0.18,0.16" penwidth=1.4 shape=box style="rounded,filled"]
+	edge [arrowsize=0.55 color="#227D6A" fontcolor="#41546A" fontname="DejaVu Sans" fontsize=10 penwidth=1.4]
+	"abijah-lewis" [label="Abijah M. Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-blissett/README.md" color="#4668A2" tooltip="abijah-lewis: transcription-supported"]
+	"alan-miller" [label="Alan Miller" color="#227D6A" tooltip="alan-miller: record-named"]
+	"alan-panek" [label="Alan Panek" color="#227D6A" tooltip="alan-panek: record-named"]
+	"albert-allis" [label="Albert Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/albert-allis/README.md" color="#227D6A" tooltip="albert-allis: documented"]
+	"albert-panek-brother" [label="Albert Panek (John's
+brother)" color="#227D6A" tooltip="albert-panek-brother: record-named"]
+	"albert-panek-sr" [label="Albert Panek (John's
+father)" color="#227D6A" tooltip="albert-panek-sr: record-named"]
+	"alice-panek" [label="Alice Panek" color="#227D6A" tooltip="alice-panek: record-named"]
+	"amanda-cooper" [label="Amanda (Cooper family)" color="#4668A2" tooltip="amanda-cooper: record-named"]
+	"amelia-misso" [label="Amelia Ruth Misso" color="#227D6A" tooltip="amelia-misso: record-named"]
+	"andrew-fackler" [label="Andrew Fackler" color="#227D6A" tooltip="andrew-fackler: record-named"]
+	"andrew-jr-fackler-grandchild" [label="Andrew Jr. (James
+Fackler's grandson)" color="#227D6A" tooltip="andrew-jr-fackler-grandchild: record-named"]
+	"ann-hile" [label="Ann Elizabeth Hile" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-hile/README.md" color="#4668A2" tooltip="ann-hile: transcription-supported"]
+	anna [label="Anna Bernice Misso Piazza" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/anna-bernice-misso-piazza/README.md" color="#227D6A" tooltip="anna: documented"]
+	"anna-panek-sister" [label="Anna Panek (John's
+sister)" color="#227D6A" tooltip="anna-panek-sister: record-named"]
+	"anna-polak" [label="Anna Polak" color="#227D6A" tooltip="anna-polak: record-named"]
+	"anna-richard-grandchild" [label="Anna (Richard Miller's
+grandchild)" color="#227D6A" tooltip="anna-richard-grandchild: record-named"]
+	"antina-paolini" [label="Antina Paolini" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/README.md" color="#227D6A" tooltip="antina-paolini: documented"]
+	"arlene-allis" [label="Arlene Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/arlene-allis/README.md" color="#227D6A" tooltip="arlene-allis: documented"]
+	"arthur-barry" [label="James Arthur Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/README.md" color="#4668A2" tooltip="arthur-barry: transcription-supported"]
+	"augusta-lindke" [label="Augusta Lindke" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/william-cook-and-augusta-lindke/README.md" color="#227D6A" tooltip="augusta-lindke: transcription-supported"]
+	"barbara-shuler" [label="Barbara Ann Shuler" color="#227D6A" tooltip="barbara-shuler: record-named"]
+	"ben-cooper" [label="Ben Cooper" color="#4668A2" tooltip="ben-cooper: record-named"]
+	"bernard-allen" [label="Bernard (Allen family)" color="#227D6A" tooltip="bernard-allen: record-named"]
+	"bethany-bentivegna" [label="Bethany Bentivegna" color="#227D6A" tooltip="bethany-bentivegna: record-named"]
+	"bethany-ricci" [label="Bethany Ricci" color="#4668A2" tooltip="bethany-ricci: record-named"]
+	"beverly-fackler" [label="Beverly (Fackler family)" color="#227D6A" tooltip="beverly-fackler: record-named"]
+	bonnie [label="Bonnie Fackler Stremich" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/bonnie-fackler-stremich/README.md" color="#227D6A" tooltip="bonnie: documented"]
+	"bradley-klotzbach" [label="Bradley Klotzbach" color="#227D6A" tooltip="bradley-klotzbach: record-named"]
+	"brandon-ricci" [label="Brandon (Ricci family)" color="#4668A2" tooltip="brandon-ricci: record-named"]
+	"breianna-fatta" [label="Breianna Fatta" color="#4668A2" tooltip="breianna-fatta: record-named"]
+	"byron-barry" [label="Byron A. Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/byron-barry/README.md" color="#4668A2" tooltip="byron-barry: transcription-supported"]
+	"carl-fackler" [label="Carl Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/carl-fackler/README.md" color="#227D6A" tooltip="carl-fackler: transcription-supported"]
+	"carla-miller" [label="Carla (Miller family)" color="#227D6A" tooltip="carla-miller: record-named"]
+	"carson-gardner" [label="Carson James Gardner" color="#227D6A" tooltip="carson-gardner: record-named"]
+	"catherine-lewis" [label="Catherine Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-earlier/README.md" color="#4668A2" tooltip="catherine-lewis: transcription-supported"]
+	"cathleen-mastrodicasa" [label="Cathleen Mastrodicasa" color="#227D6A" tooltip="cathleen-mastrodicasa: record-named"]
+	celeste [label="Celeste M. Misso Rossi" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi/README.md" color="#227D6A" tooltip="celeste: documented"]
+	"charles-blissett" [label="Charles C. Blissett *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/blissett-talbot/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="charles-blissett: unresolved"]
+	"charles-dayworker" [label="Charles Dayworker" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher/README.md" color="#227D6A" tooltip="charles-dayworker: transcription-supported"]
+	"charlie-bonnie-grandchild" [label="Charlie (Bonnie's
+grandchild)" color="#227D6A" tooltip="charlie-bonnie-grandchild: record-named"]
+	"christine-miller" [label="Christine (Miller family)" color="#227D6A" tooltip="christine-miller: record-named"]
+	"christopher-panek" [label="Christopher Panek" color="#227D6A" tooltip="christopher-panek: record-named"]
+	"christy-misso" [label="Christy (Misso family)" color="#227D6A" tooltip="christy-misso: record-named"]
+	"clark-allis" [label="Clark Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis/README.md" color="#227D6A" tooltip="clark-allis: documented"]
+	"clement-allis" [label="Clement Coy Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/README.md" color="#227D6A" tooltip="clement-allis: documented"]
+	"colleen-lathrop" [label="Colleen Lathrop" color="#227D6A" tooltip="colleen-lathrop: record-named"]
+	"collin-fackler-grandchild" [label="Collin (James Fackler's
+grandson)" color="#227D6A" tooltip="collin-fackler-grandchild: record-named"]
+	"colson-richard-grandchild" [label="Colson (Richard Miller's
+grandchild)" color="#227D6A" tooltip="colson-richard-grandchild: record-named"]
+	"cora-bonnie-grandchild" [label="Cora (Bonnie's
+grandchild)" color="#227D6A" tooltip="cora-bonnie-grandchild: record-named"]
+	"cory-will" [label="Cory Will" color="#227D6A" tooltip="cory-will: record-named"]
+	"courtney-kleinbach" [label="Courtney Kleinbach" color="#4668A2" tooltip="courtney-kleinbach: record-named"]
+	"daniel-ganson-aber" [label="Daniel Ganson Aber *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/daniel-ganson-aber/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="daniel-ganson-aber: unresolved"]
+	"david-g-pratt" [label="David G. Pratt" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/david-g-pratt/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="david-g-pratt: unresolved"]
+	"david-laverne-barry" [label="David Laverne Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/david-laverne-barry/README.md" color="#4668A2" tooltip="david-laverne-barry: transcription-supported"]
+	"delphia-lewis" [label="Delphia Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-hile/delphia-lewis/README.md" color="#4668A2" tooltip="delphia-lewis: transcription-supported"]
+	"derek-kleinbach" [label="Derek (Kleinbach family)" color="#4668A2" tooltip="derek-kleinbach: record-named"]
+	"diane-fackler" [label="Diane (Fackler family)" color="#227D6A" tooltip="diane-fackler: record-named"]
+	dorothy [label="Dorothy Elizabeth Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/dorothy-elizabeth-fackler/README.md" color="#227D6A" tooltip="dorothy: transcription-supported"]
+	"dorothy-allen" [label="Dorothy Allen" color="#227D6A" tooltip="dorothy-allen: record-named"]
+	"doyle-start" [label="James Earl Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-earl-doyle/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="doyle-start: family-reported"]
+	"dudley-panek" [label="Dudley Panek" color="#227D6A" tooltip="dudley-panek: record-named"]
+	"earl-james-doyle" [label="Earl James Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/README.md" color="#4668A2" tooltip="earl-james-doyle: documented"]
+	"edna-allis" [label="Edna Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis/README.md" color="#227D6A" tooltip="edna-allis: documented"]
+	"edward-barry-infant" [label="Edward Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/edward-barry-infant/README.md" color="#4668A2" tooltip="edward-barry-infant: transcription-supported"]
+	"edward-doyle" [label="Edward A. Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle/README.md" color="#4668A2" tooltip="edward-doyle: documented"]
+	"edward-fackler-later" [label="Edward Fackler" color="#227D6A" tooltip="edward-fackler-later: record-named"]
+	"ej-allis" [label="E. J. Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis/README.md" color="#227D6A" tooltip="ej-allis: documented"]
+	"elijah-allis" [label="Elijah Allis" color="#227D6A" style="rounded,filled,dashed" tooltip="elijah-allis: unresolved"]
+	"elizabeth-allis" [label="Elizabeth Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/README.md" color="#227D6A" tooltip="elizabeth-allis: documented"]
+	"elizabeth-dayworker" [label="Elizabeth Dayworker" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/README.md" color="#227D6A" tooltip="elizabeth-dayworker: transcription-supported"]
+	"elizabeth-jayne-klotzbach" [label="Elizabeth Jayne Klotzbach" color="#227D6A" tooltip="elizabeth-jayne-klotzbach: record-named"]
+	"elizabeth-older" [label="Elizabeth Spies" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/README.md" color="#227D6A" tooltip="elizabeth-older: transcription-supported"]
+	"ellie-panek" [label="Ellie Panek" color="#227D6A" tooltip="ellie-panek: record-named"]
+	"emily-cooper" [label="Emily (Cooper family)" color="#4668A2" tooltip="emily-cooper: record-named"]
+	"emma-bonnie-grandchild" [label="Emma (Bonnie's
+grandchild)" color="#227D6A" tooltip="emma-bonnie-grandchild: record-named"]
+	"erica-gardner" [label="Erica Gardner" color="#227D6A" style="rounded,filled,dashed" tooltip="erica-gardner: family-reported"]
+	"erma-allis" [label="Erma Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis/README.md" color="#227D6A" tooltip="erma-allis: documented"]
+	"ethan-stremich" [label="Ethan Stremich" color="#227D6A" tooltip="ethan-stremich: record-named"]
+	"eulalie-panek" [label="Eulalie Panek" color="#227D6A" tooltip="eulalie-panek: record-named"]
+	"florence-rodon" [label="Florence Rodon" color="#227D6A" tooltip="florence-rodon: record-named"]
+	"floyd-barry" [label="Floyd W. Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/floyd-barry/README.md" color="#4668A2" tooltip="floyd-barry: transcription-supported"]
+	"frances-e-doyle" [label="Frances Ellen Pratt" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/README.md" color="#4668A2" tooltip="frances-e-doyle: documented"]
+	"frances-father" [label="Unnamed English-born
+father" color="#4668A2" style="rounded,filled,dashed" tooltip="frances-father: unresolved"]
+	"francis-blissett" [label="Francis Blissett *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/blissett-tilling/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="francis-blissett: unresolved"]
+	"frank-panek" [label="Frank Panek" color="#227D6A" tooltip="frank-panek: record-named"]
+	"gary-will" [label="Gary Will" color="#227D6A" tooltip="gary-will: record-named"]
+	"george-n-aber" [label="George N. Aber *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/george-n-aber/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="george-n-aber: unresolved"]
+	"gina-yaskivich" [label="Gina Yaskivich" color="#227D6A" tooltip="gina-yaskivich: record-named"]
+	"gordon-allis" [label="Gordon Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/gordon-allis/README.md" color="#227D6A" tooltip="gordon-allis: documented"]
+	"grace-richard-grandchild" [label="Grace (Richard Miller's
+grandchild)" color="#227D6A" tooltip="grace-richard-grandchild: record-named"]
+	"grady-panek" [label="Grady Panek" color="#227D6A" tooltip="grady-panek: record-named"]
+	"grandmother-link" [label="Phyllis Fackler Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso/README.md" color="#227D6A" tooltip="grandmother-link: documented"]
+	"guinevere-panek" [label="Guinevere (Panek family)" color="#227D6A" tooltip="guinevere-panek: record-named"]
+	"hannah-fisher" [label="Hannah Fisher" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher/README.md" color="#227D6A" tooltip="hannah-fisher: transcription-supported"]
+	"hannah-richard-grandchild" [label="Hannah (Richard Miller's
+grandchild)" color="#227D6A" tooltip="hannah-richard-grandchild: record-named"]
+	"hannah-talbot" [label="Elisabeth Hannah Talbot *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/blissett-talbot/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="hannah-talbot: unresolved"]
+	"hannah-tilling" [label="Hannah Anne Tilling *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/blissett-tilling/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="hannah-tilling: unresolved"]
+	"harriet-blissett" [label="Harriet Emma Blissett" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-blissett/README.md" color="#4668A2" tooltip="harriet-blissett: transcription-supported"]
+	"helen-infant-fackler" [label="Helen Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/helen-fackler/README.md" color="#227D6A" tooltip="helen-infant-fackler: transcription-supported"]
+	"helen-m-fackler" [label="Helen M. Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/helen-m-fackler/README.md" color="#227D6A" tooltip="helen-m-fackler: transcription-supported"]
+	"henry-bonnie-grandchild" [label="Henry (Bonnie's
+grandchild)" color="#227D6A" tooltip="henry-bonnie-grandchild: record-named"]
+	"herbert-allis" [label="Herbert Coy Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis/README.md" color="#227D6A" tooltip="herbert-allis: documented"]
+	"herbert-fackler" [label="Herbert L. Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/herbert-l-fackler/README.md" color="#227D6A" tooltip="herbert-fackler: transcription-supported"]
+	"hettie-coy" [label="Hettie E. Coy" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/README.md" color="#227D6A" tooltip="hettie-coy: documented"]
+	"hezekiah-bullock" [label="Hezekiah Bullock" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/hezekiah-bullock/README.md" color="#4668A2" tooltip="hezekiah-bullock: transcription-supported"]
+	"ida-mead" [label="Ida Pearl Mead" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/README.md" color="#227D6A" tooltip="ida-mead: documented"]
+	irene [label="Irene Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso/README.md" color="#227D6A" tooltip="irene: documented"]
+	"irene-doyle" [label="Irene Doyle Brown" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/irene-doyle/README.md" color="#4668A2" tooltip="irene-doyle: documented"]
+	"irvin-allis" [label="Irvin Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis/README.md" color="#227D6A" tooltip="irvin-allis: documented"]
+	"ishiah-lewis" [label="Ishiah Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-earlier/README.md" color="#4668A2" tooltip="ishiah-lewis: transcription-supported"]
+	"ivan-barry" [label="Ivan Hugh Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/ivan-barry-and-pauline-lewis/README.md" color="#4668A2" tooltip="ivan-barry: documented"]
+	"j-arthur-elson" [label="J. Arthur Elson
+Generation unplaced" color="#986623" tooltip="j-arthur-elson: record-named"]
+	"jack-coffey" [label="Jack (Coffey family)" color="#227D6A" tooltip="jack-coffey: record-named"]
+	"jack-maines" [label="Jack (Maines family)" color="#227D6A" tooltip="jack-maines: record-named"]
+	"jackson-bonnie-grandchild" [label="Jackson (Bonnie's
+grandchild)" color="#227D6A" tooltip="jackson-bonnie-grandchild: record-named"]
+	"jackson-lathrop" [label="Jackson Lathrop" color="#227D6A" tooltip="jackson-lathrop: record-named"]
+	"jaiden-richard-grandchild" [label="Jaiden (Richard Miller's
+grandchild)" color="#227D6A" tooltip="jaiden-richard-grandchild: record-named"]
+	"james-allis" [label="James C. Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/README.md" color="#227D6A" tooltip="james-allis: documented"]
+	"james-barry-1799" [label="James Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-bullock/README.md" color="#4668A2" tooltip="james-barry-1799: transcription-supported"]
+	"james-f" [label="James L. Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/james-l-fackler/README.md" color="#227D6A" tooltip="james-f: documented"]
+	"james-panek" [label="James Panek" color="#227D6A" tooltip="james-panek: record-named"]
+	"james-talbot" [label="James Talbot *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/james-talbot/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="james-talbot: unresolved"]
+	"james-wooldridge-grandchild" [label="James Wooldridge (Janet's
+grandchild)" color="#4668A2" tooltip="james-wooldridge-grandchild: record-named"]
+	"james-wooldridge-sr" [label="James Wooldridge (Janet's
+husband)" color="#4668A2" tooltip="james-wooldridge-sr: record-named"]
+	"janet-barry" [label="Janet Barry Doyle
+Wooldridge" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/ivan-barry-and-pauline-lewis/1935-janet-barry/README.md" color="#4668A2" tooltip="janet-barry: documented"]
+	"jason-lathrop" [label="Jason (Lathrop family)" color="#227D6A" tooltip="jason-lathrop: record-named"]
+	"jason-stremich" [label="Jason Stremich" color="#227D6A" tooltip="jason-stremich: record-named"]
+	"jay-doyle" [label="Jay B. Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jay-doyle/README.md" color="#4668A2" tooltip="jay-doyle: documented"]
+	"jean-catherine-doyle" [label="Jean Catherine Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jean-catherine-doyle/README.md" color="#4668A2" tooltip="jean-catherine-doyle: transcription-supported"]
+	"jeanette-aber" [label="Jeanette Aber" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/README.md" color="#4668A2" tooltip="jeanette-aber: transcription-supported"]
+	"jeanette-barry" [label="Jeanette S. Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/jeanette-barry/README.md" color="#4668A2" tooltip="jeanette-barry: transcription-supported"]
+	"jeff-rybicki" [label="Jeff (Rybicki family)" color="#227D6A" tooltip="jeff-rybicki: record-named"]
+	"jennifer-ratajczak" [label="Jennifer Ratajczak" color="#227D6A" tooltip="jennifer-ratajczak: record-named"]
+	"jennifer-rose" [label="Jennifer Rose" color="#227D6A" tooltip="jennifer-rose: record-named"]
+	"jerry-vernon-doyle" [label="Jerry Vernon Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jerry-vernon-doyle/README.md" color="#4668A2" tooltip="jerry-vernon-doyle: transcription-supported"]
+	"jesse-miller" [label="Jesse Miller" color="#227D6A" tooltip="jesse-miller: record-named"]
+	"jessica-panek" [label="Jessica (Panek family)" color="#227D6A" tooltip="jessica-panek: record-named"]
+	"jillian-doyle" [label="Jillian Doyle" color="#665987" style="rounded,filled,dashed" tooltip="jillian-doyle: family-reported"]
+	"john-1903" [label="John Fackler (1903
+directory)" color="#986623" style="rounded,filled,dashed" tooltip="john-1903: unresolved"]
+	"john-doyle-uncle" [label="John Doyle" color="#4668A2" tooltip="john-doyle-uncle: record-named"]
+	"john-f-doyle" [label="John F. Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/john-f-doyle/README.md" color="#4668A2" tooltip="john-f-doyle: transcription-supported"]
+	"john-fackler" [label="John Edward Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/README.md" color="#227D6A" tooltip="john-fackler: documented"]
+	"john-francis-panek" [label="John Francis Panek" color="#227D6A" tooltip="john-francis-panek: record-named"]
+	"john-jr" [label="John Misso Jr." URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr/README.md" color="#227D6A" tooltip="john-jr: documented"]
+	"john-m-doyle" [label="John Martin Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/README.md" color="#4668A2" tooltip="john-m-doyle: documented"]
+	"john-misso" [label="John Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/README.md" color="#227D6A" tooltip="john-misso: documented"]
+	"john-p-1903" [label="John P. Fackler (1903
+directory)" color="#986623" style="rounded,filled,dashed" tooltip="john-p-1903: unresolved"]
+	"jonathan-jr" [label="John Philip Fackler Jr." URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/README.md" color="#227D6A" tooltip="jonathan-jr: transcription-supported"]
+	"jonathan-sr" [label="John Philip Fackler Sr." URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/README.md" color="#227D6A" tooltip="jonathan-sr: transcription-supported"]
+	"joseph-anna-grandchild" [label="Joseph (Anna's grandson)" color="#227D6A" tooltip="joseph-anna-grandchild: record-named"]
+	"joseph-hile" [label="Joseph Raver Hile" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/hile-tucker/README.md" color="#4668A2" tooltip="joseph-hile: transcription-supported"]
+	"joseph-piazza-jr" [label="Joseph Piazza Jr." color="#227D6A" tooltip="joseph-piazza-jr: record-named"]
+	"joseph-piazza-sr" [label="Joseph Piazza" color="#227D6A" tooltip="joseph-piazza-sr: record-named"]
+	"josephine-panek" [label="Josephine Panek" color="#227D6A" tooltip="josephine-panek: record-named"]
+	"josh-misso" [label="Josh Misso" color="#227D6A" style="rounded,filled,dashed" tooltip="josh-misso: family-reported"]
+	"judy-maines" [label="Judy Maines" color="#227D6A" tooltip="judy-maines: record-named"]
+	"julia-gabriel" [label="Julia Gabriel" color="#227D6A" tooltip="julia-gabriel: record-named"]
+	"juliana-anna-greatgrandchild" [label="Juliana (Anna's
+great-grandchild)" color="#227D6A" tooltip="juliana-anna-greatgrandchild: record-named"]
+	"kaitlyn-panek" [label="Kaitlyn Panek" color="#227D6A" tooltip="kaitlyn-panek: record-named"]
+	"karalyn-klotzbach" [label="Karalyn Klotzbach" color="#227D6A" tooltip="karalyn-klotzbach: record-named"]
+	"kathryn-klotzbach" [label="Kathryn Klotzbach" color="#227D6A" tooltip="kathryn-klotzbach: record-named"]
+	"kathy-gabby" [label="Kathy Gabby" color="#4668A2" tooltip="kathy-gabby: record-named"]
+	"kayla-janet-grandchild" [label="Kayla (Janet's
+grandchild)" color="#4668A2" tooltip="kayla-janet-grandchild: record-named"]
+	"kerry-panek" [label="Kerry (Panek family)" color="#227D6A" tooltip="kerry-panek: record-named"]
+	"kevin-miller" [label="Kevin Miller" color="#227D6A" tooltip="kevin-miller: record-named"]
+	"kim-panek" [label="Kim (Panek family)" color="#227D6A" tooltip="kim-panek: record-named"]
+	"kristin-will" [label="Kristin Will" color="#227D6A" tooltip="kristin-will: record-named"]
+	"laverne-lewis" [label="Laverne A. Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-blissett/laverne-lewis/README.md" color="#4668A2" tooltip="laverne-lewis: transcription-supported"]
+	"lena-richard-grandchild" [label="Lena (Richard Miller's
+grandchild)" color="#227D6A" tooltip="lena-richard-grandchild: record-named"]
+	leonard [label="Leonard Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/README.md" color="#227D6A" tooltip="leonard: transcription-supported"]
+	"lillian-plummer" [label="Lillian F. Plummer" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/README.md" color="#4668A2" tooltip="lillian-plummer: transcription-supported"]
+	"lindsey-doyle" [label="Lindsey Doyle" color="#665987" style="rounded,filled,dashed" tooltip="lindsey-doyle: family-reported"]
+	"lizzie-fackler" [label="Lizzie Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/lizzie-fackler/README.md" color="#227D6A" tooltip="lizzie-fackler: transcription-supported"]
+	"lola-barry" [label="Lola Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/lola-barry/README.md" color="#4668A2" tooltip="lola-barry: transcription-supported"]
+	"lorenzo-aber" [label="Lorenzo C. Aber" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/README.md" color="#4668A2" tooltip="lorenzo-aber: transcription-supported"]
+	"lorijean-panek" [label="Lorijean (Panek family)" color="#227D6A" tooltip="lorijean-panek: record-named"]
+	"louis-lorenzo-barry" [label="Louis Lorenzo Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/louis-lorenzo-barry/README.md" color="#4668A2" tooltip="louis-lorenzo-barry: transcription-supported"]
+	"lydia-ann-aber" [label="Lydia Ann Aber" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/README.md" color="#4668A2" tooltip="lydia-ann-aber: transcription-supported"]
+	"lydia-richard-grandchild" [label="Lydia (Richard Miller's
+grandchild)" color="#227D6A" tooltip="lydia-richard-grandchild: record-named"]
+	"lydia-warren" [label="Lydia Warren" color="#227D6A" style="rounded,filled,dashed" tooltip="lydia-warren: unresolved"]
+	"madelyn-richard-grandchild" [label="Madelyn (Richard Miller's
+grandchild)" color="#227D6A" tooltip="madelyn-richard-grandchild: record-named"]
+	"margie-barry" [label="Margie Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-plummer/margie-barry/README.md" color="#4668A2" tooltip="margie-barry: transcription-supported"]
+	marguerite [label="Marguerite Fackler
+Churchill" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/marguerite-fackler-churchill/README.md" color="#227D6A" tooltip="marguerite: documented"]
+	mariea [label="Mariea Fackler Draper" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper/README.md" color="#227D6A" tooltip="mariea: documented"]
+	"marilyn-fackler" [label="Marilyn (Fackler family)" color="#227D6A" tooltip="marilyn-fackler: record-named"]
+	"marina-anna-grandchild" [label="Marina (Anna's
+grandchild)" color="#227D6A" tooltip="marina-anna-grandchild: record-named"]
+	"marjorie-lewis" [label="Marjorie Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-blissett/marjorie-lewis/README.md" color="#4668A2" tooltip="marjorie-lewis: transcription-supported"]
+	"marriet-tucker" [label="Marriet Tucker" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/hile-tucker/README.md" color="#4668A2" tooltip="marriet-tucker: transcription-supported"]
+	"martha-bullock" [label="Martha Bullock" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-bullock/README.md" color="#4668A2" tooltip="martha-bullock: transcription-supported"]
+	"mary-barry" [label="Mary (Barry family)" color="#4668A2" tooltip="mary-barry: record-named"]
+	"mary-cook" [label="Mary A. Cook" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/README.md" color="#227D6A" tooltip="mary-cook: transcription-supported"]
+	"mary-sumeriski" [label="Mary Sumeriski" color="#227D6A" tooltip="mary-sumeriski: record-named"]
+	"maternal-link" [label="Patricia Ann Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle/README.md" color="#227D6A" style="rounded,filled,dashed" tooltip="maternal-link: family-reported"]
+	"matt-gardner" [label="Matt (Gardner family)" color="#227D6A" tooltip="matt-gardner: record-named"]
+	"matthew-panek" [label="Matthew Panek" color="#227D6A" tooltip="matthew-panek: record-named"]
+	"may-allis" [label="May Coy Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis/README.md" color="#227D6A" tooltip="may-allis: documented"]
+	"megan-miller" [label="Megan (Miller family)" color="#227D6A" tooltip="megan-miller: record-named"]
+	"melvin-barry" [label="Melvin F. Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/melvin-barry/README.md" color="#4668A2" tooltip="melvin-barry: transcription-supported"]
+	"michele-panek" [label="Michele (Panek family)" color="#227D6A" tooltip="michele-panek: record-named"]
+	mildred [label="Mildred Misso
+Princiavelli" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli/README.md" color="#227D6A" tooltip="mildred: documented"]
+	"mildred-robertson" [label="Mildred Robertson" color="#227D6A" tooltip="mildred-robertson: record-named"]
+	"morris-allis" [label="Morris Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/morris-allis/README.md" color="#227D6A" tooltip="morris-allis: documented"]
+	"nellie-panek" [label="Nellie Panek" color="#227D6A" tooltip="nellie-panek: record-named"]
+	nelson [label="Nelson C. Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso/README.md" color="#227D6A" tooltip="nelson: documented"]
+	norman [label="Norman Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso/README.md" color="#227D6A" tooltip="norman: documented"]
+	"oliver-allis" [label="Oliver J. Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/README.md" color="#227D6A" tooltip="oliver-allis: documented"]
+	otto [label="Otto Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/otto-misso/README.md" color="#227D6A" tooltip="otto: documented"]
+	"patience-irons" [label="Patience Irons *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/hezekiah-bullock/patience-irons/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="patience-irons: unresolved"]
+	"paula-miller" [label="Paula Miller" color="#227D6A" tooltip="paula-miller: record-named"]
+	"pauline-lewis" [label="Pauline Lillian Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/ivan-barry-and-pauline-lewis/README.md" color="#4668A2" tooltip="pauline-lewis: documented"]
+	"pearl-allis" [label="Pearl Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/README.md" color="#227D6A" tooltip="pearl-allis: documented"]
+	"peter-panek" [label="Peter Panek" color="#227D6A" tooltip="peter-panek: record-named"]
+	"philip-panek" [label="Philip Panek" color="#227D6A" tooltip="philip-panek: record-named"]
+	"preston-panek" [label="Preston Alan Panek" color="#227D6A" tooltip="preston-panek: record-named"]
+	"preston-richard-grandchild" [label="Preston (Richard Miller's
+grandchild)" color="#227D6A" tooltip="preston-richard-grandchild: record-named"]
+	"raymond-ratajczak" [label="Raymond (Ratajczak
+family)" color="#227D6A" tooltip="raymond-ratajczak: record-named"]
+	"rebecca-grillo" [label="Rebecca Grillo" color="#227D6A" tooltip="rebecca-grillo: record-named"]
+	"richard-miller" [label="Richard S. Miller" color="#227D6A" tooltip="richard-miller: record-named"]
+	"richard-rodon" [label="Richard (Rodon family)" color="#227D6A" tooltip="richard-rodon: record-named"]
+	"robert-fackler" [label="Robert P. Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/robert-p-fackler/README.md" color="#227D6A" tooltip="robert-fackler: transcription-supported"]
+	roger [label="Roger L. Misso" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/README.md" color="#227D6A" tooltip="roger: documented"]
+	"roger-fackler" [label="Roger Fackler" color="#227D6A" tooltip="roger-fackler: record-named"]
+	"roger-misso-ii" [label="Roger Misso II" color="#227D6A" style="rounded,filled,dashed" tooltip="roger-misso-ii: family-reported"]
+	"roger-misso-iii" [label="Roger Misso III" color="#227D6A" style="rounded,filled,dashed" tooltip="roger-misso-iii: family-reported"]
+	"ronnie-barry" [label="Ronnie Barry" color="#4668A2" tooltip="ronnie-barry: record-named"]
+	"ruth-allis" [label="Ruth Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ruth-allis/README.md" color="#227D6A" tooltip="ruth-allis: documented"]
+	"ruth-fackler" [label="Ruth W. Fackler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/ruth-w-fackler/README.md" color="#227D6A" tooltip="ruth-fackler: transcription-supported"]
+	"ryan-klotzbach" [label="Ryan (Klotzbach family)" color="#227D6A" tooltip="ryan-klotzbach: record-named"]
+	"sabrina-goodyear" [label="Sabrina Goodyear" color="#227D6A" tooltip="sabrina-goodyear: record-named"]
+	"sadie-richard-grandchild" [label="Sadie (Richard Miller's
+grandchild)" color="#227D6A" tooltip="sadie-richard-grandchild: record-named"]
+	"sandra-messina" [label="Sandra Messina" color="#227D6A" tooltip="sandra-messina: record-named"]
+	"sandra-misso" [label="Sandra (Misso family)" color="#227D6A" tooltip="sandra-misso: record-named"]
+	"sarah-wheeler" [label="Sarah E. Wheeler" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/README.md" color="#227D6A" tooltip="sarah-wheeler: documented"]
+	"scott-miller" [label="Scott Miller" color="#227D6A" tooltip="scott-miller: record-named"]
+	"scott-stremich" [label="Scott Stremich" color="#227D6A" tooltip="scott-stremich: record-named"]
+	"sean-maher" [label="Sean Maher" color="#227D6A" tooltip="sean-maher: record-named"]
+	"serena-doyle" [label="Serena Doyle" color="#665987" style="rounded,filled,dashed" tooltip="serena-doyle: family-reported"]
+	"seth-allis" [label="Seth A. Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis/README.md" color="#227D6A" tooltip="seth-allis: documented"]
+	"shane-cooper" [label="Shane Cooper" color="#4668A2" tooltip="shane-cooper: record-named"]
+	"shane-janet-grandchild" [label="Shane (Janet's
+grandchild)" color="#4668A2" tooltip="shane-janet-grandchild: record-named"]
+	"sharon-miller" [label="Sharon Miller" color="#227D6A" tooltip="sharon-miller: record-named"]
+	"shaun-panek" [label="Shaun Panek" color="#227D6A" tooltip="shaun-panek: record-named"]
+	"sophia-anna-greatgrandchild" [label="Sophia (Anna's
+great-grandchild)" color="#227D6A" tooltip="sophia-anna-greatgrandchild: record-named"]
+	"spence-stremich" [label="Spence (Stremich family)" color="#227D6A" tooltip="spence-stremich: record-named"]
+	"stanley-doyle" [label="Stanley H. Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/stanley-doyle/README.md" color="#4668A2" tooltip="stanley-doyle: documented"]
+	"stephanie-doyle" [label="Stephanie (Doyle family)" color="#4668A2" tooltip="stephanie-doyle: record-named"]
+	"stephen-anna-grandchild" [label="Stephen (Anna's grandson)" color="#227D6A" tooltip="stephen-anna-grandchild: record-named"]
+	"stephen-piazza" [label="Stephen Piazza" color="#227D6A" tooltip="stephen-piazza: record-named"]
+	"steven-miller" [label="Steven Miller" color="#227D6A" tooltip="steven-miller: record-named"]
+	"susan-coffey" [label="Susan Coffey" color="#227D6A" tooltip="susan-coffey: record-named"]
+	"susie-miller" [label="Susie (Miller family)" color="#227D6A" tooltip="susie-miller: record-named"]
+	"sylvester-lewis" [label="Sylvester S. Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-hile/sylvester-lewis/README.md" color="#4668A2" tooltip="sylvester-lewis: transcription-supported"]
+	"thomas-allis" [label="Thomas W. Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/README.md" color="#227D6A" tooltip="thomas-allis: documented"]
+	"thomas-doyle" [label="Thomas Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/thomas-doyle/README.md" color="#4668A2" tooltip="thomas-doyle: documented"]
+	"tim-fackler" [label="Tim Fackler" color="#227D6A" tooltip="tim-fackler: record-named"]
+	"todd-panek" [label="Todd Panek" color="#227D6A" tooltip="todd-panek: record-named"]
+	"tree-proband" [label="Emma Doyle" color="#665987" style="rounded,filled,dashed" tooltip="tree-proband: family-reported"]
+	"valerie-anna-grandchild" [label="Valerie (Anna's
+grandchild)" color="#227D6A" tooltip="valerie-anna-grandchild: record-named"]
+	"viola-allis" [label="Viola Allis" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/viola-allis/README.md" color="#227D6A" tooltip="viola-allis: documented"]
+	"walter-aber-infant" [label="Walter Aber" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/walter-aber-infant/README.md" color="#4668A2" tooltip="walter-aber-infant: transcription-supported"]
+	"walter-lewis" [label="Walter M. Lewis" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-hile/README.md" color="#4668A2" tooltip="walter-lewis: transcription-supported"]
+	"wesley-alpheus-aber" [label="Wesley Alpheus Aber *" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/wesley-alpheus-aber/README.md" color="#4668A2" style="rounded,filled,dashed" tooltip="wesley-alpheus-aber: unresolved"]
+	"wesley-barry" [label="Wesley F. Barry" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/README.md" color="#4668A2" tooltip="wesley-barry: transcription-supported"]
+	"william-cook" [label="William Cook" URL="../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/william-cook-and-augusta-lindke/README.md" color="#227D6A" tooltip="william-cook: transcription-supported"]
+	"william-doyle" [label="William M. Doyle" URL="../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/william-doyle/README.md" color="#4668A2" tooltip="william-doyle: documented"]
+	"misso-paolini" [label="" color="#778697" shape=point tooltip="Household layout: misso-paolini" width=0.10]
+	"fackler-allis" [label="" color="#778697" shape=point tooltip="Household layout: fackler-allis" width=0.10]
+	"thomas-allis-household" [label="" color="#778697" shape=point tooltip="Household layout: thomas-allis-household" width=0.10]
+	"james-allis-household" [label="" color="#778697" shape=point tooltip="Household layout: james-allis-household" width=0.10]
+	"oliver-allis-household" [label="" color="#778697" shape=point tooltip="Household layout: oliver-allis-household" width=0.10]
+	"clement-allis-household" [label="" color="#778697" shape=point tooltip="Household layout: clement-allis-household" width=0.10]
+	"fackler-sr-household" [label="" color="#778697" shape=point tooltip="Household layout: fackler-sr-household" width=0.10]
+	"fackler-jr-household" [label="" color="#778697" shape=point tooltip="Household layout: fackler-jr-household" width=0.10]
+	"leonard-household" [label="" color="#778697" shape=point tooltip="Household layout: leonard-household" width=0.10]
+	"william-cook-household" [label="" color="#778697" shape=point tooltip="Household layout: william-cook-household" width=0.10]
+	"dayworker-household" [label="" color="#778697" shape=point tooltip="Household layout: dayworker-household" width=0.10]
+	"doyle-parents" [label="" color="#778697" shape=point tooltip="Household layout: doyle-parents" width=0.10]
+	"barry-lewis" [label="" color="#778697" shape=point tooltip="Household layout: barry-lewis" width=0.10]
+	"barry-plummer" [label="" color="#778697" shape=point tooltip="Household layout: barry-plummer" width=0.10]
+	"barry-aber" [label="" color="#778697" shape=point tooltip="Household layout: barry-aber" width=0.10]
+	"barry-bullock" [label="" color="#778697" shape=point tooltip="Household layout: barry-bullock" width=0.10]
+	"aber-household" [label="" color="#778697" shape=point tooltip="Household layout: aber-household" width=0.10]
+	"lewis-blissett" [label="" color="#778697" shape=point tooltip="Household layout: lewis-blissett" width=0.10]
+	"lewis-hile" [label="" color="#778697" shape=point tooltip="Household layout: lewis-hile" width=0.10]
+	"lewis-earlier" [label="" color="#778697" shape=point tooltip="Household layout: lewis-earlier" width=0.10]
+	"hile-tucker" [label="" color="#778697" shape=point tooltip="Household layout: hile-tucker" width=0.10]
+	"blissett-talbot" [label="" color="#778697" shape=point tooltip="Household layout: blissett-talbot" width=0.10]
+	"blissett-tilling" [label="" color="#778697" shape=point tooltip="Household layout: blissett-tilling" width=0.10]
+	"layout-descendants-0" [label="Grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-0: documented"]
+	"layout-descendants-1" [label="Great-grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-1: documented"]
+	"layout-descendants-2" [label="Grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-2: documented"]
+	"layout-descendants-3" [label="Grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-3: documented"]
+	"layout-descendants-4" [label="Grandchildren
+Parents not assigned" color="#4668A2" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-4: documented"]
+	"layout-descendants-5" [label="Listed grandchildren
+Parents not assigned" color="#4668A2" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-5: documented"]
+	"layout-descendants-6" [label="Grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-6: documented"]
+	"layout-descendants-7" [label="Great-grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-7: documented"]
+	"layout-descendants-8" [label="Grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-8: documented"]
+	"layout-descendants-9" [label="Grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-9: documented"]
+	"layout-descendants-10" [label="Great-grandchildren
+Parents not assigned" color="#227D6A" fontsize=11 shape=box style="rounded,dashed" tooltip="layout-descendants-10: documented"]
+	subgraph "level_-8" {
+		rank=same
+		"elijah-allis"
+		"lydia-warren"
+	}
+	subgraph "level_-7" {
+		rank=same
+		"elizabeth-allis"
+		"hezekiah-bullock"
+		"patience-irons"
+		"thomas-allis"
+		"thomas-allis-household"
+	}
+	subgraph "level_-6" {
+		rank=same
+		"aber-household"
+		"barry-bullock"
+		"blissett-tilling"
+		"catherine-lewis"
+		"francis-blissett"
+		"hannah-tilling"
+		"hile-tucker"
+		"ishiah-lewis"
+		"james-allis"
+		"james-allis-household"
+		"james-barry-1799"
+		"james-talbot"
+		"joseph-hile"
+		"lewis-earlier"
+		"lorenzo-aber"
+		"lydia-ann-aber"
+		"marriet-tucker"
+		"martha-bullock"
+		"sarah-wheeler"
+	}
+	subgraph "level_-5" {
+		rank=same
+		"ann-hile"
+		"augusta-lindke"
+		"barry-aber"
+		"blissett-talbot"
+		"charles-blissett"
+		"charles-dayworker"
+		"clark-allis"
+		"daniel-ganson-aber"
+		"dayworker-household"
+		"ej-allis"
+		"elizabeth-older"
+		"fackler-sr-household"
+		"george-n-aber"
+		"hannah-fisher"
+		"hannah-talbot"
+		"hettie-coy"
+		"jeanette-aber"
+		"jonathan-sr"
+		"lewis-hile"
+		"oliver-allis"
+		"oliver-allis-household"
+		"ruth-allis"
+		"seth-allis"
+		"walter-aber-infant"
+		"walter-lewis"
+		"wesley-alpheus-aber"
+		"wesley-barry"
+		"william-cook"
+		"william-cook-household"
+	}
+	subgraph "level_-4" {
+		rank=same
+		"abijah-lewis"
+		"arthur-barry"
+		"barry-plummer"
+		"clement-allis"
+		"clement-allis-household"
+		"delphia-lewis"
+		"edward-barry-infant"
+		"elizabeth-dayworker"
+		"fackler-jr-household"
+		"frances-father"
+		"harriet-blissett"
+		"herbert-allis"
+		"ida-mead"
+		"john-1903"
+		"john-p-1903"
+		"jonathan-jr"
+		leonard
+		"leonard-household"
+		"lewis-blissett"
+		"lillian-plummer"
+		"lizzie-fackler"
+		"louis-lorenzo-barry"
+		"mary-cook"
+		"may-allis"
+		"melvin-barry"
+		"robert-fackler"
+		"sylvester-lewis"
+	}
+	subgraph "level_-3" {
+		rank=same
+		"albert-allis"
+		"albert-panek-sr"
+		"anna-polak"
+		"antina-paolini"
+		"arlene-allis"
+		"barry-lewis"
+		"byron-barry"
+		"carl-fackler"
+		"david-g-pratt"
+		"david-laverne-barry"
+		dorothy
+		"doyle-parents"
+		"edna-allis"
+		"erma-allis"
+		"fackler-allis"
+		"floyd-barry"
+		"frances-e-doyle"
+		"gordon-allis"
+		"helen-infant-fackler"
+		"helen-m-fackler"
+		"herbert-fackler"
+		"irvin-allis"
+		"ivan-barry"
+		"jeanette-barry"
+		"john-fackler"
+		"john-m-doyle"
+		"john-misso"
+		"laverne-lewis"
+		"lola-barry"
+		"margie-barry"
+		"marjorie-lewis"
+		"misso-paolini"
+		"morris-allis"
+		"pauline-lewis"
+		"pearl-allis"
+		"ruth-fackler"
+		"viola-allis"
+	}
+	subgraph "level_-2" {
+		rank=same
+		"albert-panek-brother"
+		anna
+		"anna-panek-sister"
+		"barbara-shuler"
+		"bernard-allen"
+		"beverly-fackler"
+		bonnie
+		celeste
+		"diane-fackler"
+		"dorothy-allen"
+		"earl-james-doyle"
+		"edward-doyle"
+		"edward-fackler-later"
+		"florence-rodon"
+		"frank-panek"
+		"grandmother-link"
+		irene
+		"irene-doyle"
+		"jack-coffey"
+		"jack-maines"
+		"james-f"
+		"james-wooldridge-sr"
+		"janet-barry"
+		"jay-doyle"
+		"jean-catherine-doyle"
+		"jerry-vernon-doyle"
+		"jesse-miller"
+		"john-f-doyle"
+		"john-francis-panek"
+		"john-jr"
+		"joseph-piazza-sr"
+		"josephine-panek"
+		"judy-maines"
+		"julia-gabriel"
+		"kathy-gabby"
+		marguerite
+		mariea
+		"marilyn-fackler"
+		"mary-barry"
+		"mary-sumeriski"
+		mildred
+		"mildred-robertson"
+		"nellie-panek"
+		nelson
+		norman
+		otto
+		"richard-rodon"
+		roger
+		"roger-fackler"
+		"ronnie-barry"
+		"spence-stremich"
+		"stanley-doyle"
+		"susan-coffey"
+		"thomas-doyle"
+		"william-doyle"
+	}
+	subgraph "level_-1" {
+		rank=same
+		"alan-miller"
+		"andrew-fackler"
+		"bethany-bentivegna"
+		"christine-miller"
+		"colleen-lathrop"
+		"doyle-start"
+		"gary-will"
+		"gina-yaskivich"
+		"james-panek"
+		"jason-lathrop"
+		"jason-stremich"
+		"jennifer-ratajczak"
+		"jennifer-rose"
+		"john-doyle-uncle"
+		"joseph-piazza-jr"
+		"kerry-panek"
+		"kevin-miller"
+		"layout-descendants-0"
+		"layout-descendants-1"
+		"layout-descendants-10"
+		"layout-descendants-2"
+		"layout-descendants-3"
+		"layout-descendants-4"
+		"layout-descendants-5"
+		"layout-descendants-6"
+		"layout-descendants-7"
+		"layout-descendants-9"
+		"lorijean-panek"
+		"maternal-link"
+		"peter-panek"
+		"raymond-ratajczak"
+		"richard-miller"
+		"roger-misso-ii"
+		"sandra-messina"
+		"sandra-misso"
+		"scott-stremich"
+		"sharon-miller"
+		"stephanie-doyle"
+		"stephen-piazza"
+		"susie-miller"
+		"tim-fackler"
+		"todd-panek"
+	}
+	subgraph level_0 {
+		rank=same
+		"alan-panek"
+		"amanda-cooper"
+		"andrew-jr-fackler-grandchild"
+		"ben-cooper"
+		"bethany-ricci"
+		"brandon-ricci"
+		"breianna-fatta"
+		"carla-miller"
+		"cathleen-mastrodicasa"
+		"charlie-bonnie-grandchild"
+		"christopher-panek"
+		"christy-misso"
+		"collin-fackler-grandchild"
+		"cora-bonnie-grandchild"
+		"cory-will"
+		"courtney-kleinbach"
+		"derek-kleinbach"
+		"emily-cooper"
+		"emma-bonnie-grandchild"
+		"erica-gardner"
+		"ethan-stremich"
+		"guinevere-panek"
+		"henry-bonnie-grandchild"
+		"j-arthur-elson"
+		"jackson-bonnie-grandchild"
+		"jackson-lathrop"
+		"james-wooldridge-grandchild"
+		"jeff-rybicki"
+		"jessica-panek"
+		"jillian-doyle"
+		"joseph-anna-grandchild"
+		"josh-misso"
+		"kaitlyn-panek"
+		"kathryn-klotzbach"
+		"kayla-janet-grandchild"
+		"kim-panek"
+		"kristin-will"
+		"layout-descendants-8"
+		"lindsey-doyle"
+		"marina-anna-grandchild"
+		"matt-gardner"
+		"matthew-panek"
+		"megan-miller"
+		"michele-panek"
+		"paula-miller"
+		"philip-panek"
+		"rebecca-grillo"
+		"roger-misso-iii"
+		"ryan-klotzbach"
+		"sabrina-goodyear"
+		"scott-miller"
+		"sean-maher"
+		"serena-doyle"
+		"shane-cooper"
+		"shane-janet-grandchild"
+		"shaun-panek"
+		"stephen-anna-grandchild"
+		"steven-miller"
+		"tree-proband"
+		"valerie-anna-grandchild"
+	}
+	subgraph level_1 {
+		rank=same
+		"alice-panek"
+		"amelia-misso"
+		"anna-richard-grandchild"
+		"bradley-klotzbach"
+		"carson-gardner"
+		"colson-richard-grandchild"
+		"dudley-panek"
+		"elizabeth-jayne-klotzbach"
+		"ellie-panek"
+		"eulalie-panek"
+		"grace-richard-grandchild"
+		"grady-panek"
+		"hannah-richard-grandchild"
+		"jaiden-richard-grandchild"
+		"juliana-anna-greatgrandchild"
+		"karalyn-klotzbach"
+		"lena-richard-grandchild"
+		"lydia-richard-grandchild"
+		"madelyn-richard-grandchild"
+		"preston-panek"
+		"preston-richard-grandchild"
+		"sadie-richard-grandchild"
+		"sophia-anna-greatgrandchild"
+	}
+	"abijah-lewis" -> "lewis-blissett" [color="#778697" constraint=false dir=none id="line-0" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/lewis-blissett/abijah-lewis: Membership only; documented; " xlabel=""]
+	"abijah-lewis" -> "pauline-lewis" [color="#227D6A" constraint=true dir=none id="line-1" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/31: parent-child; transcription-supported; S64,S67,S71" xlabel=""]
+	"alan-miller" -> "susie-miller" [color="#665987" constraint=false dir=none id="line-2" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/152: listed companion; documented; S87" xlabel=named]
+	"alan-miller" -> "richard-miller" [color="#4668A2" constraint=false dir=none id="line-165" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/154: sibling; documented; S87" xlabel=""]
+	"alan-panek" -> "guinevere-panek" [color="#665987" constraint=false dir=none id="line-3" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/198: listed companion; documented; S88" xlabel=named]
+	"albert-panek-brother" -> "john-francis-panek" [color="#4668A2" constraint=false dir=none id="line-105" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/177: sibling; documented; S88" xlabel=""]
+	"albert-panek-sr" -> "john-francis-panek" [color="#227D6A" constraint=true dir=none id="line-4" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/216: parent-child; documented; S88" xlabel=""]
+	"andrew-fackler" -> "gina-yaskivich" [color="#665987" constraint=false dir=none id="line-5" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/130: listed companion; documented; S10" xlabel=named]
+	"ann-hile" -> "lewis-hile" [color="#778697" constraint=false dir=none id="line-6" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/lewis-hile/ann-hile: Membership only; documented; " xlabel=""]
+	"ann-hile" -> "abijah-lewis" [color="#227D6A" constraint=true dir=none id="line-7" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/34: parent-child; transcription-supported; S66" xlabel=""]
+	anna -> "joseph-piazza-sr" [color="#665987" constraint=false dir=none id="line-8" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/133: spouse; documented; S04" xlabel=spouse]
+	anna -> "sandra-messina" [color="#227D6A" constraint=true dir=none id="line-9" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/134: parent-child; documented; S04" xlabel=""]
+	anna -> "joseph-piazza-jr" [color="#227D6A" constraint=true dir=none id="line-10" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/136: parent-child; documented; S04" xlabel=""]
+	anna -> "stephen-piazza" [color="#227D6A" constraint=true dir=none id="line-11" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/138: parent-child; documented; S04" xlabel=""]
+	anna -> "layout-descendants-0" [color="#227D6A" constraint=true dir=none id="line-270" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/140: grandparent-grandchild; documented; S04
+studies/network-overrides.json#extra_edges/141: grandparent-grandchild; documented; S04
+studies/network-overrides.json#extra_edges/142: grandparent-grandchild; documented; S04
+studies/network-overrides.json#extra_edges/143: grandparent-grandchild; documented; S04
+studies/network-overrides.json#extra_edges/144: grandparent-grandchild; documented; S04" xlabel=""]
+	anna -> "layout-descendants-1" [color="#227D6A" constraint=true dir=none id="line-276" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/145: great-grandparent-great-grandchild; documented; S04
+studies/network-overrides.json#extra_edges/146: great-grandparent-great-grandchild; documented; S04" xlabel=""]
+	"anna-panek-sister" -> "john-francis-panek" [color="#4668A2" constraint=false dir=none id="line-107" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/179: sibling; documented; S88" xlabel=""]
+	"anna-polak" -> "john-francis-panek" [color="#227D6A" constraint=true dir=none id="line-12" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/217: parent-child; documented; S88" xlabel=""]
+	"antina-paolini" -> "misso-paolini" [color="#778697" constraint=false dir=none id="line-13" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/misso-paolini/antina-paolini: Membership only; documented; " xlabel=""]
+	"arthur-barry" -> "barry-plummer" [color="#778697" constraint=false dir=none id="line-14" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-plummer/arthur-barry: Membership only; documented; " xlabel=""]
+	"arthur-barry" -> "ivan-barry" [color="#227D6A" constraint=true dir=none id="line-15" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/23: parent-child; transcription-supported; S63,S64" xlabel=""]
+	"augusta-lindke" -> "william-cook-household" [color="#778697" constraint=false dir=none id="line-16" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/william-cook-household/augusta-lindke: Membership only; documented; " xlabel=""]
+	"augusta-lindke" -> "mary-cook" [color="#227D6A" constraint=true dir=none id="line-17" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/20: parent-child; transcription-supported; S51,S52" xlabel=""]
+	"barbara-shuler" -> "peter-panek" [color="#227D6A" constraint=true dir=none id="line-18" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/168: parent-child; documented; S88" xlabel=""]
+	"barbara-shuler" -> "james-panek" [color="#227D6A" constraint=true dir=none id="line-19" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/170: parent-child; documented; S88" xlabel=""]
+	"barbara-shuler" -> "todd-panek" [color="#227D6A" constraint=true dir=none id="line-20" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/172: parent-child; documented; S88" xlabel=""]
+	"barbara-shuler" -> "john-francis-panek" [color="#665987" constraint=false dir=none id="line-100" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/166: spouse; documented; S88" xlabel=spouse]
+	"ben-cooper" -> "amanda-cooper" [color="#665987" constraint=false dir=none id="line-21" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/95: listed companion; documented; S38" xlabel=named]
+	"bethany-ricci" -> "brandon-ricci" [color="#665987" constraint=false dir=none id="line-22" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/97: listed companion; documented; S38" xlabel=named]
+	"beverly-fackler" -> "james-f" [color="#665987" constraint=false dir=none id="line-82" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/126: spouse; documented; S10" xlabel=spouse]
+	bonnie -> "judy-maines" [color="#4668A2" constraint=false dir=none id="line-23" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/103: sibling; documented; S09,S10" xlabel=""]
+	bonnie -> "edward-fackler-later" [color="#4668A2" constraint=false dir=none id="line-24" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/106: sibling; documented; S09,S10" xlabel=""]
+	bonnie -> "roger-fackler" [color="#4668A2" constraint=false dir=none id="line-25" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/109: sibling; documented; S09,S10" xlabel=""]
+	bonnie -> "jason-stremich" [color="#227D6A" constraint=true dir=none id="line-26" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/114: parent-child; documented; S09" xlabel=""]
+	bonnie -> "jennifer-ratajczak" [color="#227D6A" constraint=true dir=none id="line-27" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/115: parent-child; documented; S09" xlabel=""]
+	bonnie -> "scott-stremich" [color="#227D6A" constraint=true dir=none id="line-28" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/116: parent-child; documented; S09" xlabel=""]
+	bonnie -> "spence-stremich" [color="#665987" constraint=false dir=none id="line-29" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/125: listed companion; documented; S11" xlabel=named]
+	bonnie -> "layout-descendants-2" [color="#227D6A" constraint=true dir=none id="line-279" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/119: grandparent-grandchild; documented; S09
+studies/network-overrides.json#extra_edges/120: grandparent-grandchild; documented; S09
+studies/network-overrides.json#extra_edges/121: grandparent-grandchild; documented; S09
+studies/network-overrides.json#extra_edges/122: grandparent-grandchild; documented; S09
+studies/network-overrides.json#extra_edges/123: grandparent-grandchild; documented; S09
+studies/network-overrides.json#extra_edges/124: grandparent-grandchild; documented; S09" xlabel=""]
+	"catherine-lewis" -> "lewis-earlier" [color="#778697" constraint=false dir=none id="line-30" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/lewis-earlier/catherine-lewis: Membership only; documented; " xlabel=""]
+	"catherine-lewis" -> "walter-lewis" [color="#227D6A" constraint=true dir=none id="line-31" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/36: parent-child; transcription-supported; S66" xlabel=""]
+	"charles-blissett" -> "blissett-talbot" [color="#778697" constraint=false dir=none id="line-32" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/blissett-talbot/charles-blissett: Membership only; documented; " xlabel=""]
+	"charles-blissett" -> "harriet-blissett" [color="#A87634" constraint=true dir=none id="line-33" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/39: parent-child; unresolved; S67,S73,S74" xlabel=""]
+	"charles-dayworker" -> "dayworker-household" [color="#778697" constraint=false dir=none id="line-34" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/dayworker-household/charles-dayworker: Membership only; documented; " xlabel=""]
+	"charles-dayworker" -> "elizabeth-dayworker" [color="#227D6A" constraint=true dir=none id="line-35" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/21: parent-child; transcription-supported; S33,S52
+studies/fackler-leads/relationships.json#edges/6: reported father; transcription-supported; S33" xlabel=""]
+	"christopher-panek" -> "kim-panek" [color="#665987" constraint=false dir=none id="line-36" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/197: listed companion; documented; S88" xlabel=named]
+	"clement-allis" -> "clement-allis-household" [color="#778697" constraint=false dir=none id="line-37" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/clement-allis-household/clement-allis: Membership only; documented; " xlabel=""]
+	"colleen-lathrop" -> "jason-lathrop" [color="#665987" constraint=false dir=none id="line-38" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/64: listed companion; documented; S03" xlabel=named]
+	"courtney-kleinbach" -> "derek-kleinbach" [color="#665987" constraint=false dir=none id="line-39" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/98: listed companion; documented; S38" xlabel=named]
+	"david-g-pratt" -> "john-m-doyle" [color="#4668A2" constraint=false dir=none id="line-40" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/45: recorded brother-in-law; transcription-supported; S68" xlabel=""]
+	"david-g-pratt" -> "frances-e-doyle" [color="#A87634" constraint=false dir=none id="line-41" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/46: possible sibling; unresolved; S68" xlabel=""]
+	"dorothy-allen" -> "bernard-allen" [color="#665987" constraint=false dir=none id="line-42" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/186: listed companion; documented; S88" xlabel=named]
+	"dorothy-allen" -> "john-francis-panek" [color="#4668A2" constraint=false dir=none id="line-111" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/183: sibling; documented; S88" xlabel=""]
+	"doyle-start" -> "tree-proband" [color="#A87634" constraint=true dir=none id="line-43" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/14: parent-child; family-reported; " xlabel=""]
+	"earl-james-doyle" -> "doyle-start" [color="#A87634" constraint=true dir=none id="line-44" minlen=1 style=dashed tooltip="family.json#branches/paternal-doyle/people/doyle-start: Ancestry layout; family-reported; " xlabel=""]
+	"earl-james-doyle" -> "janet-barry" [color="#665987" constraint=false dir=none id="line-45" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/15: spouse; documented; S38" xlabel=spouse]
+	"edward-fackler-later" -> "diane-fackler" [color="#665987" constraint=false dir=none id="line-46" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/112: listed companion; documented; S09,S10" xlabel=named]
+	"edward-fackler-later" -> "grandmother-link" [color="#4668A2" constraint=false dir=none id="line-59" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/105: sibling; documented; S09,S10" xlabel=""]
+	"edward-fackler-later" -> "james-f" [color="#4668A2" constraint=false dir=none id="line-80" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/107: sibling; documented; S09,S10" xlabel=""]
+	"elijah-allis" -> "thomas-allis" [color="#A87634" constraint=true dir=none id="line-47" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/11: possible parent of Thomas; unresolved; " xlabel=""]
+	"elizabeth-allis" -> "thomas-allis-household" [color="#778697" constraint=false dir=none id="line-48" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/thomas-allis-household/elizabeth-allis: Membership only; documented; " xlabel=""]
+	"elizabeth-dayworker" -> "leonard-household" [color="#778697" constraint=false dir=none id="line-49" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/leonard-household/elizabeth-dayworker: Membership only; documented; " xlabel=""]
+	"elizabeth-dayworker" -> leonard [color="#665987" constraint=false dir=none id="line-132" minlen=1 style=solid tooltip="studies/fackler-leads/relationships.json#edges/5: marriage 1891; transcription-supported; S32,S33" xlabel=spouse]
+	"elizabeth-older" -> "fackler-sr-household" [color="#778697" constraint=false dir=none id="line-50" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/fackler-sr-household/elizabeth-older: Membership only; documented; " xlabel=""]
+	"erica-gardner" -> "matt-gardner" [color="#665987" constraint=false dir=none id="line-51" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/78: listed companion; documented; S03" xlabel=named]
+	"erica-gardner" -> "tree-proband" [color="#A87634" constraint=false dir=none id="line-196" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/70: cousin; family-reported; S86" xlabel=""]
+	"florence-rodon" -> "richard-rodon" [color="#665987" constraint=false dir=none id="line-52" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/188: listed companion; documented; S88" xlabel=named]
+	"florence-rodon" -> "john-francis-panek" [color="#4668A2" constraint=false dir=none id="line-113" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/185: sibling; documented; S88" xlabel=""]
+	"frances-e-doyle" -> "doyle-parents" [color="#778697" constraint=false dir=none id="line-53" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/doyle-parents/frances-e-doyle: Membership only; documented; " xlabel=""]
+	"frances-father" -> "frances-e-doyle" [color="#A87634" constraint=true dir=none id="line-54" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/10: reported father; unresolved; " xlabel=""]
+	"francis-blissett" -> "blissett-tilling" [color="#778697" constraint=false dir=none id="line-55" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/blissett-tilling/francis-blissett: Membership only; documented; " xlabel=""]
+	"francis-blissett" -> "charles-blissett" [color="#A87634" constraint=true dir=none id="line-56" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/41: parent-child; unresolved; S75,S76" xlabel=""]
+	"frank-panek" -> "john-francis-panek" [color="#4668A2" constraint=false dir=none id="line-104" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/176: sibling; documented; S88" xlabel=""]
+	"grandmother-link" -> "maternal-link" [color="#A87634" constraint=true dir=none id="line-57" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/9: parent-child; family-reported; " xlabel=""]
+	"grandmother-link" -> "judy-maines" [color="#4668A2" constraint=false dir=none id="line-58" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/102: sibling; documented; S09,S10" xlabel=""]
+	"grandmother-link" -> "roger-fackler" [color="#4668A2" constraint=false dir=none id="line-60" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/108: sibling; documented; S09,S10" xlabel=""]
+	"grandmother-link" -> roger [color="#665987" constraint=false dir=none id="line-170" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/8: spouse; documented; " xlabel=spouse]
+	"hannah-fisher" -> "dayworker-household" [color="#778697" constraint=false dir=none id="line-61" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/dayworker-household/hannah-fisher: Membership only; documented; " xlabel=""]
+	"hannah-fisher" -> "elizabeth-dayworker" [color="#227D6A" constraint=true dir=none id="line-62" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/22: parent-child; transcription-supported; S33,S52
+studies/fackler-leads/relationships.json#edges/7: reported mother; transcription-supported; S33" xlabel=""]
+	"hannah-talbot" -> "blissett-talbot" [color="#778697" constraint=false dir=none id="line-63" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/blissett-talbot/hannah-talbot: Membership only; documented; " xlabel=""]
+	"hannah-talbot" -> "harriet-blissett" [color="#A87634" constraint=true dir=none id="line-64" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/40: parent-child; unresolved; S67,S73,S74" xlabel=""]
+	"hannah-tilling" -> "blissett-tilling" [color="#778697" constraint=false dir=none id="line-65" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/blissett-tilling/hannah-tilling: Membership only; documented; " xlabel=""]
+	"hannah-tilling" -> "charles-blissett" [color="#A87634" constraint=true dir=none id="line-66" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/42: parent-child; unresolved; S75,S76" xlabel=""]
+	"harriet-blissett" -> "lewis-blissett" [color="#778697" constraint=false dir=none id="line-67" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/lewis-blissett/harriet-blissett: Membership only; documented; " xlabel=""]
+	"harriet-blissett" -> "pauline-lewis" [color="#227D6A" constraint=true dir=none id="line-68" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/32: parent-child; transcription-supported; S64,S67,S71" xlabel=""]
+	"hettie-coy" -> "oliver-allis-household" [color="#778697" constraint=false dir=none id="line-69" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/oliver-allis-household/hettie-coy: Membership only; documented; " xlabel=""]
+	"hezekiah-bullock" -> "patience-irons" [color="#A87634" constraint=false dir=none id="line-70" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/7: spouse; unresolved; S83,S85" xlabel=spouse]
+	"hezekiah-bullock" -> "martha-bullock" [color="#227D6A" constraint=true dir=none id="line-71" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/43: parent-child; transcription-supported; S65" xlabel=""]
+	"ida-mead" -> "clement-allis-household" [color="#778697" constraint=false dir=none id="line-72" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/clement-allis-household/ida-mead: Membership only; documented; " xlabel=""]
+	"ishiah-lewis" -> "lewis-earlier" [color="#778697" constraint=false dir=none id="line-73" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/lewis-earlier/ishiah-lewis: Membership only; documented; " xlabel=""]
+	"ishiah-lewis" -> "walter-lewis" [color="#227D6A" constraint=true dir=none id="line-74" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/35: parent-child; transcription-supported; S66" xlabel=""]
+	"ivan-barry" -> "barry-lewis" [color="#778697" constraint=false dir=none id="line-75" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-lewis/ivan-barry: Membership only; documented; " xlabel=""]
+	"j-arthur-elson" -> leonard [color="#227D6A" constraint=false dir=none id="line-133" minlen=1 style=solid tooltip="studies/fackler-leads/relationships.json#edges/14: nephew in household; transcription-supported; S49" xlabel=household]
+	"james-allis" -> "james-allis-household" [color="#778697" constraint=false dir=none id="line-76" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/james-allis-household/james-allis: Membership only; documented; " xlabel=""]
+	"james-barry-1799" -> "barry-bullock" [color="#778697" constraint=false dir=none id="line-77" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-bullock/james-barry-1799: Membership only; documented; " xlabel=""]
+	"james-barry-1799" -> "wesley-barry" [color="#227D6A" constraint=true dir=none id="line-78" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/27: parent-child; transcription-supported; S65" xlabel=""]
+	"james-f" -> "judy-maines" [color="#4668A2" constraint=false dir=none id="line-79" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/104: sibling; documented; S09,S10" xlabel=""]
+	"james-f" -> "roger-fackler" [color="#4668A2" constraint=false dir=none id="line-81" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/110: sibling; documented; S09,S10" xlabel=""]
+	"james-f" -> "tim-fackler" [color="#227D6A" constraint=true dir=none id="line-83" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/127: parent-child; documented; S10" xlabel=""]
+	"james-f" -> "andrew-fackler" [color="#227D6A" constraint=true dir=none id="line-84" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/128: parent-child; documented; S10" xlabel=""]
+	"james-f" -> "layout-descendants-3" [color="#227D6A" constraint=true dir=none id="line-286" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/131: grandparent-grandchild; documented; S10
+studies/network-overrides.json#extra_edges/132: grandparent-grandchild; documented; S10" xlabel=""]
+	"james-panek" -> "kerry-panek" [color="#665987" constraint=false dir=none id="line-85" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/174: listed companion; documented; S88" xlabel=named]
+	"james-talbot" -> "hannah-talbot" [color="#A87634" constraint=true dir=none id="line-86" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/44: parent-child; unresolved; S75,S76" xlabel=""]
+	"james-wooldridge-sr" -> "janet-barry" [color="#665987" constraint=false dir=none id="line-89" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/86: spouse; documented; S38" xlabel=spouse]
+	"janet-barry" -> "doyle-start" [color="#227D6A" constraint=true dir=none id="line-87" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/16: parent-child; documented; S38" xlabel=""]
+	"janet-barry" -> "john-doyle-uncle" [color="#227D6A" constraint=true dir=none id="line-88" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/83: parent-child; documented; S38" xlabel=""]
+	"janet-barry" -> "kathy-gabby" [color="#4668A2" constraint=false dir=none id="line-90" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/99: sibling; documented; S38" xlabel=""]
+	"janet-barry" -> "ronnie-barry" [color="#4668A2" constraint=false dir=none id="line-91" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/100: sibling; documented; S38" xlabel=""]
+	"janet-barry" -> "layout-descendants-4" [color="#227D6A" constraint=true dir=none id="line-289" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/49: grandparent-grandchild; documented; S38
+studies/network-overrides.json#extra_edges/52: grandparent-grandchild; documented; S38
+studies/network-overrides.json#extra_edges/55: grandparent-grandchild; documented; S38" xlabel=""]
+	"janet-barry" -> "layout-descendants-5" [color="#227D6A" constraint=true dir=none id="line-293" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/87: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/88: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/89: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/90: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/91: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/92: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/93: listed grandchild; documented; S38
+studies/network-overrides.json#extra_edges/94: listed grandchild; documented; S38" xlabel=""]
+	"jason-stremich" -> "jennifer-rose" [color="#665987" constraint=false dir=none id="line-92" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/117: listed companion; documented; S09" xlabel=named]
+	"jeanette-aber" -> "barry-aber" [color="#778697" constraint=false dir=none id="line-93" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-aber/jeanette-aber: Membership only; documented; " xlabel=""]
+	"jeanette-aber" -> "arthur-barry" [color="#227D6A" constraint=true dir=none id="line-94" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/26: parent-child; transcription-supported; S64,S65,S72" xlabel=""]
+	"jennifer-ratajczak" -> "raymond-ratajczak" [color="#665987" constraint=false dir=none id="line-95" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/118: listed companion; documented; S09" xlabel=named]
+	"jesse-miller" -> "richard-miller" [color="#227D6A" constraint=true dir=none id="line-96" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/214: parent-child; documented; S87" xlabel=""]
+	"jillian-doyle" -> "tree-proband" [color="#A87634" constraint=false dir=none id="line-192" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/53: sibling; family-reported; S86" xlabel=""]
+	"john-1903" -> "john-p-1903" [color="#227D6A" constraint=false dir=none id="line-97" minlen=1 style=solid tooltip="studies/fackler-leads/relationships.json#edges/8: shared address 1903; documented; S30" xlabel="co-resident"]
+	"john-doyle-uncle" -> "stephanie-doyle" [color="#665987" constraint=false dir=none id="line-98" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/85: listed companion; documented; S38" xlabel=named]
+	"john-fackler" -> "fackler-allis" [color="#778697" constraint=false dir=none id="line-99" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/fackler-allis/john-fackler: Membership only; documented; " xlabel=""]
+	"john-francis-panek" -> "peter-panek" [color="#227D6A" constraint=true dir=none id="line-101" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/167: parent-child; documented; S88" xlabel=""]
+	"john-francis-panek" -> "james-panek" [color="#227D6A" constraint=true dir=none id="line-102" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/169: parent-child; documented; S88" xlabel=""]
+	"john-francis-panek" -> "todd-panek" [color="#227D6A" constraint=true dir=none id="line-103" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/171: parent-child; documented; S88" xlabel=""]
+	"john-francis-panek" -> "josephine-panek" [color="#4668A2" constraint=false dir=none id="line-106" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/178: sibling; documented; S88" xlabel=""]
+	"john-francis-panek" -> "nellie-panek" [color="#4668A2" constraint=false dir=none id="line-108" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/180: sibling; documented; S88" xlabel=""]
+	"john-francis-panek" -> "mary-sumeriski" [color="#4668A2" constraint=false dir=none id="line-109" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/181: sibling; documented; S88" xlabel=""]
+	"john-francis-panek" -> "julia-gabriel" [color="#4668A2" constraint=false dir=none id="line-110" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/182: sibling; documented; S88" xlabel=""]
+	"john-francis-panek" -> "susan-coffey" [color="#4668A2" constraint=false dir=none id="line-112" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/184: sibling; documented; S88" xlabel=""]
+	"john-francis-panek" -> "layout-descendants-6" [color="#227D6A" constraint=true dir=none id="line-302" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/189: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/190: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/191: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/192: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/193: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/194: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/195: grandparent-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/218: grandparent-grandchild; documented; S88" xlabel=""]
+	"john-francis-panek" -> "layout-descendants-7" [color="#227D6A" constraint=true dir=none id="line-311" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/202: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/203: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/204: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/205: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/206: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/207: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/208: great-grandparent-great-grandchild; documented; S88
+studies/network-overrides.json#extra_edges/209: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"john-m-doyle" -> "doyle-parents" [color="#778697" constraint=false dir=none id="line-114" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/doyle-parents/john-m-doyle: Membership only; documented; " xlabel=""]
+	"john-misso" -> "misso-paolini" [color="#778697" constraint=false dir=none id="line-115" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/misso-paolini/john-misso: Membership only; documented; " xlabel=""]
+	"john-p-1903" -> "jonathan-jr" [color="#A87634" constraint=false dir=none id="line-116" minlen=1 style=dashed tooltip="studies/fackler-leads/relationships.json#edges/9: possible same person; unresolved; S30,S32" xlabel="identity?"]
+	"jonathan-jr" -> "fackler-jr-household" [color="#778697" constraint=false dir=none id="line-117" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/fackler-jr-household/jonathan-jr: Membership only; documented; " xlabel=""]
+	"jonathan-jr" -> "john-fackler" [color="#227D6A" constraint=true dir=none id="line-118" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/17: parent-child; transcription-supported; S48,S50,S52
+studies/fackler-leads/relationships.json#edges/10: reported parent; transcription-supported; S48,S50,S52" xlabel=""]
+	"jonathan-jr" -> "mary-cook" [color="#665987" constraint=false dir=none id="line-119" minlen=1 style=solid tooltip="studies/fackler-leads/relationships.json#edges/4: marriage 1903; transcription-supported; S32" xlabel=spouse]
+	"jonathan-sr" -> "fackler-sr-household" [color="#778697" constraint=false dir=none id="line-120" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr: Membership only; documented; " xlabel=""]
+	"joseph-hile" -> "hile-tucker" [color="#778697" constraint=false dir=none id="line-121" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/hile-tucker/joseph-hile: Membership only; documented; " xlabel=""]
+	"joseph-hile" -> "ann-hile" [color="#227D6A" constraint=true dir=none id="line-122" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/37: parent-child; transcription-supported; S66" xlabel=""]
+	"joseph-piazza-sr" -> "sandra-messina" [color="#227D6A" constraint=true dir=none id="line-123" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/135: parent-child; documented; S04" xlabel=""]
+	"joseph-piazza-sr" -> "joseph-piazza-jr" [color="#227D6A" constraint=true dir=none id="line-124" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/137: parent-child; documented; S04" xlabel=""]
+	"joseph-piazza-sr" -> "stephen-piazza" [color="#227D6A" constraint=true dir=none id="line-125" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/139: parent-child; documented; S04" xlabel=""]
+	"josh-misso" -> "tree-proband" [color="#A87634" constraint=false dir=none id="line-195" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/68: cousin; family-reported; S86" xlabel=""]
+	"judy-maines" -> "jack-maines" [color="#665987" constraint=false dir=none id="line-126" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/111: listed companion; documented; S09,S10" xlabel=named]
+	"kaitlyn-panek" -> "philip-panek" [color="#665987" constraint=false dir=none id="line-127" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/76: listed companion; documented; S03,S87,S88" xlabel=named]
+	"kathryn-klotzbach" -> "ryan-klotzbach" [color="#665987" constraint=false dir=none id="line-128" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/199: listed companion; documented; S88" xlabel=named]
+	"kevin-miller" -> "christine-miller" [color="#665987" constraint=false dir=none id="line-129" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/153: listed companion; documented; S87" xlabel=named]
+	"kevin-miller" -> "richard-miller" [color="#4668A2" constraint=false dir=none id="line-166" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/155: sibling; documented; S87" xlabel=""]
+	"kristin-will" -> "sean-maher" [color="#665987" constraint=false dir=none id="line-130" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/201: listed companion; documented; S88" xlabel=named]
+	leonard -> "leonard-household" [color="#778697" constraint=false dir=none id="line-131" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/leonard-household/leonard: Membership only; documented; " xlabel=""]
+	"lillian-plummer" -> "barry-plummer" [color="#778697" constraint=false dir=none id="line-134" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-plummer/lillian-plummer: Membership only; documented; " xlabel=""]
+	"lillian-plummer" -> "ivan-barry" [color="#227D6A" constraint=true dir=none id="line-135" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/24: parent-child; transcription-supported; S63,S64" xlabel=""]
+	"lindsey-doyle" -> "jeff-rybicki" [color="#665987" constraint=false dir=none id="line-136" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/79: listed companion; documented; S03" xlabel=named]
+	"lindsey-doyle" -> "tree-proband" [color="#A87634" constraint=false dir=none id="line-190" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/47: sibling; family-reported; S86" xlabel=""]
+	"lorenzo-aber" -> "aber-household" [color="#778697" constraint=false dir=none id="line-137" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/aber-household/lorenzo-aber: Membership only; documented; " xlabel=""]
+	"lorenzo-aber" -> "george-n-aber" [color="#A87634" constraint=true dir=none id="line-138" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/0: parent-child; unresolved; S65,S80,S82" xlabel=""]
+	"lorenzo-aber" -> "daniel-ganson-aber" [color="#A87634" constraint=true dir=none id="line-139" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/2: parent-child; unresolved; S65,S80,S82" xlabel=""]
+	"lorenzo-aber" -> "wesley-alpheus-aber" [color="#A87634" constraint=true dir=none id="line-140" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/4: parent-child; unresolved; S65,S80,S82" xlabel=""]
+	"lorenzo-aber" -> "jeanette-aber" [color="#227D6A" constraint=true dir=none id="line-141" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/29: parent-child; transcription-supported; S65" xlabel=""]
+	"lydia-ann-aber" -> "aber-household" [color="#778697" constraint=false dir=none id="line-142" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/aber-household/lydia-ann-aber: Membership only; documented; " xlabel=""]
+	"lydia-ann-aber" -> "george-n-aber" [color="#A87634" constraint=true dir=none id="line-143" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/1: parent-child; unresolved; S65,S80,S82" xlabel=""]
+	"lydia-ann-aber" -> "daniel-ganson-aber" [color="#A87634" constraint=true dir=none id="line-144" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/3: parent-child; unresolved; S65,S80,S82" xlabel=""]
+	"lydia-ann-aber" -> "wesley-alpheus-aber" [color="#A87634" constraint=true dir=none id="line-145" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/5: parent-child; unresolved; S65,S80,S82" xlabel=""]
+	"lydia-ann-aber" -> "jeanette-aber" [color="#227D6A" constraint=true dir=none id="line-146" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/30: parent-child; transcription-supported; S65" xlabel=""]
+	"lydia-warren" -> "thomas-allis" [color="#A87634" constraint=true dir=none id="line-147" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/12: possible parent of Thomas; unresolved; " xlabel=""]
+	"marriet-tucker" -> "hile-tucker" [color="#778697" constraint=false dir=none id="line-148" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/hile-tucker/marriet-tucker: Membership only; documented; " xlabel=""]
+	"marriet-tucker" -> "ann-hile" [color="#227D6A" constraint=true dir=none id="line-149" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/38: parent-child; transcription-supported; S66" xlabel=""]
+	"martha-bullock" -> "barry-bullock" [color="#778697" constraint=false dir=none id="line-150" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-bullock/martha-bullock: Membership only; documented; " xlabel=""]
+	"martha-bullock" -> "wesley-barry" [color="#227D6A" constraint=true dir=none id="line-151" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/28: parent-child; transcription-supported; S65" xlabel=""]
+	"mary-cook" -> "fackler-jr-household" [color="#778697" constraint=false dir=none id="line-152" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/fackler-jr-household/mary-cook: Membership only; documented; " xlabel=""]
+	"mary-cook" -> "john-fackler" [color="#227D6A" constraint=true dir=none id="line-153" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/18: parent-child; transcription-supported; S50,S52
+studies/fackler-leads/relationships.json#edges/11: reported parent; transcription-supported; S50,S52" xlabel=""]
+	"maternal-link" -> "tree-proband" [color="#A87634" constraint=true dir=none id="line-154" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/13: parent-child; family-reported; " xlabel=""]
+	"matthew-panek" -> "jessica-panek" [color="#665987" constraint=false dir=none id="line-155" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/200: listed companion; documented; S88" xlabel=named]
+	"mildred-robertson" -> "richard-miller" [color="#227D6A" constraint=true dir=none id="line-156" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/215: parent-child; documented; S87" xlabel=""]
+	"oliver-allis" -> "oliver-allis-household" [color="#778697" constraint=false dir=none id="line-157" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/oliver-allis-household/oliver-allis: Membership only; documented; " xlabel=""]
+	"patience-irons" -> "martha-bullock" [color="#A87634" constraint=true dir=none id="line-158" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/6: parent-child; unresolved; S83" xlabel=""]
+	"pauline-lewis" -> "barry-lewis" [color="#778697" constraint=false dir=none id="line-159" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-lewis/pauline-lewis: Membership only; documented; " xlabel=""]
+	"pearl-allis" -> "fackler-allis" [color="#778697" constraint=false dir=none id="line-160" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/fackler-allis/pearl-allis: Membership only; documented; " xlabel=""]
+	"peter-panek" -> "lorijean-panek" [color="#665987" constraint=false dir=none id="line-161" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/173: listed companion; documented; S88" xlabel=named]
+	"richard-miller" -> "rebecca-grillo" [color="#227D6A" constraint=true dir=none id="line-162" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/147: parent-child; documented; S87" xlabel=""]
+	"richard-miller" -> "paula-miller" [color="#227D6A" constraint=true dir=none id="line-163" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/148: parent-child; documented; S87" xlabel=""]
+	"richard-miller" -> "steven-miller" [color="#227D6A" constraint=true dir=none id="line-164" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/149: parent-child; documented; S87" xlabel=""]
+	"richard-miller" -> "kaitlyn-panek" [color="#227D6A" constraint=true dir=none id="line-167" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/210: parent-child; documented; S87" xlabel=""]
+	"richard-miller" -> "scott-miller" [color="#227D6A" constraint=true dir=none id="line-168" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/211: parent-child; documented; S87" xlabel=""]
+	"richard-miller" -> "layout-descendants-8" [color="#227D6A" constraint=true dir=none id="line-320" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/156: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/157: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/158: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/159: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/160: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/161: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/162: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/163: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/164: grandparent-grandchild; documented; S87
+studies/network-overrides.json#extra_edges/165: grandparent-grandchild; documented; S87" xlabel=""]
+	roger -> "maternal-link" [color="#A87634" constraint=true dir=none id="line-169" minlen=1 style=dashed tooltip="family.json#branches/maternal-misso-paolini/people/maternal-link: Ancestry layout; family-reported; " xlabel=""]
+	roger -> "sharon-miller" [color="#227D6A" constraint=true dir=none id="line-171" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/56: parent-child; documented; S03,S86" xlabel=""]
+	roger -> "roger-misso-ii" [color="#227D6A" constraint=true dir=none id="line-172" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/59: parent-child; documented; S03,S86" xlabel=""]
+	roger -> "colleen-lathrop" [color="#227D6A" constraint=true dir=none id="line-173" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/62: parent-child; documented; S03" xlabel=""]
+	roger -> "layout-descendants-9" [color="#227D6A" constraint=true dir=none id="line-331" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/48: grandparent-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/51: grandparent-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/54: grandparent-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/69: grandparent-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/71: grandparent-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/74: grandparent-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/75: grandparent-grandchild; documented; S03" xlabel=""]
+	roger -> "layout-descendants-10" [color="#227D6A" constraint=true dir=none id="line-339" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/80: great-grandparent-great-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/81: great-grandparent-great-grandchild; documented; S03
+studies/network-overrides.json#extra_edges/82: great-grandparent-great-grandchild; documented; S03" xlabel=""]
+	"roger-fackler" -> "marilyn-fackler" [color="#665987" constraint=false dir=none id="line-174" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/113: listed companion; documented; S09,S10" xlabel=named]
+	"roger-misso-ii" -> "sandra-misso" [color="#665987" constraint=false dir=none id="line-175" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/61: listed companion; documented; S03" xlabel=named]
+	"roger-misso-ii" -> "roger-misso-iii" [color="#A87634" constraint=true dir=none id="line-176" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/65: parent-child; family-reported; S86" xlabel=""]
+	"roger-misso-iii" -> "christy-misso" [color="#665987" constraint=false dir=none id="line-177" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/77: listed companion; documented; S03" xlabel=named]
+	"roger-misso-iii" -> "tree-proband" [color="#A87634" constraint=false dir=none id="line-194" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/66: cousin; family-reported; S86" xlabel=""]
+	"ronnie-barry" -> "mary-barry" [color="#665987" constraint=false dir=none id="line-178" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/101: listed companion; documented; S38" xlabel=named]
+	"sarah-wheeler" -> "james-allis-household" [color="#778697" constraint=false dir=none id="line-179" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/james-allis-household/sarah-wheeler: Membership only; documented; " xlabel=""]
+	"scott-miller" -> "megan-miller" [color="#665987" constraint=false dir=none id="line-180" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/151: listed companion; documented; S87" xlabel=named]
+	"serena-doyle" -> "tree-proband" [color="#A87634" constraint=false dir=none id="line-191" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/50: sibling; family-reported; S86" xlabel=""]
+	"shane-cooper" -> "emily-cooper" [color="#665987" constraint=false dir=none id="line-181" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/96: listed companion; documented; S38" xlabel=named]
+	"sharon-miller" -> "kaitlyn-panek" [color="#A87634" constraint=true dir=none id="line-182" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/212: possible parent-child; unresolved; S03,S87" xlabel=""]
+	"sharon-miller" -> "scott-miller" [color="#A87634" constraint=true dir=none id="line-183" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/213: possible parent-child; unresolved; S03,S87" xlabel=""]
+	"shaun-panek" -> "michele-panek" [color="#665987" constraint=false dir=none id="line-184" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/196: listed companion; documented; S88" xlabel=named]
+	"steven-miller" -> "carla-miller" [color="#665987" constraint=false dir=none id="line-185" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/150: listed companion; documented; S87" xlabel=named]
+	"susan-coffey" -> "jack-coffey" [color="#665987" constraint=false dir=none id="line-186" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/187: listed companion; documented; S88" xlabel=named]
+	"thomas-allis" -> "thomas-allis-household" [color="#778697" constraint=false dir=none id="line-187" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/thomas-allis-household/thomas-allis: Membership only; documented; " xlabel=""]
+	"tim-fackler" -> "bethany-bentivegna" [color="#665987" constraint=false dir=none id="line-188" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/129: listed companion; documented; S10" xlabel=named]
+	"todd-panek" -> "gary-will" [color="#665987" constraint=false dir=none id="line-189" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/175: listed companion; documented; S88" xlabel=named]
+	"tree-proband" -> "sharon-miller" [color="#A87634" constraint=false dir=none id="line-193" minlen=1 style=dashed tooltip="studies/network-overrides.json#extra_edges/58: niece-aunt; family-reported; S86" xlabel="niece-aunt"]
+	"walter-lewis" -> "lewis-hile" [color="#778697" constraint=false dir=none id="line-197" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/lewis-hile/walter-lewis: Membership only; documented; " xlabel=""]
+	"walter-lewis" -> "abijah-lewis" [color="#227D6A" constraint=true dir=none id="line-198" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/33: parent-child; transcription-supported; S66,S71" xlabel=""]
+	"wesley-barry" -> "barry-aber" [color="#778697" constraint=false dir=none id="line-199" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/barry-aber/wesley-barry: Membership only; documented; " xlabel=""]
+	"wesley-barry" -> "arthur-barry" [color="#227D6A" constraint=true dir=none id="line-200" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/25: parent-child; transcription-supported; S64,S65,S72" xlabel=""]
+	"william-cook" -> "william-cook-household" [color="#778697" constraint=false dir=none id="line-201" minlen=1 style=solid tooltip="studies/network-overrides.json#couples/william-cook-household/william-cook: Membership only; documented; " xlabel=""]
+	"william-cook" -> "mary-cook" [color="#227D6A" constraint=true dir=none id="line-202" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/19: parent-child; transcription-supported; S51,S52" xlabel=""]
+	"misso-paolini" -> celeste [color="#227D6A" constraint=true dir=none id="line-203" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/celeste: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> otto [color="#227D6A" constraint=true dir=none id="line-204" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/otto: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> anna [color="#227D6A" constraint=true dir=none id="line-205" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/anna: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> mildred [color="#227D6A" constraint=true dir=none id="line-206" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/mildred: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> "john-jr" [color="#227D6A" constraint=true dir=none id="line-207" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/john-jr: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> norman [color="#227D6A" constraint=true dir=none id="line-208" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/norman: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> nelson [color="#227D6A" constraint=true dir=none id="line-209" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/nelson: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> irene [color="#227D6A" constraint=true dir=none id="line-210" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/irene: Ancestry layout; documented; " xlabel=""]
+	"misso-paolini" -> roger [color="#227D6A" constraint=true dir=none id="line-211" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/roger: Ancestry layout; documented; " xlabel=""]
+	"fackler-allis" -> "grandmother-link" [color="#227D6A" constraint=true dir=none id="line-212" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/grandmother-link: Ancestry layout; documented; " xlabel=""]
+	"fackler-allis" -> marguerite [color="#227D6A" constraint=true dir=none id="line-213" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/marguerite: Ancestry layout; documented; " xlabel=""]
+	"fackler-allis" -> mariea [color="#227D6A" constraint=true dir=none id="line-214" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/mariea: Ancestry layout; documented; " xlabel=""]
+	"fackler-allis" -> bonnie [color="#227D6A" constraint=true dir=none id="line-215" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/bonnie: Ancestry layout; documented; " xlabel=""]
+	"fackler-allis" -> "james-f" [color="#227D6A" constraint=true dir=none id="line-216" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/james-f: Ancestry layout; documented; " xlabel=""]
+	"thomas-allis-household" -> "james-allis" [color="#227D6A" constraint=true dir=none id="line-217" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/james-allis-household: Ancestry layout; documented; " xlabel=""]
+	"james-allis-household" -> "oliver-allis" [color="#227D6A" constraint=true dir=none id="line-218" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/oliver-allis-household: Ancestry layout; documented; " xlabel=""]
+	"james-allis-household" -> "ruth-allis" [color="#227D6A" constraint=true dir=none id="line-219" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/ruth-allis: Ancestry layout; documented; " xlabel=""]
+	"james-allis-household" -> "ej-allis" [color="#227D6A" constraint=true dir=none id="line-220" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/ej-allis: Ancestry layout; documented; " xlabel=""]
+	"james-allis-household" -> "seth-allis" [color="#227D6A" constraint=true dir=none id="line-221" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/seth-allis: Ancestry layout; documented; " xlabel=""]
+	"james-allis-household" -> "clark-allis" [color="#227D6A" constraint=true dir=none id="line-222" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/clark-allis: Ancestry layout; documented; " xlabel=""]
+	"oliver-allis-household" -> "clement-allis" [color="#227D6A" constraint=true dir=none id="line-223" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/clement-allis-household: Ancestry layout; documented; " xlabel=""]
+	"oliver-allis-household" -> "herbert-allis" [color="#227D6A" constraint=true dir=none id="line-224" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/herbert-allis: Ancestry layout; documented; " xlabel=""]
+	"oliver-allis-household" -> "may-allis" [color="#227D6A" constraint=true dir=none id="line-225" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/may-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "pearl-allis" [color="#227D6A" constraint=true dir=none id="line-226" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/fackler-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "morris-allis" [color="#227D6A" constraint=true dir=none id="line-227" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/morris-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "albert-allis" [color="#227D6A" constraint=true dir=none id="line-228" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/albert-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "irvin-allis" [color="#227D6A" constraint=true dir=none id="line-229" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/irvin-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "gordon-allis" [color="#227D6A" constraint=true dir=none id="line-230" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/gordon-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "viola-allis" [color="#227D6A" constraint=true dir=none id="line-231" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/viola-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "erma-allis" [color="#227D6A" constraint=true dir=none id="line-232" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/erma-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "arlene-allis" [color="#227D6A" constraint=true dir=none id="line-233" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/arlene-allis: Ancestry layout; documented; " xlabel=""]
+	"clement-allis-household" -> "edna-allis" [color="#227D6A" constraint=true dir=none id="line-234" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/edna-allis: Ancestry layout; documented; " xlabel=""]
+	"fackler-sr-household" -> "jonathan-jr" [color="#227D6A" constraint=true dir=none id="line-235" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/fackler-jr-household: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"fackler-sr-household" -> leonard [color="#227D6A" constraint=true dir=none id="line-236" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/leonard-household: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"fackler-sr-household" -> "lizzie-fackler" [color="#227D6A" constraint=true dir=none id="line-237" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/lizzie-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"fackler-sr-household" -> "robert-fackler" [color="#227D6A" constraint=true dir=none id="line-238" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/robert-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"fackler-jr-household" -> dorothy [color="#227D6A" constraint=true dir=none id="line-239" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/dorothy: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"fackler-jr-household" -> "ruth-fackler" [color="#227D6A" constraint=true dir=none id="line-240" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/ruth-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"fackler-jr-household" -> "helen-m-fackler" [color="#227D6A" constraint=true dir=none id="line-241" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/helen-m-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"leonard-household" -> "carl-fackler" [color="#227D6A" constraint=true dir=none id="line-242" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/carl-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"leonard-household" -> "helen-infant-fackler" [color="#227D6A" constraint=true dir=none id="line-243" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/helen-infant-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"leonard-household" -> "herbert-fackler" [color="#227D6A" constraint=true dir=none id="line-244" minlen=1 style=solid tooltip="family.json#branches/maternal-misso-paolini/people/herbert-fackler: Ancestry layout; transcription-supported; S32,S49,S50,S51,S52" xlabel=""]
+	"doyle-parents" -> "earl-james-doyle" [color="#227D6A" constraint=true dir=none id="line-245" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/earl-james-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "william-doyle" [color="#227D6A" constraint=true dir=none id="line-246" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/william-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "irene-doyle" [color="#227D6A" constraint=true dir=none id="line-247" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/irene-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "stanley-doyle" [color="#227D6A" constraint=true dir=none id="line-248" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/stanley-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "edward-doyle" [color="#227D6A" constraint=true dir=none id="line-249" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/edward-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "thomas-doyle" [color="#227D6A" constraint=true dir=none id="line-250" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/thomas-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "jay-doyle" [color="#227D6A" constraint=true dir=none id="line-251" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/jay-doyle: Ancestry layout; documented; " xlabel=""]
+	"doyle-parents" -> "jean-catherine-doyle" [color="#227D6A" constraint=true dir=none id="line-252" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/jean-catherine-doyle: Ancestry layout; transcription-supported; S69" xlabel=""]
+	"doyle-parents" -> "jerry-vernon-doyle" [color="#227D6A" constraint=true dir=none id="line-253" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/jerry-vernon-doyle: Ancestry layout; transcription-supported; S69" xlabel=""]
+	"doyle-parents" -> "john-f-doyle" [color="#227D6A" constraint=true dir=none id="line-254" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/john-f-doyle: Ancestry layout; transcription-supported; S69" xlabel=""]
+	"barry-lewis" -> "janet-barry" [color="#227D6A" constraint=true dir=none id="line-255" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/janet-barry: Ancestry layout; documented; S38" xlabel=""]
+	"barry-plummer" -> "floyd-barry" [color="#227D6A" constraint=true dir=none id="line-256" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/floyd-barry: Ancestry layout; transcription-supported; S63,S65,S70" xlabel=""]
+	"barry-plummer" -> "david-laverne-barry" [color="#227D6A" constraint=true dir=none id="line-257" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/david-laverne-barry: Ancestry layout; transcription-supported; S64,S70" xlabel=""]
+	"barry-plummer" -> "lola-barry" [color="#227D6A" constraint=true dir=none id="line-258" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/lola-barry: Ancestry layout; transcription-supported; S70" xlabel=""]
+	"barry-plummer" -> "byron-barry" [color="#227D6A" constraint=true dir=none id="line-259" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/byron-barry: Ancestry layout; transcription-supported; S63,S70" xlabel=""]
+	"barry-plummer" -> "margie-barry" [color="#227D6A" constraint=true dir=none id="line-260" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/margie-barry: Ancestry layout; transcription-supported; S70" xlabel=""]
+	"barry-plummer" -> "jeanette-barry" [color="#227D6A" constraint=true dir=none id="line-261" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/jeanette-barry: Ancestry layout; transcription-supported; S70" xlabel=""]
+	"barry-aber" -> "melvin-barry" [color="#227D6A" constraint=true dir=none id="line-262" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/melvin-barry: Ancestry layout; transcription-supported; S72" xlabel=""]
+	"barry-aber" -> "louis-lorenzo-barry" [color="#227D6A" constraint=true dir=none id="line-263" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/louis-lorenzo-barry: Ancestry layout; transcription-supported; S64,S72" xlabel=""]
+	"barry-aber" -> "edward-barry-infant" [color="#227D6A" constraint=true dir=none id="line-264" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/edward-barry-infant: Ancestry layout; transcription-supported; S65" xlabel=""]
+	"aber-household" -> "walter-aber-infant" [color="#227D6A" constraint=true dir=none id="line-265" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/walter-aber-infant: Ancestry layout; transcription-supported; S78" xlabel=""]
+	"lewis-blissett" -> "marjorie-lewis" [color="#227D6A" constraint=true dir=none id="line-266" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/marjorie-lewis: Ancestry layout; transcription-supported; S67,S71" xlabel=""]
+	"lewis-blissett" -> "laverne-lewis" [color="#227D6A" constraint=true dir=none id="line-267" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/laverne-lewis: Ancestry layout; transcription-supported; S66,S67,S71" xlabel=""]
+	"lewis-hile" -> "sylvester-lewis" [color="#227D6A" constraint=true dir=none id="line-268" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/sylvester-lewis: Ancestry layout; transcription-supported; S66,S77" xlabel=""]
+	"lewis-hile" -> "delphia-lewis" [color="#227D6A" constraint=true dir=none id="line-269" minlen=1 style=solid tooltip="family.json#branches/paternal-doyle/people/delphia-lewis: Ancestry layout; transcription-supported; S77" xlabel=""]
+	"layout-descendants-0" -> "sabrina-goodyear" [color="#227D6A" constraint=true dir=none id="line-271" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/140: grandparent-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-0" -> "stephen-anna-grandchild" [color="#227D6A" constraint=true dir=none id="line-272" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/141: grandparent-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-0" -> "valerie-anna-grandchild" [color="#227D6A" constraint=true dir=none id="line-273" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/142: grandparent-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-0" -> "joseph-anna-grandchild" [color="#227D6A" constraint=true dir=none id="line-274" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/143: grandparent-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-0" -> "marina-anna-grandchild" [color="#227D6A" constraint=true dir=none id="line-275" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/144: grandparent-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-1" -> "sophia-anna-greatgrandchild" [color="#227D6A" constraint=true dir=none id="line-277" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/145: great-grandparent-great-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-1" -> "juliana-anna-greatgrandchild" [color="#227D6A" constraint=true dir=none id="line-278" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/146: great-grandparent-great-grandchild; documented; S04" xlabel=""]
+	"layout-descendants-2" -> "henry-bonnie-grandchild" [color="#227D6A" constraint=true dir=none id="line-280" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/119: grandparent-grandchild; documented; S09" xlabel=""]
+	"layout-descendants-2" -> "cora-bonnie-grandchild" [color="#227D6A" constraint=true dir=none id="line-281" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/120: grandparent-grandchild; documented; S09" xlabel=""]
+	"layout-descendants-2" -> "charlie-bonnie-grandchild" [color="#227D6A" constraint=true dir=none id="line-282" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/121: grandparent-grandchild; documented; S09" xlabel=""]
+	"layout-descendants-2" -> "emma-bonnie-grandchild" [color="#227D6A" constraint=true dir=none id="line-283" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/122: grandparent-grandchild; documented; S09" xlabel=""]
+	"layout-descendants-2" -> "jackson-bonnie-grandchild" [color="#227D6A" constraint=true dir=none id="line-284" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/123: grandparent-grandchild; documented; S09" xlabel=""]
+	"layout-descendants-2" -> "ethan-stremich" [color="#227D6A" constraint=true dir=none id="line-285" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/124: grandparent-grandchild; documented; S09" xlabel=""]
+	"layout-descendants-3" -> "andrew-jr-fackler-grandchild" [color="#227D6A" constraint=true dir=none id="line-287" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/131: grandparent-grandchild; documented; S10" xlabel=""]
+	"layout-descendants-3" -> "collin-fackler-grandchild" [color="#227D6A" constraint=true dir=none id="line-288" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/132: grandparent-grandchild; documented; S10" xlabel=""]
+	"layout-descendants-4" -> "lindsey-doyle" [color="#227D6A" constraint=true dir=none id="line-290" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/49: grandparent-grandchild; documented; S38" xlabel=""]
+	"layout-descendants-4" -> "serena-doyle" [color="#227D6A" constraint=true dir=none id="line-291" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/52: grandparent-grandchild; documented; S38" xlabel=""]
+	"layout-descendants-4" -> "jillian-doyle" [color="#227D6A" constraint=true dir=none id="line-292" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/55: grandparent-grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "shane-janet-grandchild" [color="#227D6A" constraint=true dir=none id="line-294" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/87: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "kayla-janet-grandchild" [color="#227D6A" constraint=true dir=none id="line-295" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/88: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "ben-cooper" [color="#227D6A" constraint=true dir=none id="line-296" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/89: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "shane-cooper" [color="#227D6A" constraint=true dir=none id="line-297" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/90: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "bethany-ricci" [color="#227D6A" constraint=true dir=none id="line-298" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/91: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "breianna-fatta" [color="#227D6A" constraint=true dir=none id="line-299" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/92: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "courtney-kleinbach" [color="#227D6A" constraint=true dir=none id="line-300" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/93: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-5" -> "james-wooldridge-grandchild" [color="#227D6A" constraint=true dir=none id="line-301" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/94: listed grandchild; documented; S38" xlabel=""]
+	"layout-descendants-6" -> "shaun-panek" [color="#227D6A" constraint=true dir=none id="line-303" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/189: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "christopher-panek" [color="#227D6A" constraint=true dir=none id="line-304" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/190: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "alan-panek" [color="#227D6A" constraint=true dir=none id="line-305" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/191: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "kathryn-klotzbach" [color="#227D6A" constraint=true dir=none id="line-306" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/192: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "matthew-panek" [color="#227D6A" constraint=true dir=none id="line-307" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/193: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "kristin-will" [color="#227D6A" constraint=true dir=none id="line-308" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/194: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "cory-will" [color="#227D6A" constraint=true dir=none id="line-309" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/195: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-6" -> "philip-panek" [color="#227D6A" constraint=true dir=none id="line-310" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/218: grandparent-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "alice-panek" [color="#227D6A" constraint=true dir=none id="line-312" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/202: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "ellie-panek" [color="#227D6A" constraint=true dir=none id="line-313" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/203: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "karalyn-klotzbach" [color="#227D6A" constraint=true dir=none id="line-314" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/204: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "bradley-klotzbach" [color="#227D6A" constraint=true dir=none id="line-315" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/205: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "elizabeth-jayne-klotzbach" [color="#227D6A" constraint=true dir=none id="line-316" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/206: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "dudley-panek" [color="#227D6A" constraint=true dir=none id="line-317" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/207: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "grady-panek" [color="#227D6A" constraint=true dir=none id="line-318" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/208: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-7" -> "eulalie-panek" [color="#227D6A" constraint=true dir=none id="line-319" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/209: great-grandparent-great-grandchild; documented; S88" xlabel=""]
+	"layout-descendants-8" -> "anna-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-321" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/156: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "lena-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-322" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/157: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "jaiden-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-323" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/158: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "preston-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-324" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/159: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "grace-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-325" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/160: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "lydia-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-326" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/161: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "hannah-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-327" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/162: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "madelyn-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-328" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/163: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "sadie-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-329" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/164: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-8" -> "colson-richard-grandchild" [color="#227D6A" constraint=true dir=none id="line-330" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/165: grandparent-grandchild; documented; S87" xlabel=""]
+	"layout-descendants-9" -> "lindsey-doyle" [color="#227D6A" constraint=true dir=none id="line-332" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/48: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-9" -> "serena-doyle" [color="#227D6A" constraint=true dir=none id="line-333" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/51: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-9" -> "jillian-doyle" [color="#227D6A" constraint=true dir=none id="line-334" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/54: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-9" -> "josh-misso" [color="#227D6A" constraint=true dir=none id="line-335" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/69: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-9" -> "erica-gardner" [color="#227D6A" constraint=true dir=none id="line-336" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/71: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-9" -> "cathleen-mastrodicasa" [color="#227D6A" constraint=true dir=none id="line-337" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/74: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-9" -> "jackson-lathrop" [color="#227D6A" constraint=true dir=none id="line-338" minlen=1 style=solid tooltip="studies/network-overrides.json#extra_edges/75: grandparent-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-10" -> "amelia-misso" [color="#227D6A" constraint=true dir=none id="line-340" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/80: great-grandparent-great-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-10" -> "carson-gardner" [color="#227D6A" constraint=true dir=none id="line-341" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/81: great-grandparent-great-grandchild; documented; S03" xlabel=""]
+	"layout-descendants-10" -> "preston-panek" [color="#227D6A" constraint=true dir=none id="line-342" minlen=2 style=solid tooltip="studies/network-overrides.json#extra_edges/82: great-grandparent-great-grandchild; documented; S03" xlabel=""]
+}

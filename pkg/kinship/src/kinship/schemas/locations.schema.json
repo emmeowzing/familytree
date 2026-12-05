@@ -1,0 +1,234 @@
+{
+  "$defs": {
+    "Geography": {
+      "additionalProperties": false,
+      "properties": {
+        "journeys": {
+          "items": {
+            "$ref": "#/$defs/Journey"
+          },
+          "type": "array"
+        },
+        "observations": {
+          "items": {
+            "$ref": "#/$defs/LocationObservation"
+          },
+          "type": "array"
+        },
+        "places": {
+          "items": {
+            "$ref": "#/$defs/Place"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "places",
+        "observations",
+        "journeys"
+      ],
+      "title": "Geography",
+      "type": "object"
+    },
+    "Journey": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "type": "string"
+        },
+        "destination": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "identity": {
+          "enum": [
+            "matched",
+            "candidate"
+          ]
+        },
+        "input": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "move",
+            "visit",
+            "voyage",
+            "reported-immigration"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "person_id",
+        "origin",
+        "destination",
+        "date",
+        "kind",
+        "identity",
+        "sources",
+        "input",
+        "note"
+      ],
+      "title": "Journey",
+      "type": "object"
+    },
+    "LocationObservation": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "type": "string"
+        },
+        "evidence": {
+          "enum": [
+            "original",
+            "transcription",
+            "compiled",
+            "index"
+          ]
+        },
+        "id": {
+          "type": "string"
+        },
+        "identity": {
+          "enum": [
+            "matched",
+            "candidate"
+          ]
+        },
+        "input": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "birth",
+            "residence",
+            "work",
+            "military-service",
+            "enlistment",
+            "muster-out",
+            "visit",
+            "departure",
+            "arrival",
+            "death",
+            "burial",
+            "property",
+            "publication",
+            "filing"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "place_id": {
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "presence",
+            "property",
+            "document-origin"
+          ]
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "person_id",
+        "place_id",
+        "date",
+        "role",
+        "kind",
+        "identity",
+        "evidence",
+        "sources",
+        "input",
+        "note"
+      ],
+      "title": "LocationObservation",
+      "type": "object"
+    },
+    "Place": {
+      "additionalProperties": false,
+      "properties": {
+        "coordinate_locator": {
+          "type": "string"
+        },
+        "coordinate_source": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "latitude": {
+          "maximum": 90,
+          "minimum": -90,
+          "type": "number"
+        },
+        "longitude": {
+          "maximum": 180,
+          "minimum": -180,
+          "type": "number"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "precision": {
+          "enum": [
+            "locality",
+            "county",
+            "region",
+            "country"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "country",
+        "precision",
+        "latitude",
+        "longitude",
+        "coordinate_source",
+        "coordinate_locator"
+      ],
+      "title": "Place",
+      "type": "object"
+    }
+  },
+  "$ref": "#/$defs/Geography",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

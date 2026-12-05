@@ -1070,53 +1070,6 @@
     },
     {
       "a": "janet-barry",
-      "b": "darlene-cooper",
-      "kind": "step-parent-stepchild",
-      "status": "documented",
-      "sources": [
-        "S38"
-      ]
-    },
-    {
-      "a": "janet-barry",
-      "b": "donna-dilcher",
-      "kind": "step-parent-stepchild",
-      "status": "documented",
-      "sources": [
-        "S38"
-      ]
-    },
-    {
-      "a": "janet-barry",
-      "b": "james-wooldridge-stepchild",
-      "kind": "step-parent-stepchild",
-      "status": "documented",
-      "sources": [
-        "S38"
-      ]
-    },
-    {
-      "a": "darlene-cooper",
-      "b": "ed-cooper",
-      "kind": "listed-companion",
-      "status": "documented",
-      "sources": [
-        "S38"
-      ],
-      "label": "listed companion"
-    },
-    {
-      "a": "donna-dilcher",
-      "b": "mike-dilcher",
-      "kind": "listed-companion",
-      "status": "documented",
-      "sources": [
-        "S38"
-      ],
-      "label": "listed companion"
-    },
-    {
-      "a": "janet-barry",
       "b": "shane-janet-grandchild",
       "kind": "listed-grandchild",
       "status": "documented",
@@ -2511,36 +2464,6 @@
     {
       "id": "james-wooldridge-sr",
       "label": "James Wooldridge (Janet's husband)",
-      "branch": "paternal-doyle",
-      "status": "record-named"
-    },
-    {
-      "id": "darlene-cooper",
-      "label": "Darlene Cooper",
-      "branch": "paternal-doyle",
-      "status": "record-named"
-    },
-    {
-      "id": "donna-dilcher",
-      "label": "Donna Dilcher",
-      "branch": "paternal-doyle",
-      "status": "record-named"
-    },
-    {
-      "id": "james-wooldridge-stepchild",
-      "label": "James Wooldridge (Janet's stepchild)",
-      "branch": "paternal-doyle",
-      "status": "record-named"
-    },
-    {
-      "id": "ed-cooper",
-      "label": "Ed (Cooper family)",
-      "branch": "paternal-doyle",
-      "status": "record-named"
-    },
-    {
-      "id": "mike-dilcher",
-      "label": "Mike (Dilcher family)",
       "branch": "paternal-doyle",
       "status": "record-named"
     },

@@ -63,7 +63,7 @@ No allegation is added from a name match.
 
 ## Coverage and next records
 
-All 270 registered identities remain in the person-level research view. The table
+All 265 active identities remain in the person-level research view. The table
 above contains retained occupational, community or service evidence and explicit
 negative distinctions; the remaining profiles need adult records or are within
 the approved name-and-relationship scope for living relatives. Reviewing a

@@ -8,12 +8,14 @@ import json
 import logging
 import re
 import subprocess
+from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 import networkx as nx
 from PIL import Image
 
+from kinship.hierarchy import hierarchy_levels
 from kinship.paths import data_root, repository_root
 from kinship.topology import load_topology
 
@@ -34,7 +36,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
 
     root = repository_root(root)
     archive = data_root(root)
-    load_topology(archive)
+    topology = load_topology(archive)
     doc = json.loads((archive / "family.json").read_text())
     people = []
     for b in doc["branches"]:
@@ -76,25 +78,49 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         ids = [r["id"] for r in csv.DictReader(f)]
     assert len(ids) == len(set(ids))
     G = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml", force_multigraph=True)
-    assert all(id in G for id in people)
-    # Siblings and cousins may also touch the subject. Preserve the exact
-    # parentage contract without treating every kinship edge as a parent.
-    subject_parents = {person for _, person, edge in G.edges("tree-proband", data=True) if edge["kind"] == "parent-child"}
-    assert subject_parents == {"maternal-link", "doyle-start"}
-    overrides = json.loads((archive / "studies/network-overrides.json").read_text())
-    assert all(node["id"] in G for node in overrides.get("relationship_nodes", []))
-    for edge in overrides.get("extra_edges", []):
-        assert any(
-            generated["kind"] == edge["kind"]
-            and generated["status"] == edge["status"]
-            and generated.get("sources", "") == ",".join(edge.get("sources", []))
-            and generated.get("label", "") == edge.get("label", "")
-            for generated in G[edge["a"]][edge["b"]].values()
+    active = {person.id for person in topology.people}
+    assert G.is_directed()
+    assert set(G) == active | {group.id for group in topology.households}
+    expected = Counter(
+        (
+            claim.relationship.a,
+            claim.relationship.b,
+            claim.input,
+            claim.relationship.kind,
+            claim.relationship.status,
+            ",".join(claim.relationship.sources),
+            claim.relationship.label,
         )
-    assert nx.has_path(G, "misso-paolini", "doyle-parents")
-    assert all(
-        e.get("status") in {"documented", "transcription-supported", "family-reported", "unresolved"} for *_, e in G.edges(data=True)
+        for claim in topology.relationships
     )
+    actual = Counter(
+        (left, right, key, edge["kind"], edge["status"], edge.get("sources", ""), edge.get("label", ""))
+        for left, right, key, edge in G.edges(keys=True, data=True)
+        if edge["layer"] == "claim"
+    )
+    assert actual == expected, "Source claims changed or lost multiplicity"
+    expected_lineage = Counter((link.ancestor, link.child, link.input) for link in topology.lineage)
+    actual_lineage = Counter((left, right, key) for left, right, key, edge in G.edges(keys=True, data=True) if edge["layer"] == "lineage")
+    assert actual_lineage == expected_lineage
+    expected_members = Counter((member, group.id) for group in topology.households for member in group.members)
+    actual_members = Counter((left, right) for left, right, edge in G.edges(data=True) if edge["layer"] == "membership")
+    assert actual_members == expected_members
+    subject_parents = {person for person, _, edge in G.in_edges("tree-proband", data=True) if edge["kind"] == "parent-child"}
+    assert subject_parents == {"maternal-link", "doyle-start"}
+    receipt = json.loads((root / "studies/kinship-network/coverage.json").read_text())
+    assert set(receipt["people"]) == active
+    assert set(receipt["statement_accounting"]) == {key for _, _, key in G.edges(keys=True)}
+    for detail in receipt["statement_accounting"].values():
+        assert set(detail.get("source_path", [])) <= receipt["statement_accounting"].keys()
+    assert set(receipt["layout_conflicts"]) == set(hierarchy_levels(topology, "tree-proband").conflicts)
+    for study in ("households", "lifetimes"):
+        coverage = json.loads((root / f"studies/{study}/coverage.json").read_text())
+        assert set(coverage["people"]) == active, study
+    relatives = json.loads((root / "studies/current-relatives/relationships.json").read_text())
+    assert set(relatives["selected_people"]) == active
+    for study in ("world-map", "country-density"):
+        coverage = json.loads((root / f"studies/{study}/coverage.json").read_text())
+        assert set(coverage["people"] if study == "world-map" else coverage) == active, study
     outline = subprocess.check_output(["tree", "-d", "--noreport", "trees"], text=True, cwd=archive).strip()
     assert outline in root.joinpath("docs/tree-index.md").read_text()
     print(

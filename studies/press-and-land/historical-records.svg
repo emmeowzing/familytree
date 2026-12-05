@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1224pt" height="1278pt" viewBox="0 0 1224 1278" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1278
+L 1224 1278
+L 1224 0
+L 0 0
+z
+" style="fill: #f7f9fc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 673.2 1182.15
+L 1187.28 1182.15
+L 1187.28 140.58
+L 673.2 140.58
+z
+" style="fill: #f7f9fc"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 673.2 141.485713
+L 1187.28 141.485713
+L 1187.28 184.959939
+L 673.2 184.959939
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 673.2 232.057017
+L 1187.28 232.057017
+L 1187.28 275.531243
+L 673.2 275.531243
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 673.2 322.628322
+L 1187.28 322.628322
+L 1187.28 366.102548
+L 673.2 366.102548
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 673.2 413.199626
+L 1187.28 413.199626
+L 1187.28 456.673852
+L 673.2 456.673852
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 673.2 503.77093
+L 1187.28 503.77093
+L 1187.28 547.245157
+L 673.2 547.245157
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 673.2 594.342235
+L 1187.28 594.342235
+L 1187.28 637.816461
+L 673.2 637.816461
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 673.2 684.913539
+L 1187.28 684.913539
+L 1187.28 728.387765
+L 673.2 728.387765
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 673.2 775.484843
+L 1187.28 775.484843
+L 1187.28 818.95907
+L 673.2 818.95907
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 673.2 866.056148
+L 1187.28 866.056148
+L 1187.28 909.530374
+L 673.2 909.530374
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 673.2 956.627452
+L 1187.28 956.627452
+L 1187.28 1000.101678
+L 673.2 1000.101678
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 673.2 1047.198757
+L 1187.28 1047.198757
+L 1187.28 1090.672983
+L 673.2 1090.672983
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 673.2 1137.770061
+L 1187.28 1137.770061
+L 1187.28 1181.244287
+L 673.2 1181.244287
+z
+" clip-path="url(#p14d2387b4e)" style="fill: #e9eef3; stroke: #e9eef3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 686.105774 1182.15
+L 686.105774 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m872437f91f" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m872437f91f" x="686.105774" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="686.105774" y="1197.508281" transform="rotate(-0 686.105774 1197.508281)">1800</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 739.879833 1182.15
+L 739.879833 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m872437f91f" x="739.879833" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="739.879833" y="1197.508281" transform="rotate(-0 739.879833 1197.508281)">1825</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 793.653891 1182.15
+L 793.653891 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m872437f91f" x="793.653891" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="793.653891" y="1197.508281" transform="rotate(-0 793.653891 1197.508281)">1850</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 847.42795 1182.15
+L 847.42795 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m872437f91f" x="847.42795" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="847.42795" y="1197.508281" transform="rotate(-0 847.42795 1197.508281)">1875</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 901.202008 1182.15
+L 901.202008 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m872437f91f" x="901.202008" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="901.202008" y="1197.508281" transform="rotate(-0 901.202008 1197.508281)">1900</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 954.976067 1182.15
+L 954.976067 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m872437f91f" x="954.976067" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="954.976067" y="1197.508281" transform="rotate(-0 954.976067 1197.508281)">1925</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 1008.750126 1182.15
+L 1008.750126 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m872437f91f" x="1008.750126" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="1008.750126" y="1197.508281" transform="rotate(-0 1008.750126 1197.508281)">1950</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 1062.524184 1182.15
+L 1062.524184 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m872437f91f" x="1062.524184" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="1062.524184" y="1197.508281" transform="rotate(-0 1062.524184 1197.508281)">1975</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 1116.298243 1182.15
+L 1116.298243 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m872437f91f" x="1116.298243" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="1116.298243" y="1197.508281" transform="rotate(-0 1116.298243 1197.508281)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_19">
+      <path d="M 1170.072301 1182.15
+L 1170.072301 140.58
+" clip-path="url(#p14d2387b4e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m872437f91f" x="1170.072301" y="1182.15" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="1170.072301" y="1197.508281" transform="rotate(-0 1170.072301 1197.508281)">2025</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="930.24" y="1212.154219" transform="rotate(-0 930.24 1212.154219)">Year of the record or reported event</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(321.679622 153.665775)">2025-2026 assessment, reviewed 2026-12-05 | Historical Eagle</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(463.431263 166.114428)">Harbor parcel: assessment evidence</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 178.328471)">Land | S61</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(319.135013 205.029738)">2020 | Historical Misso conveyance index: book 862, page 1469</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 217.535812)">Land | S60</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(369.308606 250.31539)">2003 | Historical Misso deed index: book 572, page 48</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 262.821464)">Land | S60</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(320.235872 295.601042)">1974-08-29 | Otto Misso: Lockport employer and veteran notice</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(597.340716 308.107117)">Press | S45</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(340.28595 340.886695)">1950-04-20 | John Edward and Pearl Fackler farm household</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(586.927669 353.392769)">Census | S12</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(387.202903 386.172347)">1940 | Doyle household at McKinstry Street, Albion</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(586.927669 398.678421)">Census | S14</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(350.380716 431.457999)">1940 | Misso census: owned home, reported value $4,000</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(586.927669 443.964073)">Census | S13</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(320.285091 470.665341)">1935-04-01 (reported in 1940) | Misso household: same Medina</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(623.543138 483.113993)">house</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(586.927669 495.328036)">Census | S13</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(314.265638 522.029303)">1912-03-08 | Clark Allis reports peach-crop damage near Medina</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(597.340716 534.535377)">Press | S43</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(327.195403 567.314955)">1906-09-27 | Clement Allis and Ida Mead marriage in Clarence</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(602.671106 579.82103)">Civil | S20</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(356.122903 612.600608)">1903 | Albion directory: John, John P. and Leonard Fackler</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(578.668763 625.106682)">Business | S30</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(374.637356 657.88626)">1902 | J. &amp; L. Fackler in cigar-manufacturers directory</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(578.668763 670.392334)">Business | S34</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(318.987356 697.093601)">1900-07-04 | Leonard and John Fackler: 60-acre Barre mortgage</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(633.925013 709.542254)">sale</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(597.340716 721.756297)">Press | S59</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(406.923216 748.457564)">1892 | Albion Fackler cigar-making occupations</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(586.927669 760.963638)">Census | S47</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(360.144075 793.743216)">1875 | Rochester John Fackler cigar-manufacturer listing</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(578.668763 806.249291)">Business | S54</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(343.764075 839.028868)">1863-01 | Thomas Allis writes his pioneer account in Albion</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(585.562669 851.534943)">Memoir | S27</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(353.076263 884.314521)">1860-03 | Kendall farm sold; home and 15 acres in Albion</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 896.820595)">Land | S27</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(394.438059 929.600173)">1840 | Thomas Allis: frame house built for $2,000</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 942.106247)">Land | S27</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(398.987513 974.885825)">1837 | Thomas Allis: 48-acre timber-lot purchase</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 987.391899)">Land | S27</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(375.291966 1020.171477)">1826-01-09 | Allis home fire and rebuilding in Kendall</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(585.562669 1032.677551)">Memoir | S27</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(338.966888 1065.457129)">1824-11-18 | Thomas Allis and Elizabeth Clements marriage</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(575.969934 1077.963204)">Civil | S27, S22</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(425.500013 1110.742782)">1820 | Thomas Allis: 100-acre land contract</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(585.562669 1123.248856)">Memoir | S27</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(387.06345 1156.028434)">1801 | Elijah Allis and John Warren deed-index lead</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183049" transform="translate(599.363606 1168.534508)">Land | S29</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m68ae69e727" d="M 0 4.031129
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
+z
+" style="stroke: #227d6a"/>
+    </defs>
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="1172.223264" y="163.222826" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="1159.31749" y="208.508478" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="1122.75113" y="253.79413" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m8369355727" d="M 0 4.031129
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
+z
+" style="stroke: #4668a2"/>
+    </defs>
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m8369355727" x="1060.373222" y="299.079783" style="fill: #4668a2; stroke: #4668a2"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m86cb6d036c" d="M 0 4.031129
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
+z
+" style="stroke: #73879b"/>
+    </defs>
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m86cb6d036c" x="1008.750126" y="344.365435" style="fill: #73879b; stroke: #73879b"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m86cb6d036c" x="987.240502" y="389.651087" style="fill: #73879b; stroke: #73879b"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m86cb6d036c" x="987.240502" y="434.936739" style="fill: #73879b; stroke: #73879b"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m86cb6d036c" x="976.48569" y="480.222391" style="fill: #73879b; stroke: #73879b"/>
+    </g>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m8369355727" x="927.013556" y="525.508043" style="fill: #4668a2; stroke: #4668a2"/>
+    </g>
+   </g>
+   <g id="PathCollection_10">
+    <defs>
+     <path id="m5d76ad19d3" d="M 0 4.031129
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
+z
+" style="stroke: #986623"/>
+    </defs>
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m5d76ad19d3" x="914.107782" y="570.793696" style="fill: #986623; stroke: #986623"/>
+    </g>
+   </g>
+   <g id="PathCollection_11">
+    <defs>
+     <path id="m0bed5fa34d" d="M 0 4.031129
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
+z
+" style="stroke: #665987"/>
+    </defs>
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m0bed5fa34d" x="907.654895" y="616.079348" style="fill: #665987; stroke: #665987"/>
+    </g>
+   </g>
+   <g id="PathCollection_12">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m0bed5fa34d" x="905.503933" y="661.365" style="fill: #665987; stroke: #665987"/>
+    </g>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m8369355727" x="901.202008" y="706.650652" style="fill: #4668a2; stroke: #4668a2"/>
+    </g>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m86cb6d036c" x="883.99431" y="751.936304" style="fill: #73879b; stroke: #73879b"/>
+    </g>
+   </g>
+   <g id="PathCollection_15">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m0bed5fa34d" x="847.42795" y="797.221957" style="fill: #665987; stroke: #665987"/>
+    </g>
+   </g>
+   <g id="PathCollection_16">
+    <defs>
+     <path id="m47965ec19c" d="M 0 4.031129
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
+z
+" style="stroke: #ad7952"/>
+    </defs>
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m47965ec19c" x="821.616402" y="842.507609" style="fill: #ad7952; stroke: #ad7952"/>
+    </g>
+   </g>
+   <g id="PathCollection_17">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="815.163515" y="887.793261" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="PathCollection_18">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="772.144268" y="933.078913" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="PathCollection_19">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="765.691381" y="978.364565" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="PathCollection_20">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m47965ec19c" x="742.030795" y="1023.650217" style="fill: #ad7952; stroke: #ad7952"/>
+    </g>
+   </g>
+   <g id="PathCollection_21">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m5d76ad19d3" x="737.72887" y="1068.93587" style="fill: #986623; stroke: #986623"/>
+    </g>
+   </g>
+   <g id="PathCollection_22">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m47965ec19c" x="729.125021" y="1114.221522" style="fill: #ad7952; stroke: #ad7952"/>
+    </g>
+   </g>
+   <g id="PathCollection_23">
+    <g clip-path="url(#p14d2387b4e)">
+     <use xlink:href="#m68ae69e727" x="688.256736" y="1159.507174" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="55.08" y="42.276562" transform="rotate(-0 55.08 42.276562)">Historical documents, work and property</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="55.08" y="66.628125" transform="rotate(-0 55.08 66.628125)">What do the retained press, business, land and civil records actually document?</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(55.08 1238.686187)">Index entries, compiled accounts and candidate identities remain qualified in the evidence table.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(55.08 1249.884)">A census home value is not a sale price; a recorded $0 consideration does not establish market value.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_21">
+    <defs>
+     <path id="m0dc160c2d7" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #4668a2"/>
+    </defs>
+    <g>
+     <use xlink:href="#m0dc160c2d7" x="67.96" y="96.168437" style="fill: #4668a2; stroke: #4668a2"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="85.96" y="99.668437" transform="rotate(-0 85.96 99.668437)">Press</text>
+   </g>
+   <g id="line2d_22">
+    <defs>
+     <path id="m3cd361e5e1" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #227d6a"/>
+    </defs>
+    <g>
+     <use xlink:href="#m3cd361e5e1" x="142.2725" y="96.168437" style="fill: #227d6a; stroke: #227d6a"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="160.2725" y="99.668437" transform="rotate(-0 160.2725 99.668437)">Land</text>
+   </g>
+   <g id="line2d_23">
+    <defs>
+     <path id="maef168d50c" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #665987"/>
+    </defs>
+    <g>
+     <use xlink:href="#maef168d50c" x="214.658438" y="96.168437" style="fill: #665987; stroke: #665987"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="232.658438" y="99.668437" transform="rotate(-0 232.658438 99.668437)">Business</text>
+   </g>
+   <g id="line2d_24">
+    <defs>
+     <path id="m5db3ec391e" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #73879b"/>
+    </defs>
+    <g>
+     <use xlink:href="#m5db3ec391e" x="306.75375" y="96.168437" style="fill: #73879b; stroke: #73879b"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="324.75375" y="99.668437" transform="rotate(-0 324.75375 99.668437)">Census</text>
+   </g>
+   <g id="line2d_25">
+    <defs>
+     <path id="m1672148bc4" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #986623"/>
+    </defs>
+    <g>
+     <use xlink:href="#m1672148bc4" x="390.983437" y="96.168437" style="fill: #986623; stroke: #986623"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="408.983437" y="99.668437" transform="rotate(-0 408.983437 99.668437)">Civil</text>
+   </g>
+   <g id="line2d_26">
+    <defs>
+     <path id="m496e649a34" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
+z
+" style="stroke: #ad7952"/>
+    </defs>
+    <g>
+     <use xlink:href="#m496e649a34" x="460.219375" y="96.168437" style="fill: #ad7952; stroke: #ad7952"/>
+    </g>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="478.219375" y="99.668437" transform="rotate(-0 478.219375 99.668437)">Memoir</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p14d2387b4e">
+   <rect x="673.2" y="140.58" width="514.08" height="1041.57"/>
+  </clipPath>
+ </defs>
+</svg>

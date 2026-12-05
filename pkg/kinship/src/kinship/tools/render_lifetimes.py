@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import textwrap
 from pathlib import Path
 
 import matplotlib
@@ -35,7 +36,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     ROOT = repository_root(root)
     archive = data_root(ROOT)
     logging.basicConfig(level=logging.DEBUG if debug else logging.INFO, format="%(levelname)s %(message)s")
-    logging.info("Rendering paginated lifetime records")
+    logging.info("Rendering all lifetime records on one calendar")
     OUT = ROOT / "studies" / "lifetimes"
     OUT.mkdir(parents=True, exist_ok=True)
     data = CONVERTER.structure(json.loads((archive / "studies/lifetimes/lifespans.json").read_text()), dict[str, Lifespan])
@@ -63,76 +64,81 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             return (True, 0, people[k]["label"])
         return (False, spans[k][0], people[k]["label"])
 
-    # Keep one fixed calendar scale on every page; pagination never drops undated people.
+    # All identities share one calendar axis; missing dates stay as explicit lanes.
     first = min(span[0] for span in spans.values() if span)
     last = max(span[1] for span in spans.values() if span)
     lo, hi = (first // 10) * 10, ((last // 10) + 1) * 10
-    pages = []
-    covered = []
+    groups = []
+    lanes = []
+    cursor = 0.0
     for branch, (title, edge, fill) in branches.items():
         ids = sorted((key for key, person in people.items() if person["branch"] == branch), key=order)
-        for offset in range(0, len(ids), 16):
-            selected = ids[offset : offset + 16]
-            page = len(pages) + 1
-            covered.extend(selected)
-            height = max(4.5, len(selected) * 0.42 + 2.5)
-            fig, ax = plt.subplots(figsize=(11.5, height), facecolor="#F7F9FC")
-            ax.set_facecolor("#F7F9FC")
-            ax.set(xlim=(lo, hi), ylim=(len(selected) - 0.5, -0.5), xlabel="Calendar year")
-            ax.set_yticks(range(len(selected)), [people[key]["label"] for key in selected], fontsize=NODE_FONT_SIZE)
-            ax.set_xticks(range(lo, hi + 1, 40))
-            ax.tick_params(length=0, pad=8, labelcolor="#41546A")
-            ax.spines[:].set_visible(False)
-            ax.grid(axis="x", color="#DCE5EF", linewidth=0.8)
-            ax.set_axisbelow(True)
-            for y, key in enumerate(selected):
-                span = spans[key]
-                if span is None:
-                    ax.text(lo + 3, y, "No dates recorded", va="center", fontsize=NODE_FONT_SIZE, color="#657386")
-                    continue
-                start, end = span
-                state = kind(key)
-                if start == end:
-                    ax.scatter([start], [y], s=28, facecolor="white", edgecolor=edge, zorder=3)
-                else:
-                    ax.add_patch(
-                        Rectangle(
-                            (start, y - 0.22),
-                            end - start,
-                            0.44,
-                            linewidth=1.2,
-                            linestyle="--" if state == "partial" else "-",
-                            facecolor=fill if state != "partial" else "#F7F9FC",
-                            edgecolor=edge,
-                            hatch="///" if state == "estimated" else None,
-                            zorder=3,
-                        )
-                    )
-            fig.text(0.055, 1 - 0.4 / height, f"Family lifetimes: {title.lower()} records", fontsize=21, weight="bold", color="#183049")
-            fig.text(0.055, 1 - 0.82 / height, "Which recorded lives and dated observations overlap in time?", fontsize=11, color="#41546A")
-            fig.text(
-                0.055,
-                0.47 / height,
-                f"Page {page}   |   Filled: both endpoints   |   Hatched: estimated endpoint   |   Dashed: known portion only",
-                fontsize=9,
-                color="#41546A",
-            )
-            fig.text(
-                0.055,
-                0.19 / height,
-                "Open circle: one recorded year. Missing endpoints are never extended to the present. All pages share the same year scale.",
-                fontsize=9,
-                color="#41546A",
-            )
-            fig.subplots_adjust(left=0.29, right=0.96, top=1 - 1.18 / height, bottom=1.26 / height)
-            check_labels(fig)
-            stem = "family-lifetimes" + (f"-{page:02d}" if page > 1 else "")
-            for ext in ("png", "svg"):
-                save_figure(fig, OUT / f"{stem}.{ext}")
-            plt.close(fig)
-            pages.append({"stem": stem, "branch": title, "people": selected})
+        if not ids:
+            continue
+        groups.append({"branch": title, "people": ids, "position": cursor})
+        cursor += 0.65
+        for key in ids:
+            label = textwrap.fill(people[key]["label"], 43, break_long_words=False, break_on_hyphens=False)
+            row_height = max(0.36, (label.count("\n") + 1) * 0.19 + 0.13)
+            lanes.append((key, label, cursor + row_height / 2, edge, fill))
+            cursor += row_height
+        cursor += 0.35
+
+    covered = [lane[0] for lane in lanes]
     assert set(covered) == set(people) and len(covered) == len(people)
-    (OUT / "pages.json").write_text(json.dumps(pages, indent=2) + "\n")
+    height = cursor + 2.5
+    fig, ax = plt.subplots(figsize=(16, height), facecolor="#F7F9FC")
+    ax.set_facecolor("#F7F9FC")
+    ax.set(xlim=(lo, hi), ylim=(cursor, -0.1), xlabel="Calendar year")
+    ax.set_yticks([lane[2] for lane in lanes], [lane[1] for lane in lanes], fontsize=NODE_FONT_SIZE)
+    ticks = list(range(lo, hi + 1, 40))
+    ax.set_xticks(ticks)
+    ax.tick_params(length=0, pad=8, labelcolor="#41546A")
+    ax.spines[:].set_visible(False)
+    ax.grid(axis="x", color="#DCE5EF", linewidth=0.8)
+    ax.set_axisbelow(True)
+    for group in groups:
+        y = group["position"] + 0.12
+        ax.text(-0.03, y, group["branch"], transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=13, weight="bold")
+        for tick in ticks:
+            ax.text(tick, y, str(tick), ha="center", va="center", fontsize=9, color="#657386")
+    for key, label, y, edge, fill in lanes:
+        span = spans[key]
+        if span is None:
+            ax.text(lo + 3, y, "No dates recorded", va="center", fontsize=NODE_FONT_SIZE, color="#657386")
+            continue
+        start, end = span
+        state = kind(key)
+        if start == end:
+            ax.scatter([start], [y], s=28, facecolor="white", edgecolor=edge, zorder=3)
+        else:
+            ax.add_patch(
+                Rectangle(
+                    (start, y - 0.11),
+                    end - start,
+                    0.22,
+                    linewidth=1.2,
+                    linestyle="--" if state == "partial" else "-",
+                    facecolor=fill if state != "partial" else "#F7F9FC",
+                    edgecolor=edge,
+                    hatch="///" if state == "estimated" else None,
+                    zorder=3,
+                )
+            )
+    fig.text(0.045, 1 - 0.35 / height, "Family lifetimes", fontsize=23, weight="bold", color="#183049")
+    fig.text(0.045, 1 - 0.77 / height, "Which recorded lives and dated observations overlap in time?", fontsize=12, color="#41546A")
+    fig.text(0.045, 0.51 / height, "Filled: both endpoints   |   Hatched: estimated endpoint   |   Dashed: known portion only", fontsize=10)
+    fig.text(0.045, 0.22 / height, "Open circle: one recorded year. Missing endpoints are never extended to the present.", fontsize=10)
+    fig.subplots_adjust(left=0.36, right=0.96, top=1 - 1.25 / height, bottom=1.25 / height)
+    check_labels(fig)
+    for ext in ("png", "svg"):
+        save_figure(fig, OUT / f"family-lifetimes.{ext}")
+    plt.close(fig)
+    coverage = {"stem": "family-lifetimes", "people": covered, "groups": groups, "year_bounds": [lo, hi]}
+    (OUT / "coverage.json").write_text(json.dumps(coverage, indent=2) + "\n")
+    for obsolete in OUT.iterdir():
+        if re.fullmatch(r"family-lifetimes-\d+\.(png|svg)", obsolete.name) or obsolete.name == "pages.json":
+            obsolete.unlink()
     links = "../../pkg/kinship-data/src/kinship_data"
     readme = [
         "# Family lifetimes by calendar year",
@@ -141,7 +147,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "Which recorded lives and dated observations overlap in time?",
         "",
-        f"All {len(people)} independently registered people and unresolved identities appear exactly once on {len(pages)} pages, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on the same year scale on every page. An unlinked identity is not an additional confirmed relative.",
+        f"All {len(people)} independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.",
         "",
         "- **Filled box:** birth to death where both years are supported. Hatching flags an approximate endpoint.",
         "- **Dashed box:** only the record-supported portion of a life. An uncertain endpoint is not a birth or death year.",
@@ -152,20 +158,11 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "Regenerate from the data package: `poetry run kinship-study lifetimes`.",
         "",
-        "## All pages",
+        "[The coverage manifest](coverage.json) preserves every person ID and the common calendar bounds.",
         "",
-        "| Page | Records | Figure |",
-        "| --- | --- | --- |",
     ]
-    readme.extend(
-        f"| {number} | {page['branch']}: {len(page['people'])} identities | [PNG]({page['stem']}.png) / [SVG]({page['stem']}.svg) |"
-        for number, page in enumerate(pages, 1)
-    )
-    readme.extend(["", "[The page manifest](pages.json) preserves person IDs for independent coverage checks.", ""])
     (OUT / "README.md").write_text("\n".join(readme))
-    logging.info(
-        "Rendered %d people on %d lifetime pages; %d dated lanes", len(people), len(pages), sum(v is not None for v in spans.values())
-    )
+    logging.info("Rendered one lifetime plot with %d people and %d dated lanes", len(people), sum(v is not None for v in spans.values()))
 
     return 0
 

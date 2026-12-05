@@ -10,7 +10,7 @@ import logging
 from collections.abc import Sequence
 from pathlib import Path
 
-from kinship.paths import repository_root
+from kinship.paths import data_root, repository_root
 
 LOGGER = logging.getLogger("kinship.studies")
 COMMANDS = {
@@ -19,11 +19,44 @@ COMMANDS = {
     "lifetimes": ("render_lifetimes", "Render every recorded lifespan"),
     "fackler": ("render_fackler_leads", "Render the separate Fackler research cluster"),
     "travel": ("render_travel", "Render sourced migration observations"),
+    "geography": ("render_geography", "Map all reviewed historical places and explicit movements"),
+    "records": ("render_records", "Plot dated press, property, business and civil evidence"),
     "history": ("render_history", "Render the merged linear event history"),
     "index": ("index_readmes", "Regenerate archive navigation and the root README"),
     "timelines": ("timelines", "Regenerate each person's timeline"),
     "validate": ("validate", "Check archive links, ownership and source integrity"),
 }
+
+
+def render_all(root: Path, debug: bool) -> int:
+    """
+    Refresh all owned studies in dependency order using retained offline evidence.
+
+    Args:
+        root (Path): Existing source workspace.
+        debug (bool): Whether each generator emits diagnostic logs.
+
+    Returns:
+        int: First nonzero generator status, or zero after final integrity checks.
+
+    Raises:
+        ValueError: A generator does not return its declared integer exit status.
+    """
+    from kinship.research import command_render
+
+    status = command_render(argparse.Namespace(root=data_root(root), check=False))
+    if status:
+        return status
+    order = ("timelines", "households", "network", "lifetimes", "fackler", "travel", "geography", "records", "index", "history", "validate")
+    for command in order:
+        LOGGER.info("Refreshing study stage %s", command)
+        renderer = importlib.import_module(f"kinship.tools.{COMMANDS[command][0]}")
+        result: object = renderer.main(root=root, debug=debug)
+        if not isinstance(result, int):
+            raise ValueError(f"Study {command} did not return an exit status")
+        if result:
+            return result
+    return 0
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -40,6 +73,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, help="Source workspace; defaults to the current directory")
     parser.add_argument("--debug", action="store_true", help="Emit diagnostic logs on stderr")
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("all", help="Refresh every study offline and validate the complete archive")
     for name, (module, description) in COMMANDS.items():
         child = commands.add_parser(name, help=description)
         child.set_defaults(module=module)
@@ -50,6 +84,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     LOGGER.info("Starting study command %s", args.command)
     try:
         root = repository_root(args.root)
+        if args.command == "all":
+            all_result = render_all(root, args.debug)
+            LOGGER.info("Finished all study stages with status %d", all_result)
+            return all_result
         renderer = importlib.import_module(f"kinship.tools.{args.module}")
         result: object = renderer.main(root=root, debug=args.debug, **({"check": args.check} if args.command == "history" else {}))
         if not isinstance(result, int):
