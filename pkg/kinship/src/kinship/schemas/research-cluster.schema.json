@@ -1,0 +1,128 @@
+{
+  "$defs": {
+    "Relationship": {
+      "additionalProperties": false,
+      "properties": {
+        "a": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "b": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "parent-child",
+            "biological-parent-child",
+            "adoptive-parent-child",
+            "foster-parent-child",
+            "step-parent-stepchild",
+            "guardian-ward",
+            "grandparent-grandchild",
+            "great-grandparent-great-grandchild",
+            "listed-grandchild",
+            "sibling",
+            "half-sibling",
+            "step-sibling",
+            "sibling-in-law",
+            "cousin",
+            "aunt-uncle-niece-nephew",
+            "niece-nephew-aunt-uncle",
+            "spouse",
+            "former-spouse",
+            "partner",
+            "former-partner",
+            "listed-companion",
+            "co-resident",
+            "household-association",
+            "business-associate",
+            "possible-same-person"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "documented",
+            "transcription-supported",
+            "family-reported",
+            "unresolved"
+          ]
+        }
+      },
+      "required": [
+        "a",
+        "b",
+        "kind",
+        "status"
+      ],
+      "title": "Relationship",
+      "type": "object"
+    },
+    "ResearchCluster": {
+      "additionalProperties": false,
+      "properties": {
+        "edges": {
+          "items": {
+            "$ref": "#/$defs/Relationship"
+          },
+          "type": "array"
+        },
+        "nodes": {
+          "additionalProperties": {
+            "$ref": "#/$defs/ResearchNode"
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "nodes",
+        "edges"
+      ],
+      "title": "ResearchCluster",
+      "type": "object"
+    },
+    "ResearchNode": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "next": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "record-named",
+            "unresolved",
+            "tree-anchor"
+          ]
+        }
+      },
+      "required": [
+        "label",
+        "status",
+        "next"
+      ],
+      "title": "ResearchNode",
+      "type": "object"
+    }
+  },
+  "$ref": "#/$defs/ResearchCluster",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

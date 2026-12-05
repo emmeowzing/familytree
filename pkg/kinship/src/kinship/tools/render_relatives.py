@@ -67,7 +67,10 @@ def render_relatives(rows: Sequence[RelationshipRow], names: Mapping[str, str], 
             fig.text(0.04, 0.902, "Who is linked, and what relationship does the evidence actually state?", fontsize=11, color="#41546A")
             for offset, row in enumerate(selected_rows):
                 y = 7.0 - offset * 1.08
-                color = "#A87634" if row.relation.status in {"unresolved", "family-reported"} else "#227D6A"
+                status = row.relation.status if row.relation else "unresolved"
+                wording = row.relation.wording if row.relation else "No recorded relationship"
+                sources = row.relation.sources if row.relation else ()
+                color = "#A87634" if status in {"unresolved", "family-reported"} else "#227D6A"
                 for x, label in ((2.0, row.left), (10.0, row.right)):
                     ax.add_patch(
                         FancyBboxPatch((x - 1.72, y - 0.36), 3.44, 0.72, boxstyle="round,pad=.04", facecolor="white", edgecolor=color)
@@ -77,10 +80,10 @@ def render_relatives(rows: Sequence[RelationshipRow], names: Mapping[str, str], 
                     "",
                     xy=(8.18, y),
                     xytext=(3.82, y),
-                    arrowprops={"arrowstyle": "->", "color": color, "linestyle": "--" if row.relation.status == "unresolved" else "-"},
+                    arrowprops={"arrowstyle": "->", "color": color, "linestyle": "--" if status == "unresolved" else "-"},
                 )
-                ax.text(6, y + 0.25, textwrap.fill(row.relation.kind, 27), ha="center", va="bottom", fontsize=9, color="#41546A")
-                evidence = row.relation.status + (" | " + ", ".join(row.relation.sources) if row.relation.sources else "")
+                ax.text(6, y + 0.25, textwrap.fill(wording, 27), ha="center", va="bottom", fontsize=9, color="#41546A")
+                evidence = status + (" | " + ", ".join(sources) if sources else "")
                 ax.text(6, y - 0.17, textwrap.fill(evidence, 29), ha="center", va="top", fontsize=8, color="#41546A")
             fig.text(
                 0.04,
@@ -99,9 +102,13 @@ def render_relatives(rows: Sequence[RelationshipRow], names: Mapping[str, str], 
         index.append(f"| {page} | {start + 1}-{start + len(selected_rows)} | [PNG]({stem}.png) / [SVG]({stem}.svg) |")
 
     index.extend(["", "## Complete statement register", "", "| Subject | Relationship | Object | Evidence |", "| --- | --- | --- | --- |"])
-    index.extend(
-        f"| {row.left} | {row.relation.kind} | {row.right} | {row.relation.status}; {', '.join(row.relation.sources)} |" for row in rows
-    )
+    for row in rows:
+        if row.relation:
+            index.append(
+                f"| {row.left} | {row.relation.wording} | {row.right} | {row.relation.status}; {', '.join(row.relation.sources)} |"
+            )
+        else:
+            index.append(f"| {row.left} | No recorded relationship | {row.right} | unresolved |")
     index.extend(["", "## Identity index", "", "| Identity | Name |", "| --- | --- |"])
     index.extend(f"| `{key}` | {names[key]} |" for key in sorted(selected, key=lambda key: (names[key].casefold(), key)))
     index.extend(["", "Regenerate with `poetry run kinship-study network`. [Machine-readable statement receipt](relationships.json).", ""])

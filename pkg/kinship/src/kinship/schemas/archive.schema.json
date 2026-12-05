@@ -1,0 +1,454 @@
+{
+  "$defs": {
+    "ArchiveContract": {
+      "additionalProperties": false,
+      "properties": {
+        "households": {
+          "items": {
+            "$ref": "#/$defs/Household"
+          },
+          "type": "array"
+        },
+        "lineage": {
+          "items": {
+            "$ref": "#/$defs/LineageLink"
+          },
+          "type": "array"
+        },
+        "people": {
+          "items": {
+            "$ref": "#/$defs/PersonRecord"
+          },
+          "type": "array"
+        },
+        "relationships": {
+          "items": {
+            "$ref": "#/$defs/RelationshipClaim"
+          },
+          "type": "array"
+        },
+        "schema_version": {
+          "enum": [
+            1
+          ]
+        }
+      },
+      "required": [
+        "people",
+        "households",
+        "lineage",
+        "relationships"
+      ],
+      "title": "ArchiveContract",
+      "type": "object"
+    },
+    "Household": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "input": {
+          "type": "string"
+        },
+        "members": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "members",
+        "input"
+      ],
+      "title": "Household",
+      "type": "object"
+    },
+    "LifeEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "basis": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "event": {
+          "type": "string"
+        },
+        "related": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "date",
+        "event",
+        "status"
+      ],
+      "title": "LifeEvent",
+      "type": "object"
+    },
+    "Lifespan": {
+      "additionalProperties": false,
+      "properties": {
+        "birth_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "death_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "estimated_birth": {
+          "type": "boolean"
+        },
+        "estimated_death": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string"
+        },
+        "observed_years": {
+          "items": {
+            "type": "integer"
+          },
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "sources"
+      ],
+      "title": "Lifespan",
+      "type": "object"
+    },
+    "LineageLink": {
+      "additionalProperties": false,
+      "properties": {
+        "ancestor": {
+          "type": "string"
+        },
+        "child": {
+          "type": "string"
+        },
+        "input": {
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "documented",
+            "transcription-supported",
+            "family-reported",
+            "unresolved"
+          ]
+        }
+      },
+      "required": [
+        "ancestor",
+        "child",
+        "status",
+        "sources",
+        "input"
+      ],
+      "title": "LineageLink",
+      "type": "object"
+    },
+    "Obituary": {
+      "additionalProperties": false,
+      "properties": {
+        "match": {
+          "type": "string"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "matched",
+            "candidate"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "source_id",
+        "title",
+        "match"
+      ],
+      "title": "Obituary",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "branch": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "folder": {
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "documented",
+            "transcription-supported",
+            "family-reported",
+            "unresolved",
+            "record-named",
+            "tree-anchor"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "branch",
+        "folder",
+        "status"
+      ],
+      "title": "Person",
+      "type": "object"
+    },
+    "PersonRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "events": {
+          "items": {
+            "$ref": "#/$defs/LifeEvent"
+          },
+          "type": "array"
+        },
+        "lifespan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Lifespan"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "person": {
+          "$ref": "#/$defs/Person"
+        },
+        "research": {
+          "$ref": "#/$defs/Profile"
+        }
+      },
+      "required": [
+        "person",
+        "research"
+      ],
+      "title": "PersonRecord",
+      "type": "object"
+    },
+    "Profile": {
+      "additionalProperties": false,
+      "properties": {
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "breadcrumb": {
+          "type": "string"
+        },
+        "next_steps": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "obituaries": {
+          "items": {
+            "$ref": "#/$defs/Obituary"
+          },
+          "type": "array"
+        },
+        "obituary_status": {
+          "enum": [
+            "matched",
+            "candidate",
+            "not-located",
+            "not-searched",
+            "restricted"
+          ]
+        },
+        "person_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "places": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "search_allowed": {
+          "type": "boolean"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "summary": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "person_id"
+      ],
+      "title": "Profile",
+      "type": "object"
+    },
+    "Relationship": {
+      "additionalProperties": false,
+      "properties": {
+        "a": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "b": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "parent-child",
+            "biological-parent-child",
+            "adoptive-parent-child",
+            "foster-parent-child",
+            "step-parent-stepchild",
+            "guardian-ward",
+            "grandparent-grandchild",
+            "great-grandparent-great-grandchild",
+            "listed-grandchild",
+            "sibling",
+            "half-sibling",
+            "step-sibling",
+            "sibling-in-law",
+            "cousin",
+            "aunt-uncle-niece-nephew",
+            "niece-nephew-aunt-uncle",
+            "spouse",
+            "former-spouse",
+            "partner",
+            "former-partner",
+            "listed-companion",
+            "co-resident",
+            "household-association",
+            "business-associate",
+            "possible-same-person"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "documented",
+            "transcription-supported",
+            "family-reported",
+            "unresolved"
+          ]
+        }
+      },
+      "required": [
+        "a",
+        "b",
+        "kind",
+        "status"
+      ],
+      "title": "Relationship",
+      "type": "object"
+    },
+    "RelationshipClaim": {
+      "additionalProperties": false,
+      "properties": {
+        "input": {
+          "type": "string"
+        },
+        "relationship": {
+          "$ref": "#/$defs/Relationship"
+        }
+      },
+      "required": [
+        "relationship",
+        "input"
+      ],
+      "title": "RelationshipClaim",
+      "type": "object"
+    }
+  },
+  "$ref": "#/$defs/ArchiveContract",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

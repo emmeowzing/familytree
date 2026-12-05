@@ -10,12 +10,20 @@ work. It does not certify complete research, full standards compliance or hosted
   First-name-only identities may eventually resolve to already named people.
 - Seventeen subjects have matched personal obituary/death-notice citations. Candidate
   locators, absent matches and unsearched scopes remain distinct.
-- Fifty focused tests cover household traversal, strict input permissions,
+- Seventy-five focused tests cover household traversal, strict input permissions,
   incomplete archive responses, ignored search parameters, local scanning,
   restricted profiles, atomic writes, idempotent rendering, travel image custody,
   bounded 25-hop routes, correct in-law traversal, public-file validation,
   download receipts, preservation of earlier downloaded versions, and exact
   relationship types, direction, evidence and unlinked-person coverage.
+- Attrs person, profile, event and relationship contracts generate eleven shipped
+  JSON schemas. Strict cattrs conversion and semantic checks validate all 270
+  identities, 239 relationship claims, 23 household connectors and 69 lineage
+  links. Seven existing claims have no citation IDs; the report retains that gap.
+  Property tests cover deterministic construction, round trips and input ownership;
+  regressions distinguish biological ancestry cycles from ordinary family cycles.
+- All eleven repository pre-commit checks pass, including schema freshness,
+  generated outputs and archive integrity.
 - New research modules pass strict mypy and documentation-contract checks.
   All Python files pass the configured Ruff checks.
 - The graph retains 267 individuals and 23 household junctions. Nineteen household
@@ -59,10 +67,12 @@ work. It does not certify complete research, full standards compliance or hosted
 | Medium | Test coverage is not measured or published. | Add a source-scoped coverage producer before displaying a coverage badge. |
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
-Both local distributions were built as wheels and source archives at the package
-checkpoint. Those installed wheels read the then-current 123 identities outside the
-checkout; contents checks excluded tests and caches. The current source tests read
-the expanded 270-identity resource without depending on the working directory.
+Both local distributions were rebuilt as wheels and source archives. The installed
+wheels validate all 270 identities, 239 relationship claims and eleven schemas
+outside the checkout, using the locked development environment's dependencies.
+Contents checks exclude tests and caches. Builds ran from each package directory;
+the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no
+successful `-C` build is claimed.
 No registry upload, container, hosted service or release was created.
 The archive uses public citations and short paraphrases. Selected original page images are retained with citations and checksums;
 working downloads remain outside the repository. Living-person profiles retain

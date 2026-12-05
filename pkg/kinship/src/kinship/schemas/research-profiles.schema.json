@@ -1,0 +1,105 @@
+{
+  "$defs": {
+    "Obituary": {
+      "additionalProperties": false,
+      "properties": {
+        "match": {
+          "type": "string"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "matched",
+            "candidate"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "source_id",
+        "title",
+        "match"
+      ],
+      "title": "Obituary",
+      "type": "object"
+    },
+    "Profile": {
+      "additionalProperties": false,
+      "properties": {
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "breadcrumb": {
+          "type": "string"
+        },
+        "next_steps": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "obituaries": {
+          "items": {
+            "$ref": "#/$defs/Obituary"
+          },
+          "type": "array"
+        },
+        "obituary_status": {
+          "enum": [
+            "matched",
+            "candidate",
+            "not-located",
+            "not-searched",
+            "restricted"
+          ]
+        },
+        "person_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "places": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "search_allowed": {
+          "type": "boolean"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "summary": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "person_id"
+      ],
+      "title": "Profile",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "items": {
+    "$ref": "#/$defs/Profile"
+  },
+  "type": "array"
+}

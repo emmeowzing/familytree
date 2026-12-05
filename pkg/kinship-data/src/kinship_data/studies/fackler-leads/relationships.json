@@ -48,7 +48,7 @@
     "john-p-1903": {
       "label": "John P. Fackler (1903 directory)",
       "status": "unresolved",
-      "next": "Match the 1903 directory entry against Jonathan Phillip\u2019s marriage original."
+      "next": "Match the 1903 directory entry against Jonathan Phillip’s marriage original."
     },
     "dorothy": {
       "label": "Dorothy E. Fackler",
@@ -67,110 +67,162 @@
     }
   },
   "edges": [
-    [
-      "jonathan-sr",
-      "jonathan-jr",
-      "reported father",
-      "transcription",
-      "S32"
-    ],
-    [
-      "elizabeth-older",
-      "jonathan-jr",
-      "reported mother",
-      "transcription",
-      "S32"
-    ],
-    [
-      "jonathan-sr",
-      "leonard",
-      "reported father",
-      "transcription",
-      "S32"
-    ],
-    [
-      "elizabeth-older",
-      "leonard",
-      "reported mother",
-      "transcription",
-      "S32"
-    ],
-    [
-      "jonathan-jr",
-      "mary-cook",
-      "marriage 1903",
-      "transcription",
-      "S32"
-    ],
-    [
-      "leonard",
-      "elizabeth-dayworker",
-      "marriage 1891",
-      "transcription",
-      "S32 S33"
-    ],
-    [
-      "charles-dayworker",
-      "elizabeth-dayworker",
-      "reported father",
-      "transcription",
-      "S33"
-    ],
-    [
-      "hannah-fisher",
-      "elizabeth-dayworker",
-      "reported mother",
-      "transcription",
-      "S33"
-    ],
-    [
-      "john-1903",
-      "john-p-1903",
-      "shared address 1903",
-      "recorded",
-      "S30"
-    ],
-    [
-      "john-p-1903",
-      "jonathan-jr",
-      "possible same person",
-      "unresolved",
-      "S30 S32"
-    ],
-    [
-      "jonathan-jr",
-      "john-fackler",
-      "reported parent",
-      "transcription",
-      "S48 S50 S52"
-    ],
-    [
-      "mary-cook",
-      "john-fackler",
-      "reported parent",
-      "transcription",
-      "S50 S52"
-    ],
-    [
-      "jonathan-jr",
-      "dorothy",
-      "reported father",
-      "transcription",
-      "S50 S52"
-    ],
-    [
-      "mary-cook",
-      "dorothy",
-      "reported mother",
-      "transcription",
-      "S50 S52"
-    ],
-    [
-      "leonard",
-      "j-arthur-elson",
-      "nephew in household",
-      "transcription",
-      "S49"
-    ]
+    {
+      "a": "jonathan-sr",
+      "b": "jonathan-jr",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S32"
+      ],
+      "label": "reported father"
+    },
+    {
+      "a": "elizabeth-older",
+      "b": "jonathan-jr",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S32"
+      ],
+      "label": "reported mother"
+    },
+    {
+      "a": "jonathan-sr",
+      "b": "leonard",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S32"
+      ],
+      "label": "reported father"
+    },
+    {
+      "a": "elizabeth-older",
+      "b": "leonard",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S32"
+      ],
+      "label": "reported mother"
+    },
+    {
+      "a": "jonathan-jr",
+      "b": "mary-cook",
+      "kind": "spouse",
+      "status": "transcription-supported",
+      "sources": [
+        "S32"
+      ],
+      "label": "marriage 1903"
+    },
+    {
+      "a": "leonard",
+      "b": "elizabeth-dayworker",
+      "kind": "spouse",
+      "status": "transcription-supported",
+      "sources": [
+        "S32",
+        "S33"
+      ],
+      "label": "marriage 1891"
+    },
+    {
+      "a": "charles-dayworker",
+      "b": "elizabeth-dayworker",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S33"
+      ],
+      "label": "reported father"
+    },
+    {
+      "a": "hannah-fisher",
+      "b": "elizabeth-dayworker",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S33"
+      ],
+      "label": "reported mother"
+    },
+    {
+      "a": "john-1903",
+      "b": "john-p-1903",
+      "kind": "co-resident",
+      "status": "documented",
+      "sources": [
+        "S30"
+      ],
+      "label": "shared address 1903"
+    },
+    {
+      "a": "john-p-1903",
+      "b": "jonathan-jr",
+      "kind": "possible-same-person",
+      "status": "unresolved",
+      "sources": [
+        "S30",
+        "S32"
+      ],
+      "label": "possible same person"
+    },
+    {
+      "a": "jonathan-jr",
+      "b": "john-fackler",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S48",
+        "S50",
+        "S52"
+      ],
+      "label": "reported parent"
+    },
+    {
+      "a": "mary-cook",
+      "b": "john-fackler",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S50",
+        "S52"
+      ],
+      "label": "reported parent"
+    },
+    {
+      "a": "jonathan-jr",
+      "b": "dorothy",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S50",
+        "S52"
+      ],
+      "label": "reported father"
+    },
+    {
+      "a": "mary-cook",
+      "b": "dorothy",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S50",
+        "S52"
+      ],
+      "label": "reported mother"
+    },
+    {
+      "a": "leonard",
+      "b": "j-arthur-elson",
+      "kind": "household-association",
+      "status": "transcription-supported",
+      "sources": [
+        "S49"
+      ],
+      "label": "nephew in household"
+    }
   ]
 }

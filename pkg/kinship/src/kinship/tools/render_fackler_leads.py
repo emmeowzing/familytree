@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import json
 import logging
 from pathlib import Path
 
@@ -10,7 +9,9 @@ import matplotlib
 import matplotlib.pyplot as plt
 import networkx as nx
 
+from kinship.layout import ResearchCluster
 from kinship.paths import data_root, repository_root
+from kinship.schema import Codec
 from kinship.tools.plot_labels import NODE_FONT_SIZE, check_labels, save_figure
 
 
@@ -34,13 +35,13 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     root = repository_root(root)
     folder = root / "studies/fackler-leads"
     folder.mkdir(parents=True, exist_ok=True)
-    data = json.loads((data_root(root) / "studies/fackler-leads/relationships.json").read_text())
+    data = Codec(ResearchCluster).read(data_root(root) / "studies/fackler-leads/relationships.json")
     graph = nx.Graph()
-    for key, node in data["nodes"].items():
-        graph.add_node(key, **node)
-    for a, b, relation, confidence, sources in data["edges"]:
-        assert a in graph and b in graph
-        graph.add_edge(a, b, relation=relation, confidence=confidence, sources=sources)
+    for key, node in data.nodes.items():
+        graph.add_node(key, label=node.label, status=node.status, next=node.next)
+    for edge in data.edges:
+        assert edge.a in graph and edge.b in graph
+        graph.add_edge(edge.a, edge.b, relation=edge.wording, confidence=edge.status, sources=" ".join(edge.sources))
     assert set(graph["john-fackler"]) == {"jonathan-jr", "mary-cook"}, "Retain the cited parental bridge"
     assert all(node["next"] for _, node in graph.nodes(data=True))
     nx.write_graphml(graph, folder / "fackler-leads.graphml")
@@ -64,8 +65,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     fig.patch.set_facecolor("#f7f9fc")
     ax.set_facecolor("#f7f9fc")
     for confidence, color, style in [
-        ("recorded", "#216554", "solid"),
-        ("transcription", "#627791", "dashed"),
+        ("documented", "#216554", "solid"),
+        ("transcription-supported", "#627791", "dashed"),
         ("unresolved", "#aa762a", "dotted"),
     ]:
         es = [(a, b) for a, b, d in graph.edges(data=True) if d["confidence"] == confidence]

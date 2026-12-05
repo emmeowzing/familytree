@@ -13,9 +13,11 @@ import re
 from datetime import date
 from pathlib import Path
 
-from attrs import define, field
+from attrs import define
 from cattrs import Converter
 
+from kinship.models import LifeEvent as LifeEvent
+from kinship.models import Lifespan as Lifespan
 from kinship.paths import data_root
 from kinship.research import Person, Profile, inventory
 from kinship.travel import load_records
@@ -49,81 +51,6 @@ class DateWindow:
         if self.start is None:
             return self.end
         return (self.start + self.end) / 2 if self.end is not None else self.start
-
-
-@define(frozen=True)
-class LifeEvent:
-    """
-    Decode one reviewed timeline record in its original wording.
-
-    Attributes:
-        date (str): Original date expression.
-        event (str): Recorded event description.
-        status (str): Existing evidence classification.
-        sources (list[str]): Registered evidence identifiers.
-        basis (str): Limitations and supporting interpretation.
-        related (list[str]): Other people explicitly named by identifier.
-    """
-
-    date: str
-    event: str
-    status: str
-    sources: list[str] = field(factory=list)
-    basis: str = ""
-    related: list[str] = field(factory=list)
-
-
-@define(frozen=True)
-class Lifespan:
-    """
-    Decode the existing year-level lifespan register without widening precision.
-
-    Attributes:
-        sources (list[str]): Supporting source identifiers.
-        birth_year (int | None): Recorded birth year, if available.
-        death_year (int | None): Recorded death year, if available.
-        observed_years (list[int]): Dated observations, never inferred endpoints.
-        estimated_birth (bool): Whether the birth endpoint is estimated.
-        estimated_death (bool): Whether the death endpoint is estimated.
-        note (str): Existing qualifications.
-    """
-
-    sources: list[str]
-    birth_year: int | None = None
-    death_year: int | None = None
-    observed_years: list[int] = field(factory=list)
-    estimated_birth: bool = False
-    estimated_death: bool = False
-    note: str = ""
-
-    def bounds(self, sources: set[str]) -> tuple[int, int] | None:
-        """
-        Validate a year-level record and retain its supported interval.
-
-        Args:
-            sources (set[str]): Source identifiers registered in this archive.
-
-        Returns:
-            tuple[int, int] | None: Earliest and latest observed years, or None
-                when no dates are recorded. Equal endpoints remain one year.
-
-        Raises:
-            ValueError: Dates are reversed, outside the supported calendar, lack
-                citations, or include observations outside recorded endpoints.
-        """
-        values = self.observed_years + [year for year in (self.birth_year, self.death_year) if year is not None]
-        if any(type(year) is not int or not 1400 <= year <= 2100 for year in values):
-            raise ValueError("Lifespan years must be integers between 1400 and 2100")
-        if self.birth_year is not None and self.death_year is not None and self.birth_year > self.death_year:
-            raise ValueError("Lifespan death precedes birth")
-        if any(
-            (self.birth_year is not None and year < self.birth_year) or (self.death_year is not None and year > self.death_year)
-            for year in self.observed_years
-        ):
-            raise ValueError("Lifespan observation falls outside recorded endpoints")
-        if not set(self.sources) <= sources or (values and not self.sources):
-            raise ValueError("Dated lifespan records require registered sources")
-        return (min(values), max(values)) if values else None
 
 
 @define(frozen=True)
@@ -309,7 +236,7 @@ def load_history(root: Path) -> list[HistoryEvent]:
             person_id,
             f"profile:{person_id}",
             f"research/people.json#{person_id}",
-            LifeEvent("Undated", profile.summary, people[person_id].status, profile.sources),
+            LifeEvent("Undated", profile.summary, people[person_id].status, list(profile.sources)),
         )
     return sorted(
         result,

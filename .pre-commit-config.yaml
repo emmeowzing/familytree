@@ -43,6 +43,12 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: archive-contracts
+        name: Person and relationship schemas
+        entry: poetry run kinship --root . contracts check
+        language: system
+        pass_filenames: false
+        always_run: true
       - id: research-freshness
         name: Research output freshness
         entry: poetry run kinship --root . render --check

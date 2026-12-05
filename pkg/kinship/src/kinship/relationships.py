@@ -8,27 +8,9 @@ from collections.abc import Mapping, Sequence
 
 from attrs import frozen
 
+from kinship.models import Relationship as Relationship
+
 __all__ = ["Relationship", "RelationshipRow", "relationship_rows"]
-
-
-@frozen
-class Relationship:
-    """
-    Retain a directed statement and its evidence independently of graph geometry.
-
-    Attributes:
-        a (str): Subject identity named by the source statement.
-        b (str): Object identity named by the source statement.
-        kind (str): Recorded relationship wording, without generational inference.
-        status (str): Evidence qualification.
-        sources (tuple[str, ...]): Registered source identifiers.
-    """
-
-    a: str
-    b: str
-    kind: str
-    status: str
-    sources: tuple[str, ...] = ()
 
 
 @frozen
@@ -37,14 +19,16 @@ class RelationshipRow:
     Describe one readable relationship row or an explicitly unlinked identity.
 
     Attributes:
-        relation (Relationship): Original statement; an unlinked row has an empty object.
+        relation (Relationship | None): Original statement; None explicitly marks an unlinked row.
         left (str): Subject display name.
         right (str): Object display name or an explicit missing-relationship label.
+        person_id (str): Selected identity when no relationship exists.
     """
 
-    relation: Relationship
+    relation: Relationship | None
     left: str
     right: str
+    person_id: str = ""
 
 
 def relationship_rows(
@@ -81,8 +65,7 @@ def relationship_rows(
 
     # Missing links remain visible instead of disappearing during edge selection.
     for person_id in selected - covered:
-        relation = Relationship(person_id, "", "unlinked", "unresolved")
-        rows.append(RelationshipRow(relation, names[person_id], "No recorded relationship"))
+        rows.append(RelationshipRow(None, names[person_id], "No recorded relationship", person_id))
 
     return tuple(
         sorted(
@@ -90,11 +73,11 @@ def relationship_rows(
             key=lambda row: (
                 row.left.casefold(),
                 row.right.casefold(),
-                row.relation.kind,
-                row.relation.a,
-                row.relation.b,
-                row.relation.status,
-                row.relation.sources,
+                row.relation.kind if row.relation else "",
+                row.relation.a if row.relation else row.person_id,
+                row.relation.b if row.relation else "",
+                row.relation.status if row.relation else "",
+                row.relation.sources if row.relation else (),
             ),
         )
     )

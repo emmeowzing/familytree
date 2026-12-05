@@ -19,12 +19,12 @@ def test_preserves_relationship_types_direction_and_evidence() -> None:
     statements = (
         Relationship("older", "younger", "grandparent-grandchild", "documented", ("S01",)),
         Relationship("older", "step", "step-parent-stepchild", "documented", ("S02",)),
-        Relationship("younger", "step", "listed companion", "unresolved", ("S03",)),
+        Relationship("younger", "step", "listed-companion", "unresolved", ("S03",)),
     )
     before = names.copy()
     rows = relationship_rows(names, statements, frozenset({"younger", "step"}))
     assert {row.relation for row in rows} == set(statements)
-    assert all(row.relation.kind != "parent-child" for row in rows)
+    assert all(row.relation is not None and row.relation.kind != "parent-child" for row in rows)
     assert names == before
     assert rows == relationship_rows(names, tuple(reversed(statements)), frozenset({"step", "younger"}))
 
@@ -38,9 +38,9 @@ def test_retains_unlinked_people_and_empty_scope() -> None:
     """
     rows = relationship_rows({"alone": "Alex Example"}, (), frozenset({"alone"}))
     assert len(rows) == 1
-    assert rows[0].relation.a == "alone"
-    assert rows[0].relation.b == ""
-    assert rows[0].relation.kind == "unlinked"
+    assert rows[0].relation is None
+    assert rows[0].person_id == "alone"
+    assert rows[0].right == "No recorded relationship"
     assert relationship_rows({"alone": "Alex Example"}, (), frozenset()) == ()
 
 

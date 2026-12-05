@@ -349,20 +349,23 @@
     {
       "a": "frances-father",
       "b": "frances-e-doyle",
-      "kind": "reported father",
-      "status": "unresolved"
+      "kind": "parent-child",
+      "status": "unresolved",
+      "label": "reported father"
     },
     {
       "a": "elijah-allis",
       "b": "thomas-allis",
-      "kind": "possible parent of Thomas",
-      "status": "unresolved"
+      "kind": "parent-child",
+      "status": "unresolved",
+      "label": "possible parent of Thomas"
     },
     {
       "a": "lydia-warren",
       "b": "thomas-allis",
-      "kind": "possible parent of Thomas",
-      "status": "unresolved"
+      "kind": "parent-child",
+      "status": "unresolved",
+      "label": "possible parent of Thomas"
     },
     {
       "a": "maternal-link",
@@ -674,20 +677,22 @@
     {
       "a": "david-g-pratt",
       "b": "john-m-doyle",
-      "kind": "recorded brother-in-law",
+      "kind": "sibling-in-law",
       "status": "transcription-supported",
       "sources": [
         "S68"
-      ]
+      ],
+      "label": "recorded brother-in-law"
     },
     {
       "a": "david-g-pratt",
       "b": "frances-e-doyle",
-      "kind": "possible sibling",
+      "kind": "sibling",
       "status": "unresolved",
       "sources": [
         "S68"
-      ]
+      ],
+      "label": "possible sibling"
     },
     {
       "a": "tree-proband",
@@ -793,11 +798,12 @@
     {
       "a": "tree-proband",
       "b": "sharon-miller",
-      "kind": "niece-aunt",
+      "kind": "niece-nephew-aunt-uncle",
       "status": "family-reported",
       "sources": [
         "S86"
-      ]
+      ],
+      "label": "niece-aunt"
     },
     {
       "a": "roger",
@@ -822,11 +828,12 @@
     {
       "a": "roger-misso-ii",
       "b": "sandra-misso",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S03"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "roger",
@@ -849,11 +856,12 @@
     {
       "a": "colleen-lathrop",
       "b": "jason-lathrop",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S03"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "roger-misso-ii",
@@ -957,40 +965,44 @@
     {
       "a": "kaitlyn-panek",
       "b": "philip-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S03",
         "S87",
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "roger-misso-iii",
       "b": "christy-misso",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S03"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "erica-gardner",
       "b": "matt-gardner",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S03"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "lindsey-doyle",
       "b": "jeff-rybicki",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S03"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "roger",
@@ -1040,11 +1052,12 @@
     {
       "a": "john-doyle-uncle",
       "b": "stephanie-doyle",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "janet-barry",
@@ -1085,128 +1098,142 @@
     {
       "a": "darlene-cooper",
       "b": "ed-cooper",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "donna-dilcher",
       "b": "mike-dilcher",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "janet-barry",
       "b": "shane-janet-grandchild",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "kayla-janet-grandchild",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "ben-cooper",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "shane-cooper",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "bethany-ricci",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "breianna-fatta",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "courtney-kleinbach",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "janet-barry",
       "b": "james-wooldridge-grandchild",
-      "kind": "listed grandchild",
+      "kind": "listed-grandchild",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed grandchild"
     },
     {
       "a": "ben-cooper",
       "b": "amanda-cooper",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "shane-cooper",
       "b": "emily-cooper",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "bethany-ricci",
       "b": "brandon-ricci",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "courtney-kleinbach",
       "b": "derek-kleinbach",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "janet-barry",
@@ -1229,11 +1256,12 @@
     {
       "a": "ronnie-barry",
       "b": "mary-barry",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S38"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "grandmother-link",
@@ -1328,32 +1356,35 @@
     {
       "a": "judy-maines",
       "b": "jack-maines",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S09",
         "S10"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "edward-fackler-later",
       "b": "diane-fackler",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S09",
         "S10"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "roger-fackler",
       "b": "marilyn-fackler",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S09",
         "S10"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "bonnie",
@@ -1385,20 +1416,22 @@
     {
       "a": "jason-stremich",
       "b": "jennifer-rose",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S09"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "jennifer-ratajczak",
       "b": "raymond-ratajczak",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S09"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "bonnie",
@@ -1457,11 +1490,12 @@
     {
       "a": "bonnie",
       "b": "spence-stremich",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S11"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "james-f",
@@ -1493,20 +1527,22 @@
     {
       "a": "tim-fackler",
       "b": "bethany-bentivegna",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S10"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "andrew-fackler",
       "b": "gina-yaskivich",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S10"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "james-f",
@@ -1682,38 +1718,42 @@
     {
       "a": "steven-miller",
       "b": "carla-miller",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S87"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "scott-miller",
       "b": "megan-miller",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S87"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "alan-miller",
       "b": "susie-miller",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S87"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "kevin-miller",
       "b": "christine-miller",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S87"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "richard-miller",
@@ -1889,29 +1929,32 @@
     {
       "a": "peter-panek",
       "b": "lorijean-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "james-panek",
       "b": "kerry-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "todd-panek",
       "b": "gary-will",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "john-francis-panek",
@@ -2006,29 +2049,32 @@
     {
       "a": "dorothy-allen",
       "b": "bernard-allen",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "susan-coffey",
       "b": "jack-coffey",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "florence-rodon",
       "b": "richard-rodon",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "john-francis-panek",
@@ -2096,56 +2142,62 @@
     {
       "a": "shaun-panek",
       "b": "michele-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "christopher-panek",
       "b": "kim-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "alan-panek",
       "b": "guinevere-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "kathryn-klotzbach",
       "b": "ryan-klotzbach",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "matthew-panek",
       "b": "jessica-panek",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "kristin-will",
       "b": "sean-maher",
-      "kind": "listed companion",
+      "kind": "listed-companion",
       "status": "documented",
       "sources": [
         "S88"
-      ]
+      ],
+      "label": "listed companion"
     },
     {
       "a": "john-francis-panek",
@@ -2240,22 +2292,24 @@
     {
       "a": "sharon-miller",
       "b": "kaitlyn-panek",
-      "kind": "possible parent-child",
+      "kind": "parent-child",
       "status": "unresolved",
       "sources": [
         "S03",
         "S87"
-      ]
+      ],
+      "label": "possible parent-child"
     },
     {
       "a": "sharon-miller",
       "b": "scott-miller",
-      "kind": "possible parent-child",
+      "kind": "parent-child",
       "status": "unresolved",
       "sources": [
         "S03",
         "S87"
-      ]
+      ],
+      "label": "possible parent-child"
     },
     {
       "a": "jesse-miller",

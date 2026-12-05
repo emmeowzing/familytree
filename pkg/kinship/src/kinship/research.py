@@ -19,99 +19,31 @@ from collections import deque
 from datetime import UTC, date, datetime
 from http import HTTPStatus
 from pathlib import Path
-from typing import TYPE_CHECKING, Literal, get_args, get_origin
+from typing import TYPE_CHECKING, Literal
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from attrs import define, field
-from cattrs import Converter
 from cattrs.errors import BaseValidationError
 
 from kinship.archive_scan import extract_pages, matching_pages
+from kinship.models import Obituary as Obituary
+from kinship.models import Person as Person
+from kinship.models import Profile as Profile
 from kinship.paths import bundled_root, data_root
+from kinship.schema import Codec
+from kinship.serialization import CONVERTER as CONVERTER
+from kinship.topology import load_topology
 
 if TYPE_CHECKING:
     from collections.abc import Callable, Sequence
 
 LOGGER = logging.getLogger("kinship.research")
-CONVERTER = Converter(forbid_extra_keys=True)
 MAX_RESPONSE_BYTES = 8_000_000
 LOC_ENDPOINT = "https://www.loc.gov/collections/chronicling-america/"
 RESEARCH_START = "<!-- RESEARCH_START -->"
 RESEARCH_END = "<!-- RESEARCH_END -->"
-
-
-@define(frozen=True)
-class Person:
-    """
-    Identify one person independently of a shared household directory.
-
-    Attributes:
-        id (str): Stable identifier shared with timelines and graphs.
-        name (str): Reviewed display name.
-        branch (str): Owning family branch.
-        folder (str): Relative profile directory, or empty for a graph-only lead.
-        status (str): Existing relationship evidence classification.
-    """
-
-    id: str
-    name: str
-    branch: str
-    folder: str
-    status: str
-
-
-@define(frozen=True)
-class Obituary:
-    """
-    Retain a citation and the evidence linking its subject to this tree.
-
-    Attributes:
-        url (str): Public source URL; no article text is stored.
-        source_id (str): Identifier in the source register, if registered.
-        title (str): Source title.
-        match (str): Why this is the same person, or why identity is unresolved.
-        status (Literal["matched", "candidate"]): Subject identity assessment.
-    """
-
-    url: str
-    source_id: str
-    title: str
-    match: str
-    status: Literal["matched", "candidate"] = "matched"
-
-
-@define(frozen=True)
-class Profile:
-    """
-    Keep research decisions separate from accepted genealogical events.
-
-    Attributes:
-        person_id (str): Stable tree person ID.
-        aliases (list[str]): Reviewed name variants used as search terms.
-        places (list[str]): Historical search locations, without current addresses.
-        search_allowed (bool): Whether public historical searches are appropriate.
-        reason (str): Identity, privacy, or research scope qualification.
-        summary (str): Short sourced account of life and work or known gaps.
-        sources (list[str]): Source IDs supporting the summary.
-        obituary_status (Literal["matched", "candidate", "not-located", "not-searched", "restricted"]): Search disposition.
-        obituaries (list[Obituary]): Subject-specific obituary citations.
-        next_steps (list[str]): Concrete record requests or searches still needed.
-        breadcrumb (str): Last supported record and the unresolved link beyond it.
-    """
-
-    person_id: str
-    aliases: list[str] = field(factory=list)
-    places: list[str] = field(factory=list)
-    search_allowed: bool = True
-    reason: str = ""
-    summary: str = "Life beyond the cited household records remains to be researched."
-    sources: list[str] = field(factory=list)
-    obituary_status: Literal["matched", "candidate", "not-located", "not-searched", "restricted"] = "not-searched"
-    obituaries: list[Obituary] = field(factory=list)
-    next_steps: list[str] = field(factory=list)
-    breadcrumb: str = ""
 
 
 @define(frozen=True)
@@ -225,63 +157,12 @@ def text(value: object) -> str:
     return value
 
 
-def boolean(value: object, target: type[bool]) -> bool:
-    """
-    Reject coercion of strings and numbers into permission flags.
-
-    Args:
-        value (object): Decoded candidate permission.
-        target (type[bool]): Converter's declared destination type.
-
-    Returns:
-        bool: The original JSON boolean.
-
-    Raises:
-        ValueError: The candidate is not a boolean.
-    """
-    if not isinstance(value, target):
-        raise ValueError("Expected a JSON boolean")
-    return value
-
-
-CONVERTER.register_structure_hook(str, lambda value, _: text(value))
-CONVERTER.register_structure_hook(bool, boolean)
-
-
-def strict_list(value: object, target: object) -> list[object]:
-    """
-    Require JSON arrays before structuring their typed members.
-
-    Args:
-        value (object): Decoded candidate sequence.
-        target (object): Converter-provided parameterized list type.
-
-    Returns:
-        list[object]: Structured members with the declared element contract.
-    """
-    element_type = get_args(target)[0]
-    return [CONVERTER.structure(item, element_type) for item in array(value)]
-
-
-def is_list_type(target: object) -> bool:
-    """
-    Select parameterized lists without assuming a converter-specific type union.
-
-    Args:
-        target (object): Runtime typing declaration.
-
-    Returns:
-        bool: Whether the declaration has the built-in list origin.
-    """
-    return get_origin(target) is list
-
-
-CONVERTER.register_structure_hook_func(is_list_type, strict_list)
-
-
 def inventory_graph(root: Path) -> tuple[dict[str, Person], dict[str, set[str]]]:
     """
     Expand household and research links into a person-level navigation graph.
+
+    The topology loader rejects duplicate IDs, unknown relationship types and
+    dangling references before navigation is projected.
 
     Args:
         root (Path): Existing archive root.
@@ -289,77 +170,9 @@ def inventory_graph(root: Path) -> tuple[dict[str, Person], dict[str, set[str]]]
     Returns:
         tuple[dict[str, Person], dict[str, set[str]]]: People and undirected research neighbors.
 
-    Raises:
-        ValueError: IDs are duplicated or a relationship is dangling.
     """
-    root = data_root(root)
-    family = object_map(read_json(root / "family.json"))
-    extra = object_map(read_json(root / "studies/network-overrides.json"))
-    couples = object_map(extra["couples"])
-    lineage = object_map(extra.get("lineage_person", {}))
-    people: dict[str, Person] = {}
-    groups: dict[str, list[str]] = {}
-    links: list[tuple[str, str]] = []
-
-    # Household IDs remain traversal connectors, never duplicate person identities.
-    for raw_branch in array(family["branches"]):
-        branch = object_map(raw_branch)
-        for raw_person in array(branch["people"]):
-            node = object_map(raw_person)
-            node_id = text(node["id"])
-            if node_id in groups:
-                raise ValueError(f"Duplicate tree ID: {node_id}")
-            members = array(couples[node_id]) if node_id in couples else [[node_id, node["label"]]]
-            groups[node_id] = []
-            for raw_member in members:
-                pair = array(raw_member)
-                person_id, name = map(text, pair)
-                if person_id in people:
-                    raise ValueError(f"Duplicate person ID: {person_id}")
-                people[person_id] = Person(person_id, name, text(branch["id"]), text(node["folder"]), text(node["status"]))
-                groups[node_id].append(person_id)
-            if node.get("parent"):
-                # A folder's ancestral edge belongs to its identified child,
-                # while the spouse remains reachable through their union.
-                child = text(lineage.get(node_id, node_id))
-                if node_id in lineage and child not in groups[node_id]:
-                    raise ValueError(f"Lineage person is not a household member: {node_id}")
-                links.append((text(node["parent"]), child))
-    for kind in ("candidate_nodes", "relationship_nodes"):
-        for raw_node in array(extra.get(kind, [])):
-            node = object_map(raw_node)
-            person_id = text(node["id"])
-            if person_id in people or person_id in groups:
-                raise ValueError(f"Duplicate graph ID: {person_id}")
-            people[person_id] = Person(
-                person_id, text(node["label"]), text(node["branch"]), text(node.get("folder", "")), text(node.get("status", "unresolved"))
-            )
-    for raw_edge in array(extra.get("extra_edges", [])):
-        edge = object_map(raw_edge)
-        links.append((text(edge["a"]), text(edge["b"])))
-    adjacent: dict[str, set[str]] = {key: set() for key in people}
-    # Keep unresolved directory identities alongside the now-linked Fackler people.
-    cluster = object_map(read_json(root / "studies/fackler-leads/relationships.json"))
-    for person_id, raw_node in object_map(cluster["nodes"]).items():
-        if person_id in people:
-            continue
-        node = object_map(raw_node)
-        people[person_id] = Person(person_id, text(node["label"]), "fackler-leads", "", text(node["status"]))
-        adjacent[person_id] = set()
-    for raw_edge in array(cluster["edges"]):
-        cluster_edge = array(raw_edge)
-        links.append((text(cluster_edge[0]), text(cluster_edge[1])))
-    for group in groups.values():
-        for member in group:
-            adjacent[member].update(set(group) - {member})
-    for left, right in links:
-        for a in groups.get(left, [left]):
-            for b in groups.get(right, [right]):
-                if a not in people or b not in people:
-                    raise ValueError(f"Dangling relationship: {left}, {right}")
-                adjacent[a].add(b)
-                adjacent[b].add(a)
-    return people, adjacent
+    topology = load_topology(root)
+    return {person.id: person for person in topology.people}, topology.neighbors()
 
 
 def research_routes(adjacent: dict[str, set[str]], start: str, max_depth: int) -> dict[str, list[str]]:
@@ -440,7 +253,7 @@ def profiles(root: Path) -> dict[str, Profile]:
         ValueError: Coverage, IDs, source references, or obituary status are inconsistent.
     """
     root = data_root(root)
-    rows = CONVERTER.structure(read_json(root / "research/people.json"), list[Profile])
+    rows = Codec(tuple[Profile, ...]).read(root / "research/people.json")
     result = {row.person_id: row for row in rows}
     expected = {person.id for person in inventory(root)}
     if len(result) != len(rows) or set(result) != expected:
@@ -1214,9 +1027,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     event.add_argument("--apply", action="store_true")
     event.set_defaults(handler=command_event)
     from kinship.acquire import register_parser as register_acquire
+    from kinship.contracts import register_parser as register_contracts
     from kinship.travel import register_parser
 
     register_acquire(commands)
+    register_contracts(commands)
     register_parser(commands)
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.debug else logging.INFO, format="%(levelname)s %(message)s")
@@ -1233,6 +1048,10 @@ def main(argv: Sequence[str] | None = None) -> int:
             or (args.command == "event" and args.apply)
             or (args.command == "render" and not args.check)
             or (args.command == "acquire" and not args.list)
+            or (
+                args.command == "contracts"
+                and ((args.contract_command == "schema" and args.write) or (args.contract_command == "migrate" and args.apply))
+            )
         )
         if writes and not explicit_root:
             LOGGER.error("Writing requires --root pointing to an editable checkout or archive")

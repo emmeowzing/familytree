@@ -8,6 +8,7 @@ A sourced family-history archive with individual timelines, obituary evidence an
 - [Family tree](#family-tree)
 - [Life and work](#life-and-work)
 - [Current relatives](#current-relatives)
+- [Data contracts](#data-contracts)
 - [Branches and sources](#branches-and-sources)
 - [Maintain the archive](#maintain-the-archive)
 
@@ -53,6 +54,18 @@ The [work, contributions and service review](pkg/kinship-data/src/kinship_data/r
 [The descendant register](pkg/kinship-data/src/kinship_data/research/current-relatives.md) includes Emma's sisters Lindsey, Serena and Jillian Doyle; confirmed cousins; both parents' named siblings; and the wider families reached through the cited notices. [30 relationship pages](studies/current-relatives/README.md) retain 147 additional identities and 177 statements, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.
 
 The complete GraphML includes these relationships. The seven-person pedigree and ancestral household layout keep their narrower scope. Missing parents, step relationships and named companions remain explicit; a shared surname or property does not supply a parent-child link.
+
+## Data contracts
+
+Typed attrs records and strict cattrs conversion define every person, research profile, life record and relationship. Eleven JSON schemas are generated from those declarations. Validation checks identity coverage, source references and relationship endpoints while keeping household layout separate from genealogical claims.
+
+```sh
+poetry run kinship --root . contracts check
+poetry run kinship --root . contracts schema --name person-record
+poetry run kinship --root . contracts schema --name relationship
+```
+
+[The contract guide](docs/contracts.md) explains relationship types, evidence status, schema generation, JSON export and the reviewed format migration. These commands read local files and need no credentials.
 
 ## Branches and sources
 

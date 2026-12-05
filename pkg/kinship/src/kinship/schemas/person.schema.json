@@ -1,0 +1,45 @@
+{
+  "$defs": {
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "branch": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "folder": {
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "documented",
+            "transcription-supported",
+            "family-reported",
+            "unresolved",
+            "record-named",
+            "tree-anchor"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "branch",
+        "folder",
+        "status"
+      ],
+      "title": "Person",
+      "type": "object"
+    }
+  },
+  "$ref": "#/$defs/Person",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

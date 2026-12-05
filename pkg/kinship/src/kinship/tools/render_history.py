@@ -36,6 +36,12 @@ MUTED = "#41546A"
 COLORS = {"maternal-misso-paolini": "#227D6A", "paternal-doyle": "#4668A2", "both": "#665987", "fackler-leads": "#986623"}
 INPUTS = (
     "pkg/kinship/src/kinship/paths.py",
+    "pkg/kinship/src/kinship/models.py",
+    "pkg/kinship/src/kinship/layout.py",
+    "pkg/kinship/src/kinship/topology.py",
+    "pkg/kinship/src/kinship/schema.py",
+    "pkg/kinship/src/kinship/serialization.py",
+    "pkg/kinship/src/kinship/exceptions.py",
     "pkg/kinship-data/src/kinship_data/family.json",
     "pkg/kinship-data/src/kinship_data/timelines.json",
     "pkg/kinship-data/src/kinship_data/research/people.json",

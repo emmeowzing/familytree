@@ -96,6 +96,13 @@ The original 1923 New York birth index is a strong match for Otto and independen
 
 ## How new branches get researched
 
+Validate records with `kinship --root . contracts check` before research or rendering.
+The attrs models own the schema; use `kinship --root . contracts schema --write`
+after a model change. Preserve original relationship wording in `label`, use a
+supported `kind`, and keep evidence status independent of the relationship type.
+Household IDs cannot stand in for person endpoints. See [the contract guide](docs/contracts.md)
+for semantic checks, export, migration and examples.
+
 For each identified person, follow the parents, children, siblings, spouses and the spouses’ families; use neighbors, lodgers, witnesses and business associates when a record gives a reason to follow them. Expand the resulting leads in the same way, keeping a stable person ID, relationship type, source, confidence and next record so a name already researched is not searched repeatedly. Historical co-residence and business associations are evidence to test, never substitutes for a parent–child record. Unknown links remain unmerged and get an asterisk when mentioned in the tree. Use names for living relatives only when approved; leave unknown or unverified identities as relationship placeholders.
 
 Marriage links two people without merging their identities. A divorce, if documented, ends the marriage relation without deleting that historical link or changing parentage. Only the directed ancestry layer would normally be expected to be acyclic; the whole kinship and association graph need not be. This is a distinction for reading evidence, not a graph-shape requirement.

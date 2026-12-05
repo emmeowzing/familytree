@@ -13,54 +13,10 @@ from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlsplit
 
 import pytest
-from cattrs.errors import BaseValidationError
 from kinship import research
 from kinship.archive_scan import extract_pages, matching_pages
+from kinship.exceptions import ContractError
 from kinship.travel import load_records
-
-
-@pytest.fixture
-def archive(tmp_path: Path) -> Path:
-    """
-    Build a synthetic household and separate unresolved candidate.
-
-    Args:
-        tmp_path (Path): Isolated pytest directory.
-
-    Returns:
-        Path: Minimal archive root with three independent people.
-    """
-    documents = {
-        "family.json": {
-            "branches": [
-                {
-                    "id": "example",
-                    "people": [
-                        {"id": "household", "label": "Parents", "folder": "trees/parents", "status": "documented"},
-                        {
-                            "id": "child",
-                            "label": "Casey Example",
-                            "folder": "trees/parents/child",
-                            "status": "documented",
-                            "parent": "household",
-                        },
-                    ],
-                }
-            ]
-        },
-        "studies/network-overrides.json": {"couples": {"household": [["parent-a", "Alex Example"], ["parent-b", "Bailey Example"]]}},
-        "studies/fackler-leads/relationships.json": {"nodes": {}, "edges": []},
-        "timelines.json": {},
-        "research/people.json": [{"person_id": key} for key in ("parent-a", "parent-b", "child")],
-    }
-    for name, content in documents.items():
-        research.write_json(tmp_path / name, content)
-    (tmp_path / "sources").mkdir()
-    (tmp_path / "sources/README.md").write_text("| S01 | [Example record](https://example.org/record) |\n")
-    for folder in ("trees/parents", "trees/parents/child"):
-        (tmp_path / folder).mkdir(parents=True, exist_ok=True)
-        (tmp_path / folder / "README.md").write_text("# Example profile\n")
-    return tmp_path
 
 
 def test_every_couple_member_is_separate_and_traversal_terminates(archive: Path) -> None:
@@ -321,7 +277,7 @@ def test_profile_permission_is_not_coerced_from_text(archive: Path) -> None:
     rows = json.loads(path.read_text())
     rows[0]["search_allowed"] = "false"
     research.write_json(path, rows)
-    with pytest.raises(BaseValidationError):
+    with pytest.raises(ContractError, match="0/search_allowed: type"):
         research.profiles(archive)
 
 
@@ -341,7 +297,7 @@ def test_profile_sequences_require_json_arrays(archive: Path, value: object) -> 
     rows = json.loads(path.read_text())
     rows[0]["aliases"] = value
     research.write_json(path, rows)
-    with pytest.raises(BaseValidationError):
+    with pytest.raises(ContractError, match="0/aliases: type"):
         research.profiles(archive)
 
 

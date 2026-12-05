@@ -1,0 +1,60 @@
+{
+  "$defs": {
+    "Lifespan": {
+      "additionalProperties": false,
+      "properties": {
+        "birth_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "death_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "estimated_birth": {
+          "type": "boolean"
+        },
+        "estimated_death": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string"
+        },
+        "observed_years": {
+          "items": {
+            "type": "integer"
+          },
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "sources"
+      ],
+      "title": "Lifespan",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": {
+    "$ref": "#/$defs/Lifespan"
+  },
+  "type": "object"
+}

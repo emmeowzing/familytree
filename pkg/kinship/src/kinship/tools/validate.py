@@ -15,6 +15,7 @@ import networkx as nx
 from PIL import Image
 
 from kinship.paths import data_root, repository_root
+from kinship.topology import load_topology
 
 
 def main(root: Path | None = None, debug: bool = False) -> int:
@@ -33,6 +34,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
 
     root = repository_root(root)
     archive = data_root(root)
+    load_topology(archive)
     doc = json.loads((archive / "family.json").read_text())
     people = []
     for b in doc["branches"]:
@@ -73,18 +75,22 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     with archive.joinpath("studies/country-density/birthplaces.csv").open() as f:
         ids = [r["id"] for r in csv.DictReader(f)]
     assert len(ids) == len(set(ids))
-    G = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml")
+    G = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml", force_multigraph=True)
     assert all(id in G for id in people)
     # Siblings and cousins may also touch the subject. Preserve the exact
     # parentage contract without treating every kinship edge as a parent.
-    subject_parents = {person for person, edge in G["tree-proband"].items() if edge["kind"] == "parent-child"}
+    subject_parents = {person for _, person, edge in G.edges("tree-proband", data=True) if edge["kind"] == "parent-child"}
     assert subject_parents == {"maternal-link", "doyle-start"}
     overrides = json.loads((archive / "studies/network-overrides.json").read_text())
     assert all(node["id"] in G for node in overrides.get("relationship_nodes", []))
     for edge in overrides.get("extra_edges", []):
-        generated = G[edge["a"]][edge["b"]]
-        assert (generated["kind"], generated["status"]) == (edge["kind"], edge["status"])
-        assert generated.get("sources", "") == ",".join(edge.get("sources", []))
+        assert any(
+            generated["kind"] == edge["kind"]
+            and generated["status"] == edge["status"]
+            and generated.get("sources", "") == ",".join(edge.get("sources", []))
+            and generated.get("label", "") == edge.get("label", "")
+            for generated in G[edge["a"]][edge["b"]].values()
+        )
     assert nx.has_path(G, "misso-paolini", "doyle-parents")
     assert all(
         e.get("status") in {"documented", "transcription-supported", "family-reported", "unresolved"} for *_, e in G.edges(data=True)

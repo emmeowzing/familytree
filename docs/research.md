@@ -33,6 +33,11 @@ send requests to librarians, or accept a search hit as a family relationship.
 
 ## Inventory and plan
 
+Person, profile, life-record and relationship inputs have
+[generated contracts](contracts.md). Run `kinship --root . contracts check` to
+validate all identities, claims, sources and schema freshness. The inventory
+and profile loaders enforce their contracts automatically.
+
 ```sh
 kinship --root . inventory
 kinship --root . inventory --start tree-proband

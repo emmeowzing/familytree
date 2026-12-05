@@ -74,27 +74,27 @@
     </node>
     <edge source="jonathan-sr" target="jonathan-jr">
       <data key="d3">reported father</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S32</data>
     </edge>
     <edge source="jonathan-sr" target="leonard">
       <data key="d3">reported father</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S32</data>
     </edge>
     <edge source="elizabeth-older" target="jonathan-jr">
       <data key="d3">reported mother</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S32</data>
     </edge>
     <edge source="elizabeth-older" target="leonard">
       <data key="d3">reported mother</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S32</data>
     </edge>
     <edge source="jonathan-jr" target="mary-cook">
       <data key="d3">marriage 1903</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S32</data>
     </edge>
     <edge source="jonathan-jr" target="john-p-1903">
@@ -104,47 +104,47 @@
     </edge>
     <edge source="jonathan-jr" target="john-fackler">
       <data key="d3">reported parent</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S48 S50 S52</data>
     </edge>
     <edge source="jonathan-jr" target="dorothy">
       <data key="d3">reported father</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S50 S52</data>
     </edge>
     <edge source="mary-cook" target="john-fackler">
       <data key="d3">reported parent</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S50 S52</data>
     </edge>
     <edge source="mary-cook" target="dorothy">
       <data key="d3">reported mother</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S50 S52</data>
     </edge>
     <edge source="leonard" target="elizabeth-dayworker">
       <data key="d3">marriage 1891</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S32 S33</data>
     </edge>
     <edge source="leonard" target="j-arthur-elson">
       <data key="d3">nephew in household</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S49</data>
     </edge>
     <edge source="elizabeth-dayworker" target="charles-dayworker">
       <data key="d3">reported father</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S33</data>
     </edge>
     <edge source="elizabeth-dayworker" target="hannah-fisher">
       <data key="d3">reported mother</data>
-      <data key="d4">transcription</data>
+      <data key="d4">transcription-supported</data>
       <data key="d5">S33</data>
     </edge>
     <edge source="john-1903" target="john-p-1903">
       <data key="d3">shared address 1903</data>
-      <data key="d4">recorded</data>
+      <data key="d4">documented</data>
       <data key="d5">S30</data>
     </edge>
   </graph>

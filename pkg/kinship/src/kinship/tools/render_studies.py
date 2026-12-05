@@ -19,6 +19,7 @@ from kinship.tools.plot_labels import NODE_FONT_SIZE, check_labels
 from kinship.tools.render_complete_kinship import render_complete_kinship
 from kinship.tools.render_kinship_tree import render_kinship_tree
 from kinship.tools.render_relatives import render_relatives
+from kinship.topology import load_topology
 
 
 def main(root: Path | None = None, debug: bool = False) -> int:
@@ -40,6 +41,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
 
     base = repository_root(root)
     archive = data_root(base)
+    load_topology(archive)
     study = base / "studies"
     country = study / "country-density"
     country.mkdir(parents=True, exist_ok=True)
@@ -89,7 +91,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     network = study / "kinship-network"
     network.mkdir(parents=True, exist_ok=True)
     data = json.loads((archive / "family.json").read_text())
-    G = nx.Graph()
+    G = nx.MultiGraph()
     generation_links = []
     couples = json.loads((archive / "studies/network-overrides.json").read_text())
     for branch in data["branches"]:
@@ -129,13 +131,16 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             relation_from=e["a"],
             relation_to=e["b"],
             sources=",".join(e.get("sources", [])),
+            label=e.get("label", ""),
+            basis=e.get("basis", ""),
+            date=e.get("date", ""),
         )
         if e["kind"] in {"spouse", "sibling", "possible sibling"}:
             generation_links.append((e["b"], e["a"], 0))
         elif e["kind"] in {"parent-child", "reported father", "possible parent of Thomas"}:
             generation_links.append((e["b"], e["a"], 1))
     nx.write_graphml(G, network / "kinship-network.graphml")
-    ancestry = G.subgraph(ancestry_nodes).copy()
+    ancestry = nx.Graph(G.subgraph(ancestry_nodes))
     ancestry_links = [link for link in generation_links if link[0] in ancestry and link[1] in ancestry]
     render_kinship_tree(ancestry, network, ancestry_links)
     render_complete_kinship(ancestry, network, ancestry_links, couples.get("lineage_person", {}))

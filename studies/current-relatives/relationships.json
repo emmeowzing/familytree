@@ -1,5 +1,5 @@
 {
-  "statement_sha256": "88d4533328a40bd084c0ff934459f68a0d3414b31b3102680fb3a97f5379d8c3",
+  "statement_sha256": "e30be4967c76d3629b89350fe8c5adbe4e2070653c8b0322c8db413d6bb294e6",
   "selected_people": [
     "alan-miller",
     "alan-panek",
@@ -154,27 +154,35 @@
       "relation": {
         "a": "alan-miller",
         "b": "susie-miller",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Alan Miller",
-      "right": "Susie (Miller family)"
+      "right": "Susie (Miller family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "alan-panek",
         "b": "guinevere-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Alan Panek",
-      "right": "Guinevere (Panek family)"
+      "right": "Guinevere (Panek family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -184,23 +192,31 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Albert Panek (John's father)",
-      "right": "John Francis Panek"
+      "right": "John Francis Panek",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "andrew-fackler",
         "b": "gina-yaskivich",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Andrew Fackler",
-      "right": "Gina Yaskivich"
+      "right": "Gina Yaskivich",
+      "person_id": ""
     },
     {
       "relation": {
@@ -210,10 +226,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Joseph (Anna's grandson)"
+      "right": "Joseph (Anna's grandson)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -223,10 +243,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Joseph Piazza"
+      "right": "Joseph Piazza",
+      "person_id": ""
     },
     {
       "relation": {
@@ -236,10 +260,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Joseph Piazza Jr."
+      "right": "Joseph Piazza Jr.",
+      "person_id": ""
     },
     {
       "relation": {
@@ -249,10 +277,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Juliana (Anna's great-grandchild)"
+      "right": "Juliana (Anna's great-grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -262,10 +294,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Marina (Anna's grandchild)"
+      "right": "Marina (Anna's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -275,10 +311,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Sabrina Goodyear"
+      "right": "Sabrina Goodyear",
+      "person_id": ""
     },
     {
       "relation": {
@@ -288,10 +328,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Sandra Messina"
+      "right": "Sandra Messina",
+      "person_id": ""
     },
     {
       "relation": {
@@ -301,10 +345,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Sophia (Anna's great-grandchild)"
+      "right": "Sophia (Anna's great-grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -314,10 +362,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Stephen (Anna's grandson)"
+      "right": "Stephen (Anna's grandson)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -327,10 +379,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Stephen Piazza"
+      "right": "Stephen Piazza",
+      "person_id": ""
     },
     {
       "relation": {
@@ -340,10 +396,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Bernice Misso Piazza",
-      "right": "Valerie (Anna's grandchild)"
+      "right": "Valerie (Anna's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -353,10 +413,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Anna Polak",
-      "right": "John Francis Panek"
+      "right": "John Francis Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -366,10 +430,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Barbara Ann Shuler",
-      "right": "James Panek"
+      "right": "James Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -379,10 +447,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Barbara Ann Shuler",
-      "right": "Peter Panek"
+      "right": "Peter Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -392,36 +464,48 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Barbara Ann Shuler",
-      "right": "Todd Panek"
+      "right": "Todd Panek",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "ben-cooper",
         "b": "amanda-cooper",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Ben Cooper",
-      "right": "Amanda (Cooper family)"
+      "right": "Amanda (Cooper family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "bethany-ricci",
         "b": "brandon-ricci",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Bethany Ricci",
-      "right": "Brandon (Ricci family)"
+      "right": "Brandon (Ricci family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -431,10 +515,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Charlie (Bonnie's grandchild)"
+      "right": "Charlie (Bonnie's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -444,10 +532,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Cora (Bonnie's grandchild)"
+      "right": "Cora (Bonnie's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -458,10 +550,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Edward Fackler"
+      "right": "Edward Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -471,10 +567,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Emma (Bonnie's grandchild)"
+      "right": "Emma (Bonnie's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -484,10 +584,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Ethan Stremich"
+      "right": "Ethan Stremich",
+      "person_id": ""
     },
     {
       "relation": {
@@ -497,10 +601,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Henry (Bonnie's grandchild)"
+      "right": "Henry (Bonnie's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -510,10 +618,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Jackson (Bonnie's grandchild)"
+      "right": "Jackson (Bonnie's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -523,10 +635,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Jason Stremich"
+      "right": "Jason Stremich",
+      "person_id": ""
     },
     {
       "relation": {
@@ -536,10 +652,14 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Jennifer Ratajczak"
+      "right": "Jennifer Ratajczak",
+      "person_id": ""
     },
     {
       "relation": {
@@ -550,10 +670,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Judy Maines"
+      "right": "Judy Maines",
+      "person_id": ""
     },
     {
       "relation": {
@@ -564,10 +688,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Roger Fackler"
+      "right": "Roger Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -577,115 +705,151 @@
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Scott Stremich"
+      "right": "Scott Stremich",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "bonnie",
         "b": "spence-stremich",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S11"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Bonnie Fackler Stremich",
-      "right": "Spence (Stremich family)"
+      "right": "Spence (Stremich family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "christopher-panek",
         "b": "kim-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Christopher Panek",
-      "right": "Kim (Panek family)"
+      "right": "Kim (Panek family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "colleen-lathrop",
         "b": "jason-lathrop",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Colleen Lathrop",
-      "right": "Jason (Lathrop family)"
+      "right": "Jason (Lathrop family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "courtney-kleinbach",
         "b": "derek-kleinbach",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Courtney Kleinbach",
-      "right": "Derek (Kleinbach family)"
+      "right": "Derek (Kleinbach family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "darlene-cooper",
         "b": "ed-cooper",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Darlene Cooper",
-      "right": "Ed (Cooper family)"
+      "right": "Ed (Cooper family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "donna-dilcher",
         "b": "mike-dilcher",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Donna Dilcher",
-      "right": "Mike (Dilcher family)"
+      "right": "Mike (Dilcher family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "dorothy-allen",
         "b": "bernard-allen",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Dorothy Allen",
-      "right": "Bernard (Allen family)"
+      "right": "Bernard (Allen family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "edward-fackler-later",
         "b": "diane-fackler",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Edward Fackler",
-      "right": "Diane (Fackler family)"
+      "right": "Diane (Fackler family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -695,10 +859,14 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Erica Gardner"
+      "right": "Erica Gardner",
+      "person_id": ""
     },
     {
       "relation": {
@@ -708,10 +876,14 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Jillian Doyle"
+      "right": "Jillian Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -721,10 +893,14 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Josh Misso"
+      "right": "Josh Misso",
+      "person_id": ""
     },
     {
       "relation": {
@@ -734,10 +910,14 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Lindsey Doyle"
+      "right": "Lindsey Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -747,10 +927,14 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Roger Misso III"
+      "right": "Roger Misso III",
+      "person_id": ""
     },
     {
       "relation": {
@@ -760,49 +944,65 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Serena Doyle"
+      "right": "Serena Doyle",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "tree-proband",
         "b": "sharon-miller",
-        "kind": "niece-aunt",
+        "kind": "niece-nephew-aunt-uncle",
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "niece-aunt",
+        "basis": "",
+        "date": ""
       },
       "left": "Emma Doyle",
-      "right": "Sharon Miller"
+      "right": "Sharon Miller",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "erica-gardner",
         "b": "matt-gardner",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Erica Gardner",
-      "right": "Matt (Gardner family)"
+      "right": "Matt (Gardner family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "florence-rodon",
         "b": "richard-rodon",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Florence Rodon",
-      "right": "Richard (Rodon family)"
+      "right": "Richard (Rodon family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -812,10 +1012,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James Earl Doyle",
-      "right": "John Doyle"
+      "right": "John Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -825,10 +1029,14 @@
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Andrew Fackler"
+      "right": "Andrew Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -838,10 +1046,14 @@
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Andrew Jr. (James Fackler's grandson)"
+      "right": "Andrew Jr. (James Fackler's grandson)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -851,10 +1063,14 @@
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Beverly (Fackler family)"
+      "right": "Beverly (Fackler family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -864,10 +1080,14 @@
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Collin (James Fackler's grandson)"
+      "right": "Collin (James Fackler's grandson)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -878,10 +1098,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Edward Fackler"
+      "right": "Edward Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -892,10 +1116,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Judy Maines"
+      "right": "Judy Maines",
+      "person_id": ""
     },
     {
       "relation": {
@@ -906,10 +1134,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Roger Fackler"
+      "right": "Roger Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -919,75 +1151,99 @@
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "James L. Fackler",
-      "right": "Tim Fackler"
+      "right": "Tim Fackler",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "james-panek",
         "b": "kerry-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "James Panek",
-      "right": "Kerry (Panek family)"
+      "right": "Kerry (Panek family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "ben-cooper",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Ben Cooper"
+      "right": "Ben Cooper",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "bethany-ricci",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Bethany Ricci"
+      "right": "Bethany Ricci",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "breianna-fatta",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Breianna Fatta"
+      "right": "Breianna Fatta",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "courtney-kleinbach",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Courtney Kleinbach"
+      "right": "Courtney Kleinbach",
+      "person_id": ""
     },
     {
       "relation": {
@@ -997,10 +1253,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Darlene Cooper"
+      "right": "Darlene Cooper",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1010,23 +1270,31 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Donna Dilcher"
+      "right": "Donna Dilcher",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "james-wooldridge-grandchild",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "James Wooldridge (Janet's grandchild)"
+      "right": "James Wooldridge (Janet's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1036,10 +1304,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "James Wooldridge (Janet's husband)"
+      "right": "James Wooldridge (Janet's husband)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1049,10 +1321,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "James Wooldridge (Janet's stepchild)"
+      "right": "James Wooldridge (Janet's stepchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1062,10 +1338,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Jillian Doyle"
+      "right": "Jillian Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1075,10 +1355,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "John Doyle"
+      "right": "John Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1088,23 +1372,31 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Kathy Gabby"
+      "right": "Kathy Gabby",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "kayla-janet-grandchild",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Kayla (Janet's grandchild)"
+      "right": "Kayla (Janet's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1114,10 +1406,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Lindsey Doyle"
+      "right": "Lindsey Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1127,10 +1423,14 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Ronnie Barry"
+      "right": "Ronnie Barry",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1140,62 +1440,82 @@
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Serena Doyle"
+      "right": "Serena Doyle",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "shane-janet-grandchild",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Shane (Janet's grandchild)"
+      "right": "Shane (Janet's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "janet-barry",
         "b": "shane-cooper",
-        "kind": "listed grandchild",
+        "kind": "listed-grandchild",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed grandchild",
+        "basis": "",
+        "date": ""
       },
       "left": "Janet Barry Doyle Wooldridge",
-      "right": "Shane Cooper"
+      "right": "Shane Cooper",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "jason-stremich",
         "b": "jennifer-rose",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Jason Stremich",
-      "right": "Jennifer Rose"
+      "right": "Jennifer Rose",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "jennifer-ratajczak",
         "b": "raymond-ratajczak",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S09"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Jennifer Ratajczak",
-      "right": "Raymond (Ratajczak family)"
+      "right": "Raymond (Ratajczak family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1205,23 +1525,31 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Jesse Miller",
-      "right": "Richard S. Miller"
+      "right": "Richard S. Miller",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "john-doyle-uncle",
         "b": "stephanie-doyle",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "John Doyle",
-      "right": "Stephanie (Doyle family)"
+      "right": "Stephanie (Doyle family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1231,10 +1559,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Alan Panek"
+      "right": "Alan Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1244,10 +1576,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Albert Panek (John's brother)"
+      "right": "Albert Panek (John's brother)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1257,10 +1593,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Alice Panek"
+      "right": "Alice Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1270,10 +1610,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Anna Panek (John's sister)"
+      "right": "Anna Panek (John's sister)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1283,10 +1627,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Barbara Ann Shuler"
+      "right": "Barbara Ann Shuler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1296,10 +1644,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Bradley Klotzbach"
+      "right": "Bradley Klotzbach",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1309,10 +1661,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Christopher Panek"
+      "right": "Christopher Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1322,10 +1678,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Cory Will"
+      "right": "Cory Will",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1335,10 +1695,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Dorothy Allen"
+      "right": "Dorothy Allen",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1348,10 +1712,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Dudley Panek"
+      "right": "Dudley Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1361,10 +1729,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Elizabeth Jayne Klotzbach"
+      "right": "Elizabeth Jayne Klotzbach",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1374,10 +1746,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Ellie Panek"
+      "right": "Ellie Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1387,10 +1763,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Eulalie Panek"
+      "right": "Eulalie Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1400,10 +1780,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Florence Rodon"
+      "right": "Florence Rodon",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1413,10 +1797,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Frank Panek"
+      "right": "Frank Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1426,10 +1814,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Grady Panek"
+      "right": "Grady Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1439,10 +1831,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "James Panek"
+      "right": "James Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1452,10 +1848,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Josephine Panek"
+      "right": "Josephine Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1465,10 +1865,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Julia Gabriel"
+      "right": "Julia Gabriel",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1478,10 +1882,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Karalyn Klotzbach"
+      "right": "Karalyn Klotzbach",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1491,10 +1899,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Kathryn Klotzbach"
+      "right": "Kathryn Klotzbach",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1504,10 +1916,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Kristin Will"
+      "right": "Kristin Will",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1517,10 +1933,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Mary Sumeriski"
+      "right": "Mary Sumeriski",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1530,10 +1950,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Matthew Panek"
+      "right": "Matthew Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1543,10 +1967,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Nellie Panek"
+      "right": "Nellie Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1556,10 +1984,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Peter Panek"
+      "right": "Peter Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1569,10 +2001,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Philip Panek"
+      "right": "Philip Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1582,10 +2018,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Shaun Panek"
+      "right": "Shaun Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1595,10 +2035,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Susan Coffey"
+      "right": "Susan Coffey",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1608,10 +2052,14 @@
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Todd Panek"
+      "right": "Todd Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1621,10 +2069,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Joseph Piazza",
-      "right": "Joseph Piazza Jr."
+      "right": "Joseph Piazza Jr.",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1634,10 +2086,14 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Joseph Piazza",
-      "right": "Sandra Messina"
+      "right": "Sandra Messina",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1647,104 +2103,136 @@
         "status": "documented",
         "sources": [
           "S04"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Joseph Piazza",
-      "right": "Stephen Piazza"
+      "right": "Stephen Piazza",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "judy-maines",
         "b": "jack-maines",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Judy Maines",
-      "right": "Jack (Maines family)"
+      "right": "Jack (Maines family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "kaitlyn-panek",
         "b": "philip-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S03",
           "S87",
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Kaitlyn Panek",
-      "right": "Philip Panek"
+      "right": "Philip Panek",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "kathryn-klotzbach",
         "b": "ryan-klotzbach",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Kathryn Klotzbach",
-      "right": "Ryan (Klotzbach family)"
+      "right": "Ryan (Klotzbach family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "kevin-miller",
         "b": "christine-miller",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Kevin Miller",
-      "right": "Christine (Miller family)"
+      "right": "Christine (Miller family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "kristin-will",
         "b": "sean-maher",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Kristin Will",
-      "right": "Sean Maher"
+      "right": "Sean Maher",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "lindsey-doyle",
         "b": "jeff-rybicki",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Lindsey Doyle",
-      "right": "Jeff (Rybicki family)"
+      "right": "Jeff (Rybicki family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "matthew-panek",
         "b": "jessica-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Matthew Panek",
-      "right": "Jessica (Panek family)"
+      "right": "Jessica (Panek family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1754,10 +2242,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Mildred Robertson",
-      "right": "Richard S. Miller"
+      "right": "Richard S. Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1767,10 +2259,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Patricia Ann Doyle",
-      "right": "Colleen Lathrop"
+      "right": "Colleen Lathrop",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1781,10 +2277,14 @@
         "sources": [
           "S03",
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Patricia Ann Doyle",
-      "right": "Roger Misso II"
+      "right": "Roger Misso II",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1795,23 +2295,31 @@
         "sources": [
           "S03",
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Patricia Ann Doyle",
-      "right": "Sharon Miller"
+      "right": "Sharon Miller",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "peter-panek",
         "b": "lorijean-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Peter Panek",
-      "right": "Lorijean (Panek family)"
+      "right": "Lorijean (Panek family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1822,10 +2330,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Phyllis Fackler Misso",
-      "right": "Edward Fackler"
+      "right": "Edward Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1836,10 +2348,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Phyllis Fackler Misso",
-      "right": "Judy Maines"
+      "right": "Judy Maines",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1850,10 +2366,14 @@
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Phyllis Fackler Misso",
-      "right": "Roger Fackler"
+      "right": "Roger Fackler",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1863,10 +2383,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Alan Miller"
+      "right": "Alan Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1876,10 +2400,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Anna (Richard Miller's grandchild)"
+      "right": "Anna (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1889,10 +2417,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Colson (Richard Miller's grandchild)"
+      "right": "Colson (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1902,10 +2434,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Grace (Richard Miller's grandchild)"
+      "right": "Grace (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1915,10 +2451,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Hannah (Richard Miller's grandchild)"
+      "right": "Hannah (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1928,10 +2468,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Jaiden (Richard Miller's grandchild)"
+      "right": "Jaiden (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1941,10 +2485,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Kaitlyn Panek"
+      "right": "Kaitlyn Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1954,10 +2502,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Kevin Miller"
+      "right": "Kevin Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1967,10 +2519,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Lena (Richard Miller's grandchild)"
+      "right": "Lena (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1980,10 +2536,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Lydia (Richard Miller's grandchild)"
+      "right": "Lydia (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1993,10 +2553,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Madelyn (Richard Miller's grandchild)"
+      "right": "Madelyn (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2006,10 +2570,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Paula Miller"
+      "right": "Paula Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2019,10 +2587,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Preston (Richard Miller's grandchild)"
+      "right": "Preston (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2032,10 +2604,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Rebecca Grillo"
+      "right": "Rebecca Grillo",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2045,10 +2621,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Sadie (Richard Miller's grandchild)"
+      "right": "Sadie (Richard Miller's grandchild)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2058,10 +2638,14 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Scott Miller"
+      "right": "Scott Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2071,24 +2655,32 @@
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Richard S. Miller",
-      "right": "Steven Miller"
+      "right": "Steven Miller",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "roger-fackler",
         "b": "marilyn-fackler",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S09",
           "S10"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger Fackler",
-      "right": "Marilyn (Fackler family)"
+      "right": "Marilyn (Fackler family)",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2098,10 +2690,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Amelia Ruth Misso"
+      "right": "Amelia Ruth Misso",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2111,10 +2707,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Carson James Gardner"
+      "right": "Carson James Gardner",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2124,10 +2724,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Cathleen Mastrodicasa"
+      "right": "Cathleen Mastrodicasa",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2137,10 +2741,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Colleen Lathrop"
+      "right": "Colleen Lathrop",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2150,10 +2758,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Erica Gardner"
+      "right": "Erica Gardner",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2163,10 +2775,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Jackson Lathrop"
+      "right": "Jackson Lathrop",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2176,10 +2792,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Jillian Doyle"
+      "right": "Jillian Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2189,10 +2809,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Josh Misso"
+      "right": "Josh Misso",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2202,10 +2826,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Kaitlyn Panek"
+      "right": "Kaitlyn Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2215,10 +2843,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Lindsey Doyle"
+      "right": "Lindsey Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2228,10 +2860,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Preston Alan Panek"
+      "right": "Preston Alan Panek",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2242,10 +2878,14 @@
         "sources": [
           "S03",
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Roger Misso II"
+      "right": "Roger Misso II",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2255,10 +2895,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Roger Misso III"
+      "right": "Roger Misso III",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2268,10 +2912,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Scott Miller"
+      "right": "Scott Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2281,10 +2929,14 @@
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Serena Doyle"
+      "right": "Serena Doyle",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2295,10 +2947,14 @@
         "sources": [
           "S03",
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger L. Misso",
-      "right": "Sharon Miller"
+      "right": "Sharon Miller",
+      "person_id": ""
     },
     {
       "relation": {
@@ -2308,168 +2964,220 @@
         "status": "family-reported",
         "sources": [
           "S86"
-        ]
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger Misso II",
-      "right": "Roger Misso III"
+      "right": "Roger Misso III",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "roger-misso-ii",
         "b": "sandra-misso",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger Misso II",
-      "right": "Sandra (Misso family)"
+      "right": "Sandra (Misso family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "roger-misso-iii",
         "b": "christy-misso",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S03"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Roger Misso III",
-      "right": "Christy (Misso family)"
+      "right": "Christy (Misso family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "ronnie-barry",
         "b": "mary-barry",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Ronnie Barry",
-      "right": "Mary (Barry family)"
+      "right": "Mary (Barry family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "scott-miller",
         "b": "megan-miller",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Scott Miller",
-      "right": "Megan (Miller family)"
+      "right": "Megan (Miller family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "shane-cooper",
         "b": "emily-cooper",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S38"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Shane Cooper",
-      "right": "Emily (Cooper family)"
+      "right": "Emily (Cooper family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "sharon-miller",
         "b": "kaitlyn-panek",
-        "kind": "possible parent-child",
+        "kind": "parent-child",
         "status": "unresolved",
         "sources": [
           "S03",
           "S87"
-        ]
+        ],
+        "label": "possible parent-child",
+        "basis": "",
+        "date": ""
       },
       "left": "Sharon Miller",
-      "right": "Kaitlyn Panek"
+      "right": "Kaitlyn Panek",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "sharon-miller",
         "b": "scott-miller",
-        "kind": "possible parent-child",
+        "kind": "parent-child",
         "status": "unresolved",
         "sources": [
           "S03",
           "S87"
-        ]
+        ],
+        "label": "possible parent-child",
+        "basis": "",
+        "date": ""
       },
       "left": "Sharon Miller",
-      "right": "Scott Miller"
+      "right": "Scott Miller",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "shaun-panek",
         "b": "michele-panek",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Shaun Panek",
-      "right": "Michele (Panek family)"
+      "right": "Michele (Panek family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "steven-miller",
         "b": "carla-miller",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S87"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Steven Miller",
-      "right": "Carla (Miller family)"
+      "right": "Carla (Miller family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "susan-coffey",
         "b": "jack-coffey",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Susan Coffey",
-      "right": "Jack (Coffey family)"
+      "right": "Jack (Coffey family)",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "tim-fackler",
         "b": "bethany-bentivegna",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S10"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Tim Fackler",
-      "right": "Bethany Bentivegna"
+      "right": "Bethany Bentivegna",
+      "person_id": ""
     },
     {
       "relation": {
         "a": "todd-panek",
         "b": "gary-will",
-        "kind": "listed companion",
+        "kind": "listed-companion",
         "status": "documented",
         "sources": [
           "S88"
-        ]
+        ],
+        "label": "listed companion",
+        "basis": "",
+        "date": ""
       },
       "left": "Todd Panek",
-      "right": "Gary Will"
+      "right": "Gary Will",
+      "person_id": ""
     }
   ],
   "pages": [
