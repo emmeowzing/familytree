@@ -32,6 +32,14 @@ Which children are linked to each parent or household? All branch entries appear
 
 [![Household page 7](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/households/maternal-misso-paolini-07.png)](maternal-misso-paolini-07.svg)
 
+### Page 8
+
+[![Household page 8](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/households/maternal-misso-paolini-08.png)](maternal-misso-paolini-08.svg)
+
+### Page 9
+
+[![Household page 9](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/households/maternal-misso-paolini-09.png)](maternal-misso-paolini-09.svg)
+
 ## Paternal tree · Doyle
 
 ### Page 1

@@ -13,9 +13,12 @@ import matplotlib.pyplot as plt
 import networkx as nx
 
 from kinship.paths import data_root, repository_root
+from kinship.relationships import Relationship, relationship_rows
+from kinship.research import CONVERTER
 from kinship.tools.plot_labels import NODE_FONT_SIZE, check_labels
 from kinship.tools.render_complete_kinship import render_complete_kinship
 from kinship.tools.render_kinship_tree import render_kinship_tree
+from kinship.tools.render_relatives import render_relatives
 
 
 def main(root: Path | None = None, debug: bool = False) -> int:
@@ -107,19 +110,39 @@ def main(root: Path | None = None, debug: bool = False) -> int:
                 generation_links.append((child, n["parent"], 1))
     for n in couples.get("candidate_nodes", []):
         G.add_node(n["id"], label=n["label"], status="unresolved", branch=n["branch"], folder="")
+    # The established ancestor layout has a narrower contract than the evidence
+    # graph. New descendants and partial relationships get their own typed pages.
+    ancestry_nodes = set(G) | {"tree-proband"}
+    current_nodes = set()
     for n in couples.get("relationship_nodes", []):
         assert n["id"] not in G, n
         G.add_node(n["id"], label=n["label"], status=n["status"], branch=n["branch"], folder=n.get("folder", ""))
+        if n["id"] not in ancestry_nodes:
+            current_nodes.add(n["id"])
     for e in couples.get("extra_edges", []):
         assert e["a"] in G and e["b"] in G, e
-        G.add_edge(e["a"], e["b"], status=e["status"], kind=e["kind"])
+        G.add_edge(
+            e["a"],
+            e["b"],
+            status=e["status"],
+            kind=e["kind"],
+            relation_from=e["a"],
+            relation_to=e["b"],
+            sources=",".join(e.get("sources", [])),
+        )
         if e["kind"] in {"spouse", "sibling", "possible sibling"}:
             generation_links.append((e["b"], e["a"], 0))
         elif e["kind"] in {"parent-child", "reported father", "possible parent of Thomas"}:
             generation_links.append((e["b"], e["a"], 1))
     nx.write_graphml(G, network / "kinship-network.graphml")
-    render_kinship_tree(G, network, generation_links)
-    render_complete_kinship(G, network, generation_links, couples.get("lineage_person", {}))
+    ancestry = G.subgraph(ancestry_nodes).copy()
+    ancestry_links = [link for link in generation_links if link[0] in ancestry and link[1] in ancestry]
+    render_kinship_tree(ancestry, network, ancestry_links)
+    render_complete_kinship(ancestry, network, ancestry_links, couples.get("lineage_person", {}))
+    names = {key: value["label"] for key, value in G.nodes(data=True)}
+    statements = CONVERTER.structure(couples.get("extra_edges", []), list[Relationship])
+    rows = relationship_rows(names, statements, frozenset(current_nodes))
+    render_relatives(rows, names, frozenset(current_nodes), study / "current-relatives")
 
     return 0
 

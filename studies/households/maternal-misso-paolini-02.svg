@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="612pt" viewBox="0 0 756 612" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="567.36pt" viewBox="0 0 756 567.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,8 +20,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 612
-L 756 612
+   <path d="M 0 567.36
+L 756 567.36
 L 756 0
 L 0 0
 z
@@ -29,120 +29,109 @@ z
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 279.5688 169.2
-L 314.7228 169.2
+    <path d="M 279.5688 208.08
+L 314.7228 208.08
 L 314.7228 129.6
 L 346.3614 129.6
-" clip-path="url(#p04974acc31)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #227d6a; stroke-width: 1.1"/>
+" clip-path="url(#p450fe3fc1e)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #227d6a; stroke-width: 1.1"/>
    </g>
    <g id="line2d_2">
-    <path d="M 279.5688 396
-L 314.7228 396
-L 314.7228 295.2
-L 346.3614 295.2
-" clip-path="url(#p04974acc31)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
+    <path d="M 279.5688 208.08
+L 314.7228 208.08
+L 314.7228 174.24
+L 346.3614 174.24
+" clip-path="url(#p450fe3fc1e)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 279.5688 396
-L 314.7228 396
-L 314.7228 339.84
-L 346.3614 339.84
-" clip-path="url(#p04974acc31)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
+    <path d="M 279.5688 208.08
+L 314.7228 208.08
+L 314.7228 218.88
+L 346.3614 218.88
+" clip-path="url(#p450fe3fc1e)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 279.5688 396
-L 314.7228 396
-L 314.7228 384.48
-L 346.3614 384.48
-" clip-path="url(#p04974acc31)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
+    <path d="M 279.5688 208.08
+L 314.7228 208.08
+L 314.7228 263.52
+L 346.3614 263.52
+" clip-path="url(#p450fe3fc1e)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 279.5688 396
-L 314.7228 396
-L 314.7228 429.12
-L 346.3614 429.12
-" clip-path="url(#p04974acc31)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_6">
-    <path d="M 279.5688 396
-L 314.7228 396
-L 314.7228 473.76
-L 346.3614 473.76
-" clip-path="url(#p04974acc31)" style="fill: none; stroke: #227d6a; stroke-width: 1.1; stroke-linecap: square"/>
+    <path d="M 279.5688 412.56
+L 314.7228 412.56
+L 314.7228 372.96
+L 346.3614 372.96
+" clip-path="url(#p450fe3fc1e)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #227d6a; stroke-width: 1.1"/>
    </g>
    <g id="patch_2">
-    <path d="M 40.5216 126.72
-L 276.0534 126.72
-Q 278.86572 126.72 278.86572 129.6
-L 278.86572 208.8
-Q 278.86572 211.68 276.0534 211.68
-L 40.5216 211.68
-Q 37.70928 211.68 37.70928 208.8
-L 37.70928 129.6
-Q 37.70928 126.72 40.5216 126.72
+    <path d="M 40.5216 165.6
+L 276.0534 165.6
+Q 278.86572 165.6 278.86572 168.48
+L 278.86572 247.68
+Q 278.86572 250.56 276.0534 250.56
+L 40.5216 250.56
+Q 37.70928 250.56 37.70928 247.68
+L 37.70928 168.48
+Q 37.70928 165.6 40.5216 165.6
 z
-" clip-path="url(#p04974acc31)" style="fill: #ffffff; stroke: #227d6a; stroke-linejoin: miter"/>
+" clip-path="url(#p450fe3fc1e)" style="fill: #ffffff; stroke: #227d6a; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 40.5216 353.52
-L 276.0534 353.52
-Q 278.86572 353.52 278.86572 356.4
-L 278.86572 435.6
-Q 278.86572 438.48 276.0534 438.48
-L 40.5216 438.48
-Q 37.70928 438.48 37.70928 435.6
-L 37.70928 356.4
-Q 37.70928 353.52 40.5216 353.52
+    <path d="M 40.5216 370.08
+L 276.0534 370.08
+Q 278.86572 370.08 278.86572 372.96
+L 278.86572 452.16
+Q 278.86572 455.04 276.0534 455.04
+L 40.5216 455.04
+Q 37.70928 455.04 37.70928 452.16
+L 37.70928 372.96
+Q 37.70928 370.08 40.5216 370.08
 z
-" clip-path="url(#p04974acc31)" style="fill: #ffffff; stroke: #227d6a; stroke-linejoin: miter"/>
+" clip-path="url(#p450fe3fc1e)" style="fill: #ffffff; stroke: #227d6a; stroke-linejoin: miter"/>
    </g>
-   <g id="line2d_7">
-    <path d="M 26.46 252
-L 729.54 252
-" clip-path="url(#p04974acc31)" style="fill: none; stroke: #dce5ef; stroke-width: 0.8; stroke-linecap: square"/>
+   <g id="line2d_6">
+    <path d="M 26.46 329.76
+L 729.54 329.76
+" clip-path="url(#p450fe3fc1e)" style="fill: none; stroke: #dce5ef; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #227d6a" x="158.63904" y="172.192344" transform="rotate(-0 158.63904 172.192344)">Patricia Ann Doyle</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #227d6a" x="158.63904" y="211.072344" transform="rotate(-0 158.63904 211.072344)">Roger L. Misso</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="132.635312" transform="rotate(-0 355.50144 132.635312)">Emma Doyle</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="132.635313" transform="rotate(-0 355.50144 132.635313)">Patricia Ann Doyle</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #227d6a" transform="translate(95.626227 392.876516)">John Edward Fackler</text>
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #227d6a" transform="translate(127.466931 405.194109)">Pearl Allis</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="177.275313" transform="rotate(-0 355.50144 177.275313)">Sharon Miller</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="298.235312" transform="rotate(-0 355.50144 298.235312)">Phyllis Fackler Misso</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="221.915313" transform="rotate(-0 355.50144 221.915313)">Roger Misso II</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="342.875312" transform="rotate(-0 355.50144 342.875312)">Marguerite Fackler Churchill</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="266.555313" transform="rotate(-0 355.50144 266.555313)">Colleen Lathrop</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="387.515312" transform="rotate(-0 355.50144 387.515312)">Mariea Fackler Draper</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #227d6a" x="158.63904" y="415.552344" transform="rotate(-0 158.63904 415.552344)">Patricia Ann Doyle</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="432.155312" transform="rotate(-0 355.50144 432.155312)">Bonnie Fackler Stremich</text>
-   </g>
-   <g id="text_8">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="476.795313" transform="rotate(-0 355.50144 476.795313)">James L. Fackler</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="375.995313" transform="rotate(-0 355.50144 375.995313)">Emma Doyle</text>
    </g>
   </g>
-  <g id="text_9">
+  <g id="text_8">
    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="45.36" y="30.24" transform="rotate(-0 45.36 30.24)">Maternal tree · Misso–Paolini and Fackler–Allis</text>
   </g>
-  <g id="text_10">
+  <g id="text_9">
    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="59.76" transform="rotate(-0 45.36 59.76)">Which children are linked to each parent or household?</text>
   </g>
-  <g id="text_11">
-   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="572.4" transform="rotate(-0 45.36 572.4)">Page 2 of 7   |   Solid: documented   |   Dashed: transcription, family report or unresolved</text>
+  <g id="text_10">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="527.76" transform="rotate(-0 45.36 527.76)">Page 2 of 9   |   Solid: documented   |   Dashed: transcription, family report or unresolved</text>
   </g>
-  <g id="text_12">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="595.44" transform="rotate(-0 45.36 595.44)">Only the identified child is connected. See profiles for spouses, dates, sources and disputed identities.</text>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="550.8" transform="rotate(-0 45.36 550.8)">Only the identified child is connected. See profiles for spouses, dates, sources and disputed identities.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p04974acc31">
-   <rect x="26.46" y="86.4" width="703.08" height="453.6"/>
+  <clipPath id="p450fe3fc1e">
+   <rect x="26.46" y="86.4" width="703.08" height="408.96"/>
   </clipPath>
  </defs>
 </svg>

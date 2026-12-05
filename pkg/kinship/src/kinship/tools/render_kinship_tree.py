@@ -104,7 +104,7 @@ def render_kinship_tree(graph, destination, generation_links):
     fig.text(
         0.055,
         0.03,
-        "Overview: 7 people. All relatives and provisional ancestors remain in the household views and GraphML.",
+        "Overview: 7 people. Household and descendant relationship pages retain the wider family; GraphML retains all links.",
         fontsize=9,
         color="#41546A",
     )

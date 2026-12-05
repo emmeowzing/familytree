@@ -75,8 +75,16 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     assert len(ids) == len(set(ids))
     G = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml")
     assert all(id in G for id in people)
-    assert set(G["tree-proband"]) == {"maternal-link", "doyle-start"}
-    assert all(G["tree-proband"][p]["kind"] == "parent-child" for p in G["tree-proband"])
+    # Siblings and cousins may also touch the subject. Preserve the exact
+    # parentage contract without treating every kinship edge as a parent.
+    subject_parents = {person for person, edge in G["tree-proband"].items() if edge["kind"] == "parent-child"}
+    assert subject_parents == {"maternal-link", "doyle-start"}
+    overrides = json.loads((archive / "studies/network-overrides.json").read_text())
+    assert all(node["id"] in G for node in overrides.get("relationship_nodes", []))
+    for edge in overrides.get("extra_edges", []):
+        generated = G[edge["a"]][edge["b"]]
+        assert (generated["kind"], generated["status"]) == (edge["kind"], edge["status"])
+        assert generated.get("sources", "") == ",".join(edge.get("sources", []))
     assert nx.has_path(G, "misso-paolini", "doyle-parents")
     assert all(
         e.get("status") in {"documented", "transcription-supported", "family-reported", "unresolved"} for *_, e in G.edges(data=True)

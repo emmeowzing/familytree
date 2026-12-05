@@ -212,7 +212,7 @@ L 794.88 84.96
     <g id="ytick_16">
      <g id="line2d_30"/>
      <g id="text_24">
-      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #41546a" x="232.12" y="562.044141" transform="rotate(-0 232.12 562.044141)">Nelson C. Misso</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #41546a" x="232.12" y="562.044141" transform="rotate(-0 232.12 562.044141)">John Francis Panek</text>
      </g>
     </g>
    </g>
@@ -337,12 +337,12 @@ z
 " clip-path="url(#pd0fbddb72a)" style="fill: #f7f9fc; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #227d6a; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
-    <path d="M 575.2875 551.1528
-L 609.96 551.1528
-L 609.96 564.5772
-L 575.2875 564.5772
+    <path d="M 572.976 551.1528
+L 760.2075 551.1528
+L 760.2075 564.5772
+L 572.976 564.5772
 z
-" clip-path="url(#pd0fbddb72a)" style="fill: #f7f9fc; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #227d6a; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pd0fbddb72a)" style="fill: #bae8d9; stroke: #227d6a; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
   </g>
   <g id="text_25">

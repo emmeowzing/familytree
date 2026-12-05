@@ -110,6 +110,32 @@
     "input": "timelines.json#marguerite/1"
   },
   {
+    "id": "lifespan:richard-miller:death_year",
+    "person": {
+      "id": "richard-miller",
+      "name": "Richard S. Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "2025",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S87"
+      ],
+      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "related": []
+    },
+    "window": {
+      "start": 2025.0,
+      "end": 2026.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#richard-miller/death_year"
+  },
+  {
     "id": "timeline:janet-barry:2",
     "person": {
       "id": "janet-barry",
@@ -558,6 +584,32 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#roger/death_year"
+  },
+  {
+    "id": "lifespan:john-francis-panek:death_year",
+    "person": {
+      "id": "john-francis-panek",
+      "name": "John Francis Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "2015",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S88"
+      ],
+      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "related": []
+    },
+    "window": {
+      "start": 2015.0,
+      "end": 2016.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#john-francis-panek/death_year"
   },
   {
     "id": "timeline:jay-doyle:1",
@@ -1578,6 +1630,32 @@
       "kind": "exact"
     },
     "input": "timelines.json#antina-paolini/5"
+  },
+  {
+    "id": "lifespan:richard-miller:birth_year",
+    "person": {
+      "id": "richard-miller",
+      "name": "Richard S. Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1952",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S87"
+      ],
+      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "related": []
+    },
+    "window": {
+      "start": 1952.0,
+      "end": 1953.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#richard-miller/birth_year"
   },
   {
     "id": "timeline:bonnie:0",
@@ -4465,6 +4543,32 @@
       "kind": "approximate"
     },
     "input": "studies/lifetimes/lifespans.json#jay-doyle/birth_year"
+  },
+  {
+    "id": "lifespan:john-francis-panek:birth_year",
+    "person": {
+      "id": "john-francis-panek",
+      "name": "John Francis Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1934",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S88"
+      ],
+      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "related": []
+    },
+    "window": {
+      "start": 1934.0,
+      "end": 1935.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#john-francis-panek/birth_year"
   },
   {
     "id": "lifespan:jean-catherine-doyle:birth_year",
@@ -11101,6 +11205,240 @@
     "input": "timelines.json#abijah-lewis/0"
   },
   {
+    "id": "timeline:alan-miller:0",
+    "person": {
+      "id": "alan-miller",
+      "name": "Alan Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's brother. Direct parentage evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#alan-miller/0"
+  },
+  {
+    "id": "timeline:alan-panek:0",
+    "person": {
+      "id": "alan-panek",
+      "name": "Alan Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#alan-panek/0"
+  },
+  {
+    "id": "timeline:albert-panek-brother:0",
+    "person": {
+      "id": "albert-panek-brother",
+      "name": "Albert Panek (John's brother)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#albert-panek-brother/0"
+  },
+  {
+    "id": "timeline:albert-panek-sr:0",
+    "person": {
+      "id": "albert-panek-sr",
+      "name": "Albert Panek (John's father)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's father; distinct from John's brother Albert.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#albert-panek-sr/0"
+  },
+  {
+    "id": "timeline:alice-panek:0",
+    "person": {
+      "id": "alice-panek",
+      "name": "Alice Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#alice-panek/0"
+  },
+  {
+    "id": "timeline:amanda-cooper:0",
+    "person": {
+      "id": "amanda-cooper",
+      "name": "Amanda (Cooper family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#amanda-cooper/0"
+  },
+  {
+    "id": "timeline:amelia-misso:0",
+    "person": {
+      "id": "amelia-misso",
+      "name": "Amelia Ruth Misso",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Roger's great-grandchild in 2018; the intervening parents are not assigned in that notice.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#amelia-misso/0"
+  },
+  {
+    "id": "timeline:andrew-fackler:0",
+    "person": {
+      "id": "andrew-fackler",
+      "name": "Andrew Fackler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as James Fackler's son in his obituary.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#andrew-fackler/0"
+  },
+  {
+    "id": "timeline:andrew-jr-fackler-grandchild:0",
+    "person": {
+      "id": "andrew-jr-fackler-grandchild",
+      "name": "Andrew Jr. (James Fackler's grandson)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as James's grandson. The notice does not state the parents or surname.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#andrew-jr-fackler-grandchild/0"
+  },
+  {
     "id": "timeline:ann-hile:0",
     "person": {
       "id": "ann-hile",
@@ -11126,6 +11464,84 @@
       "kind": "undated"
     },
     "input": "timelines.json#ann-hile/0"
+  },
+  {
+    "id": "timeline:anna-richard-grandchild:0",
+    "person": {
+      "id": "anna-richard-grandchild",
+      "name": "Anna (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#anna-richard-grandchild/0"
+  },
+  {
+    "id": "timeline:anna-panek-sister:0",
+    "person": {
+      "id": "anna-panek-sister",
+      "name": "Anna Panek (John's sister)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#anna-panek-sister/0"
+  },
+  {
+    "id": "timeline:anna-polak:0",
+    "person": {
+      "id": "anna-polak",
+      "name": "Anna Polak",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's mother; distinct from his sister Anna.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#anna-polak/0"
   },
   {
     "id": "timeline:augusta-lindke:0",
@@ -11156,6 +11572,162 @@
     "input": "timelines.json#augusta-lindke/0"
   },
   {
+    "id": "timeline:barbara-shuler:0",
+    "person": {
+      "id": "barbara-shuler",
+      "name": "Barbara Ann Shuler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "John Francis Panek's wife and the named mother of their three sons. Their marriage is reported in 1953 and her death in June 2013.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#barbara-shuler/0"
+  },
+  {
+    "id": "timeline:ben-cooper:0",
+    "person": {
+      "id": "ben-cooper",
+      "name": "Ben Cooper",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#ben-cooper/0"
+  },
+  {
+    "id": "timeline:bernard-allen:0",
+    "person": {
+      "id": "bernard-allen",
+      "name": "Bernard (Allen family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a sibling in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#bernard-allen/0"
+  },
+  {
+    "id": "timeline:bethany-bentivegna:0",
+    "person": {
+      "id": "bethany-bentivegna",
+      "name": "Bethany Bentivegna",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside James Fackler's son; the obituary does not explicitly label the relationship as a marriage.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#bethany-bentivegna/0"
+  },
+  {
+    "id": "timeline:bethany-ricci:0",
+    "person": {
+      "id": "bethany-ricci",
+      "name": "Bethany Ricci",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#bethany-ricci/0"
+  },
+  {
+    "id": "timeline:beverly-fackler:0",
+    "person": {
+      "id": "beverly-fackler",
+      "name": "Beverly (Fackler family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "James Fackler's wife in his obituary. Maiden surname and the direct parentage of the listed children remain to verify independently.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#beverly-fackler/0"
+  },
+  {
     "id": "timeline:bonnie:2",
     "person": {
       "id": "bonnie",
@@ -11180,6 +11752,84 @@
       "kind": "undated"
     },
     "input": "timelines.json#bonnie/2"
+  },
+  {
+    "id": "timeline:bradley-klotzbach:0",
+    "person": {
+      "id": "bradley-klotzbach",
+      "name": "Bradley Klotzbach",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#bradley-klotzbach/0"
+  },
+  {
+    "id": "timeline:brandon-ricci:0",
+    "person": {
+      "id": "brandon-ricci",
+      "name": "Brandon (Ricci family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#brandon-ricci/0"
+  },
+  {
+    "id": "timeline:breianna-fatta:0",
+    "person": {
+      "id": "breianna-fatta",
+      "name": "Breianna Fatta",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#breianna-fatta/0"
   },
   {
     "id": "timeline:byron-barry:0",
@@ -11235,6 +11885,58 @@
     "input": "timelines.json#carl-fackler/0"
   },
   {
+    "id": "timeline:carla-miller:0",
+    "person": {
+      "id": "carla-miller",
+      "name": "Carla (Miller family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#carla-miller/0"
+  },
+  {
+    "id": "timeline:carson-gardner:0",
+    "person": {
+      "id": "carson-gardner",
+      "name": "Carson James Gardner",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Roger's great-grandchild in 2018; the intervening parents are not assigned in that notice.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#carson-gardner/0"
+  },
+  {
     "id": "timeline:catherine-lewis:0",
     "person": {
       "id": "catherine-lewis",
@@ -11259,6 +11961,32 @@
       "kind": "undated"
     },
     "input": "timelines.json#catherine-lewis/0"
+  },
+  {
+    "id": "timeline:cathleen-mastrodicasa:0",
+    "person": {
+      "id": "cathleen-mastrodicasa",
+      "name": "Cathleen Mastrodicasa",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Roger's grandchild. The notice does not name her parents.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#cathleen-mastrodicasa/0"
   },
   {
     "id": "timeline:charles-blissett:0",
@@ -11315,6 +12043,292 @@
       "kind": "undated"
     },
     "input": "timelines.json#charles-dayworker/0"
+  },
+  {
+    "id": "timeline:charlie-bonnie-grandchild:0",
+    "person": {
+      "id": "charlie-bonnie-grandchild",
+      "name": "Charlie (Bonnie's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#charlie-bonnie-grandchild/0"
+  },
+  {
+    "id": "timeline:christine-miller:0",
+    "person": {
+      "id": "christine-miller",
+      "name": "Christine (Miller family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#christine-miller/0"
+  },
+  {
+    "id": "timeline:christopher-panek:0",
+    "person": {
+      "id": "christopher-panek",
+      "name": "Christopher Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#christopher-panek/0"
+  },
+  {
+    "id": "timeline:christy-misso:0",
+    "person": {
+      "id": "christy-misso",
+      "name": "Christy (Misso family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#christy-misso/0"
+  },
+  {
+    "id": "timeline:colleen-lathrop:0",
+    "person": {
+      "id": "colleen-lathrop",
+      "name": "Colleen Lathrop",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Roger's daughter and Patricia's sister. The notice names Jason alongside her but does not assign the grandchildren to particular parents.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#colleen-lathrop/0"
+  },
+  {
+    "id": "timeline:collin-fackler-grandchild:0",
+    "person": {
+      "id": "collin-fackler-grandchild",
+      "name": "Collin (James Fackler's grandson)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as James's grandson. The notice does not state the parents or surname.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#collin-fackler-grandchild/0"
+  },
+  {
+    "id": "timeline:colson-richard-grandchild:0",
+    "person": {
+      "id": "colson-richard-grandchild",
+      "name": "Colson (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#colson-richard-grandchild/0"
+  },
+  {
+    "id": "timeline:cora-bonnie-grandchild:0",
+    "person": {
+      "id": "cora-bonnie-grandchild",
+      "name": "Cora (Bonnie's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#cora-bonnie-grandchild/0"
+  },
+  {
+    "id": "timeline:cory-will:0",
+    "person": {
+      "id": "cory-will",
+      "name": "Cory Will",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#cory-will/0"
+  },
+  {
+    "id": "timeline:courtney-kleinbach:0",
+    "person": {
+      "id": "courtney-kleinbach",
+      "name": "Courtney Kleinbach",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#courtney-kleinbach/0"
+  },
+  {
+    "id": "timeline:darlene-cooper:0",
+    "person": {
+      "id": "darlene-cooper",
+      "name": "Darlene Cooper",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#darlene-cooper/0"
   },
   {
     "id": "timeline:david-g-pratt:0",
@@ -11396,6 +12410,111 @@
     "input": "timelines.json#delphia-lewis/0"
   },
   {
+    "id": "timeline:derek-kleinbach:0",
+    "person": {
+      "id": "derek-kleinbach",
+      "name": "Derek (Kleinbach family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#derek-kleinbach/0"
+  },
+  {
+    "id": "timeline:diane-fackler:0",
+    "person": {
+      "id": "diane-fackler",
+      "name": "Diane (Fackler family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a Fackler sibling in family obituaries.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#diane-fackler/0"
+  },
+  {
+    "id": "timeline:donna-dilcher:0",
+    "person": {
+      "id": "donna-dilcher",
+      "name": "Donna Dilcher",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#donna-dilcher/0"
+  },
+  {
+    "id": "timeline:dorothy-allen:0",
+    "person": {
+      "id": "dorothy-allen",
+      "name": "Dorothy Allen",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#dorothy-allen/0"
+  },
+  {
     "id": "timeline:dorothy:0",
     "person": {
       "id": "dorothy",
@@ -11424,6 +12543,58 @@
     "input": "timelines.json#dorothy/0"
   },
   {
+    "id": "timeline:dudley-panek:0",
+    "person": {
+      "id": "dudley-panek",
+      "name": "Dudley Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#dudley-panek/0"
+  },
+  {
+    "id": "timeline:ed-cooper:0",
+    "person": {
+      "id": "ed-cooper",
+      "name": "Ed (Cooper family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Janet's stepchild in her obituary.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#ed-cooper/0"
+  },
+  {
     "id": "timeline:edward-barry-infant:0",
     "person": {
       "id": "edward-barry-infant",
@@ -11448,6 +12619,33 @@
       "kind": "undated"
     },
     "input": "timelines.json#edward-barry-infant/0"
+  },
+  {
+    "id": "timeline:edward-fackler-later:0",
+    "person": {
+      "id": "edward-fackler-later",
+      "name": "Edward Fackler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a sibling of Bonnie, James and Phyllis in matching family obituaries. The direct parentage original remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#edward-fackler-later/0"
   },
   {
     "id": "timeline:hannah-talbot:0",
@@ -11507,6 +12705,32 @@
     "input": "timelines.json#elizabeth-dayworker/0"
   },
   {
+    "id": "timeline:elizabeth-jayne-klotzbach:0",
+    "person": {
+      "id": "elizabeth-jayne-klotzbach",
+      "name": "Elizabeth Jayne Klotzbach",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#elizabeth-jayne-klotzbach/0"
+  },
+  {
     "id": "timeline:elizabeth-older:0",
     "person": {
       "id": "elizabeth-older",
@@ -11535,6 +12759,84 @@
     "input": "timelines.json#elizabeth-older/0"
   },
   {
+    "id": "timeline:ellie-panek:0",
+    "person": {
+      "id": "ellie-panek",
+      "name": "Ellie Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#ellie-panek/0"
+  },
+  {
+    "id": "timeline:emily-cooper:0",
+    "person": {
+      "id": "emily-cooper",
+      "name": "Emily (Cooper family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#emily-cooper/0"
+  },
+  {
+    "id": "timeline:emma-bonnie-grandchild:0",
+    "person": {
+      "id": "emma-bonnie-grandchild",
+      "name": "Emma (Bonnie's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#emma-bonnie-grandchild/0"
+  },
+  {
     "id": "profile:tree-proband",
     "person": {
       "id": "tree-proband",
@@ -11557,6 +12859,111 @@
       "kind": "undated"
     },
     "input": "research/people.json#tree-proband"
+  },
+  {
+    "id": "timeline:erica-gardner:0",
+    "person": {
+      "id": "erica-gardner",
+      "name": "Erica Gardner",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's cousin Erica, confirmed by family, matches the Erica Gardner named among Roger's grandchildren. Direct parentage remains to establish.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#erica-gardner/0"
+  },
+  {
+    "id": "timeline:ethan-stremich:0",
+    "person": {
+      "id": "ethan-stremich",
+      "name": "Ethan Stremich",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Bonnie's grandson, reported to have died before her. Parents, life dates and an individual notice remain unknown.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#ethan-stremich/0"
+  },
+  {
+    "id": "timeline:eulalie-panek:0",
+    "person": {
+      "id": "eulalie-panek",
+      "name": "Eulalie Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#eulalie-panek/0"
+  },
+  {
+    "id": "timeline:florence-rodon:0",
+    "person": {
+      "id": "florence-rodon",
+      "name": "Florence Rodon",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#florence-rodon/0"
   },
   {
     "id": "timeline:floyd-barry:0",
@@ -11641,6 +13048,188 @@
       "kind": "undated"
     },
     "input": "timelines.json#francis-blissett/0"
+  },
+  {
+    "id": "timeline:frank-panek:0",
+    "person": {
+      "id": "frank-panek",
+      "name": "Frank Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#frank-panek/0"
+  },
+  {
+    "id": "timeline:gary-will:0",
+    "person": {
+      "id": "gary-will",
+      "name": "Gary Will",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a son in John Francis Panek's notice; the exact relationship remains as printed.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#gary-will/0"
+  },
+  {
+    "id": "timeline:gina-yaskivich:0",
+    "person": {
+      "id": "gina-yaskivich",
+      "name": "Gina Yaskivich",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside James Fackler's son; the obituary does not explicitly label the relationship as a marriage.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#gina-yaskivich/0"
+  },
+  {
+    "id": "timeline:grace-richard-grandchild:0",
+    "person": {
+      "id": "grace-richard-grandchild",
+      "name": "Grace (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#grace-richard-grandchild/0"
+  },
+  {
+    "id": "timeline:grady-panek:0",
+    "person": {
+      "id": "grady-panek",
+      "name": "Grady Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#grady-panek/0"
+  },
+  {
+    "id": "timeline:guinevere-panek:0",
+    "person": {
+      "id": "guinevere-panek",
+      "name": "Guinevere (Panek family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#guinevere-panek/0"
+  },
+  {
+    "id": "timeline:hannah-richard-grandchild:0",
+    "person": {
+      "id": "hannah-richard-grandchild",
+      "name": "Hannah (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#hannah-richard-grandchild/0"
   },
   {
     "id": "timeline:hannah-tilling:0",
@@ -11781,6 +13370,32 @@
     "input": "timelines.json#helen-m-fackler/0"
   },
   {
+    "id": "timeline:henry-bonnie-grandchild:0",
+    "person": {
+      "id": "henry-bonnie-grandchild",
+      "name": "Henry (Bonnie's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#henry-bonnie-grandchild/0"
+  },
+  {
     "id": "timeline:herbert-fackler:0",
     "person": {
       "id": "herbert-fackler",
@@ -11886,6 +13501,137 @@
       "kind": "undated"
     },
     "input": "timelines.json#ivan-barry/2"
+  },
+  {
+    "id": "timeline:jack-coffey:0",
+    "person": {
+      "id": "jack-coffey",
+      "name": "Jack (Coffey family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a sibling in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jack-coffey/0"
+  },
+  {
+    "id": "timeline:jack-maines:0",
+    "person": {
+      "id": "jack-maines",
+      "name": "Jack (Maines family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a Fackler sibling in family obituaries.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jack-maines/0"
+  },
+  {
+    "id": "timeline:jackson-bonnie-grandchild:0",
+    "person": {
+      "id": "jackson-bonnie-grandchild",
+      "name": "Jackson (Bonnie's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jackson-bonnie-grandchild/0"
+  },
+  {
+    "id": "timeline:jackson-lathrop:0",
+    "person": {
+      "id": "jackson-lathrop",
+      "name": "Jackson Lathrop",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Roger's grandchild. Sharing a surname with Colleen and Jason is a lead, not a direct parentage statement.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jackson-lathrop/0"
+  },
+  {
+    "id": "timeline:jaiden-richard-grandchild:0",
+    "person": {
+      "id": "jaiden-richard-grandchild",
+      "name": "Jaiden (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jaiden-richard-grandchild/0"
   },
   {
     "id": "timeline:arthur-barry:0",
@@ -12022,6 +13768,32 @@
     "input": "timelines.json#james-f/3"
   },
   {
+    "id": "timeline:james-panek:0",
+    "person": {
+      "id": "james-panek",
+      "name": "James Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a son of John Francis Panek and Barbara Ann Shuler.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#james-panek/0"
+  },
+  {
     "id": "timeline:james-talbot:0",
     "person": {
       "id": "james-talbot",
@@ -12049,6 +13821,84 @@
     "input": "timelines.json#james-talbot/0"
   },
   {
+    "id": "timeline:james-wooldridge-grandchild:0",
+    "person": {
+      "id": "james-wooldridge-grandchild",
+      "name": "James Wooldridge (Janet's grandchild)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#james-wooldridge-grandchild/0"
+  },
+  {
+    "id": "timeline:james-wooldridge-sr:0",
+    "person": {
+      "id": "james-wooldridge-sr",
+      "name": "James Wooldridge (Janet's husband)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Janet's second husband, kept distinct from the two younger James Wooldridge identities in the same notice.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#james-wooldridge-sr/0"
+  },
+  {
+    "id": "timeline:james-wooldridge-stepchild:0",
+    "person": {
+      "id": "james-wooldridge-stepchild",
+      "name": "James Wooldridge (Janet's stepchild)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#james-wooldridge-stepchild/0"
+  },
+  {
     "id": "timeline:janet-barry:1",
     "person": {
       "id": "janet-barry",
@@ -12073,6 +13923,58 @@
       "kind": "undated"
     },
     "input": "timelines.json#janet-barry/1"
+  },
+  {
+    "id": "timeline:jason-lathrop:0",
+    "person": {
+      "id": "jason-lathrop",
+      "name": "Jason (Lathrop family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Colleen Lathrop in Roger's notice. A marriage or family announcement would establish the full identity and relationship.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jason-lathrop/0"
+  },
+  {
+    "id": "timeline:jason-stremich:0",
+    "person": {
+      "id": "jason-stremich",
+      "name": "Jason Stremich",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's child in her obituary; other-parent evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jason-stremich/0"
   },
   {
     "id": "timeline:jean-catherine-doyle:0",
@@ -12155,6 +14057,84 @@
     "input": "timelines.json#jeanette-barry/0"
   },
   {
+    "id": "timeline:jeff-rybicki:0",
+    "person": {
+      "id": "jeff-rybicki",
+      "name": "Jeff (Rybicki family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jeff-rybicki/0"
+  },
+  {
+    "id": "timeline:jennifer-ratajczak:0",
+    "person": {
+      "id": "jennifer-ratajczak",
+      "name": "Jennifer Ratajczak",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's child in her obituary; other-parent evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jennifer-ratajczak/0"
+  },
+  {
+    "id": "timeline:jennifer-rose:0",
+    "person": {
+      "id": "jennifer-rose",
+      "name": "Jennifer Rose",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Jason Stremich in Bonnie's notice; retained exactly as printed.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jennifer-rose/0"
+  },
+  {
     "id": "timeline:jerry-vernon-doyle:0",
     "person": {
       "id": "jerry-vernon-doyle",
@@ -12181,6 +14161,112 @@
     "input": "timelines.json#jerry-vernon-doyle/0"
   },
   {
+    "id": "timeline:jesse-miller:0",
+    "person": {
+      "id": "jesse-miller",
+      "name": "Jesse Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's parent in his obituary. Earlier ancestry and an individual notice remain to find.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jesse-miller/0"
+  },
+  {
+    "id": "timeline:jessica-panek:0",
+    "person": {
+      "id": "jessica-panek",
+      "name": "Jessica (Panek family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jessica-panek/0"
+  },
+  {
+    "id": "timeline:jillian-doyle:0",
+    "person": {
+      "id": "jillian-doyle",
+      "name": "Jillian Doyle",
+      "branch": "both",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's sister, confirmed by family. Named in both grandparents' notices; only names and relationships are retained.",
+      "status": "recorded",
+      "sources": [
+        "S86",
+        "S03",
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#jillian-doyle/0"
+  },
+  {
+    "id": "timeline:john-doyle-uncle:0",
+    "person": {
+      "id": "john-doyle-uncle",
+      "name": "John Doyle",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Janet's son and James Earl Doyle's brother. Stephanie is named alongside him; the notice does not allocate all grandchildren to their parents.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#john-doyle-uncle/0"
+  },
+  {
     "id": "timeline:john-f-doyle:0",
     "person": {
       "id": "john-f-doyle",
@@ -12205,6 +14291,32 @@
       "kind": "undated"
     },
     "input": "timelines.json#john-f-doyle/0"
+  },
+  {
+    "id": "timeline:john-francis-panek:0",
+    "person": {
+      "id": "john-francis-panek",
+      "name": "John Francis Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "1934-2015. His notice reports two years in the Army, thirty years at Kodak, farming and the family Panek businesses. Philip Panek is a named grandson.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#john-francis-panek/0"
   },
   {
     "id": "timeline:jonathan-jr:0",
@@ -12264,6 +14376,84 @@
     "input": "timelines.json#jonathan-sr/0"
   },
   {
+    "id": "timeline:joseph-anna-grandchild:0",
+    "person": {
+      "id": "joseph-anna-grandchild",
+      "name": "Joseph (Anna's grandson)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#joseph-anna-grandchild/0"
+  },
+  {
+    "id": "timeline:joseph-piazza-sr:0",
+    "person": {
+      "id": "joseph-piazza-sr",
+      "name": "Joseph Piazza",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#joseph-piazza-sr/0"
+  },
+  {
+    "id": "timeline:joseph-piazza-jr:0",
+    "person": {
+      "id": "joseph-piazza-jr",
+      "name": "Joseph Piazza Jr.",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a child raised by Anna and Joseph Piazza in Anna's notice.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#joseph-piazza-jr/0"
+  },
+  {
     "id": "timeline:joseph-hile:0",
     "person": {
       "id": "joseph-hile",
@@ -12288,6 +14478,374 @@
       "kind": "undated"
     },
     "input": "timelines.json#joseph-hile/0"
+  },
+  {
+    "id": "timeline:josephine-panek:0",
+    "person": {
+      "id": "josephine-panek",
+      "name": "Josephine Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#josephine-panek/0"
+  },
+  {
+    "id": "timeline:josh-misso:0",
+    "person": {
+      "id": "josh-misso",
+      "name": "Josh Misso",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's cousin, confirmed by family, and Roger's grandson in the 2018 notice. A direct parent-child record remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#josh-misso/0"
+  },
+  {
+    "id": "timeline:judy-maines:0",
+    "person": {
+      "id": "judy-maines",
+      "name": "Judy Maines",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a sibling of Bonnie, James and Phyllis in matching family obituaries. The direct parentage original remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#judy-maines/0"
+  },
+  {
+    "id": "timeline:julia-gabriel:0",
+    "person": {
+      "id": "julia-gabriel",
+      "name": "Julia Gabriel",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#julia-gabriel/0"
+  },
+  {
+    "id": "timeline:juliana-anna-greatgrandchild:0",
+    "person": {
+      "id": "juliana-anna-greatgrandchild",
+      "name": "Juliana (Anna's great-grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's great-grandchild, without a surname or the intervening parents.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#juliana-anna-greatgrandchild/0"
+  },
+  {
+    "id": "timeline:kaitlyn-panek:0",
+    "person": {
+      "id": "kaitlyn-panek",
+      "name": "Kaitlyn Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Roger's granddaughter; the Miller notice independently names Kaitlyn and Scott as Richard's children. The 2015 Panek notice supplies the name Kaitlyn Miller.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S87",
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kaitlyn-panek/0"
+  },
+  {
+    "id": "timeline:karalyn-klotzbach:0",
+    "person": {
+      "id": "karalyn-klotzbach",
+      "name": "Karalyn Klotzbach",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#karalyn-klotzbach/0"
+  },
+  {
+    "id": "timeline:kathryn-klotzbach:0",
+    "person": {
+      "id": "kathryn-klotzbach",
+      "name": "Kathryn Klotzbach",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kathryn-klotzbach/0"
+  },
+  {
+    "id": "timeline:kathy-gabby:0",
+    "person": {
+      "id": "kathy-gabby",
+      "name": "Kathy Gabby",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Janet's sibling; the notice does not independently establish both parents.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kathy-gabby/0"
+  },
+  {
+    "id": "timeline:kayla-janet-grandchild:0",
+    "person": {
+      "id": "kayla-janet-grandchild",
+      "name": "Kayla (Janet's grandchild)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kayla-janet-grandchild/0"
+  },
+  {
+    "id": "timeline:kerry-panek:0",
+    "person": {
+      "id": "kerry-panek",
+      "name": "Kerry (Panek family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a son in John Francis Panek's notice; the exact relationship remains as printed.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kerry-panek/0"
+  },
+  {
+    "id": "timeline:kevin-miller:0",
+    "person": {
+      "id": "kevin-miller",
+      "name": "Kevin Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's brother. Direct parentage evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kevin-miller/0"
+  },
+  {
+    "id": "timeline:kim-panek:0",
+    "person": {
+      "id": "kim-panek",
+      "name": "Kim (Panek family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kim-panek/0"
+  },
+  {
+    "id": "timeline:kristin-will:0",
+    "person": {
+      "id": "kristin-will",
+      "name": "Kristin Will",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#kristin-will/0"
   },
   {
     "id": "timeline:laverne-lewis:0",
@@ -12316,6 +14874,32 @@
       "kind": "undated"
     },
     "input": "timelines.json#laverne-lewis/0"
+  },
+  {
+    "id": "timeline:lena-richard-grandchild:0",
+    "person": {
+      "id": "lena-richard-grandchild",
+      "name": "Lena (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#lena-richard-grandchild/0"
   },
   {
     "id": "timeline:leonard:0",
@@ -12374,6 +14958,34 @@
       "kind": "undated"
     },
     "input": "timelines.json#lillian-plummer/0"
+  },
+  {
+    "id": "timeline:lindsey-doyle:0",
+    "person": {
+      "id": "lindsey-doyle",
+      "name": "Lindsey Doyle",
+      "branch": "both",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's sister, confirmed by family. Named in both grandparents' notices; only names and relationships are retained.",
+      "status": "recorded",
+      "sources": [
+        "S86",
+        "S03",
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#lindsey-doyle/0"
   },
   {
     "id": "timeline:lizzie-fackler:0",
@@ -12455,6 +15067,32 @@
     "input": "timelines.json#lorenzo-aber/0"
   },
   {
+    "id": "timeline:lorijean-panek:0",
+    "person": {
+      "id": "lorijean-panek",
+      "name": "Lorijean (Panek family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a son in John Francis Panek's notice; the exact relationship remains as printed.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#lorijean-panek/0"
+  },
+  {
     "id": "timeline:louis-lorenzo-barry:0",
     "person": {
       "id": "louis-lorenzo-barry",
@@ -12480,6 +15118,32 @@
       "kind": "undated"
     },
     "input": "timelines.json#louis-lorenzo-barry/0"
+  },
+  {
+    "id": "timeline:lydia-richard-grandchild:0",
+    "person": {
+      "id": "lydia-richard-grandchild",
+      "name": "Lydia (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#lydia-richard-grandchild/0"
   },
   {
     "id": "timeline:lydia-ann-aber:0",
@@ -12535,6 +15199,32 @@
     "input": "research/people.json#lydia-warren"
   },
   {
+    "id": "timeline:madelyn-richard-grandchild:0",
+    "person": {
+      "id": "madelyn-richard-grandchild",
+      "name": "Madelyn (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#madelyn-richard-grandchild/0"
+  },
+  {
     "id": "timeline:margie-barry:0",
     "person": {
       "id": "margie-barry",
@@ -12559,6 +15249,59 @@
       "kind": "undated"
     },
     "input": "timelines.json#margie-barry/0"
+  },
+  {
+    "id": "timeline:marilyn-fackler:0",
+    "person": {
+      "id": "marilyn-fackler",
+      "name": "Marilyn (Fackler family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a Fackler sibling in family obituaries.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#marilyn-fackler/0"
+  },
+  {
+    "id": "timeline:marina-anna-grandchild:0",
+    "person": {
+      "id": "marina-anna-grandchild",
+      "name": "Marina (Anna's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#marina-anna-grandchild/0"
   },
   {
     "id": "timeline:marjorie-lewis:0",
@@ -12641,6 +15384,32 @@
     "input": "timelines.json#martha-bullock/0"
   },
   {
+    "id": "timeline:mary-barry:0",
+    "person": {
+      "id": "mary-barry",
+      "name": "Mary (Barry family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Ronnie Barry in Janet's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#mary-barry/0"
+  },
+  {
     "id": "timeline:mary-cook:0",
     "person": {
       "id": "mary-cook",
@@ -12669,6 +15438,110 @@
     "input": "timelines.json#mary-cook/0"
   },
   {
+    "id": "timeline:mary-sumeriski:0",
+    "person": {
+      "id": "mary-sumeriski",
+      "name": "Mary Sumeriski",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#mary-sumeriski/0"
+  },
+  {
+    "id": "timeline:matt-gardner:0",
+    "person": {
+      "id": "matt-gardner",
+      "name": "Matt (Gardner family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#matt-gardner/0"
+  },
+  {
+    "id": "timeline:matthew-panek:0",
+    "person": {
+      "id": "matthew-panek",
+      "name": "Matthew Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#matthew-panek/0"
+  },
+  {
+    "id": "timeline:megan-miller:0",
+    "person": {
+      "id": "megan-miller",
+      "name": "Megan (Miller family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#megan-miller/0"
+  },
+  {
     "id": "timeline:melvin-barry:0",
     "person": {
       "id": "melvin-barry",
@@ -12693,6 +15566,110 @@
       "kind": "undated"
     },
     "input": "timelines.json#melvin-barry/0"
+  },
+  {
+    "id": "timeline:michele-panek:0",
+    "person": {
+      "id": "michele-panek",
+      "name": "Michele (Panek family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#michele-panek/0"
+  },
+  {
+    "id": "timeline:mike-dilcher:0",
+    "person": {
+      "id": "mike-dilcher",
+      "name": "Mike (Dilcher family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Janet's stepchild in her obituary.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#mike-dilcher/0"
+  },
+  {
+    "id": "timeline:mildred-robertson:0",
+    "person": {
+      "id": "mildred-robertson",
+      "name": "Mildred Robertson",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's parent in his obituary. Earlier ancestry and an individual notice remain to find.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#mildred-robertson/0"
+  },
+  {
+    "id": "timeline:nellie-panek:0",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#nellie-panek/0"
   },
   {
     "id": "timeline:patience-irons:0",
@@ -12754,6 +15731,32 @@
     "input": "timelines.json#maternal-link/0"
   },
   {
+    "id": "timeline:paula-miller:0",
+    "person": {
+      "id": "paula-miller",
+      "name": "Paula Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's child. A shared father does not identify the mother or establish a blood relationship to Emma.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#paula-miller/0"
+  },
+  {
     "id": "timeline:pauline-lewis:2",
     "person": {
       "id": "pauline-lewis",
@@ -12784,6 +15787,216 @@
     "input": "timelines.json#pauline-lewis/2"
   },
   {
+    "id": "timeline:peter-panek:0",
+    "person": {
+      "id": "peter-panek",
+      "name": "Peter Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a son of John Francis Panek and Barbara Ann Shuler.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#peter-panek/0"
+  },
+  {
+    "id": "timeline:philip-panek:0",
+    "person": {
+      "id": "philip-panek",
+      "name": "Philip Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S87",
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#philip-panek/0"
+  },
+  {
+    "id": "timeline:preston-richard-grandchild:0",
+    "person": {
+      "id": "preston-richard-grandchild",
+      "name": "Preston (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#preston-richard-grandchild/0"
+  },
+  {
+    "id": "timeline:preston-panek:0",
+    "person": {
+      "id": "preston-panek",
+      "name": "Preston Alan Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Roger's great-grandchild in 2018; the intervening parents are not assigned in that notice.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#preston-panek/0"
+  },
+  {
+    "id": "timeline:raymond-ratajczak:0",
+    "person": {
+      "id": "raymond-ratajczak",
+      "name": "Raymond (Ratajczak family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Jennifer Ratajczak in Bonnie's notice.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#raymond-ratajczak/0"
+  },
+  {
+    "id": "timeline:rebecca-grillo:0",
+    "person": {
+      "id": "rebecca-grillo",
+      "name": "Rebecca Grillo",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's child. A shared father does not identify the mother or establish a blood relationship to Emma.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#rebecca-grillo/0"
+  },
+  {
+    "id": "timeline:richard-rodon:0",
+    "person": {
+      "id": "richard-rodon",
+      "name": "Richard (Rodon family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a sibling in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#richard-rodon/0"
+  },
+  {
+    "id": "timeline:richard-miller:0",
+    "person": {
+      "id": "richard-miller",
+      "name": "Richard S. Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Albion-born dairy farmer, 1952-2025. His obituary identifies parents Jesse and Mildred Robertson and five children, including Kaitlyn Panek and Scott Miller. No marriage to Sharon is asserted.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#richard-miller/0"
+  },
+  {
     "id": "timeline:robert-fackler:0",
     "person": {
       "id": "robert-fackler",
@@ -12810,6 +16023,33 @@
     "input": "timelines.json#robert-fackler/0"
   },
   {
+    "id": "timeline:roger-fackler:0",
+    "person": {
+      "id": "roger-fackler",
+      "name": "Roger Fackler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a sibling of Bonnie, James and Phyllis in matching family obituaries. The direct parentage original remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#roger-fackler/0"
+  },
+  {
     "id": "timeline:roger:6",
     "person": {
       "id": "roger",
@@ -12834,6 +16074,86 @@
       "kind": "undated"
     },
     "input": "timelines.json#roger/6"
+  },
+  {
+    "id": "timeline:roger-misso-ii:0",
+    "person": {
+      "id": "roger-misso-ii",
+      "name": "Roger Misso II",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Roger L. Misso's son and Patricia's brother, called Roger Jr. in the 2018 notice. Family confirms he is Roger III's father.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#roger-misso-ii/0"
+  },
+  {
+    "id": "timeline:roger-misso-iii:0",
+    "person": {
+      "id": "roger-misso-iii",
+      "name": "Roger Misso III",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's cousin and Roger Misso II's son, confirmed by family; Roger L. Misso's obituary lists him as a grandson.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#roger-misso-iii/0"
+  },
+  {
+    "id": "timeline:ronnie-barry:0",
+    "person": {
+      "id": "ronnie-barry",
+      "name": "Ronnie Barry",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Janet's sibling; the notice does not independently establish both parents.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#ronnie-barry/0"
   },
   {
     "id": "timeline:ruth-fackler:0",
@@ -12863,6 +16183,556 @@
     "input": "timelines.json#ruth-fackler/0"
   },
   {
+    "id": "timeline:ryan-klotzbach:0",
+    "person": {
+      "id": "ryan-klotzbach",
+      "name": "Ryan (Klotzbach family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#ryan-klotzbach/0"
+  },
+  {
+    "id": "timeline:sabrina-goodyear:0",
+    "person": {
+      "id": "sabrina-goodyear",
+      "name": "Sabrina Goodyear",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sabrina-goodyear/0"
+  },
+  {
+    "id": "timeline:sadie-richard-grandchild:0",
+    "person": {
+      "id": "sadie-richard-grandchild",
+      "name": "Sadie (Richard Miller's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sadie-richard-grandchild/0"
+  },
+  {
+    "id": "timeline:sandra-misso:0",
+    "person": {
+      "id": "sandra-misso",
+      "name": "Sandra (Misso family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Roger Misso II in his father's obituary; surname, marriage and direct parentage require a fuller record.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sandra-misso/0"
+  },
+  {
+    "id": "timeline:sandra-messina:0",
+    "person": {
+      "id": "sandra-messina",
+      "name": "Sandra Messina",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a child raised by Anna and Joseph Piazza in Anna's notice.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sandra-messina/0"
+  },
+  {
+    "id": "timeline:scott-miller:0",
+    "person": {
+      "id": "scott-miller",
+      "name": "Scott Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Roger's grandson and Richard Miller's son in two notices. His direct maternal link remains to establish.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#scott-miller/0"
+  },
+  {
+    "id": "timeline:scott-stremich:0",
+    "person": {
+      "id": "scott-stremich",
+      "name": "Scott Stremich",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's child in her obituary; other-parent evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#scott-stremich/0"
+  },
+  {
+    "id": "timeline:sean-maher:0",
+    "person": {
+      "id": "sean-maher",
+      "name": "Sean Maher",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sean-maher/0"
+  },
+  {
+    "id": "timeline:serena-doyle:0",
+    "person": {
+      "id": "serena-doyle",
+      "name": "Serena Doyle",
+      "branch": "both",
+      "folder": "",
+      "status": "family-reported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's sister, confirmed by family. Named in both grandparents' notices; only names and relationships are retained.",
+      "status": "recorded",
+      "sources": [
+        "S86",
+        "S03",
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#serena-doyle/0"
+  },
+  {
+    "id": "timeline:shane-janet-grandchild:0",
+    "person": {
+      "id": "shane-janet-grandchild",
+      "name": "Shane (Janet's grandchild)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#shane-janet-grandchild/0"
+  },
+  {
+    "id": "timeline:shane-cooper:0",
+    "person": {
+      "id": "shane-cooper",
+      "name": "Shane Cooper",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#shane-cooper/0"
+  },
+  {
+    "id": "timeline:sharon-miller:0",
+    "person": {
+      "id": "sharon-miller",
+      "name": "Sharon Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Emma's aunt and Patricia's sister. Roger's obituary identifies Sharon as his child; the direct links to each of Sharon's children remain to verify.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sharon-miller/0"
+  },
+  {
+    "id": "timeline:shaun-panek:0",
+    "person": {
+      "id": "shaun-panek",
+      "name": "Shaun Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#shaun-panek/0"
+  },
+  {
+    "id": "timeline:sophia-anna-greatgrandchild:0",
+    "person": {
+      "id": "sophia-anna-greatgrandchild",
+      "name": "Sophia (Anna's great-grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's great-grandchild, without a surname or the intervening parents.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sophia-anna-greatgrandchild/0"
+  },
+  {
+    "id": "timeline:spence-stremich:0",
+    "person": {
+      "id": "spence-stremich",
+      "name": "Spence (Stremich family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside Bonnie in Pearl's 2001 death notice. A separate record is needed to establish the marriage and parentage.",
+      "status": "recorded",
+      "sources": [
+        "S11"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#spence-stremich/0"
+  },
+  {
+    "id": "timeline:stephanie-doyle:0",
+    "person": {
+      "id": "stephanie-doyle",
+      "name": "Stephanie (Doyle family)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside John Doyle in Janet's notice; fuller identity and relationship evidence remain to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#stephanie-doyle/0"
+  },
+  {
+    "id": "timeline:stephen-anna-grandchild:0",
+    "person": {
+      "id": "stephen-anna-grandchild",
+      "name": "Stephen (Anna's grandson)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#stephen-anna-grandchild/0"
+  },
+  {
+    "id": "timeline:stephen-piazza:0",
+    "person": {
+      "id": "stephen-piazza",
+      "name": "Stephen Piazza",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a child raised by Anna and Joseph Piazza in Anna's notice.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#stephen-piazza/0"
+  },
+  {
+    "id": "timeline:steven-miller:0",
+    "person": {
+      "id": "steven-miller",
+      "name": "Steven Miller",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's child. A shared father does not identify the mother or establish a blood relationship to Emma.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#steven-miller/0"
+  },
+  {
+    "id": "timeline:susan-coffey:0",
+    "person": {
+      "id": "susan-coffey",
+      "name": "Susan Coffey",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#susan-coffey/0"
+  },
+  {
+    "id": "timeline:susie-miller:0",
+    "person": {
+      "id": "susie-miller",
+      "name": "Susie (Miller family)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#susie-miller/0"
+  },
+  {
     "id": "timeline:sylvester-lewis:0",
     "person": {
       "id": "sylvester-lewis",
@@ -12888,6 +16758,84 @@
       "kind": "undated"
     },
     "input": "timelines.json#sylvester-lewis/0"
+  },
+  {
+    "id": "timeline:tim-fackler:0",
+    "person": {
+      "id": "tim-fackler",
+      "name": "Tim Fackler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as James Fackler's son in his obituary.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#tim-fackler/0"
+  },
+  {
+    "id": "timeline:todd-panek:0",
+    "person": {
+      "id": "todd-panek",
+      "name": "Todd Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as a son of John Francis Panek and Barbara Ann Shuler.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#todd-panek/0"
+  },
+  {
+    "id": "timeline:valerie-anna-grandchild:0",
+    "person": {
+      "id": "valerie-anna-grandchild",
+      "name": "Valerie (Anna's grandchild)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#valerie-anna-grandchild/0"
   },
   {
     "id": "timeline:walter-aber-infant:0",

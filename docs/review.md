@@ -5,21 +5,28 @@ work. It does not certify complete research, full standards compliance or hosted
 
 ## Verified locally
 
-- The research inventory contains 123 independent identities, with 118 searchable
-  historical profiles and five restricted or unidentified profiles.
-- Eight subjects have matched personal obituary/death-notice citations. Candidate
+- The research inventory contains 270 independently registered identities, including
+  147 newly retained relatives and people connected through cited notices.
+  First-name-only identities may eventually resolve to already named people.
+- Seventeen subjects have matched personal obituary/death-notice citations. Candidate
   locators, absent matches and unsearched scopes remain distinct.
-- Forty-seven focused tests cover household traversal, strict input permissions,
+- Fifty focused tests cover household traversal, strict input permissions,
   incomplete archive responses, ignored search parameters, local scanning,
   restricted profiles, atomic writes, idempotent rendering, travel image custody,
   bounded 25-hop routes, correct in-law traversal, public-file validation,
-  download receipts and preservation of earlier downloaded versions.
+  download receipts, preservation of earlier downloaded versions, and exact
+  relationship types, direction, evidence and unlinked-person coverage.
 - New research modules pass strict mypy and documentation-contract checks.
   All Python files pass the configured Ruff checks.
-- The graph retains 120 individuals and 23 household junctions. Seventeen household
-  pages cover all 93 tree entries and explicit parentage links. Ten lifetime pages
-  retain all 123 independent identities, including three unlinked research records.
-  The compact pedigree and complete aligned graph serve different reading scales.
+- The graph retains 267 individuals and 23 household junctions. Nineteen household
+  pages cover all 93 tree entries and explicit parentage links. Thirty relationship
+  pages retain 177 statements involving the 147 additional identities. Twenty
+  lifetime pages retain all 270 identities, including three unlinked research records.
+  The seven-person pedigree and 120-person ancestral layout retain their stated
+  scopes; the relationship pages preserve missing generations and step links.
+- The merged event history retains 625 observations: 407 dated and 218 unplaced.
+  These are source observations, not a count of unique events. All study generators
+  ran with the expanded archive; collision, bounds, coverage and freshness checks passed.
 - Diagram generators check label collisions and bounds. The refreshed figures passed
   those mechanical guards; no new visual inspection is claimed. Infant lifespans
   with birth and death in one calendar year are retained, with a regression test.
@@ -29,8 +36,9 @@ work. It does not certify complete research, full standards compliance or hosted
   matches and four census-reported migration years. Five manifest images and four
   newspaper/directory page images were added, including one rejected namesake.
   No unique voyage count is inferred.
-- All person/country node labels use the shared 11-point size. Full-graph viewing
-  requires zoom; household pages provide readable local views. Person coverage
+- The ancestral diagrams use the shared 11-point person-label size; relationship
+  pages use their own bounded row layout. Full-graph viewing requires zoom;
+  household pages provide local views. Person coverage
   alone had missed some explicit parental links in household panels; the renderer
   now joins those links and checks edge coverage.
 - The public acquisition command retrieved three NARA finding aids and two FHFA
@@ -51,9 +59,11 @@ work. It does not certify complete research, full standards compliance or hosted
 | Medium | Test coverage is not measured or published. | Add a source-scoped coverage producer before displaying a coverage badge. |
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
-Both local distributions were built as wheels and source archives. The installed
-wheels read all 123 identities outside the checkout; contents checks excluded tests
-and caches. No registry upload, container, hosted service or release was created.
+Both local distributions were built as wheels and source archives at the package
+checkpoint. Those installed wheels read the then-current 123 identities outside the
+checkout; contents checks excluded tests and caches. The current source tests read
+the expanded 270-identity resource without depending on the working directory.
+No registry upload, container, hosted service or release was created.
 The archive uses public citations and short paraphrases. Selected original page images are retained with citations and checksums;
 working downloads remain outside the repository. Living-person profiles retain
 the existing name/relationship limits. The Italian birth-image download remains

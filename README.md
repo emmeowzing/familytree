@@ -7,6 +7,7 @@ A sourced family-history archive with individual timelines, obituary evidence an
 - [Quick start](#quick-start)
 - [Family tree](#family-tree)
 - [Life and work](#life-and-work)
+- [Current relatives](#current-relatives)
 - [Branches and sources](#branches-and-sources)
 - [Maintain the archive](#maintain-the-archive)
 
@@ -24,9 +25,20 @@ poetry run kinship --root . render --check
 
 [![Three-generation family pedigree](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-network.png)](studies/kinship-network/kinship-network.svg)
 
-The overview shows parents and grandparents. [All household diagrams](studies/households/README.md) keep every linked relative at readable scale. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
+The overview shows parents and grandparents. [Ancestral household diagrams](studies/households/README.md) and [descendant relationship pages](studies/current-relatives/README.md) provide readable local views. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
 
 ## Life and work
+
+| Relative | Work and contributions supported by retained evidence |
+| --- | --- |
+| Roger L. Misso | Eastman Kodak employee, Marine Corps service in 1959-1963, parish usher and former Knights of Columbus Grand Knight. |
+| Janet Doyle Wooldridge and Bonnie Fackler Stremich | Janet was a nurse's aide at Orleans County Nursing Home; Bonnie worked as a certified nursing assistant for 46 years. |
+| James L. Fackler | Orleans County dispatcher and farmer. |
+| John Philip Fackler Sr., John Philip Fackler Jr. and Leonard Fackler | Cigar-making and agricultural occupations; company ownership and the identities behind some business listings remain unresolved. |
+| Clark Allis and Thomas Wells Allis | Clark's fruit-growing and association work; Thomas's first-person account of pioneer farming. |
+| George N., Daniel Ganson and Wesley Alpheus Aber | Civil War service in official publications; their proposed relationship to Jeanette Aber remains unproved. |
+
+The [work, contributions and service review](pkg/kinship-data/src/kinship_data/research/work-and-service.md) provides sources, additional people and open employment, company, property and military questions. An occupation does not establish business ownership, and a draft record alone would not establish service.
 
 [One merged event history](studies/event-history/README.md) traces every recorded life along a single tall, annotated timeline, from the latest dated observation back to the earliest. [Open the full SVG](studies/event-history/family-event-history.svg).
 
@@ -35,6 +47,12 @@ The overview shows parents and grandparents. [All household diagrams](studies/ho
 [Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](pkg/kinship-data/src/kinship_data/research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.
 
 [Travel and migration](studies/travel/README.md) connects countries and travellers with retained manifest images, census-reported migration years and explicit candidate identities. [Port coverage](pkg/kinship-data/src/kinship_data/research/immigration.md) includes U.S. and Canadian arrivals, land borders, departures and returns.
+
+## Current relatives
+
+[The descendant register](pkg/kinship-data/src/kinship_data/research/current-relatives.md) includes Emma's sisters Lindsey, Serena and Jillian Doyle; confirmed cousins; both parents' named siblings; and the wider families reached through the cited notices. [30 relationship pages](studies/current-relatives/README.md) retain 147 additional identities and 177 statements, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.
+
+The complete GraphML includes these relationships. The seven-person pedigree and ancestral household layout keep their narrower scope. Missing parents, step relationships and named companions remain explicit; a shared surname or property does not supply a parent-child link.
 
 ## Branches and sources
 

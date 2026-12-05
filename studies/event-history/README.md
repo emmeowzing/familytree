@@ -18,7 +18,7 @@ The shared calendar scale is linear. Annotations move vertically to avoid collis
 
 ## Evidence and dates
 
-The current chart covers **123 independent people**, including unresolved identities and approved name-only profiles. The earliest dated claim is Elijah Allis's compiled birth date, **December 5, 1773**, explicitly retained as provisional. The latest record is in **2026**. The receipt gives the generated observation counts.
+The chart covers every independently registered person, including unresolved identities and approved name-only profiles. The earliest dated claim is Elijah Allis's compiled birth date, **December 5, 1773**, explicitly retained as provisional. The latest record is in **2026**. The receipt gives the generated person and observation counts.
 
 Every entry from `timelines.json`, every recorded lifespan endpoint and observation year, and every travel observation is retained. A lifespan summary can describe the same occurrence as a detailed timeline entry; these remain separately labelled source observations, not a unique-event count. The full inventory supplies undated profiles for people otherwise missing from those sources.
 

@@ -2446,20 +2446,26 @@
       "date": "1862-07-21",
       "event": "Enlisted in the 8th Artillery, Company A; the official report gives his occupation as farmer.",
       "status": "recorded",
-      "sources": ["S80"],
+      "sources": [
+        "S80"
+      ],
       "basis": "Original printed page inspected; the family connection to Jeanette remains provisional."
     },
     {
       "date": "1864-06-03",
       "event": "Wounded at Cold Harbor, as recorded in the official report.",
       "status": "recorded",
-      "sources": ["S80"]
+      "sources": [
+        "S80"
+      ]
     },
     {
       "date": "1865-06-05",
       "event": "Discharged, according to the official 1867 report.",
       "status": "recorded",
-      "sources": ["S80"]
+      "sources": [
+        "S80"
+      ]
     }
   ],
   "daniel-ganson-aber": [
@@ -2480,21 +2486,30 @@
       "date": "1864-09-02",
       "event": "Enlisted at Rochester in Battery K, 1st Artillery; both official publications agree on the date and unit.",
       "status": "recorded",
-      "sources": ["S80", "S81"],
+      "sources": [
+        "S80",
+        "S81"
+      ],
       "basis": "The soldier's connection to Jeanette remains provisional."
     },
     {
       "date": "1865-06-20",
       "event": "Mustered out at Elmira according to S81; S80 instead reports June 23 discharge.",
       "status": "disputed",
-      "sources": ["S80", "S81"],
+      "sources": [
+        "S80",
+        "S81"
+      ],
       "basis": "Both printed originals inspected; the differing dates remain unresolved."
     },
     {
       "date": "1865-06-23",
       "event": "Discharged according to S80; S81 instead reports June 20 muster-out at Elmira.",
       "status": "disputed",
-      "sources": ["S80", "S81"],
+      "sources": [
+        "S80",
+        "S81"
+      ],
       "basis": "Alternative date for the same end of service, not a second established discharge."
     }
   ],
@@ -2516,14 +2531,19 @@
       "date": "1864-09-02",
       "event": "Enlisted at Rochester in Battery E, 1st Artillery; S80 records a cigar-making occupation.",
       "status": "recorded",
-      "sources": ["S80", "S81"],
+      "sources": [
+        "S80",
+        "S81"
+      ],
       "basis": "Both reports agree on the date and unit; the family connection to Jeanette remains provisional."
     },
     {
       "date": "1865-06-16",
       "event": "Mustered out at Elmira according to the First Artillery register.",
       "status": "recorded",
-      "sources": ["S81"]
+      "sources": [
+        "S81"
+      ]
     }
   ],
   "patience-irons": [
@@ -2547,17 +2567,27 @@
       "date": "1773-12-05",
       "event": "Compiled genealogy reports birth in Conway, Massachusetts.",
       "status": "inferred",
-      "sources": ["S22"],
+      "sources": [
+        "S22"
+      ],
       "basis": "Printed pp. 56-57, entry 161. Elijah's identification as Thomas Wells Allis's father remains provisional; no original parentage record is in hand.",
-      "related": ["thomas-allis", "lydia-warren"]
+      "related": [
+        "thomas-allis",
+        "lydia-warren"
+      ]
     },
     {
       "date": "1805",
       "event": "The compiled genealogy reports Elijah's death after moving from Conway to Gorham.",
       "status": "inferred",
-      "sources": ["S22", "S27"],
+      "sources": [
+        "S22",
+        "S27"
+      ],
       "basis": "Thomas independently dates his unnamed father's death to 1805. Agreement in year does not prove that the father was Elijah.",
-      "related": ["thomas-allis"]
+      "related": [
+        "thomas-allis"
+      ]
     }
   ],
   "john-1903": [
@@ -2565,7 +2595,9 @@
       "date": "1903",
       "event": "Named as John Fackler in the Albion directory.",
       "status": "recorded",
-      "sources": ["S30"],
+      "sources": [
+        "S30"
+      ],
       "basis": "Retained as an independent directory identity; equivalence with John Philip Sr. is not established."
     }
   ],
@@ -2574,7 +2606,9 @@
       "date": "1903",
       "event": "Named as John P. Fackler in the Albion directory.",
       "status": "recorded",
-      "sources": ["S30"],
+      "sources": [
+        "S30"
+      ],
       "basis": "Retained as an independent directory identity; equivalence with John Philip Jr. is not established."
     }
   ],
@@ -2583,14 +2617,18 @@
       "date": "1882-12",
       "event": "Reported born in Canada in the 1900 Albion census transcription.",
       "status": "inferred",
-      "sources": ["S49"],
+      "sources": [
+        "S49"
+      ],
       "basis": "Census-reported month and year; original remains to inspect."
     },
     {
       "date": "1900",
       "event": "Listed as a nephew in Leonard Fackler's household in the Albion census transcription.",
       "status": "inferred",
-      "sources": ["S49"],
+      "sources": [
+        "S49"
+      ],
       "basis": "The particular uncle or aunt and his parents remain unresolved."
     }
   ],
@@ -2599,9 +2637,1505 @@
       "date": "1950",
       "event": "Frances's census supplement reports that her father was born in England.",
       "status": "recorded",
-      "sources": ["S06"],
+      "sources": [
+        "S06"
+      ],
       "basis": "Date of the daughter's report, not her father's birth or proof he was then alive. His name remains unknown.",
-      "related": ["frances-e-doyle"]
+      "related": [
+        "frances-e-doyle"
+      ]
+    }
+  ],
+  "lindsey-doyle": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's sister, confirmed by family. Named in both grandparents' notices; only names and relationships are retained.",
+      "status": "recorded",
+      "sources": [
+        "S86",
+        "S03",
+        "S38"
+      ]
+    }
+  ],
+  "serena-doyle": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's sister, confirmed by family. Named in both grandparents' notices; only names and relationships are retained.",
+      "status": "recorded",
+      "sources": [
+        "S86",
+        "S03",
+        "S38"
+      ]
+    }
+  ],
+  "jillian-doyle": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's sister, confirmed by family. Named in both grandparents' notices; only names and relationships are retained.",
+      "status": "recorded",
+      "sources": [
+        "S86",
+        "S03",
+        "S38"
+      ]
+    }
+  ],
+  "sharon-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's aunt and Patricia's sister. Roger's obituary identifies Sharon as his child; the direct links to each of Sharon's children remain to verify.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ]
+    }
+  ],
+  "roger-misso-ii": [
+    {
+      "date": "Date not stated",
+      "event": "Roger L. Misso's son and Patricia's brother, called Roger Jr. in the 2018 notice. Family confirms he is Roger III's father.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ]
+    }
+  ],
+  "sandra-misso": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Roger Misso II in his father's obituary; surname, marriage and direct parentage require a fuller record.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "colleen-lathrop": [
+    {
+      "date": "Date not stated",
+      "event": "Roger's daughter and Patricia's sister. The notice names Jason alongside her but does not assign the grandchildren to particular parents.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "jason-lathrop": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Colleen Lathrop in Roger's notice. A marriage or family announcement would establish the full identity and relationship.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "roger-misso-iii": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's cousin and Roger Misso II's son, confirmed by family; Roger L. Misso's obituary lists him as a grandson.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ]
+    }
+  ],
+  "josh-misso": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's cousin, confirmed by family, and Roger's grandson in the 2018 notice. A direct parent-child record remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ]
+    }
+  ],
+  "erica-gardner": [
+    {
+      "date": "Date not stated",
+      "event": "Emma's cousin Erica, confirmed by family, matches the Erica Gardner named among Roger's grandchildren. Direct parentage remains to establish.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S86"
+      ]
+    }
+  ],
+  "kaitlyn-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Roger's granddaughter; the Miller notice independently names Kaitlyn and Scott as Richard's children. The 2015 Panek notice supplies the name Kaitlyn Miller.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S87",
+        "S88"
+      ]
+    }
+  ],
+  "scott-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Roger's grandson and Richard Miller's son in two notices. His direct maternal link remains to establish.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S87"
+      ]
+    }
+  ],
+  "cathleen-mastrodicasa": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Roger's grandchild. The notice does not name her parents.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "jackson-lathrop": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Roger's grandchild. Sharing a surname with Colleen and Jason is a lead, not a direct parentage statement.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "philip-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03",
+        "S87",
+        "S88"
+      ]
+    }
+  ],
+  "christy-misso": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "matt-gardner": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "jeff-rybicki": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside the linked relative in a family notice; the relationship is retained as listed without assuming a marriage date or shared parentage.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "amelia-misso": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Roger's great-grandchild in 2018; the intervening parents are not assigned in that notice.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "carson-gardner": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Roger's great-grandchild in 2018; the intervening parents are not assigned in that notice.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "preston-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Roger's great-grandchild in 2018; the intervening parents are not assigned in that notice.",
+      "status": "recorded",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "john-doyle-uncle": [
+    {
+      "date": "Date not stated",
+      "event": "Janet's son and James Earl Doyle's brother. Stephanie is named alongside him; the notice does not allocate all grandchildren to their parents.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "stephanie-doyle": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside John Doyle in Janet's notice; fuller identity and relationship evidence remain to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "james-wooldridge-sr": [
+    {
+      "date": "Date not stated",
+      "event": "Janet's second husband, kept distinct from the two younger James Wooldridge identities in the same notice.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "darlene-cooper": [
+    {
+      "date": "Date not stated",
+      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "donna-dilcher": [
+    {
+      "date": "Date not stated",
+      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "james-wooldridge-stepchild": [
+    {
+      "date": "Date not stated",
+      "event": "Listed as Janet's stepchild. A direct parentage record is needed before assigning either parent.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "ed-cooper": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Janet's stepchild in her obituary.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "mike-dilcher": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Janet's stepchild in her obituary.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "shane-janet-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "kayla-janet-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "ben-cooper": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "shane-cooper": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "bethany-ricci": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "breianna-fatta": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "courtney-kleinbach": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "james-wooldridge-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Listed among Janet's grandchildren. The notice combines her family and stepfamily without specifying the intervening parent or a biological link.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "amanda-cooper": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "emily-cooper": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "brandon-ricci": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "derek-kleinbach": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in Janet's notice; fuller identity and marriage evidence remain open.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "kathy-gabby": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Janet's sibling; the notice does not independently establish both parents.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "ronnie-barry": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Janet's sibling; the notice does not independently establish both parents.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "mary-barry": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Ronnie Barry in Janet's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S38"
+      ]
+    }
+  ],
+  "judy-maines": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a sibling of Bonnie, James and Phyllis in matching family obituaries. The direct parentage original remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "edward-fackler-later": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a sibling of Bonnie, James and Phyllis in matching family obituaries. The direct parentage original remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "roger-fackler": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a sibling of Bonnie, James and Phyllis in matching family obituaries. The direct parentage original remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "jack-maines": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a Fackler sibling in family obituaries.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "diane-fackler": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a Fackler sibling in family obituaries.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "marilyn-fackler": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a Fackler sibling in family obituaries.",
+      "status": "recorded",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    }
+  ],
+  "jason-stremich": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's child in her obituary; other-parent evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "jennifer-ratajczak": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's child in her obituary; other-parent evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "scott-stremich": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's child in her obituary; other-parent evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "jennifer-rose": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Jason Stremich in Bonnie's notice; retained exactly as printed.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "raymond-ratajczak": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Jennifer Ratajczak in Bonnie's notice.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "henry-bonnie-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "cora-bonnie-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "charlie-bonnie-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "emma-bonnie-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "jackson-bonnie-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Bonnie's grandchild; surname and parents are unspecified. Kept distinct from same-name people elsewhere in the archive.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "ethan-stremich": [
+    {
+      "date": "Date not stated",
+      "event": "Bonnie's grandson, reported to have died before her. Parents, life dates and an individual notice remain unknown.",
+      "status": "recorded",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "spence-stremich": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside Bonnie in Pearl's 2001 death notice. A separate record is needed to establish the marriage and parentage.",
+      "status": "recorded",
+      "sources": [
+        "S11"
+      ]
+    }
+  ],
+  "beverly-fackler": [
+    {
+      "date": "Date not stated",
+      "event": "James Fackler's wife in his obituary. Maiden surname and the direct parentage of the listed children remain to verify independently.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "tim-fackler": [
+    {
+      "date": "Date not stated",
+      "event": "Named as James Fackler's son in his obituary.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "andrew-fackler": [
+    {
+      "date": "Date not stated",
+      "event": "Named as James Fackler's son in his obituary.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "bethany-bentivegna": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside James Fackler's son; the obituary does not explicitly label the relationship as a marriage.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "gina-yaskivich": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside James Fackler's son; the obituary does not explicitly label the relationship as a marriage.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "andrew-jr-fackler-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as James's grandson. The notice does not state the parents or surname.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "collin-fackler-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as James's grandson. The notice does not state the parents or surname.",
+      "status": "recorded",
+      "sources": [
+        "S10"
+      ]
+    }
+  ],
+  "joseph-piazza-sr": [
+    {
+      "date": "Date not stated",
+      "event": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "sandra-messina": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a child raised by Anna and Joseph Piazza in Anna's notice.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "joseph-piazza-jr": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a child raised by Anna and Joseph Piazza in Anna's notice.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "stephen-piazza": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a child raised by Anna and Joseph Piazza in Anna's notice.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "sabrina-goodyear": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "stephen-anna-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "valerie-anna-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "joseph-anna-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "marina-anna-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's grandchild. Parents are not assigned; same-name descendants and children remain separate identities.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "sophia-anna-greatgrandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's great-grandchild, without a surname or the intervening parents.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "juliana-anna-greatgrandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Anna's great-grandchild, without a surname or the intervening parents.",
+      "status": "recorded",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "richard-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Albion-born dairy farmer, 1952-2025. His obituary identifies parents Jesse and Mildred Robertson and five children, including Kaitlyn Panek and Scott Miller. No marriage to Sharon is asserted.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "jesse-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's parent in his obituary. Earlier ancestry and an individual notice remain to find.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "mildred-robertson": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's parent in his obituary. Earlier ancestry and an individual notice remain to find.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "rebecca-grillo": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's child. A shared father does not identify the mother or establish a blood relationship to Emma.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "paula-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's child. A shared father does not identify the mother or establish a blood relationship to Emma.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "steven-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's child. A shared father does not identify the mother or establish a blood relationship to Emma.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "carla-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "megan-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "susie-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "christine-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a relative in Richard Miller's notice.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "alan-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's brother. Direct parentage evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "kevin-miller": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's brother. Direct parentage evidence remains to obtain.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "anna-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "lena-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "jaiden-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "preston-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "grace-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "lydia-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "hannah-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "madelyn-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "sadie-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "colson-richard-grandchild": [
+    {
+      "date": "Date not stated",
+      "event": "Named as Richard Miller's grandchild; surname and parents are unspecified. No same-name merge is assumed.",
+      "status": "recorded",
+      "sources": [
+        "S87"
+      ]
+    }
+  ],
+  "john-francis-panek": [
+    {
+      "date": "Date not stated",
+      "event": "1934-2015. His notice reports two years in the Army, thirty years at Kodak, farming and the family Panek businesses. Philip Panek is a named grandson.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "albert-panek-sr": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's father; distinct from John's brother Albert.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "anna-polak": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's mother; distinct from his sister Anna.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "barbara-shuler": [
+    {
+      "date": "Date not stated",
+      "event": "John Francis Panek's wife and the named mother of their three sons. Their marriage is reported in 1953 and her death in June 2013.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "peter-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a son of John Francis Panek and Barbara Ann Shuler.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "james-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a son of John Francis Panek and Barbara Ann Shuler.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "todd-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as a son of John Francis Panek and Barbara Ann Shuler.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "lorijean-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a son in John Francis Panek's notice; the exact relationship remains as printed.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "kerry-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a son in John Francis Panek's notice; the exact relationship remains as printed.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "gary-will": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a son in John Francis Panek's notice; the exact relationship remains as printed.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "frank-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "albert-panek-brother": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "josephine-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "anna-panek-sister": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "nellie-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "mary-sumeriski": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "julia-gabriel": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "dorothy-allen": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "susan-coffey": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "florence-rodon": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "bernard-allen": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a sibling in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "jack-coffey": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a sibling in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "richard-rodon": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a sibling in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "shaun-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "christopher-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "alan-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "kathryn-klotzbach": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "matthew-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "kristin-will": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "cory-will": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's grandchild. The obituary does not allocate each grandchild to a particular son.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "michele-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "kim-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "guinevere-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "ryan-klotzbach": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "jessica-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "sean-maher": [
+    {
+      "date": "Date not stated",
+      "event": "Named alongside a grandchild in John Francis Panek's obituary.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "alice-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "ellie-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "karalyn-klotzbach": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "bradley-klotzbach": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "elizabeth-jayne-klotzbach": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "dudley-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "grady-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
+    }
+  ],
+  "eulalie-panek": [
+    {
+      "date": "Date not stated",
+      "event": "Named as John Francis Panek's great-grandchild. Intervening parents are not assigned by this notice.",
+      "status": "recorded",
+      "sources": [
+        "S88"
+      ]
     }
   ]
 }

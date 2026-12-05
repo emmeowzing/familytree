@@ -193,7 +193,7 @@ z
    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="43.56" y="451.044" transform="rotate(-0 43.56 451.044)">Solid: sourced link   |   Dashed: family-reported link   |   Violet: spouse link</text>
   </g>
   <g id="text_11">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="43.56" y="467.928" transform="rotate(-0 43.56 467.928)">Overview: 7 people. All relatives and provisional ancestors remain in the household views and GraphML.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="43.56" y="467.928" transform="rotate(-0 43.56 467.928)">Overview: 7 people. Household and descendant relationship pages retain the wider family; GraphML retains all links.</text>
   </g>
  </g>
  <defs>

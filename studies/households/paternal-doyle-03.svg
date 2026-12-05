@@ -36,48 +36,55 @@ L 346.3614 129.6
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke: #4668a2; stroke-width: 1.1; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
+    <path d="M 279.5688 169.2
+L 314.7228 169.2
+L 314.7228 174.24
+L 346.3614 174.24
+" clip-path="url(#p013d1d14db)" style="fill: none; stroke: #4668a2; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 295.2
 L 346.3614 295.2
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #4668a2; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_3">
+   <g id="line2d_4">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 339.84
 L 346.3614 339.84
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #4668a2; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_4">
+   <g id="line2d_5">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 384.48
 L 346.3614 384.48
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #4668a2; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_5">
+   <g id="line2d_6">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 429.12
 L 346.3614 429.12
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #4668a2; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_6">
+   <g id="line2d_7">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 473.76
 L 346.3614 473.76
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #4668a2; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_7">
+   <g id="line2d_8">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 518.4
 L 346.3614 518.4
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #4668a2; stroke-width: 1.1"/>
    </g>
-   <g id="line2d_8">
+   <g id="line2d_9">
     <path d="M 279.5688 440.64
 L 314.7228 440.64
 L 314.7228 563.04
@@ -110,7 +117,7 @@ Q 37.70928 398.16 40.5216 398.16
 z
 " clip-path="url(#p013d1d14db)" style="fill: #ffffff; stroke: #4668a2; stroke-linejoin: miter"/>
    </g>
-   <g id="line2d_9">
+   <g id="line2d_10">
     <path d="M 26.46 252
 L 729.54 252
 " clip-path="url(#p013d1d14db)" style="fill: none; stroke: #dce5ef; stroke-width: 0.8; stroke-linecap: square"/>
@@ -122,41 +129,44 @@ L 729.54 252
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="132.635313" transform="rotate(-0 355.50144 132.635313)">James Earl Doyle</text>
    </g>
    <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="177.275313" transform="rotate(-0 355.50144 177.275313)">John Doyle</text>
+   </g>
+   <g id="text_4">
     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #4668a2" transform="translate(99.263103 437.473547)">James Arthur Barry</text>
     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #4668a2" transform="translate(103.36404 449.877078)">Lillian F. Plummer</text>
    </g>
-   <g id="text_4">
+   <g id="text_5">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="298.235312" transform="rotate(-0 355.50144 298.235312)">Floyd W. Barry</text>
    </g>
-   <g id="text_5">
+   <g id="text_6">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="342.875312" transform="rotate(-0 355.50144 342.875312)">David Laverne Barry</text>
    </g>
-   <g id="text_6">
+   <g id="text_7">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="387.515312" transform="rotate(-0 355.50144 387.515312)">Lola Barry</text>
    </g>
-   <g id="text_7">
+   <g id="text_8">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="432.155312" transform="rotate(-0 355.50144 432.155312)">Byron A. Barry</text>
    </g>
-   <g id="text_8">
+   <g id="text_9">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="476.795313" transform="rotate(-0 355.50144 476.795313)">Margie Barry</text>
    </g>
-   <g id="text_9">
+   <g id="text_10">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="521.435313" transform="rotate(-0 355.50144 521.435313)">Jeanette S. Barry</text>
    </g>
-   <g id="text_10">
+   <g id="text_11">
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="355.50144" y="566.075312" transform="rotate(-0 355.50144 566.075312)">Ivan Hugh Barry</text>
    </g>
   </g>
-  <g id="text_11">
+  <g id="text_12">
    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="45.36" y="30.24" transform="rotate(-0 45.36 30.24)">Paternal tree · Doyle</text>
   </g>
-  <g id="text_12">
+  <g id="text_13">
    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="59.76" transform="rotate(-0 45.36 59.76)">Which children are linked to each parent or household?</text>
   </g>
-  <g id="text_13">
+  <g id="text_14">
    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="661.68" transform="rotate(-0 45.36 661.68)">Page 3 of 10   |   Solid: documented   |   Dashed: transcription, family report or unresolved</text>
   </g>
-  <g id="text_14">
+  <g id="text_15">
    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.36" y="684.72" transform="rotate(-0 45.36 684.72)">Only the identified child is connected. See profiles for spouses, dates, sources and disputed identities.</text>
   </g>
  </g>

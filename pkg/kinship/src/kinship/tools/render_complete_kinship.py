@@ -238,7 +238,7 @@ def render_complete_kinship(graph, destination, generation_links, household_line
     ax.set_facecolor("#F7F9FC")
     ax.set(xlim=(xlo, xhi), ylim=(ylo, yhi))
     ax.axis("off")
-    fig.text(0.02, 0.98, "Complete kinship network", fontsize=22, weight="bold", color="#183049", va="top")
+    fig.text(0.02, 0.98, "Ancestral household layout", fontsize=22, weight="bold", color="#183049", va="top")
     fig.text(
         0.02,
         0.95,

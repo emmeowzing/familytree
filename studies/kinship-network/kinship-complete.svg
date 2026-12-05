@@ -969,20 +969,20 @@ L 1902.884605 636.692686
 " clip-path="url(#p0c25ff535d)" style="fill: none; stroke: #875ab5; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_189">
-    <path d="M 3845.375142 636.692686
-L 3880.149119 636.692686
-" clip-path="url(#p0c25ff535d)" style="fill: none; stroke: #875ab5; stroke-width: 1.8; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_190">
     <path d="M 4892.800176 1559.083972
 L 4927.574153 1559.083972
 " clip-path="url(#p0c25ff535d)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #875ab5; stroke-width: 1.8"/>
    </g>
+   <g id="line2d_190">
+    <path d="M 3845.375142 636.692686
+L 3880.149119 636.692686
+" clip-path="url(#p0c25ff535d)" style="fill: none; stroke: #875ab5; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
    <g id="line2d_191">
-    <path d="M 3139.786885 784.275291
-L 3139.786885 758.091281
+    <path d="M 4601.456427 784.275291
 L 4601.456427 758.091281
-L 4601.456427 784.275291
+L 3139.786885 758.091281
+L 3139.786885 784.275291
 " clip-path="url(#p0c25ff535d)" style="fill: none; stroke-dasharray: 5.76,1.44,0.9,1.44; stroke-dashoffset: 0; stroke: #906a36; stroke-width: 0.9"/>
    </g>
    <g id="line2d_192">
@@ -2972,7 +2972,7 @@ z
    </g>
   </g>
   <g id="text_123">
-   <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="103.533462" y="55.383776" transform="rotate(-0 103.533462 55.383776)">Complete kinship network</text>
+   <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183049" x="103.533462" y="55.383776" transform="rotate(-0 103.533462 55.383776)">Ancestral household layout</text>
   </g>
   <g id="text_124">
    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="103.533462" y="105.786158" transform="rotate(-0 103.533462 105.786158)">How do the documented and provisional relationships connect across generations?</text>

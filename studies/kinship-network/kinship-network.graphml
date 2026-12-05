@@ -1,5 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d8" for="edge" attr.name="sources" attr.type="string" />
+  <key id="d7" for="edge" attr.name="relation_to" attr.type="string" />
+  <key id="d6" for="edge" attr.name="relation_from" attr.type="string" />
   <key id="d5" for="edge" attr.name="kind" attr.type="string" />
   <key id="d4" for="edge" attr.name="status" attr.type="string" />
   <key id="d3" for="node" attr.name="folder" attr.type="string" />
@@ -865,6 +868,888 @@
       <data key="d2">both</data>
       <data key="d3" />
     </node>
+    <node id="lindsey-doyle">
+      <data key="d0">Lindsey Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">both</data>
+      <data key="d3" />
+    </node>
+    <node id="serena-doyle">
+      <data key="d0">Serena Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">both</data>
+      <data key="d3" />
+    </node>
+    <node id="jillian-doyle">
+      <data key="d0">Jillian Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">both</data>
+      <data key="d3" />
+    </node>
+    <node id="sharon-miller">
+      <data key="d0">Sharon Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="roger-misso-ii">
+      <data key="d0">Roger Misso II</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="sandra-misso">
+      <data key="d0">Sandra (Misso family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="colleen-lathrop">
+      <data key="d0">Colleen Lathrop</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jason-lathrop">
+      <data key="d0">Jason (Lathrop family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="roger-misso-iii">
+      <data key="d0">Roger Misso III</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="josh-misso">
+      <data key="d0">Josh Misso</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="erica-gardner">
+      <data key="d0">Erica Gardner</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="kaitlyn-panek">
+      <data key="d0">Kaitlyn Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="scott-miller">
+      <data key="d0">Scott Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="cathleen-mastrodicasa">
+      <data key="d0">Cathleen Mastrodicasa</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jackson-lathrop">
+      <data key="d0">Jackson Lathrop</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="philip-panek">
+      <data key="d0">Philip Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="christy-misso">
+      <data key="d0">Christy (Misso family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="matt-gardner">
+      <data key="d0">Matt (Gardner family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jeff-rybicki">
+      <data key="d0">Jeff (Rybicki family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="amelia-misso">
+      <data key="d0">Amelia Ruth Misso</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="carson-gardner">
+      <data key="d0">Carson James Gardner</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="preston-panek">
+      <data key="d0">Preston Alan Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="john-doyle-uncle">
+      <data key="d0">John Doyle</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="stephanie-doyle">
+      <data key="d0">Stephanie (Doyle family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="james-wooldridge-sr">
+      <data key="d0">James Wooldridge (Janet's husband)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="darlene-cooper">
+      <data key="d0">Darlene Cooper</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="donna-dilcher">
+      <data key="d0">Donna Dilcher</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="james-wooldridge-stepchild">
+      <data key="d0">James Wooldridge (Janet's stepchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="ed-cooper">
+      <data key="d0">Ed (Cooper family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="mike-dilcher">
+      <data key="d0">Mike (Dilcher family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="shane-janet-grandchild">
+      <data key="d0">Shane (Janet's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="kayla-janet-grandchild">
+      <data key="d0">Kayla (Janet's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="ben-cooper">
+      <data key="d0">Ben Cooper</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="shane-cooper">
+      <data key="d0">Shane Cooper</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="bethany-ricci">
+      <data key="d0">Bethany Ricci</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="breianna-fatta">
+      <data key="d0">Breianna Fatta</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="courtney-kleinbach">
+      <data key="d0">Courtney Kleinbach</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="james-wooldridge-grandchild">
+      <data key="d0">James Wooldridge (Janet's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="amanda-cooper">
+      <data key="d0">Amanda (Cooper family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="emily-cooper">
+      <data key="d0">Emily (Cooper family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="brandon-ricci">
+      <data key="d0">Brandon (Ricci family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="derek-kleinbach">
+      <data key="d0">Derek (Kleinbach family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="kathy-gabby">
+      <data key="d0">Kathy Gabby</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="ronnie-barry">
+      <data key="d0">Ronnie Barry</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="mary-barry">
+      <data key="d0">Mary (Barry family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="judy-maines">
+      <data key="d0">Judy Maines</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="edward-fackler-later">
+      <data key="d0">Edward Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="roger-fackler">
+      <data key="d0">Roger Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jack-maines">
+      <data key="d0">Jack (Maines family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="diane-fackler">
+      <data key="d0">Diane (Fackler family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="marilyn-fackler">
+      <data key="d0">Marilyn (Fackler family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jason-stremich">
+      <data key="d0">Jason Stremich</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jennifer-ratajczak">
+      <data key="d0">Jennifer Ratajczak</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="scott-stremich">
+      <data key="d0">Scott Stremich</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jennifer-rose">
+      <data key="d0">Jennifer Rose</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="raymond-ratajczak">
+      <data key="d0">Raymond (Ratajczak family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="henry-bonnie-grandchild">
+      <data key="d0">Henry (Bonnie's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="cora-bonnie-grandchild">
+      <data key="d0">Cora (Bonnie's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="charlie-bonnie-grandchild">
+      <data key="d0">Charlie (Bonnie's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="emma-bonnie-grandchild">
+      <data key="d0">Emma (Bonnie's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jackson-bonnie-grandchild">
+      <data key="d0">Jackson (Bonnie's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="ethan-stremich">
+      <data key="d0">Ethan Stremich</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="spence-stremich">
+      <data key="d0">Spence (Stremich family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="beverly-fackler">
+      <data key="d0">Beverly (Fackler family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="tim-fackler">
+      <data key="d0">Tim Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="andrew-fackler">
+      <data key="d0">Andrew Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="bethany-bentivegna">
+      <data key="d0">Bethany Bentivegna</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="gina-yaskivich">
+      <data key="d0">Gina Yaskivich</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="andrew-jr-fackler-grandchild">
+      <data key="d0">Andrew Jr. (James Fackler's grandson)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="collin-fackler-grandchild">
+      <data key="d0">Collin (James Fackler's grandson)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="joseph-piazza-sr">
+      <data key="d0">Joseph Piazza</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="sandra-messina">
+      <data key="d0">Sandra Messina</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="joseph-piazza-jr">
+      <data key="d0">Joseph Piazza Jr.</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="stephen-piazza">
+      <data key="d0">Stephen Piazza</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="sabrina-goodyear">
+      <data key="d0">Sabrina Goodyear</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="stephen-anna-grandchild">
+      <data key="d0">Stephen (Anna's grandson)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="valerie-anna-grandchild">
+      <data key="d0">Valerie (Anna's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="joseph-anna-grandchild">
+      <data key="d0">Joseph (Anna's grandson)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="marina-anna-grandchild">
+      <data key="d0">Marina (Anna's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="sophia-anna-greatgrandchild">
+      <data key="d0">Sophia (Anna's great-grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="juliana-anna-greatgrandchild">
+      <data key="d0">Juliana (Anna's great-grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="richard-miller">
+      <data key="d0">Richard S. Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jesse-miller">
+      <data key="d0">Jesse Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="mildred-robertson">
+      <data key="d0">Mildred Robertson</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="rebecca-grillo">
+      <data key="d0">Rebecca Grillo</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="paula-miller">
+      <data key="d0">Paula Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="steven-miller">
+      <data key="d0">Steven Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="carla-miller">
+      <data key="d0">Carla (Miller family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="megan-miller">
+      <data key="d0">Megan (Miller family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="susie-miller">
+      <data key="d0">Susie (Miller family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="christine-miller">
+      <data key="d0">Christine (Miller family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="alan-miller">
+      <data key="d0">Alan Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="kevin-miller">
+      <data key="d0">Kevin Miller</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="anna-richard-grandchild">
+      <data key="d0">Anna (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="lena-richard-grandchild">
+      <data key="d0">Lena (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jaiden-richard-grandchild">
+      <data key="d0">Jaiden (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="preston-richard-grandchild">
+      <data key="d0">Preston (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="grace-richard-grandchild">
+      <data key="d0">Grace (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="lydia-richard-grandchild">
+      <data key="d0">Lydia (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="hannah-richard-grandchild">
+      <data key="d0">Hannah (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="madelyn-richard-grandchild">
+      <data key="d0">Madelyn (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="sadie-richard-grandchild">
+      <data key="d0">Sadie (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="colson-richard-grandchild">
+      <data key="d0">Colson (Richard Miller's grandchild)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="john-francis-panek">
+      <data key="d0">John Francis Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="albert-panek-sr">
+      <data key="d0">Albert Panek (John's father)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="anna-polak">
+      <data key="d0">Anna Polak</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="barbara-shuler">
+      <data key="d0">Barbara Ann Shuler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="peter-panek">
+      <data key="d0">Peter Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="james-panek">
+      <data key="d0">James Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="todd-panek">
+      <data key="d0">Todd Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="lorijean-panek">
+      <data key="d0">Lorijean (Panek family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="kerry-panek">
+      <data key="d0">Kerry (Panek family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="gary-will">
+      <data key="d0">Gary Will</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="frank-panek">
+      <data key="d0">Frank Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="albert-panek-brother">
+      <data key="d0">Albert Panek (John's brother)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="josephine-panek">
+      <data key="d0">Josephine Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="anna-panek-sister">
+      <data key="d0">Anna Panek (John's sister)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="nellie-panek">
+      <data key="d0">Nellie Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="mary-sumeriski">
+      <data key="d0">Mary Sumeriski</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="julia-gabriel">
+      <data key="d0">Julia Gabriel</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="dorothy-allen">
+      <data key="d0">Dorothy Allen</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="susan-coffey">
+      <data key="d0">Susan Coffey</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="florence-rodon">
+      <data key="d0">Florence Rodon</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="bernard-allen">
+      <data key="d0">Bernard (Allen family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jack-coffey">
+      <data key="d0">Jack (Coffey family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="richard-rodon">
+      <data key="d0">Richard (Rodon family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="shaun-panek">
+      <data key="d0">Shaun Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="christopher-panek">
+      <data key="d0">Christopher Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="alan-panek">
+      <data key="d0">Alan Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="kathryn-klotzbach">
+      <data key="d0">Kathryn Klotzbach</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="matthew-panek">
+      <data key="d0">Matthew Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="kristin-will">
+      <data key="d0">Kristin Will</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="cory-will">
+      <data key="d0">Cory Will</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="michele-panek">
+      <data key="d0">Michele (Panek family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="kim-panek">
+      <data key="d0">Kim (Panek family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="guinevere-panek">
+      <data key="d0">Guinevere (Panek family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="ryan-klotzbach">
+      <data key="d0">Ryan (Klotzbach family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="jessica-panek">
+      <data key="d0">Jessica (Panek family)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="sean-maher">
+      <data key="d0">Sean Maher</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="alice-panek">
+      <data key="d0">Alice Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="ellie-panek">
+      <data key="d0">Ellie Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="karalyn-klotzbach">
+      <data key="d0">Karalyn Klotzbach</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="bradley-klotzbach">
+      <data key="d0">Bradley Klotzbach</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="elizabeth-jayne-klotzbach">
+      <data key="d0">Elizabeth Jayne Klotzbach</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="dudley-panek">
+      <data key="d0">Dudley Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="grady-panek">
+      <data key="d0">Grady Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="eulalie-panek">
+      <data key="d0">Eulalie Panek</data>
+      <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
     <edge source="misso-paolini" target="john-misso">
       <data key="d4">documented</data>
       <data key="d5">household</data>
@@ -909,6 +1794,83 @@
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
     </edge>
+    <edge source="anna" target="joseph-piazza-sr">
+      <data key="d4">documented</data>
+      <data key="d5">spouse</data>
+      <data key="d6">anna</data>
+      <data key="d7">joseph-piazza-sr</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="sandra-messina">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">anna</data>
+      <data key="d7">sandra-messina</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="joseph-piazza-jr">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">anna</data>
+      <data key="d7">joseph-piazza-jr</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="stephen-piazza">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">anna</data>
+      <data key="d7">stephen-piazza</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="sabrina-goodyear">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">sabrina-goodyear</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="stephen-anna-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">stephen-anna-grandchild</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="valerie-anna-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">valerie-anna-grandchild</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="joseph-anna-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">joseph-anna-grandchild</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="marina-anna-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">marina-anna-grandchild</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="sophia-anna-greatgrandchild">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">sophia-anna-greatgrandchild</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="anna" target="juliana-anna-greatgrandchild">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">anna</data>
+      <data key="d7">juliana-anna-greatgrandchild</data>
+      <data key="d8">S04</data>
+    </edge>
     <edge source="roger" target="maternal-link">
       <data key="d4">family-reported</data>
       <data key="d5">parent-child</data>
@@ -916,14 +1878,156 @@
     <edge source="roger" target="grandmother-link">
       <data key="d4">documented</data>
       <data key="d5">spouse</data>
+      <data key="d6">roger</data>
+      <data key="d7">grandmother-link</data>
+      <data key="d8" />
+    </edge>
+    <edge source="roger" target="lindsey-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">lindsey-doyle</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="serena-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">serena-doyle</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="jillian-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">jillian-doyle</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="sharon-miller">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">roger</data>
+      <data key="d7">sharon-miller</data>
+      <data key="d8">S03,S86</data>
+    </edge>
+    <edge source="roger" target="roger-misso-ii">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">roger</data>
+      <data key="d7">roger-misso-ii</data>
+      <data key="d8">S03,S86</data>
+    </edge>
+    <edge source="roger" target="colleen-lathrop">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">roger</data>
+      <data key="d7">colleen-lathrop</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="roger-misso-iii">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">roger-misso-iii</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="josh-misso">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">josh-misso</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="erica-gardner">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">erica-gardner</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="kaitlyn-panek">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">kaitlyn-panek</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="scott-miller">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">scott-miller</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="cathleen-mastrodicasa">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">cathleen-mastrodicasa</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="jackson-lathrop">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">jackson-lathrop</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="amelia-misso">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">amelia-misso</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="carson-gardner">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">carson-gardner</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger" target="preston-panek">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">roger</data>
+      <data key="d7">preston-panek</data>
+      <data key="d8">S03</data>
     </edge>
     <edge source="maternal-link" target="grandmother-link">
       <data key="d4">family-reported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">grandmother-link</data>
+      <data key="d7">maternal-link</data>
+      <data key="d8" />
     </edge>
     <edge source="maternal-link" target="tree-proband">
       <data key="d4">family-reported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">maternal-link</data>
+      <data key="d7">tree-proband</data>
+      <data key="d8" />
+    </edge>
+    <edge source="maternal-link" target="sharon-miller">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">maternal-link</data>
+      <data key="d7">sharon-miller</data>
+      <data key="d8">S03,S86</data>
+    </edge>
+    <edge source="maternal-link" target="roger-misso-ii">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">maternal-link</data>
+      <data key="d7">roger-misso-ii</data>
+      <data key="d8">S03,S86</data>
+    </edge>
+    <edge source="maternal-link" target="colleen-lathrop">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">maternal-link</data>
+      <data key="d7">colleen-lathrop</data>
+      <data key="d8">S03</data>
     </edge>
     <edge source="fackler-allis" target="john-fackler">
       <data key="d4">documented</data>
@@ -956,14 +2060,188 @@
     <edge source="john-fackler" target="jonathan-jr">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">jonathan-jr</data>
+      <data key="d7">john-fackler</data>
+      <data key="d8">S48,S50,S52</data>
     </edge>
     <edge source="john-fackler" target="mary-cook">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">mary-cook</data>
+      <data key="d7">john-fackler</data>
+      <data key="d8">S50,S52</data>
     </edge>
     <edge source="pearl-allis" target="clement-allis-household">
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
+    </edge>
+    <edge source="grandmother-link" target="judy-maines">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">grandmother-link</data>
+      <data key="d7">judy-maines</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="grandmother-link" target="edward-fackler-later">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">grandmother-link</data>
+      <data key="d7">edward-fackler-later</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="grandmother-link" target="roger-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">grandmother-link</data>
+      <data key="d7">roger-fackler</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="bonnie" target="judy-maines">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">judy-maines</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="bonnie" target="edward-fackler-later">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">edward-fackler-later</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="bonnie" target="roger-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">roger-fackler</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="bonnie" target="jason-stremich">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">jason-stremich</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="jennifer-ratajczak">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">jennifer-ratajczak</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="scott-stremich">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">scott-stremich</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="henry-bonnie-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">henry-bonnie-grandchild</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="cora-bonnie-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">cora-bonnie-grandchild</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="charlie-bonnie-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">charlie-bonnie-grandchild</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="emma-bonnie-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">emma-bonnie-grandchild</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="jackson-bonnie-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">jackson-bonnie-grandchild</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="ethan-stremich">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">ethan-stremich</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="bonnie" target="spence-stremich">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">bonnie</data>
+      <data key="d7">spence-stremich</data>
+      <data key="d8">S11</data>
+    </edge>
+    <edge source="james-f" target="judy-maines">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">james-f</data>
+      <data key="d7">judy-maines</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="james-f" target="edward-fackler-later">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">james-f</data>
+      <data key="d7">edward-fackler-later</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="james-f" target="roger-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">james-f</data>
+      <data key="d7">roger-fackler</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="james-f" target="beverly-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">spouse</data>
+      <data key="d6">james-f</data>
+      <data key="d7">beverly-fackler</data>
+      <data key="d8">S10</data>
+    </edge>
+    <edge source="james-f" target="tim-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">james-f</data>
+      <data key="d7">tim-fackler</data>
+      <data key="d8">S10</data>
+    </edge>
+    <edge source="james-f" target="andrew-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">james-f</data>
+      <data key="d7">andrew-fackler</data>
+      <data key="d8">S10</data>
+    </edge>
+    <edge source="james-f" target="andrew-jr-fackler-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">james-f</data>
+      <data key="d7">andrew-jr-fackler-grandchild</data>
+      <data key="d8">S10</data>
+    </edge>
+    <edge source="james-f" target="collin-fackler-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">james-f</data>
+      <data key="d7">collin-fackler-grandchild</data>
+      <data key="d8">S10</data>
     </edge>
     <edge source="thomas-allis-household" target="thomas-allis">
       <data key="d4">documented</data>
@@ -980,10 +2258,16 @@
     <edge source="thomas-allis" target="elijah-allis">
       <data key="d4">unresolved</data>
       <data key="d5">possible parent of Thomas</data>
+      <data key="d6">elijah-allis</data>
+      <data key="d7">thomas-allis</data>
+      <data key="d8" />
     </edge>
     <edge source="thomas-allis" target="lydia-warren">
       <data key="d4">unresolved</data>
       <data key="d5">possible parent of Thomas</data>
+      <data key="d6">lydia-warren</data>
+      <data key="d7">thomas-allis</data>
+      <data key="d8" />
     </edge>
     <edge source="james-allis-household" target="james-allis">
       <data key="d4">documented</data>
@@ -1120,10 +2404,16 @@
     <edge source="mary-cook" target="william-cook">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">william-cook</data>
+      <data key="d7">mary-cook</data>
+      <data key="d8">S51,S52</data>
     </edge>
     <edge source="mary-cook" target="augusta-lindke">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">augusta-lindke</data>
+      <data key="d7">mary-cook</data>
+      <data key="d8">S51,S52</data>
     </edge>
     <edge source="leonard-household" target="leonard">
       <data key="d4">transcription-supported</data>
@@ -1148,10 +2438,16 @@
     <edge source="elizabeth-dayworker" target="charles-dayworker">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">charles-dayworker</data>
+      <data key="d7">elizabeth-dayworker</data>
+      <data key="d8">S33,S52</data>
     </edge>
     <edge source="elizabeth-dayworker" target="hannah-fisher">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">hannah-fisher</data>
+      <data key="d7">elizabeth-dayworker</data>
+      <data key="d8">S33,S52</data>
     </edge>
     <edge source="william-cook-household" target="william-cook">
       <data key="d4">transcription-supported</data>
@@ -1220,14 +2516,23 @@
     <edge source="john-m-doyle" target="david-g-pratt">
       <data key="d4">transcription-supported</data>
       <data key="d5">recorded brother-in-law</data>
+      <data key="d6">david-g-pratt</data>
+      <data key="d7">john-m-doyle</data>
+      <data key="d8">S68</data>
     </edge>
     <edge source="frances-e-doyle" target="frances-father">
       <data key="d4">unresolved</data>
       <data key="d5">reported father</data>
+      <data key="d6">frances-father</data>
+      <data key="d7">frances-e-doyle</data>
+      <data key="d8" />
     </edge>
     <edge source="frances-e-doyle" target="david-g-pratt">
       <data key="d4">unresolved</data>
       <data key="d5">possible sibling</data>
+      <data key="d6">david-g-pratt</data>
+      <data key="d7">frances-e-doyle</data>
+      <data key="d8">S68</data>
     </edge>
     <edge source="earl-james-doyle" target="doyle-start">
       <data key="d4">family-reported</data>
@@ -1236,14 +2541,30 @@
     <edge source="earl-james-doyle" target="janet-barry">
       <data key="d4">documented</data>
       <data key="d5">spouse</data>
+      <data key="d6">earl-james-doyle</data>
+      <data key="d7">janet-barry</data>
+      <data key="d8">S38</data>
     </edge>
     <edge source="doyle-start" target="tree-proband">
       <data key="d4">family-reported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">doyle-start</data>
+      <data key="d7">tree-proband</data>
+      <data key="d8" />
     </edge>
     <edge source="doyle-start" target="janet-barry">
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">doyle-start</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="doyle-start" target="john-doyle-uncle">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">doyle-start</data>
+      <data key="d7">john-doyle-uncle</data>
+      <data key="d8">S38</data>
     </edge>
     <edge source="barry-lewis" target="ivan-barry">
       <data key="d4">documented</data>
@@ -1260,18 +2581,156 @@
     <edge source="ivan-barry" target="arthur-barry">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">arthur-barry</data>
+      <data key="d7">ivan-barry</data>
+      <data key="d8">S63,S64</data>
     </edge>
     <edge source="ivan-barry" target="lillian-plummer">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lillian-plummer</data>
+      <data key="d7">ivan-barry</data>
+      <data key="d8">S63,S64</data>
     </edge>
     <edge source="pauline-lewis" target="abijah-lewis">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">abijah-lewis</data>
+      <data key="d7">pauline-lewis</data>
+      <data key="d8">S64,S67,S71</data>
     </edge>
     <edge source="pauline-lewis" target="harriet-blissett">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">harriet-blissett</data>
+      <data key="d7">pauline-lewis</data>
+      <data key="d8">S64,S67,S71</data>
+    </edge>
+    <edge source="janet-barry" target="lindsey-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">lindsey-doyle</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="serena-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">serena-doyle</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="jillian-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">jillian-doyle</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="john-doyle-uncle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">john-doyle-uncle</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="james-wooldridge-sr">
+      <data key="d4">documented</data>
+      <data key="d5">spouse</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">james-wooldridge-sr</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="darlene-cooper">
+      <data key="d4">documented</data>
+      <data key="d5">step-parent-stepchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">darlene-cooper</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="donna-dilcher">
+      <data key="d4">documented</data>
+      <data key="d5">step-parent-stepchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">donna-dilcher</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="james-wooldridge-stepchild">
+      <data key="d4">documented</data>
+      <data key="d5">step-parent-stepchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">james-wooldridge-stepchild</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="shane-janet-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">shane-janet-grandchild</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="kayla-janet-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">kayla-janet-grandchild</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="ben-cooper">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">ben-cooper</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="shane-cooper">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">shane-cooper</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="bethany-ricci">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">bethany-ricci</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="breianna-fatta">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">breianna-fatta</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="courtney-kleinbach">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">courtney-kleinbach</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="james-wooldridge-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">listed grandchild</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">james-wooldridge-grandchild</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="kathy-gabby">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">kathy-gabby</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="janet-barry" target="ronnie-barry">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">janet-barry</data>
+      <data key="d7">ronnie-barry</data>
+      <data key="d8">S38</data>
     </edge>
     <edge source="barry-plummer" target="arthur-barry">
       <data key="d4">transcription-supported</data>
@@ -1308,10 +2767,16 @@
     <edge source="arthur-barry" target="wesley-barry">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">wesley-barry</data>
+      <data key="d7">arthur-barry</data>
+      <data key="d8">S64,S65,S72</data>
     </edge>
     <edge source="arthur-barry" target="jeanette-aber">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">jeanette-aber</data>
+      <data key="d7">arthur-barry</data>
+      <data key="d8">S64,S65,S72</data>
     </edge>
     <edge source="barry-aber" target="wesley-barry">
       <data key="d4">transcription-supported</data>
@@ -1336,18 +2801,30 @@
     <edge source="wesley-barry" target="james-barry-1799">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">james-barry-1799</data>
+      <data key="d7">wesley-barry</data>
+      <data key="d8">S65</data>
     </edge>
     <edge source="wesley-barry" target="martha-bullock">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">martha-bullock</data>
+      <data key="d7">wesley-barry</data>
+      <data key="d8">S65</data>
     </edge>
     <edge source="jeanette-aber" target="lorenzo-aber">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lorenzo-aber</data>
+      <data key="d7">jeanette-aber</data>
+      <data key="d8">S65</data>
     </edge>
     <edge source="jeanette-aber" target="lydia-ann-aber">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lydia-ann-aber</data>
+      <data key="d7">jeanette-aber</data>
+      <data key="d8">S65</data>
     </edge>
     <edge source="barry-bullock" target="james-barry-1799">
       <data key="d4">transcription-supported</data>
@@ -1360,10 +2837,16 @@
     <edge source="martha-bullock" target="patience-irons">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">patience-irons</data>
+      <data key="d7">martha-bullock</data>
+      <data key="d8">S83</data>
     </edge>
     <edge source="martha-bullock" target="hezekiah-bullock">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">hezekiah-bullock</data>
+      <data key="d7">martha-bullock</data>
+      <data key="d8">S65</data>
     </edge>
     <edge source="aber-household" target="lorenzo-aber">
       <data key="d4">transcription-supported</data>
@@ -1380,26 +2863,44 @@
     <edge source="lorenzo-aber" target="george-n-aber">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lorenzo-aber</data>
+      <data key="d7">george-n-aber</data>
+      <data key="d8">S65,S80,S82</data>
     </edge>
     <edge source="lorenzo-aber" target="daniel-ganson-aber">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lorenzo-aber</data>
+      <data key="d7">daniel-ganson-aber</data>
+      <data key="d8">S65,S80,S82</data>
     </edge>
     <edge source="lorenzo-aber" target="wesley-alpheus-aber">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lorenzo-aber</data>
+      <data key="d7">wesley-alpheus-aber</data>
+      <data key="d8">S65,S80,S82</data>
     </edge>
     <edge source="lydia-ann-aber" target="george-n-aber">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lydia-ann-aber</data>
+      <data key="d7">george-n-aber</data>
+      <data key="d8">S65,S80,S82</data>
     </edge>
     <edge source="lydia-ann-aber" target="daniel-ganson-aber">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lydia-ann-aber</data>
+      <data key="d7">daniel-ganson-aber</data>
+      <data key="d8">S65,S80,S82</data>
     </edge>
     <edge source="lydia-ann-aber" target="wesley-alpheus-aber">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">lydia-ann-aber</data>
+      <data key="d7">wesley-alpheus-aber</data>
+      <data key="d8">S65,S80,S82</data>
     </edge>
     <edge source="lewis-blissett" target="abijah-lewis">
       <data key="d4">transcription-supported</data>
@@ -1420,18 +2921,30 @@
     <edge source="abijah-lewis" target="walter-lewis">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">walter-lewis</data>
+      <data key="d7">abijah-lewis</data>
+      <data key="d8">S66,S71</data>
     </edge>
     <edge source="abijah-lewis" target="ann-hile">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">ann-hile</data>
+      <data key="d7">abijah-lewis</data>
+      <data key="d8">S66</data>
     </edge>
     <edge source="harriet-blissett" target="charles-blissett">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">charles-blissett</data>
+      <data key="d7">harriet-blissett</data>
+      <data key="d8">S67,S73,S74</data>
     </edge>
     <edge source="harriet-blissett" target="hannah-talbot">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">hannah-talbot</data>
+      <data key="d7">harriet-blissett</data>
+      <data key="d8">S67,S73,S74</data>
     </edge>
     <edge source="lewis-hile" target="walter-lewis">
       <data key="d4">transcription-supported</data>
@@ -1452,18 +2965,30 @@
     <edge source="walter-lewis" target="ishiah-lewis">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">ishiah-lewis</data>
+      <data key="d7">walter-lewis</data>
+      <data key="d8">S66</data>
     </edge>
     <edge source="walter-lewis" target="catherine-lewis">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">catherine-lewis</data>
+      <data key="d7">walter-lewis</data>
+      <data key="d8">S66</data>
     </edge>
     <edge source="ann-hile" target="joseph-hile">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">joseph-hile</data>
+      <data key="d7">ann-hile</data>
+      <data key="d8">S66</data>
     </edge>
     <edge source="ann-hile" target="marriet-tucker">
       <data key="d4">transcription-supported</data>
       <data key="d5">parent-child</data>
+      <data key="d6">marriet-tucker</data>
+      <data key="d7">ann-hile</data>
+      <data key="d8">S66</data>
     </edge>
     <edge source="lewis-earlier" target="ishiah-lewis">
       <data key="d4">transcription-supported</data>
@@ -1492,14 +3017,23 @@
     <edge source="charles-blissett" target="francis-blissett">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">francis-blissett</data>
+      <data key="d7">charles-blissett</data>
+      <data key="d8">S75,S76</data>
     </edge>
     <edge source="charles-blissett" target="hannah-tilling">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">hannah-tilling</data>
+      <data key="d7">charles-blissett</data>
+      <data key="d8">S75,S76</data>
     </edge>
     <edge source="hannah-talbot" target="james-talbot">
       <data key="d4">unresolved</data>
       <data key="d5">parent-child</data>
+      <data key="d6">james-talbot</data>
+      <data key="d7">hannah-talbot</data>
+      <data key="d8">S75,S76</data>
     </edge>
     <edge source="blissett-tilling" target="francis-blissett">
       <data key="d4">unresolved</data>
@@ -1512,6 +3046,737 @@
     <edge source="hezekiah-bullock" target="patience-irons">
       <data key="d4">unresolved</data>
       <data key="d5">spouse</data>
+      <data key="d6">hezekiah-bullock</data>
+      <data key="d7">patience-irons</data>
+      <data key="d8">S83,S85</data>
+    </edge>
+    <edge source="tree-proband" target="lindsey-doyle">
+      <data key="d4">family-reported</data>
+      <data key="d5">sibling</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">lindsey-doyle</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="tree-proband" target="serena-doyle">
+      <data key="d4">family-reported</data>
+      <data key="d5">sibling</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">serena-doyle</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="tree-proband" target="jillian-doyle">
+      <data key="d4">family-reported</data>
+      <data key="d5">sibling</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">jillian-doyle</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="tree-proband" target="sharon-miller">
+      <data key="d4">family-reported</data>
+      <data key="d5">niece-aunt</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">sharon-miller</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="tree-proband" target="roger-misso-iii">
+      <data key="d4">family-reported</data>
+      <data key="d5">cousin</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">roger-misso-iii</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="tree-proband" target="josh-misso">
+      <data key="d4">family-reported</data>
+      <data key="d5">cousin</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">josh-misso</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="tree-proband" target="erica-gardner">
+      <data key="d4">family-reported</data>
+      <data key="d5">cousin</data>
+      <data key="d6">tree-proband</data>
+      <data key="d7">erica-gardner</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="lindsey-doyle" target="jeff-rybicki">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">lindsey-doyle</data>
+      <data key="d7">jeff-rybicki</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="sharon-miller" target="kaitlyn-panek">
+      <data key="d4">unresolved</data>
+      <data key="d5">possible parent-child</data>
+      <data key="d6">sharon-miller</data>
+      <data key="d7">kaitlyn-panek</data>
+      <data key="d8">S03,S87</data>
+    </edge>
+    <edge source="sharon-miller" target="scott-miller">
+      <data key="d4">unresolved</data>
+      <data key="d5">possible parent-child</data>
+      <data key="d6">sharon-miller</data>
+      <data key="d7">scott-miller</data>
+      <data key="d8">S03,S87</data>
+    </edge>
+    <edge source="roger-misso-ii" target="sandra-misso">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">roger-misso-ii</data>
+      <data key="d7">sandra-misso</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger-misso-ii" target="roger-misso-iii">
+      <data key="d4">family-reported</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">roger-misso-ii</data>
+      <data key="d7">roger-misso-iii</data>
+      <data key="d8">S86</data>
+    </edge>
+    <edge source="colleen-lathrop" target="jason-lathrop">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">colleen-lathrop</data>
+      <data key="d7">jason-lathrop</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="roger-misso-iii" target="christy-misso">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">roger-misso-iii</data>
+      <data key="d7">christy-misso</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="erica-gardner" target="matt-gardner">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">erica-gardner</data>
+      <data key="d7">matt-gardner</data>
+      <data key="d8">S03</data>
+    </edge>
+    <edge source="kaitlyn-panek" target="philip-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">kaitlyn-panek</data>
+      <data key="d7">philip-panek</data>
+      <data key="d8">S03,S87,S88</data>
+    </edge>
+    <edge source="kaitlyn-panek" target="richard-miller">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">kaitlyn-panek</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="scott-miller" target="megan-miller">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">scott-miller</data>
+      <data key="d7">megan-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="scott-miller" target="richard-miller">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">scott-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="philip-panek" target="john-francis-panek">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">philip-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-doyle-uncle" target="stephanie-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">john-doyle-uncle</data>
+      <data key="d7">stephanie-doyle</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="darlene-cooper" target="ed-cooper">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">darlene-cooper</data>
+      <data key="d7">ed-cooper</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="donna-dilcher" target="mike-dilcher">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">donna-dilcher</data>
+      <data key="d7">mike-dilcher</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="ben-cooper" target="amanda-cooper">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">ben-cooper</data>
+      <data key="d7">amanda-cooper</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="shane-cooper" target="emily-cooper">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">shane-cooper</data>
+      <data key="d7">emily-cooper</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="bethany-ricci" target="brandon-ricci">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">bethany-ricci</data>
+      <data key="d7">brandon-ricci</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="courtney-kleinbach" target="derek-kleinbach">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">courtney-kleinbach</data>
+      <data key="d7">derek-kleinbach</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="ronnie-barry" target="mary-barry">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">ronnie-barry</data>
+      <data key="d7">mary-barry</data>
+      <data key="d8">S38</data>
+    </edge>
+    <edge source="judy-maines" target="jack-maines">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">judy-maines</data>
+      <data key="d7">jack-maines</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="edward-fackler-later" target="diane-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">edward-fackler-later</data>
+      <data key="d7">diane-fackler</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="roger-fackler" target="marilyn-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">roger-fackler</data>
+      <data key="d7">marilyn-fackler</data>
+      <data key="d8">S09,S10</data>
+    </edge>
+    <edge source="jason-stremich" target="jennifer-rose">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">jason-stremich</data>
+      <data key="d7">jennifer-rose</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="jennifer-ratajczak" target="raymond-ratajczak">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">jennifer-ratajczak</data>
+      <data key="d7">raymond-ratajczak</data>
+      <data key="d8">S09</data>
+    </edge>
+    <edge source="tim-fackler" target="bethany-bentivegna">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">tim-fackler</data>
+      <data key="d7">bethany-bentivegna</data>
+      <data key="d8">S10</data>
+    </edge>
+    <edge source="andrew-fackler" target="gina-yaskivich">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">andrew-fackler</data>
+      <data key="d7">gina-yaskivich</data>
+      <data key="d8">S10</data>
+    </edge>
+    <edge source="joseph-piazza-sr" target="sandra-messina">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">joseph-piazza-sr</data>
+      <data key="d7">sandra-messina</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="joseph-piazza-sr" target="joseph-piazza-jr">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">joseph-piazza-sr</data>
+      <data key="d7">joseph-piazza-jr</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="joseph-piazza-sr" target="stephen-piazza">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">joseph-piazza-sr</data>
+      <data key="d7">stephen-piazza</data>
+      <data key="d8">S04</data>
+    </edge>
+    <edge source="richard-miller" target="rebecca-grillo">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">rebecca-grillo</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="paula-miller">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">paula-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="steven-miller">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">steven-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="alan-miller">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">alan-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="kevin-miller">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">kevin-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="anna-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">anna-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="lena-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">lena-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="jaiden-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">jaiden-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="preston-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">preston-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="grace-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">grace-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="lydia-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">lydia-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="hannah-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">hannah-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="madelyn-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">madelyn-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="sadie-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">sadie-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="colson-richard-grandchild">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">richard-miller</data>
+      <data key="d7">colson-richard-grandchild</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="jesse-miller">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">jesse-miller</data>
+      <data key="d7">richard-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="richard-miller" target="mildred-robertson">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">mildred-robertson</data>
+      <data key="d7">richard-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="steven-miller" target="carla-miller">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">steven-miller</data>
+      <data key="d7">carla-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="susie-miller" target="alan-miller">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">alan-miller</data>
+      <data key="d7">susie-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="christine-miller" target="kevin-miller">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">kevin-miller</data>
+      <data key="d7">christine-miller</data>
+      <data key="d8">S87</data>
+    </edge>
+    <edge source="john-francis-panek" target="barbara-shuler">
+      <data key="d4">documented</data>
+      <data key="d5">spouse</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">barbara-shuler</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="peter-panek">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">peter-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="james-panek">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">james-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="todd-panek">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">todd-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="frank-panek">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">frank-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="albert-panek-brother">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">albert-panek-brother</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="josephine-panek">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">josephine-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="anna-panek-sister">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">anna-panek-sister</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="nellie-panek">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">nellie-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="mary-sumeriski">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">mary-sumeriski</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="julia-gabriel">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">julia-gabriel</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="dorothy-allen">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">dorothy-allen</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="susan-coffey">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">susan-coffey</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="florence-rodon">
+      <data key="d4">documented</data>
+      <data key="d5">sibling</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">florence-rodon</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="shaun-panek">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">shaun-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="christopher-panek">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">christopher-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="alan-panek">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">alan-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="kathryn-klotzbach">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">kathryn-klotzbach</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="matthew-panek">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">matthew-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="kristin-will">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">kristin-will</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="cory-will">
+      <data key="d4">documented</data>
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">cory-will</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="alice-panek">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">alice-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="ellie-panek">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">ellie-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="karalyn-klotzbach">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">karalyn-klotzbach</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="bradley-klotzbach">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">bradley-klotzbach</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="elizabeth-jayne-klotzbach">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">elizabeth-jayne-klotzbach</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="dudley-panek">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">dudley-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="grady-panek">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">grady-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="eulalie-panek">
+      <data key="d4">documented</data>
+      <data key="d5">great-grandparent-great-grandchild</data>
+      <data key="d6">john-francis-panek</data>
+      <data key="d7">eulalie-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="albert-panek-sr">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">albert-panek-sr</data>
+      <data key="d7">john-francis-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="john-francis-panek" target="anna-polak">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">anna-polak</data>
+      <data key="d7">john-francis-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="barbara-shuler" target="peter-panek">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">barbara-shuler</data>
+      <data key="d7">peter-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="barbara-shuler" target="james-panek">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">barbara-shuler</data>
+      <data key="d7">james-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="barbara-shuler" target="todd-panek">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+      <data key="d6">barbara-shuler</data>
+      <data key="d7">todd-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="peter-panek" target="lorijean-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">peter-panek</data>
+      <data key="d7">lorijean-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="james-panek" target="kerry-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">james-panek</data>
+      <data key="d7">kerry-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="todd-panek" target="gary-will">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">todd-panek</data>
+      <data key="d7">gary-will</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="dorothy-allen" target="bernard-allen">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">dorothy-allen</data>
+      <data key="d7">bernard-allen</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="susan-coffey" target="jack-coffey">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">susan-coffey</data>
+      <data key="d7">jack-coffey</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="florence-rodon" target="richard-rodon">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">florence-rodon</data>
+      <data key="d7">richard-rodon</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="shaun-panek" target="michele-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">shaun-panek</data>
+      <data key="d7">michele-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="christopher-panek" target="kim-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">christopher-panek</data>
+      <data key="d7">kim-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="alan-panek" target="guinevere-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">alan-panek</data>
+      <data key="d7">guinevere-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="kathryn-klotzbach" target="ryan-klotzbach">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">kathryn-klotzbach</data>
+      <data key="d7">ryan-klotzbach</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="matthew-panek" target="jessica-panek">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">matthew-panek</data>
+      <data key="d7">jessica-panek</data>
+      <data key="d8">S88</data>
+    </edge>
+    <edge source="kristin-will" target="sean-maher">
+      <data key="d4">documented</data>
+      <data key="d5">listed companion</data>
+      <data key="d6">kristin-will</data>
+      <data key="d7">sean-maher</data>
+      <data key="d8">S88</data>
     </edge>
   </graph>
 </graphml>

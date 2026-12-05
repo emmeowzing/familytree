@@ -1230,5 +1230,766 @@
       1903
     ],
     "note": "Independent directory identity; not merged with John Philip Jr."
+  },
+  "lindsey-doyle": {
+    "sources": [
+      "S86",
+      "S03",
+      "S38"
+    ]
+  },
+  "serena-doyle": {
+    "sources": [
+      "S86",
+      "S03",
+      "S38"
+    ]
+  },
+  "jillian-doyle": {
+    "sources": [
+      "S86",
+      "S03",
+      "S38"
+    ]
+  },
+  "sharon-miller": {
+    "sources": [
+      "S03",
+      "S86"
+    ]
+  },
+  "roger-misso-ii": {
+    "sources": [
+      "S03",
+      "S86"
+    ]
+  },
+  "sandra-misso": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "colleen-lathrop": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "jason-lathrop": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "roger-misso-iii": {
+    "sources": [
+      "S03",
+      "S86"
+    ]
+  },
+  "josh-misso": {
+    "sources": [
+      "S03",
+      "S86"
+    ]
+  },
+  "erica-gardner": {
+    "sources": [
+      "S03",
+      "S86"
+    ]
+  },
+  "kaitlyn-panek": {
+    "sources": [
+      "S03",
+      "S87",
+      "S88"
+    ]
+  },
+  "scott-miller": {
+    "sources": [
+      "S03",
+      "S87"
+    ]
+  },
+  "cathleen-mastrodicasa": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "jackson-lathrop": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "philip-panek": {
+    "sources": [
+      "S03",
+      "S87",
+      "S88"
+    ]
+  },
+  "christy-misso": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "matt-gardner": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "jeff-rybicki": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "amelia-misso": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "carson-gardner": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "preston-panek": {
+    "sources": [
+      "S03"
+    ]
+  },
+  "john-doyle-uncle": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "stephanie-doyle": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "james-wooldridge-sr": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "darlene-cooper": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "donna-dilcher": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "james-wooldridge-stepchild": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "ed-cooper": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "mike-dilcher": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "shane-janet-grandchild": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "kayla-janet-grandchild": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "ben-cooper": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "shane-cooper": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "bethany-ricci": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "breianna-fatta": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "courtney-kleinbach": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "james-wooldridge-grandchild": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "amanda-cooper": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "emily-cooper": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "brandon-ricci": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "derek-kleinbach": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "kathy-gabby": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "ronnie-barry": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "mary-barry": {
+    "sources": [
+      "S38"
+    ]
+  },
+  "judy-maines": {
+    "sources": [
+      "S09",
+      "S10"
+    ]
+  },
+  "edward-fackler-later": {
+    "sources": [
+      "S09",
+      "S10"
+    ]
+  },
+  "roger-fackler": {
+    "sources": [
+      "S09",
+      "S10"
+    ]
+  },
+  "jack-maines": {
+    "sources": [
+      "S09",
+      "S10"
+    ]
+  },
+  "diane-fackler": {
+    "sources": [
+      "S09",
+      "S10"
+    ]
+  },
+  "marilyn-fackler": {
+    "sources": [
+      "S09",
+      "S10"
+    ]
+  },
+  "jason-stremich": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "jennifer-ratajczak": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "scott-stremich": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "jennifer-rose": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "raymond-ratajczak": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "henry-bonnie-grandchild": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "cora-bonnie-grandchild": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "charlie-bonnie-grandchild": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "emma-bonnie-grandchild": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "jackson-bonnie-grandchild": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "ethan-stremich": {
+    "sources": [
+      "S09"
+    ]
+  },
+  "spence-stremich": {
+    "sources": [
+      "S11"
+    ]
+  },
+  "beverly-fackler": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "tim-fackler": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "andrew-fackler": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "bethany-bentivegna": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "gina-yaskivich": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "andrew-jr-fackler-grandchild": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "collin-fackler-grandchild": {
+    "sources": [
+      "S10"
+    ]
+  },
+  "joseph-piazza-sr": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "sandra-messina": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "joseph-piazza-jr": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "stephen-piazza": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "sabrina-goodyear": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "stephen-anna-grandchild": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "valerie-anna-grandchild": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "joseph-anna-grandchild": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "marina-anna-grandchild": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "sophia-anna-greatgrandchild": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "juliana-anna-greatgrandchild": {
+    "sources": [
+      "S04"
+    ]
+  },
+  "richard-miller": {
+    "sources": [
+      "S87"
+    ],
+    "birth_year": 1952,
+    "death_year": 2025
+  },
+  "jesse-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "mildred-robertson": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "rebecca-grillo": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "paula-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "steven-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "carla-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "megan-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "susie-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "christine-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "alan-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "kevin-miller": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "anna-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "lena-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "jaiden-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "preston-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "grace-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "lydia-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "hannah-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "madelyn-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "sadie-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "colson-richard-grandchild": {
+    "sources": [
+      "S87"
+    ]
+  },
+  "john-francis-panek": {
+    "sources": [
+      "S88"
+    ],
+    "birth_year": 1934,
+    "death_year": 2015
+  },
+  "albert-panek-sr": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "anna-polak": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "barbara-shuler": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "peter-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "james-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "todd-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "lorijean-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "kerry-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "gary-will": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "frank-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "albert-panek-brother": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "josephine-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "anna-panek-sister": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "nellie-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "mary-sumeriski": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "julia-gabriel": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "dorothy-allen": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "susan-coffey": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "florence-rodon": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "bernard-allen": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "jack-coffey": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "richard-rodon": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "shaun-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "christopher-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "alan-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "kathryn-klotzbach": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "matthew-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "kristin-will": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "cory-will": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "michele-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "kim-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "guinevere-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "ryan-klotzbach": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "jessica-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "sean-maher": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "alice-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "ellie-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "karalyn-klotzbach": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "bradley-klotzbach": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "elizabeth-jayne-klotzbach": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "dudley-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "grady-panek": {
+    "sources": [
+      "S88"
+    ]
+  },
+  "eulalie-panek": {
+    "sources": [
+      "S88"
+    ]
   }
 }

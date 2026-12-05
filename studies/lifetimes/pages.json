@@ -62,30 +62,199 @@
       "mildred",
       "norman",
       "john-jr",
-      "nelson"
+      "john-francis-panek"
     ]
   },
   {
     "stem": "family-lifetimes-04",
     "branch": "Maternal",
     "people": [
+      "nelson",
       "marguerite",
       "roger",
       "mariea",
       "bonnie",
       "grandmother-link",
+      "richard-miller",
       "james-f",
       "maternal-link",
-      "augusta-lindke",
-      "charles-dayworker",
-      "elijah-allis",
-      "hannah-fisher",
-      "lydia-warren",
-      "william-cook"
+      "alan-miller",
+      "alan-panek",
+      "albert-panek-brother",
+      "albert-panek-sr",
+      "alice-panek",
+      "amelia-misso",
+      "andrew-fackler"
     ]
   },
   {
     "stem": "family-lifetimes-05",
+    "branch": "Maternal",
+    "people": [
+      "andrew-jr-fackler-grandchild",
+      "anna-richard-grandchild",
+      "anna-panek-sister",
+      "anna-polak",
+      "augusta-lindke",
+      "barbara-shuler",
+      "bernard-allen",
+      "bethany-bentivegna",
+      "beverly-fackler",
+      "bradley-klotzbach",
+      "carla-miller",
+      "carson-gardner",
+      "cathleen-mastrodicasa",
+      "charles-dayworker",
+      "charlie-bonnie-grandchild",
+      "christine-miller"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-06",
+    "branch": "Maternal",
+    "people": [
+      "christopher-panek",
+      "christy-misso",
+      "colleen-lathrop",
+      "collin-fackler-grandchild",
+      "colson-richard-grandchild",
+      "cora-bonnie-grandchild",
+      "cory-will",
+      "diane-fackler",
+      "dorothy-allen",
+      "dudley-panek",
+      "edward-fackler-later",
+      "elijah-allis",
+      "elizabeth-jayne-klotzbach",
+      "ellie-panek",
+      "emma-bonnie-grandchild",
+      "erica-gardner"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-07",
+    "branch": "Maternal",
+    "people": [
+      "ethan-stremich",
+      "eulalie-panek",
+      "florence-rodon",
+      "frank-panek",
+      "gary-will",
+      "gina-yaskivich",
+      "grace-richard-grandchild",
+      "grady-panek",
+      "guinevere-panek",
+      "hannah-richard-grandchild",
+      "hannah-fisher",
+      "henry-bonnie-grandchild",
+      "jack-coffey",
+      "jack-maines",
+      "jackson-bonnie-grandchild",
+      "jackson-lathrop"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-08",
+    "branch": "Maternal",
+    "people": [
+      "jaiden-richard-grandchild",
+      "james-panek",
+      "jason-lathrop",
+      "jason-stremich",
+      "jeff-rybicki",
+      "jennifer-ratajczak",
+      "jennifer-rose",
+      "jesse-miller",
+      "jessica-panek",
+      "joseph-anna-grandchild",
+      "joseph-piazza-sr",
+      "joseph-piazza-jr",
+      "josephine-panek",
+      "josh-misso",
+      "judy-maines",
+      "julia-gabriel"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-09",
+    "branch": "Maternal",
+    "people": [
+      "juliana-anna-greatgrandchild",
+      "kaitlyn-panek",
+      "karalyn-klotzbach",
+      "kathryn-klotzbach",
+      "kerry-panek",
+      "kevin-miller",
+      "kim-panek",
+      "kristin-will",
+      "lena-richard-grandchild",
+      "lorijean-panek",
+      "lydia-richard-grandchild",
+      "lydia-warren",
+      "madelyn-richard-grandchild",
+      "marilyn-fackler",
+      "marina-anna-grandchild",
+      "mary-sumeriski"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-10",
+    "branch": "Maternal",
+    "people": [
+      "matt-gardner",
+      "matthew-panek",
+      "megan-miller",
+      "michele-panek",
+      "mildred-robertson",
+      "nellie-panek",
+      "paula-miller",
+      "peter-panek",
+      "philip-panek",
+      "preston-richard-grandchild",
+      "preston-panek",
+      "raymond-ratajczak",
+      "rebecca-grillo",
+      "richard-rodon",
+      "roger-fackler",
+      "roger-misso-ii"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-11",
+    "branch": "Maternal",
+    "people": [
+      "roger-misso-iii",
+      "ryan-klotzbach",
+      "sabrina-goodyear",
+      "sadie-richard-grandchild",
+      "sandra-misso",
+      "sandra-messina",
+      "scott-miller",
+      "scott-stremich",
+      "sean-maher",
+      "sharon-miller",
+      "shaun-panek",
+      "sophia-anna-greatgrandchild",
+      "spence-stremich",
+      "stephen-anna-grandchild",
+      "stephen-piazza",
+      "steven-miller"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-12",
+    "branch": "Maternal",
+    "people": [
+      "susan-coffey",
+      "susie-miller",
+      "tim-fackler",
+      "todd-panek",
+      "valerie-anna-grandchild",
+      "william-cook"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-13",
     "branch": "Paternal",
     "people": [
       "james-barry-1799",
@@ -107,7 +276,7 @@
     ]
   },
   {
-    "stem": "family-lifetimes-06",
+    "stem": "family-lifetimes-14",
     "branch": "Paternal",
     "people": [
       "frances-e-doyle",
@@ -129,52 +298,90 @@
     ]
   },
   {
-    "stem": "family-lifetimes-07",
+    "stem": "family-lifetimes-15",
     "branch": "Paternal",
     "people": [
       "jay-doyle",
       "janet-barry",
       "arthur-barry",
+      "amanda-cooper",
+      "ben-cooper",
+      "bethany-ricci",
+      "brandon-ricci",
+      "breianna-fatta",
       "byron-barry",
       "catherine-lewis",
       "charles-blissett",
+      "courtney-kleinbach",
+      "darlene-cooper",
       "david-g-pratt",
       "delphia-lewis",
+      "derek-kleinbach"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-16",
+    "branch": "Paternal",
+    "people": [
+      "donna-dilcher",
+      "ed-cooper",
       "hannah-talbot",
+      "emily-cooper",
       "francis-blissett",
       "hannah-tilling",
       "hezekiah-bullock",
       "ishiah-lewis",
       "doyle-start",
       "james-talbot",
-      "jeanette-barry"
+      "james-wooldridge-grandchild",
+      "james-wooldridge-sr",
+      "james-wooldridge-stepchild",
+      "jeanette-barry",
+      "john-doyle-uncle",
+      "joseph-hile"
     ]
   },
   {
-    "stem": "family-lifetimes-08",
+    "stem": "family-lifetimes-17",
     "branch": "Paternal",
     "people": [
-      "joseph-hile",
+      "kathy-gabby",
+      "kayla-janet-grandchild",
       "lola-barry",
       "louis-lorenzo-barry",
       "lydia-ann-aber",
       "margie-barry",
       "marjorie-lewis",
       "marriet-tucker",
+      "mary-barry",
       "melvin-barry",
+      "mike-dilcher",
       "patience-irons",
+      "ronnie-barry",
+      "shane-janet-grandchild",
+      "shane-cooper",
+      "stephanie-doyle"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-18",
+    "branch": "Paternal",
+    "people": [
       "frances-father"
     ]
   },
   {
-    "stem": "family-lifetimes-09",
+    "stem": "family-lifetimes-19",
     "branch": "Subject",
     "people": [
-      "tree-proband"
+      "tree-proband",
+      "jillian-doyle",
+      "lindsey-doyle",
+      "serena-doyle"
     ]
   },
   {
-    "stem": "family-lifetimes-10",
+    "stem": "family-lifetimes-20",
     "branch": "Unlinked research identities",
     "people": [
       "j-arthur-elson",
