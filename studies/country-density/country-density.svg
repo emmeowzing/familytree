@@ -982,93 +982,8 @@ z
      <use xlink:href="#DejaVuSans-Bold-33" transform="translate(69.580078 0)"/>
     </g>
    </g>
-   <g id="legend_1">
-    <g id="patch_7">
-     <path d="M 528.110625 227.682188
-L 548.110625 227.682188
-L 548.110625 220.682188
-L 528.110625 220.682188
-z
-" style="fill: #197b68"/>
-    </g>
-    <g id="text_16">
-     <!-- Maternal -->
-     <g transform="translate(556.110625 227.682188) scale(0.1 -0.1)">
-      <defs>
-       <path id="DejaVuSans-4d" d="M 628 4666
-L 1569 4666
-L 2759 1491
-L 3956 4666
-L 4897 4666
-L 4897 0
-L 4281 0
-L 4281 4097
-L 3078 897
-L 2444 897
-L 1241 4097
-L 1241 0
-L 628 0
-L 628 4666
-z
-" transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-4d"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(86.279297 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(147.558594 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(186.767578 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(248.291016 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(287.654297 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(351.033203 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(412.3125 0)"/>
-     </g>
-    </g>
-    <g id="patch_8">
-     <path d="M 528.110625 242.360313
-L 548.110625 242.360313
-L 548.110625 235.360313
-L 528.110625 235.360313
-z
-" style="fill: #405c8c"/>
-    </g>
-    <g id="text_17">
-     <!-- Paternal -->
-     <g transform="translate(556.110625 242.360313) scale(0.1 -0.1)">
-      <defs>
-       <path id="DejaVuSans-50" d="M 1259 4147
-L 1259 2394
-L 2053 2394
-Q 2494 2394 2734 2622
-Q 2975 2850 2975 3272
-Q 2975 3691 2734 3919
-Q 2494 4147 2053 4147
-L 1259 4147
-z
-M 628 4666
-L 2053 4666
-Q 2838 4666 3239 4311
-Q 3641 3956 3641 3272
-Q 3641 2581 3239 2228
-Q 2838 1875 2053 1875
-L 1259 1875
-L 1259 0
-L 628 0
-L 628 4666
-z
-" transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-50"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(55.802734 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(117.082031 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(156.291016 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(217.814453 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(257.177734 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(320.556641 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(381.835938 0)"/>
-     </g>
-    </g>
-   </g>
   </g>
-  <g id="text_18">
+  <g id="text_16">
    <!-- Recorded family birthplaces -->
    <g style="fill: #172841" transform="translate(64.8 27.109031) scale(0.19 -0.19)">
     <defs>
@@ -1490,7 +1405,7 @@ z
     <use xlink:href="#DejaVuSans-Bold-73" transform="translate(1526.269531 0)"/>
    </g>
   </g>
-  <g id="text_19">
+  <g id="text_17">
    <!-- A count of records, not ancestry percentages. -->
    <g style="fill: #526178" transform="translate(64.8 45.614438) scale(0.1 -0.1)">
     <defs>
@@ -1608,7 +1523,7 @@ z
     <use xlink:href="#DejaVuSans-2e" transform="translate(2258.789062 0)"/>
    </g>
   </g>
-  <g id="text_20">
+  <g id="text_18">
    <!-- Uncounted clues: Ireland, England and Germany. See the study notes for evidence status. -->
    <g style="fill: #526178" transform="translate(64.8 304.128) scale(0.08 -0.08)">
     <defs>
@@ -1793,6 +1708,91 @@ z
     <use xlink:href="#DejaVuSans-75" transform="translate(4355.480469 0)"/>
     <use xlink:href="#DejaVuSans-73" transform="translate(4418.859375 0)"/>
     <use xlink:href="#DejaVuSans-2e" transform="translate(4470.958984 0)"/>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="patch_7">
+    <path d="M 439.149688 60.950438
+L 459.149688 60.950438
+L 459.149688 53.950438
+L 439.149688 53.950438
+z
+" style="fill: #197b68"/>
+   </g>
+   <g id="text_19">
+    <!-- Maternal -->
+    <g transform="translate(467.149688 60.950438) scale(0.1 -0.1)">
+     <defs>
+      <path id="DejaVuSans-4d" d="M 628 4666
+L 1569 4666
+L 2759 1491
+L 3956 4666
+L 4897 4666
+L 4897 0
+L 4281 0
+L 4281 4097
+L 3078 897
+L 2444 897
+L 1241 4097
+L 1241 0
+L 628 0
+L 628 4666
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-4d"/>
+     <use xlink:href="#DejaVuSans-61" transform="translate(86.279297 0)"/>
+     <use xlink:href="#DejaVuSans-74" transform="translate(147.558594 0)"/>
+     <use xlink:href="#DejaVuSans-65" transform="translate(186.767578 0)"/>
+     <use xlink:href="#DejaVuSans-72" transform="translate(248.291016 0)"/>
+     <use xlink:href="#DejaVuSans-6e" transform="translate(287.654297 0)"/>
+     <use xlink:href="#DejaVuSans-61" transform="translate(351.033203 0)"/>
+     <use xlink:href="#DejaVuSans-6c" transform="translate(412.3125 0)"/>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 531.159063 60.950438
+L 551.159063 60.950438
+L 551.159063 53.950438
+L 531.159063 53.950438
+z
+" style="fill: #405c8c"/>
+   </g>
+   <g id="text_20">
+    <!-- Paternal -->
+    <g transform="translate(559.159063 60.950438) scale(0.1 -0.1)">
+     <defs>
+      <path id="DejaVuSans-50" d="M 1259 4147
+L 1259 2394
+L 2053 2394
+Q 2494 2394 2734 2622
+Q 2975 2850 2975 3272
+Q 2975 3691 2734 3919
+Q 2494 4147 2053 4147
+L 1259 4147
+z
+M 628 4666
+L 2053 4666
+Q 2838 4666 3239 4311
+Q 3641 3956 3641 3272
+Q 3641 2581 3239 2228
+Q 2838 1875 2053 1875
+L 1259 1875
+L 1259 0
+L 628 0
+L 628 4666
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-50"/>
+     <use xlink:href="#DejaVuSans-61" transform="translate(55.802734 0)"/>
+     <use xlink:href="#DejaVuSans-74" transform="translate(117.082031 0)"/>
+     <use xlink:href="#DejaVuSans-65" transform="translate(156.291016 0)"/>
+     <use xlink:href="#DejaVuSans-72" transform="translate(217.814453 0)"/>
+     <use xlink:href="#DejaVuSans-6e" transform="translate(257.177734 0)"/>
+     <use xlink:href="#DejaVuSans-61" transform="translate(320.556641 0)"/>
+     <use xlink:href="#DejaVuSans-6c" transform="translate(381.835938 0)"/>
+    </g>
    </g>
   </g>
  </g>

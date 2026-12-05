@@ -11,6 +11,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch, Rectangle
 from matplotlib.lines import Line2D
 import networkx as nx
+from plot_labels import check_header_room, check_labels
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "studies" / "lifetimes"
@@ -68,7 +69,7 @@ lo=(first//10)*10
 hi=((last//10)+1)*10
 
 fig=plt.figure(figsize=(max(13,len(columns)*0.32+2),15),facecolor="#F7F9FC")
-gs=fig.add_gridspec(2,1,height_ratios=[2.0,10.4],left=.068,right=.987,bottom=.095,top=.89,hspace=.024)
+gs=fig.add_gridspec(2,1,height_ratios=[2.45,10.4],left=.068,right=.987,bottom=.095,top=.89,hspace=.024)
 names=fig.add_subplot(gs[0])
 ax=fig.add_subplot(gs[1],sharex=names)
 for axis in (names,ax):
@@ -84,10 +85,12 @@ ax.grid(axis="y",color="#DCE5EF",linewidth=.8)
 ax.set_yticks(sorted(set([lo,hi]+list(range(((lo+19)//20)*20,hi,20)))))
 ax.tick_params(axis="y",length=0,pad=6,labelcolor="#41546A")
 ax.set_ylabel("Calendar year",color="#41546A",fontsize=10,labelpad=12)
+rule_y = .855
+name_labels = []
 for branch,(a,b) in positions.items():
     title, edge, _=branches[branch]
     names.text((a+b)/2,.97,title,ha="center",va="top",weight="bold",fontsize=9,color=edge)
-    names.hlines(.855,a-.39,b+.39,color=edge,linewidth=1.1,alpha=.55)
+    names.hlines(rule_y,a-.39,b+.39,color=edge,linewidth=1.1,alpha=.55)
 for x,k in enumerate(columns):
     if k is None:
         continue
@@ -95,8 +98,8 @@ for x,k in enumerate(columns):
     if spans[k] is None:
         label+=" *"
     _,edge,fill=branches[people[k]["branch"]]
-    names.text(x,.025,label,va="bottom",ha="center",rotation=90,fontsize=7.2,
-               color=edge if spans[k] else "#657386")
+    name_labels.append(names.text(x,.025,label,va="bottom",ha="center",rotation=90,fontsize=7.2,
+                                  color=edge if spans[k] else "#657386"))
     if spans[k] is None:
         continue
     start,end=spans[k]
@@ -125,6 +128,8 @@ fig.legend(handles=[
  Line2D([0],[0],color="#227D6A",marker="o",markerfacecolor="white",linestyle="none",label="Single dated record"),
  Line2D([0],[0],color="none",label="* No dates plotted"),
  ],loc="lower left",bbox_to_anchor=(.066,.033),frameon=False,ncol=3,fontsize=9)
+renderer = check_labels(fig)
+check_header_room(names, name_labels, rule_y, renderer)
 for ext in ("png","svg"):
     p=OUT/f"family-lifetimes.{ext}"
     fig.savefig(p,dpi=170,metadata={"Date":None} if ext=="svg" else {})

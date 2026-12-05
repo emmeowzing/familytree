@@ -7,6 +7,7 @@ matplotlib.use("Agg")
 matplotlib.rcParams["svg.hashsalt"]="family-history"
 import matplotlib.pyplot as plt
 import networkx as nx
+from plot_labels import check_labels
 
 base=Path(__file__).resolve().parents[1]
 study=base/'studies'
@@ -35,11 +36,12 @@ ax.tick_params(length=0)
 ax.spines[:].set_visible(False)
 ax.grid(axis='x',alpha=.21)
 ax.set_axisbelow(True)
-ax.legend(frameon=False,loc='lower right')
+fig.legend(frameon=False, loc="upper right", bbox_to_anchor=(.94,.86), ncol=2)
 fig.text(.1,.96,"Recorded family birthplaces",fontsize=19,weight='bold',va='top',color='#172841')
 fig.text(.1,.88,"A count of records, not ancestry percentages.",fontsize=10,va='top',color='#526178')
 fig.text(.1,.04,"Uncounted clues: Ireland, England and Germany. See the study notes for evidence status.",fontsize=8,color='#526178')
 fig.subplots_adjust(left=.20,right=.94,top=.79,bottom=.20)
+check_labels(fig)
 for ext in ('png','svg'):
     figure_path=country/f'country-density.{ext}'
     fig.savefig(figure_path,dpi=170,metadata={'Date':None} if ext=='svg' else {})

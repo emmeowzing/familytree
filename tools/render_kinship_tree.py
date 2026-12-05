@@ -11,6 +11,7 @@ matplotlib.rcParams["svg.fonttype"] = "none"
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch
+from plot_labels import check_labels
 
 ROOT = "tree-proband"
 MATERNAL, PATERNAL = "maternal-misso-paolini", "paternal-doyle"
@@ -321,6 +322,7 @@ def render_kinship_tree(graph, destination, generation_links, household_lineage)
             artist.set_fontsize(artist.get_fontsize()*scale*.97)
         text_box=artist.get_window_extent(renderer)
         assert boundary.contains(text_box.x0,text_box.y0) and boundary.contains(text_box.x1,text_box.y1),artist.get_text()
+    check_labels(fig)
     for ext in ("png","svg"):
         p=destination/f"kinship-network.{ext}"
         fig.savefig(p,dpi=150,metadata={"Date":None} if ext=="svg" else {})
