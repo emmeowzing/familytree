@@ -72,50 +72,5 @@ for e in couples.get('extra_edges',[]):
     assert e['a'] in G and e['b'] in G,e
     G.add_edge(e['a'],e['b'],status=e['status'],kind=e['kind'])
 nx.write_graphml(G,network/'kinship-network.graphml')
-fig,ax=plt.subplots(figsize=(16,10))
-fig.patch.set_facecolor('#F7F9FC')
-ax.set_facecolor('#F7F9FC')
-layout={}
-join_ids={n['id'] for n in couples.get('relationship_nodes',[])}
-branch_graph=G.subgraph(set(G) - join_ids)
-components=sorted(nx.connected_components(branch_graph),key=lambda x: (-len(x),min(x)))
-for i,component in enumerate(components):
-    component_graph=G.subgraph(component)
-    coords=nx.spring_layout(component_graph, seed=20261205, iterations=120)
-    for key,(x,y) in coords.items():
-        layout[key]=(x*.82+(i%2)*2.3,y*.78-(i//2)*2.08)
-for join_id in join_ids:
-    adjacent=[layout[k] for k in G[join_id]]
-    assert adjacent, join_id
-    layout[join_id]=tuple(sum(p[i] for p in adjacent)/len(adjacent) for i in (0,1))
-for status in ('documented','family-reported','unresolved'):
-    subset=[(a,b) for a,b,e in G.edges(data=True) if e['status']==status]
-    nx.draw_networkx_edges(G,layout,edgelist=subset,ax=ax,edge_color='#698098',style='solid' if status=='documented' else 'dashed',width=1.4,alpha=.85)
-for status,color,size in (('documented','#197B68',95),('family-reported','#AD7921',90),('unresolved','#8795A8',90),('junction','#49617C',40)):
-    subset=[i for i,n in G.nodes(data=True) if n['status']==status]
-    nx.draw_networkx_nodes(G,layout,nodelist=subset,node_color=color,node_size=size,ax=ax)
-for k,(x,y) in layout.items():
-    n=G.nodes[k]
-    if n['label']:
-        hubs = [j for j in G[k] if G.nodes[j]['status']=='junction']
-        if hubs:
-            hx,hy=layout[hubs[0]]
-            dx,dy=x-hx,y-hy
-            if abs(dx)<.085:
-                offset,align=(0,9 if dy>0 else -13),'center'
-            else:
-                offset,align=(7 if dx>0 else -7,5 if dy>0 else -6),('left' if dx>0 else 'right')
-        else:
-            offset,align=(0,8),'center'
-        ax.annotate(n['label'],(x,y),xytext=offset,textcoords='offset points',ha=align,fontsize=8.2,color='#172841',bbox=dict(facecolor='#F7F9FC',edgecolor='none',pad=.9,alpha=.92))
-ax.margins(.13)
-ax.axis('off')
-fig.text(.05,.965,"Family connections",size=23,weight='bold',va='top',color='#172841')
-fig.text(.05,.916,"Solid: documented  •  Dashed: family-reported or provisional  •  Small blue dot: shared household",size=10,color='#526178',va='top')
-fig.subplots_adjust(left=.04,right=.96,top=.89,bottom=.05)
-for ext in ('png','svg'):
-    figure_path=network/f'kinship-network.{ext}'
-    fig.savefig(figure_path,dpi=155,metadata={'Date':None} if ext=='svg' else {})
-    if ext=="svg":
-        figure_path.write_text("\n".join(line.rstrip() for line in figure_path.read_text().splitlines())+"\n")
-plt.close(fig)
+from render_kinship_tree import render_kinship_tree
+render_kinship_tree(G, network)
