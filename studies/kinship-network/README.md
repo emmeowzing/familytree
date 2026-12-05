@@ -9,7 +9,7 @@ This NetworkX view contains individual people, with identified couples expanded 
 
 ## Reading the layout
 
-The subject sits at the top. The maternal branch is on the left and the paternal branch on the right; both expand downward. Positions follow the display tree, not a generation scale: a side branch can appear lower even when its members lived at the same time. A spouse link that closes a cycle remains visible in violet. Rerender with `python tools/render_studies.py` after installing the Python requirements and Graphviz (`dot`). The renderer checks every pair of node and label boxes for overlap.
+The subject sits at the top. The maternal branch is on the left and the paternal branch on the right; both expand downward. Each row is a generation: moving down one row moves back one generation. Siblings sit side by side, and spouses and household connectors share their generation rather than taking another row. A spouse link that closes a cycle remains visible in violet. Rerender with `python tools/render_studies.py` after installing the Python requirements and Graphviz (`dot`). The renderer checks every pair of node and label boxes for overlap.
 
 ## Multiple marriages and two descendant levels
 

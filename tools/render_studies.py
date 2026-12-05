@@ -50,6 +50,7 @@ plt.close(fig)
 network=study/'kinship-network'
 data=json.loads((base/'family.json').read_text())
 G=nx.Graph()
+generation_links=[]
 couples=json.loads((study/'network-overrides.json').read_text())
 for branch in data['branches']:
     for n in branch['people']:
@@ -60,9 +61,11 @@ for branch in data['branches']:
             for child,label in couples['couples'][id]:
                 G.add_node(child,label=label,status='documented',branch=branch['id'],folder=n.get('folder',''))
                 G.add_edge(child,id,status='documented',kind='household')
+                generation_links.append((child,id,0))
     for n in branch['people']:
         if n.get('parent'):
             G.add_edge(n['parent'],n['id'],status=n['status'],kind='parent-child')
+            generation_links.append((n['id'],n['parent'],1))
 for n in couples.get('candidate_nodes',[]):
     G.add_node(n['id'],label=n['label'],status='unresolved',branch=n['branch'],folder='')
 for n in couples.get('relationship_nodes',[]):
@@ -71,6 +74,10 @@ for n in couples.get('relationship_nodes',[]):
 for e in couples.get('extra_edges',[]):
     assert e['a'] in G and e['b'] in G,e
     G.add_edge(e['a'],e['b'],status=e['status'],kind=e['kind'])
+    if e['kind']=='spouse':
+        generation_links.append((e['b'],e['a'],0))
+    elif e['kind'] in {'parent-child','reported father','possible parent of Thomas'}:
+        generation_links.append((e['b'],e['a'],1))
 nx.write_graphml(G,network/'kinship-network.graphml')
 from render_kinship_tree import render_kinship_tree
-render_kinship_tree(G, network)
+render_kinship_tree(G, network, generation_links)
