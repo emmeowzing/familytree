@@ -1,0 +1,28 @@
+# Irene Misso
+
+S04 names Irene as Anna’s sister. A possible marriage-name lead stays in the research log until the linkage is established.
+
+S13 places this child in John and Antina’s household in 1940, age 15, born in New York.
+
+<!-- LIFE_TIMELINES_START -->
+## Life timeline
+
+\* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
+
+### Irene Misso
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| 1940 | Age 15 in the John and Antina Misso household in Medina. | [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg); [John Misso](../README.md), [Antina Paolini](../README.md) |
+<!-- LIFE_TIMELINES_END -->
+
+<!-- Generated navigation follows -->
+
+## Records and navigation
+
+- Parent level: [John Misso & Antina Paolini](../README.md).
+- [Branch index](../../README.md): chart and earliest supported generation.
+- [Source and photo register](../../../../sources/README.md): citations, files and image notes.
+- [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
+- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Original 1940 census sheet 5B, Misso household](../../../../sources/nara-1940-ny-orleans-37-27-misso.jpg).

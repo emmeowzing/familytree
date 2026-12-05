@@ -1,0 +1,62 @@
+# Open research questions
+
+Evidence below is not encoded as a relationship or as a fact on a person’s page until its status changes.
+
+| ID | Question | What was checked | What would establish it |
+| --- | --- | --- | --- |
+| R01 | When and where did John and Antina marry and immigrate? | 1950 census records both as naturalized. Searches for the two names together and conventional aliases yielded no matched original. NY statewide marriage-index OCR for 1917–1919, 1921–1922, and 1924–1927 yielded no exact readable surname hit; 1920 and 1923 OCR retrieval timed out. Neither OCR misses nor missing years prove absence. | [Orleans County naturalizations](https://www.familysearch.org/en/search/collection/1999177), the [Western District index](https://www.familysearch.org/en/search/collection/1854307), or an original marriage certificate naming both people. The [state marriage-index collection](https://archive.org/details/nymarriageindex) can be checked visually. Distinguish U.S. arrival, first local appearance and naturalization date. |
+| R02 | What Italian town and parents belong to John or Antina? | Census gives country only. The name form Giovanni appears in a member tree. A 1890 Sturno passenger named Felice-A. Misso was 26 and is not John; no evidence presently makes him a relative. | An original petition, manifest, civil registration or parish record with identifying family details; then search Italy’s [Antenati archive](https://archivi.cultura.gov.it/strumenti-di-ricerca-online/i-portali-tematici/portale-antenati). |
+| R03 | Did John serve, work in aviation, or suffer a wartime gas injury? | No matched service or employment record. His 1940 census entry says unable to work, without a specific diagnosis or link to service. His 1950 line did not receive the supplemental veteran question. No date or unit is known. Roger’s Marine service was a different person and era. | For U.S. service: [NY State Archives war service series](https://www.archives.nysed.gov/research/records-relating-to-wwi), especially B0808. [Draft cards](https://www.archives.gov/research/military/ww1/draft-registration) may identify an occupation and place but are not service records. For Italian service: establish municipality and then check the conscription and service rolls. If a unit is identified, look at its records. A death certificate might show cause of death but does not establish the history of an exposure. |
+| R04 | Are the unsupported family stories substantiated? | No credible evidence was found for the organized-crime claim. Same-name people and surname associations are not corroboration. | Contemporaneous documents with enough unique identifiers to link the actual person. No allegation is asserted in the tree. |
+| R05 | Where are the older Misso censuses? | Original 1940 and 1950 sheets verified as S13 and S01. 1940 records the same address in 1935. No 1930, 1925 or 1920 family sheet yet verified. | Search those years and require multiple household identifiers, allowing surname variants and different addresses. |
+| R06 | Can John’s date, occupation and burial be obtained from a contemporary source? | NY death index strong match, May 17, 1963 #39450. Index locality numeric code is preserved as transcribed; no underlying death certificate was obtained. | [NY genealogy certificate request](https://www.health.ny.gov/vital_records/genealogy); search issues of the Medina paper dated May 17–24, 1963, using [Lee-Whedon’s newspaper collection](https://leewhedon.org/digital-resources/). For Antina’s death notice, search May 8–15, 1953. |
+| R07 | Which exact records belong to each sibling? | Anna’s obituary confirms the sibling list, and the 1950 census separates John Sr. and Jr. Multiple Otto candidates have substantially different ages. | Use vital records, birthplaces, parents’ names, housemates and spouses to resolve identities. Treat unanchored database names as candidates. |
+
+## Additional military archive routes
+
+- [VA Master Index, 1917–1940](https://catalog.archives.gov/id/76193916) and [NARA guide to VA claims](https://www.archives.gov/files/st-louis/pdf/va-claim-files-and-ww1-burial-files.pdf): a claim file may have contemporaneous medical or service detail if a U.S. veteran actually filed one. This is not an identified file.
+- [Gorrell’s Air Service roster guidance](https://www.archives.gov/publications/prologue/1998/fall/military-service-in-world-war-one.html) is useful if a U.S. Air Service unit surfaces. [Italy’s Fondo Aviatori Grande Guerra guide, PDF page 217](https://www.difesa.it/assets/allegati/37745/milite_ignoto_web_21luglio_finale.pdf#page=217) describes dossiers for pilots, observers and air gunners; it should not be assumed to cover civilian or ground engineering work.
+- [Buffalo library Curtiss collection](https://digital.buffalolib.org/collections/show/19) and [Museum of Flight Curtiss records](https://archives.museumofflight.org/repositories/2/resources/73) are conditional employer leads, not evidence of employment. The Fairley Joseph Misso WWI draft hit from Colombo is a different person. Public results did not establish a VA match; the interactive BIRLS index was not comprehensively searched.
+
+## Earlier Doyle generation
+
+The 1940 original (S14) directly identifies Earl’s parents. The older lead connecting the household through Jay’s death notice and shared cemetery plot is now corroboration, not the only basis. S06’s sample line 7 records Frances’s father as born in England and her mother in the United States. Neither parent has been identified. Frances’s maiden name, a marriage record, or an earlier household with her parents is the next anchor. The Irish surname/family clue is noted but does not yet identify any particular immigrant.
+
+## Fackler–Allis research
+
+The family’s German-origin recollection belongs to the maternal grandmother’s side. S09 and S12 anchor her parents, John and Pearl; they do not prove German origin or which earlier ancestor carried it. See the [country study](../studies/country-density/README.md). No attempt was made to locate or disclose a living relative’s current address.
+
+The Western District federal naturalization name index produced only Frank for exact Misso and no aligned John/Giovanni under Musso or Antina under Paolini in the visible results. This does not rule out county court naturalization, another district, derivative citizenship, or other variants.
+
+The Allis branch is now connected through the 1930, 1900, and 1875 census transcriptions and the Hillside Cemetery transcription. Where birth or death dates disagree the person page records the conflict. [Thomas’s compiled profile](https://ancestors.familysearch.org/en/KHKK-VLB/thomas-wells-allis-1798-1875) suggests Elijah Allis and Lydia Warren, but they remain provisional and are not used for the country study. No German ancestry claim has been inferred from Fackler or any surname.
+
+## Provisional life events
+
+An asterisk marks a claim that has not been verified in an original record or is not securely linked yet.
+
+| Person or lead | Date | Possible event and why it is retained |
+| --- | --- | --- |
+| Elijah Allis | 1773-12-05 \* | The [1919 Allis genealogy](https://archive.org/details/genealogyofwilli00alli), printed pp. 56–57, #161, gives a Conway, Massachusetts birth and identifies Thomas Wells Allis as Elijah and Lydia Warren’s son. Thomas independently reports that his unnamed father died in 1805; the Ontario County Childs sketch supplies corroborating evidence through the proposed sister Dimmis. No original naming the father of this Thomas is in hand. |
+| Lydia Warren | Before 1798 \* | The same compiled account identifies her as Thomas’s mother and reports a later marriage to Daniel Bale. Search original vital, probate or church records before placing her in the main directory. |
+| Lucius Allis and Mary Wells | 1773 \* | The same book, printed pp. 29–31, entry #79, links Elijah to this couple. The dependency is through the unverified Elijah-to-Thomas relationship. These people are not counted as linked ancestors. |
+| Unnamed father of Frances E. Doyle | Before c. 1894 \* | Frances’s 1950 census response reports his birth in England. Name, dates and parish unknown; the linked events are in Frances’s timeline. |
+| Angelina Paolini Pescara | 1931 \* | A [daughter’s obituary](https://www.cooperfuneralhome.com/obituaries/emma-pescara-molisani) gives a Medina birthplace and names Angelina (Paolini). Same maiden surname and town only; there is no record linking Angelina to Antina. |
+
+## Misso pre-1940 search bounds
+
+The original 1923 New York birth index is a strong match for Otto and independently supports the family’s Medina connection before the 1940 census. The index does not name his parents. A bounded visual screen of [1930 reel 1634](https://archive.org/details/newyorkcensus00reel1634), Medina/Shelby EDs 37-25 and 37-26, frames n1030–1075, and of rural Shelby reel 1635 around frames n3–17 found no securely readable household match. Faint frames and other districts remain open; this is not evidence that the family was absent. Orleans County court naturalization originals are still the most direct route to the Italian municipality.
+
+## Ida Mead, Fackler and the earlier Allis branches
+
+- The 1954 state index lists Ida P. Allis, age 64, Albion, December 10, file 77915 (S26). This is a strong match, not the full death certificate. Her 1930 household gives Ohio for her birthplace, Vermont for her father and New Hampshire for her mother. The 1906 Clarence marriage and the full death record are the best routes to their names; none has been inferred from similar names.
+- Phyllis’s father is J. Edward Fackler (S09, S10, S12). The 1903 Albion directory lists John, John P., and Leonard Fackler (S30); its entries predate J. Edward’s estimated birth and do not establish his parents. The 1930/1940 childhood and early adult households or the John–Pearl marriage application are next. Partial OCR checks of nearby marriage-index years do not exclude a marriage in those years.
+- Thomas Wells Allis personally reported Gorham, Ontario County, as his birthplace and November 1, 1798 as his birth date (S27), not Hopewell in Dutchess County. His father’s 1805 death aligns with the proposed Elijah, and the Childs sketch (S28) adds collateral support through Dimmis. Keep Elijah and Lydia Warren provisional: the 1917 Conway history assigns Elizabeth Clements’s husband to a same-name Thomas in Solomon’s branch, whereas the 1919 genealogy distinguishes that Thomas and his spouses from the Gorham-born man. The 1801 deed index and Lucius’s will finding aid (S29, S31) are leads, not proofs.
+- Inquiries sent December 5 to Clarence, SUNY Brockport, and Memorial Libraries (Deerfield) for the marriage record, newspaper notice and will respectively. No fees authorized and no scans received from those repositories yet.
+
+## How new branches get researched
+
+For each identified person, follow the parents, children, siblings, spouses and the spouses’ families; use neighbors, lodgers, witnesses and business associates when a record gives a reason to follow them. Expand the resulting leads in the same way, keeping a stable person ID, relationship type, source, confidence and next record so a name already researched is not searched repeatedly. Historical co-residence and business associations are evidence to test, never substitutes for a parent–child record. Unknown links remain unmerged and get an asterisk when mentioned in the tree. Living relatives remain relationship placeholders in the archive.
+
+Marriage links two people without merging their identities. A divorce, if documented, ends the marriage relation without deleting that historical link or changing parentage. Only the directed ancestry layer would normally be expected to be acyclic; the whole kinship and association graph need not be. This is a distinction for reading evidence, not a graph-shape requirement.
+
+See the separate [Albion Fackler research cluster](../studies/fackler-leads/README.md) for the first pass.

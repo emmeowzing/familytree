@@ -1,0 +1,621 @@
+{
+  "schema": 1,
+  "branches": [
+    {
+      "id": "maternal-misso-paolini",
+      "title": "Maternal tree · Misso–Paolini and Fackler–Allis",
+      "people": [
+        {
+          "id": "misso-paolini",
+          "label": "John Misso & Antina Paolini",
+          "detail": "Italy → Medina, NY",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini",
+          "parent": null,
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "celeste",
+          "label": "Celeste M. Misso Rossi",
+          "detail": "Age 17 in 1940",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "otto",
+          "label": "Otto Misso",
+          "detail": "Age 16 in 1940",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/otto-misso",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            },
+            {
+              "path": "sources/ny-birth-index-1923-otto-misso.jpg",
+              "description": "1923 NY index image, certificate #78307; parents not named"
+            }
+          ]
+        },
+        {
+          "id": "anna",
+          "label": "Anna Bernice Misso Piazza",
+          "detail": "1927–2020",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/anna-bernice-misso-piazza",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            },
+            {
+              "path": "sources/photos.md",
+              "description": "Original portrait link and identity notes"
+            }
+          ]
+        },
+        {
+          "id": "mildred",
+          "label": "Mildred Misso Princiavelli",
+          "detail": "Age 22 in 1950",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "john-jr",
+          "label": "John Misso Jr.",
+          "detail": "Age 18 in 1950",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "norman",
+          "label": "Norman Misso",
+          "detail": "Age 9 in 1940",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "nelson",
+          "label": "Nelson C. Misso",
+          "detail": "Age 15 in 1950",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "irene",
+          "label": "Irene Misso",
+          "detail": "Age 15 in 1940",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            }
+          ]
+        },
+        {
+          "id": "roger",
+          "label": "Roger L. Misso",
+          "detail": "1940–2018 · Medina / Albion",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso",
+          "parent": "misso-paolini",
+          "status": "documented",
+          "records": [
+            {
+              "path": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother/README.md",
+              "description": "Spouse link to the maternal grandmother’s separate Fackler–Allis household"
+            },
+            {
+              "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
+              "description": "Original 1940 census sheet 5B, Misso household"
+            },
+            {
+              "path": "sources/photos.md",
+              "description": "Original portrait link and identity notes"
+            }
+          ]
+        },
+        {
+          "id": "maternal-link",
+          "label": "Maternal link",
+          "detail": "Family-confirmed · private",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/maternal-link",
+          "parent": "roger",
+          "status": "family-reported"
+        },
+        {
+          "id": "fackler-allis",
+          "label": "John Fackler & Pearl Allis",
+          "detail": "Albion / Holley, NY",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis",
+          "parent": "clement-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0013.jpg",
+              "description": "1950 census sheet 13, line 30, head of household"
+            },
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0014.jpg",
+              "description": "1950 census sheet 14, continuation of household"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        },
+        {
+          "id": "grandmother-link",
+          "label": "Maternal grandmother",
+          "detail": "Relationship documented",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother",
+          "parent": "fackler-allis",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0013.jpg",
+              "description": "1950 census sheet 13, line 30, head of household"
+            },
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0014.jpg",
+              "description": "1950 census sheet 14, continuation of household"
+            }
+          ]
+        },
+        {
+          "id": "marguerite",
+          "label": "Marguerite Fackler Churchill",
+          "detail": "Age 11 in 1950",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/marguerite-fackler-churchill",
+          "parent": "fackler-allis",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0013.jpg",
+              "description": "1950 census sheet 13, line 30, head of household"
+            },
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0014.jpg",
+              "description": "1950 census sheet 14, continuation of household"
+            }
+          ]
+        },
+        {
+          "id": "mariea",
+          "label": "Mariea Fackler Draper",
+          "detail": "Age 9 in 1950",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper",
+          "parent": "fackler-allis",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0013.jpg",
+              "description": "1950 census sheet 13, line 30, head of household"
+            },
+            {
+              "path": "sources/nara-1950-ny-orleans-37-10-fackler-0014.jpg",
+              "description": "1950 census sheet 14, continuation of household"
+            }
+          ]
+        },
+        {
+          "id": "bonnie",
+          "label": "Bonnie Fackler Stremich",
+          "detail": "1950–2026 · Medina",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/bonnie-fackler-stremich",
+          "parent": "fackler-allis",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/photos.md",
+              "description": "Original portrait link and identity notes"
+            }
+          ]
+        },
+        {
+          "id": "james-f",
+          "label": "James L. Fackler",
+          "detail": "1953–2020 · Albion",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/james-l-fackler",
+          "parent": "fackler-allis",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/photos.md",
+              "description": "Original portrait link and identity notes"
+            }
+          ]
+        },
+        {
+          "id": "thomas-allis-household",
+          "label": "Thomas W. Allis & Elizabeth",
+          "detail": "Earlier Allis generation",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth",
+          "parent": null,
+          "status": "documented"
+        },
+        {
+          "id": "james-allis-household",
+          "label": "James C. Allis & Sarah E. Wheeler",
+          "detail": "Clarendon, Orleans County",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler",
+          "parent": "thomas-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "oliver-allis-household",
+          "label": "Oliver J. Allis & Hettie E. Coy",
+          "detail": "Clarendon, Orleans County",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy",
+          "parent": "james-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "clement-allis-household",
+          "label": "Clement Coy Allis & Ida Pearl Mead",
+          "detail": "Clarendon / Barre, NY",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead",
+          "parent": "oliver-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        },
+        {
+          "id": "ruth-allis",
+          "label": "Ruth Allis",
+          "detail": "Age 22 in 1875",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ruth-allis",
+          "parent": "james-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "ej-allis",
+          "label": "E. J. Allis",
+          "detail": "Age 17 in 1875",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis",
+          "parent": "james-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "seth-allis",
+          "label": "Seth A. Allis",
+          "detail": "Age 14 in 1875",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis",
+          "parent": "james-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "clark-allis",
+          "label": "Clark Allis",
+          "detail": "Age 9 in 1875",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+          "parent": "james-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "herbert-allis",
+          "label": "Herbert Coy Allis",
+          "detail": "Age 15 in 1900",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis",
+          "parent": "oliver-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "may-allis",
+          "label": "May Coy Allis",
+          "detail": "Age 10 in 1900",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis",
+          "parent": "oliver-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "morris-allis",
+          "label": "Morris Allis",
+          "detail": "Age 7 in 1915",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/morris-allis",
+          "parent": "clement-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "albert-allis",
+          "label": "Albert Allis",
+          "detail": "Age 20 in 1930",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/albert-allis",
+          "parent": "clement-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        },
+        {
+          "id": "irvin-allis",
+          "label": "Irvin Allis",
+          "detail": "Age 5 in 1915",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis",
+          "parent": "clement-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "gordon-allis",
+          "label": "Gordon Allis",
+          "detail": "Age 19 in 1930",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/gordon-allis",
+          "parent": "clement-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        },
+        {
+          "id": "viola-allis",
+          "label": "Viola Allis",
+          "detail": "Age 2 in 1915",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/viola-allis",
+          "parent": "clement-allis-household",
+          "status": "documented"
+        },
+        {
+          "id": "erma-allis",
+          "label": "Erma Allis",
+          "detail": "Age 9 in 1930",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis",
+          "parent": "clement-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        },
+        {
+          "id": "arlene-allis",
+          "label": "Arlene Allis",
+          "detail": "Age 7 in 1930",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/arlene-allis",
+          "parent": "clement-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        },
+        {
+          "id": "edna-allis",
+          "label": "Edna Allis",
+          "detail": "Age 4 years 9 months in 1930",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis",
+          "parent": "clement-allis-household",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0702.jpg",
+              "description": "Original West Barre census sheet 1A, household begins"
+            },
+            {
+              "path": "sources/nara-1930-ny-orleans-37-9-allis-0703.jpg",
+              "description": "Original West Barre census sheet 1B, family continues"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paternal-doyle",
+      "title": "Paternal tree · Doyle",
+      "people": [
+        {
+          "id": "doyle-parents",
+          "label": "John M. Doyle & Frances E. Doyle",
+          "detail": "Albion, Orleans County, NY",
+          "parent": null,
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-4-doyle.jpg",
+              "description": "Original 1940 census page listing Earl as son of John and Frances"
+            },
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-john-doyle.jpg",
+              "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
+            }
+          ]
+        },
+        {
+          "id": "earl-james-doyle",
+          "label": "Earl James Doyle",
+          "detail": "1926–1999 · Albion, NY",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-earl-doyle.jpg",
+              "description": "Original 1950 census scan of likely Earl J. (age discrepancy noted)"
+            },
+            {
+              "path": "sources/nara-1940-ny-orleans-37-4-doyle.jpg",
+              "description": "Original 1940 census page listing Earl as son of John and Frances"
+            }
+          ]
+        },
+        {
+          "id": "doyle-start",
+          "label": "Paternal starting point",
+          "detail": "Son of Earl · family-confirmed",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/paternal-starting-point",
+          "parent": "earl-james-doyle",
+          "status": "family-reported"
+        },
+        {
+          "id": "william-doyle",
+          "label": "William M. Doyle",
+          "detail": "Son in both censuses",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/william-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-john-doyle.jpg",
+              "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
+            }
+          ]
+        },
+        {
+          "id": "irene-doyle",
+          "label": "Irene Doyle Brown",
+          "detail": "Daughter in 1940",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/irene-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1940-ny-orleans-37-4-doyle.jpg",
+              "description": "Original 1940 census page listing Earl as son of John and Frances"
+            }
+          ]
+        },
+        {
+          "id": "stanley-doyle",
+          "label": "Stanley H. Doyle",
+          "detail": "Son in both censuses",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/stanley-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-john-doyle.jpg",
+              "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
+            }
+          ]
+        },
+        {
+          "id": "edward-doyle",
+          "label": "Edward A. Doyle",
+          "detail": "Son in both censuses",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-john-doyle.jpg",
+              "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
+            }
+          ]
+        },
+        {
+          "id": "thomas-doyle",
+          "label": "Thomas Doyle",
+          "detail": "Son in both censuses",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/thomas-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-john-doyle.jpg",
+              "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
+            }
+          ]
+        },
+        {
+          "id": "jay-doyle",
+          "label": "Jay B. Doyle",
+          "detail": "1940/1950 census · d. 2004",
+          "parent": "doyle-parents",
+          "status": "documented",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jay-doyle",
+          "records": [
+            {
+              "path": "sources/nara-1950-ny-orleans-37-6-john-doyle.jpg",
+              "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

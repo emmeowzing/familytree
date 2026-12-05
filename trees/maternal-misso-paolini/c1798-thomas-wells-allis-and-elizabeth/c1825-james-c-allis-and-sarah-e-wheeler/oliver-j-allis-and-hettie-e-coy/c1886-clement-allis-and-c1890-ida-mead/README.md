@@ -1,0 +1,54 @@
+# Clement Coy Allis & Ida Pearl Mead
+
+The [1930 federal census transcription](https://orleans.nygenweb.net/census/ba1930a.htm), ED 37-9, household 13, lists Pearle, 11, as their daughter, born in New York; it also lists siblings Erma and Edna, who are named in her death notice. [1915 state census transcription](https://orleans.nygenweb.net/census/cl1915a.htm), district 2 page 10, lists the couple and daughter Viola. Clement was recorded as born in New York, and Ida in Ohio, with her father born in Vermont and mother in New Hampshire; this does not establish the countries of more distant ancestors. The [library marriage index](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) records a September 27, 1906 marriage in Clarence, published October 4, 1906. The [state death index row](https://health.data.ny.gov/resource/vafa-pf2s.json?decedent_ln=ALLIS&decedent_fn=CLEMENT) gives March 19, 1958, age 70, #20974; the 1900 census transcription gives October 1886, a roughly one-year mismatch.
+
+Source note: cited census and cemetery text is a published transcription unless an original image is separately attached.
+
+<!-- LIFE_TIMELINES_START -->
+## Life timeline
+
+\* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
+
+### Clement Coy Allis
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| 1886-10 \* | Reported birth in New York. | [S17](https://orleans.nygenweb.net/census/cl1900a.htm); Death index age implies a slightly later year; early census reports this month. |
+| 1900 | Age 13, son of Oliver and Hettie. | [S17](https://orleans.nygenweb.net/census/cl1900a.htm); Published census transcription.; [Oliver J. Allis](../README.md), [Hettie E. Coy](../README.md) |
+| 1906-09-27 | Married Ida Pearl Mead in Clarence. | [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155); Contemporary notice indexed; first name transcribed Clemet. |
+| 1915 | Farm laborer in Clarendon; household with Ida and children. | [S21](https://orleans.nygenweb.net/census/cl1915a.htm); Published census transcription. |
+| 1930 | Farm laborer in Barre; enumerated with daughter Pearl. | [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up); [Pearl Allis](c1914-john-edward-fackler-and-1919-pearl-allis/README.md) |
+| 1958-03-19 | Death indexed as Clement C. Allis, age 70, file 20974. | [S23](https://health.data.ny.gov/resource/vafa-pf2s.json?decedent_ln=ALLIS&decedent_fn=CLEMENT) |
+
+### Ida Pearl Mead
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| c. 1890 \* | Born around 1890; a 1930 census return gives Ohio. | [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up), [S26](https://archive.org/details/New_York_State_Death_Index_1954/page/n20/mode/1up); Birth year estimated from age 64 in the 1954 index; exact date, county and parents not yet established. |
+| 1906-09-27 | Married Clement Allis in Clarence. | [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) |
+| 1915 | Recorded in the Clarendon household. | [S21](https://orleans.nygenweb.net/census/cl1915a.htm) |
+| 1930 | Recorded as born in Ohio, with father born in Vermont and mother in New Hampshire. | [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up); Original on NARA microfilm, corroborating the transcription; neither parent is named. |
+| 1930 | Recorded as wife in Barre, with daughter Pearl and other children. | [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up); [Pearl Allis](c1914-john-edward-fackler-and-1919-pearl-allis/README.md) |
+| 1954-12-10 | Ida P. Allis is indexed at Albion, age 64, New York state file 77915. | [S26](https://archive.org/details/New_York_State_Death_Index_1954/page/n20/mode/1up); Strong match to Ida Pearl Mead Allis by name, locality and age; underlying certificate not yet obtained. |
+<!-- LIFE_TIMELINES_END -->
+
+<!-- Generated navigation follows -->
+
+## Records and navigation
+
+- Parent level: [Oliver J. Allis & Hettie E. Coy](../README.md).
+- Child level: [John Fackler & Pearl Allis](c1914-john-edward-fackler-and-1919-pearl-allis/README.md) (Albion / Holley, NY).
+- Child level: [Morris Allis](morris-allis/README.md) (Age 7 in 1915).
+- Child level: [Albert Allis](albert-allis/README.md) (Age 20 in 1930).
+- Child level: [Irvin Allis](irvin-allis/README.md) (Age 5 in 1915).
+- Child level: [Gordon Allis](gordon-allis/README.md) (Age 19 in 1930).
+- Child level: [Viola Allis](viola-allis/README.md) (Age 2 in 1915).
+- Child level: [Erma Allis](erma-allis/README.md) (Age 9 in 1930).
+- Child level: [Arlene Allis](arlene-allis/README.md) (Age 7 in 1930).
+- Child level: [Edna Allis](edna-allis/README.md) (Age 4 years 9 months in 1930).
+- [Branch index](../../../../README.md): chart and earliest supported generation.
+- [Source and photo register](../../../../../../sources/README.md): citations, files and image notes.
+- [Historical addresses](../../../../../../sources/historical-addresses.csv): date and record locator.
+- [Unverified leads](../../../../../../leads/README.md): findings not promoted to this tree.
+- [Original West Barre census sheet 1A, household begins](../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0702.jpg).
+- [Original West Barre census sheet 1B, family continues](../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0703.jpg).

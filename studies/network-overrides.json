@@ -1,0 +1,123 @@
+{
+  "couples": {
+    "misso-paolini": [
+      [
+        "john-misso",
+        "John Misso"
+      ],
+      [
+        "antina-paolini",
+        "Antina Paolini"
+      ]
+    ],
+    "fackler-allis": [
+      [
+        "john-fackler",
+        "John Fackler"
+      ],
+      [
+        "pearl-allis",
+        "Pearl Allis"
+      ]
+    ],
+    "doyle-parents": [
+      [
+        "john-m-doyle",
+        "John M. Doyle"
+      ],
+      [
+        "frances-e-doyle",
+        "Frances E. Doyle"
+      ]
+    ],
+    "thomas-allis-household": [
+      [
+        "thomas-allis",
+        "Thomas W. Allis"
+      ],
+      [
+        "elizabeth-allis",
+        "Elizabeth Allis"
+      ]
+    ],
+    "james-allis-household": [
+      [
+        "james-allis",
+        "James C. Allis"
+      ],
+      [
+        "sarah-wheeler",
+        "Sarah E. Wheeler"
+      ]
+    ],
+    "oliver-allis-household": [
+      [
+        "oliver-allis",
+        "Oliver J. Allis"
+      ],
+      [
+        "hettie-coy",
+        "Hettie E. Coy"
+      ]
+    ],
+    "clement-allis-household": [
+      [
+        "clement-allis",
+        "Clement Coy Allis"
+      ],
+      [
+        "ida-mead",
+        "Ida Pearl Mead"
+      ]
+    ]
+  },
+  "candidate_nodes": [
+    {
+      "id": "frances-father",
+      "label": "Unnamed English-born father",
+      "branch": "paternal-doyle"
+    },
+    {
+      "id": "elijah-allis",
+      "label": "Elijah Allis",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "lydia-warren",
+      "label": "Lydia Warren",
+      "branch": "maternal-misso-paolini"
+    }
+  ],
+  "extra_edges": [
+    {
+      "a": "roger",
+      "b": "grandmother-link",
+      "kind": "spouse",
+      "status": "documented"
+    },
+    {
+      "a": "grandmother-link",
+      "b": "maternal-link",
+      "kind": "parent-child",
+      "status": "family-reported"
+    },
+    {
+      "a": "frances-father",
+      "b": "frances-e-doyle",
+      "kind": "reported father",
+      "status": "unresolved"
+    },
+    {
+      "a": "elijah-allis",
+      "b": "thomas-allis-household",
+      "kind": "possible parent of Thomas",
+      "status": "unresolved"
+    },
+    {
+      "a": "lydia-warren",
+      "b": "thomas-allis-household",
+      "kind": "possible parent of Thomas",
+      "status": "unresolved"
+    }
+  ]
+}

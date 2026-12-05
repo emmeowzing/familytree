@@ -1,0 +1,27 @@
+# Mildred Misso Princiavelli
+
+S01 lists daughter Mildred, age 22, born in New York. S03 identifies Roger’s sister as Mildred Princiavelli. No exact dates asserted here.
+
+<!-- LIFE_TIMELINES_START -->
+## Life timeline
+
+\* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
+
+### Mildred Misso Princiavelli
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| 1940 | Age 12 in the John and Antina Misso household in Medina. | [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg); [John Misso](../README.md), [Antina Paolini](../README.md) |
+| 1950 | Recorded in the same family household in Medina. | [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg); [Roger L. Misso](../roger-l-misso/README.md) |
+<!-- LIFE_TIMELINES_END -->
+
+<!-- Generated navigation follows -->
+
+## Records and navigation
+
+- Parent level: [John Misso & Antina Paolini](../README.md).
+- [Branch index](../../README.md): chart and earliest supported generation.
+- [Source and photo register](../../../../sources/README.md): citations, files and image notes.
+- [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
+- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Original 1940 census sheet 5B, Misso household](../../../../sources/nara-1940-ny-orleans-37-27-misso.jpg).

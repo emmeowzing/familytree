@@ -1,0 +1,28 @@
+{
+  "nodes": {
+    "jonathan-sr": {"label": "Jonathan P. Fackler", "status": "record-named", "next": "Check the 1870/1880 household and Elizabeth’s death entry."},
+    "elizabeth-older": {"label": "Elizabeth (surname unknown)", "status": "record-named", "next": "Compare the 1886 Albion Lizzie death entry against the family’s 1870/1880 household."},
+    "jonathan-jr": {"label": "Jonathan Phillip Fackler", "status": "record-named", "next": "Request the 1903 Shelby marriage original if approved; search 1910–1930 household."},
+    "mary-cook": {"label": "Mary A. Cook", "status": "record-named", "next": "Find her maiden household and the couple’s children."},
+    "leonard": {"label": "Leonard Fackler", "status": "record-named", "next": "Search Royalton’s 1930 returns and 1935-era records; confirm 1891 marriage in original."},
+    "elizabeth-dayworker": {"label": "Elizabeth Dayworker", "status": "record-named", "next": "Look for Charles and Hannah Fisher in Canadian census and church records."},
+    "charles-dayworker": {"label": "Charles Dayworker", "status": "record-named", "next": "Check Niagara, Ontario records and distinguish the same-name directory listing."},
+    "hannah-fisher": {"label": "Hannah Fisher", "status": "record-named", "next": "Search Canadian spouse and daughter records before assigning birthplace."},
+    "john-1903": {"label": "John Fackler (1903 directory)", "status": "unresolved", "next": "Test identity with Jonathan P. Sr. using a census household, not a shared address."},
+    "john-p-1903": {"label": "John P. Fackler (1903 directory)", "status": "unresolved", "next": "Match the 1903 directory entry against Jonathan Phillip’s marriage original."},
+    "dorothy": {"label": "Dorothy E. Fackler", "status": "unresolved", "next": "Use the 1927 death certificate or obituary to identify her parents."},
+    "john-fackler": {"label": "J. Edward Fackler", "status": "tree-anchor", "next": "Find a childhood household or birth/marriage/death record that names his parents."}
+  },
+  "edges": [
+    ["jonathan-sr", "jonathan-jr", "reported father", "transcription", "S32"],
+    ["elizabeth-older", "jonathan-jr", "reported mother", "transcription", "S32"],
+    ["jonathan-sr", "leonard", "reported father", "transcription", "S32"],
+    ["elizabeth-older", "leonard", "reported mother", "transcription", "S32"],
+    ["jonathan-jr", "mary-cook", "marriage 1903", "transcription", "S32"],
+    ["leonard", "elizabeth-dayworker", "marriage 1891", "transcription", "S32 S33"],
+    ["charles-dayworker", "elizabeth-dayworker", "reported father", "transcription", "S33"],
+    ["hannah-fisher", "elizabeth-dayworker", "reported mother", "transcription", "S33"],
+    ["john-1903", "john-p-1903", "shared address 1903", "recorded", "S30"],
+    ["john-p-1903", "jonathan-jr", "possible same person", "unresolved", "S30 S32"]
+  ]
+}
