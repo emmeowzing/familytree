@@ -14,10 +14,9 @@ from urllib.parse import parse_qs, urlsplit
 
 import pytest
 from cattrs.errors import BaseValidationError
-
-from scripts import research
-from scripts.archive_scan import extract_pages, matching_pages
-from scripts.travel import load_records
+from kinship import research
+from kinship.archive_scan import extract_pages, matching_pages
+from kinship.travel import load_records
 
 
 @pytest.fixture

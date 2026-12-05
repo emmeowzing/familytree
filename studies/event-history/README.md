@@ -12,7 +12,7 @@ One tall timeline merges every person's recorded events, lifespan observations a
 
 [Open the full zoomable timeline (SVG)](family-event-history.svg) | [Tall PNG](family-event-history.png) | [All observations (JSON)](events.json) | [Coverage and input hashes](receipt.json)
 
-The full chart is intentionally tall. Open the SVG directly and zoom to read the annotations. Every annotation names its person, original date expression, event, source IDs and qualifications. Names with existing profile pages link to them. The [source register](../../sources/README.md) resolves citation IDs.
+The full chart is intentionally tall. Open the SVG directly and zoom to read the annotations. Every annotation names its person, original date expression, event, source IDs and qualifications. Names with existing profile pages link to them. The [source register](../../pkg/kinship-data/src/kinship_data/sources/README.md) resolves citation IDs.
 
 The shared calendar scale is linear. Annotations move vertically to avoid collisions, with leader lines connecting them to their calendar positions. Maternal records are green, paternal blue, the subject purple and separate Fackler leads ochre. Names and written evidence status remain visible independently of color.
 
@@ -35,8 +35,8 @@ The figure summarizes existing evidence, including conflicting claims and resear
 From the repository root, using the locked Poetry environment:
 
 ```sh
-poetry run python -m tools.render_history
-poetry run python -m tools.render_history --check
+poetry run kinship-study history
+poetry run kinship-study history --check
 poetry run pytest tests/test_history.py
 ```
 

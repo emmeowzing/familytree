@@ -9,9 +9,9 @@ from datetime import date
 from pathlib import Path
 
 import pytest
-
-from scripts.history import calendar_position, date_window, load_history, pack_labels
-from scripts.research import inventory
+from kinship.history import Lifespan, calendar_position, date_window, load_history, pack_labels
+from kinship.paths import data_root
+from kinship.research import inventory
 
 
 @pytest.mark.parametrize(
@@ -64,6 +64,25 @@ def test_calendar_days_and_months() -> None:
             date_window(value)
 
 
+def test_same_year_lifespan_and_invalid_bounds() -> None:
+    """
+    Preserve an infant's same-year endpoints without accepting reversed dates.
+
+    Returns:
+        None: Verifies a one-year marker, open dates and invalid evidence bounds.
+    """
+    assert Lifespan(["S01"], 1932, 1932).bounds({"S01"}) == (1932, 1932)
+    assert Lifespan([]).bounds(set()) is None
+    for record in (
+        Lifespan(["S01"], 1933, 1932),
+        Lifespan(["S01"], 1932, 1932, [1933]),
+        Lifespan([], 1932),
+        Lifespan(["S99"], 1932),
+    ):
+        with pytest.raises(ValueError):
+            record.bounds({"S01"})
+
+
 def test_every_input_and_person_survives() -> None:
     """
     Verify actual archive coverage, unique IDs, newest-first order and no writes.
@@ -71,7 +90,7 @@ def test_every_input_and_person_survives() -> None:
     Returns:
         None: Asserts that source observations and all independent people remain.
     """
-    root = Path(__file__).resolve().parents[1]
+    root = data_root(Path(__file__).resolve().parents[1])
     source = root / "timelines.json"
     before = source.read_bytes()
     events = load_history(root)

@@ -5,22 +5,24 @@ work. It does not certify complete research, full standards compliance or hosted
 
 ## Verified locally
 
-- The research inventory contains 79 independent identities, with 74 searchable
+- The research inventory contains 123 independent identities, with 118 searchable
   historical profiles and five restricted or unidentified profiles.
 - Eight subjects have matched personal obituary/death-notice citations. Candidate
   locators, absent matches and unsearched scopes remain distinct.
-- Thirty-one focused tests cover household traversal, strict input permissions,
+- Forty-seven focused tests cover household traversal, strict input permissions,
   incomplete archive responses, ignored search parameters, local scanning,
   restricted profiles, atomic writes, idempotent rendering, travel image custody,
   bounded 25-hop routes, correct in-law traversal, public-file validation,
   download receipts and preservation of earlier downloaded versions.
 - New research modules pass strict mypy and documentation-contract checks.
   All Python files pass the configured Ruff checks.
-- The graph retains 76 individuals and 13 household junctions. Ten household
-  pages cover all 59 tree entries and explicit parentage links; six lifetime pages retain all graph people.
+- The graph retains 120 individuals and 23 household junctions. Seventeen household
+  pages cover all 93 tree entries and explicit parentage links. Ten lifetime pages
+  retain all 123 independent identities, including three unlinked research records.
   The compact pedigree and complete aligned graph serve different reading scales.
-- Diagram generators check label collisions. Rendered pages were inspected;
-  a lifetime-axis/footer collision found by the guard was corrected.
+- Diagram generators check label collisions and bounds. The refreshed figures passed
+  those mechanical guards; no new visual inspection is claimed. Infant lifespans
+  with birth and death in one calendar year are retained, with a regression test.
 - Local validation checks source references, profile links, graph integrity,
   retained image checksums and generated research freshness.
 - Six travel observations concerning five people retain two candidate manifest
@@ -49,7 +51,9 @@ work. It does not certify complete research, full standards compliance or hosted
 | Medium | Test coverage is not measured or published. | Add a source-scoped coverage producer before displaying a coverage badge. |
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
-No package, container, hosted service or release was created by this work.
+Both local distributions were built as wheels and source archives. The installed
+wheels read all 123 identities outside the checkout; contents checks excluded tests
+and caches. No registry upload, container, hosted service or release was created.
 The archive uses public citations and short paraphrases. Selected original page images are retained with citations and checksums;
 working downloads remain outside the repository. Living-person profiles retain
 the existing name/relationship limits. The Italian birth-image download remains

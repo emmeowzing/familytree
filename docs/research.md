@@ -1,5 +1,30 @@
 # Research workflow
 
+## Packages and archive ownership
+
+The code distribution is `pkg/kinship`, including every renderer under
+`src/kinship/tools`. The independent `pkg/kinship-data` distribution contains
+reviewed records, person pages, retained sources and study inputs beneath
+`src/kinship_data`. Paths inside those records remain relative to that data root.
+Generated diagrams and study reports live in the repository's `studies/` directory.
+
+From this checkout, run `poetry sync` with Python 3.13. The lockfile installs both
+local packages. `poetry run kinship inventory` can read bundled records from any
+working directory. Writes require an explicit `--root .` pointing at this checkout;
+an installed data package is a reading snapshot. `kinship-study` locates the source
+workspace and writes its generated outputs there. Use its top-level `--debug`
+option for diagnostic logs, for example `poetry run kinship-study --debug travel`.
+
+Build each distribution without publishing it:
+
+```sh
+poetry build --directory pkg/kinship --output ../../.cache/packages
+poetry build --directory pkg/kinship-data --output ../../.cache/packages
+```
+
+Activate the Python 3.13 project environment before building. Both commands create
+a wheel and a source archive. Neither command uploads a package to a registry.
+
 Install the pinned Python 3.13 environment with `poetry install --sync`. Run the
 commands below through `poetry run`, or from `poetry env activate`'s activated
 environment. The research
@@ -9,10 +34,10 @@ send requests to librarians, or accept a search hit as a family relationship.
 ## Inventory and plan
 
 ```sh
-python -m scripts.research inventory
-python -m scripts.research inventory --start tree-proband
-python -m scripts.research frontier --start tree-proband --max-depth 25
-python -m scripts.research plan --person janet-barry
+kinship --root . inventory
+kinship --root . inventory --start tree-proband
+kinship --root . frontier --start tree-proband --max-depth 25
+kinship --root . plan --person janet-barry
 ```
 
 The full inventory includes every individual in a couple, graph-only ancestors,
@@ -37,9 +62,9 @@ placeholders have explicit restrictions.
 ## Search free newspapers
 
 ```sh
-python -m scripts.research search --person clark-allis --query '"Clark Allis"' --max-pages 2
-python -m scripts.research search --all --max-pages 1
-python -m scripts.research search --person clark-allis --query '"Clark Allis"' --max-pages 2 --start-date 1900-01-01 --end-date 1925-12-31
+kinship --root . search --person clark-allis --query '"Clark Allis"' --max-pages 2
+kinship --root . search --all --max-pages 1
+kinship --root . search --person clark-allis --query '"Clark Allis"' --max-pages 2 --start-date 1900-01-01 --end-date 1925-12-31
 ```
 
 The adapter uses the Library of Congress
@@ -65,7 +90,7 @@ using documented `qs`/`ops` advanced parameters returned an empty effective quer
 and an unfiltered collection. The adapter therefore retains the general `q`
 parameter and verifies the echoed query. The earlier timeout receipt remains.
 
-Use the [archive catalog](../research/archives.md) to select local titles and
+Use the [archive catalog](../pkg/kinship-data/src/kinship_data/research/archives.md) to select local titles and
 dates. Search name variants, initials, maiden and married names, then nearby
 issues around a known event. Read the original page and match relatives, age,
 place and occupation. Keep incompatible namesakes and incomplete identity
@@ -96,8 +121,8 @@ never a download URL carrying a temporary access code or challenge token:
 ```
 
 ```sh
-python -m scripts.research scan --all --manifest .cache/research/issues/manifest.json --max-pages 100
-python -m scripts.research render
+kinship --root . scan --all --manifest .cache/research/issues/manifest.json --max-pages 100
+kinship --root . render
 ```
 
 Each batch accepts 1-50 files of at most 50 MB each and extracts each file once.
@@ -115,11 +140,11 @@ The repository does not publish scans or article text through this command.
 ## Retain external search evidence
 
 ```sh
-python -m scripts.research record --input reviewed-searches.json
+kinship --root . record --input reviewed-searches.json
 ```
 
 The input is a JSON array matching the `Attempt` record in
-[`scripts/research.py`](../scripts/research.py). Each receipt has `person_ids`,
+[`scripts/research.py`](../pkg/kinship/src/kinship/research.py). Each receipt has `person_ids`,
 `provider`, actual `queries`, `observed_at`, `outcome`, `scope`, `notes`, `hits`
 and `pages`. Each hit has `url`, `title` and optional `date`. Allowed outcomes
 are `results`, `no-match`, `partial`, `denied` and `error`.
@@ -132,15 +157,15 @@ information out of receipts.
 
 ## Update reviewed timelines
 
-Register the source in [`sources/README.md`](../sources/README.md) first. Prepare
+Register the source in [`sources/README.md`](../pkg/kinship-data/src/kinship_data/sources/README.md) first. Prepare
 an event JSON object with `date`, `event`, `status`, `sources`, and optional
 `basis` and `related` fields. Preview it before writing:
 
 ```sh
-python -m scripts.research event --person clark-allis --input reviewed-event.json
-python -m scripts.research event --person clark-allis --input reviewed-event.json --apply
-python tools/timelines.py
-python -m scripts.research render
+kinship --root . event --person clark-allis --input reviewed-event.json
+kinship --root . event --person clark-allis --input reviewed-event.json --apply
+kinship-study timelines
+kinship --root . render
 ```
 
 The event command validates source/person references, evidence status and the
@@ -160,14 +185,14 @@ headings incorrectly show December 31, 1969.
 ## Check and regenerate
 
 ```sh
-python -m scripts.research render --check
-python tools/validate.py
+kinship --root . render --check
+kinship-study validate
 poetry run pre-commit run --all-files
 ```
 
 Rendering updates the full register and per-profile obituary sections. Check
 mode reports stale output without writing. INFO audit logs go to stderr;
-`python -m scripts.research --debug COMMAND` enables diagnostics. JSON stays on
+`kinship --root . --debug COMMAND` enables diagnostics. JSON stays on
 stdout. Local checks do not establish successful hosted CI or archive coverage.
 
 The local hooks cover all Python formatting and lint, strict typing and docstring
@@ -178,16 +203,16 @@ Hosted CI and complete nested README contents automation remain audit findings.
 
 ## Travel observations
 
-`poetry run python -m scripts.research travel` validates and prints
+`poetry run kinship --root . travel` validates and prints
 `research/travel.json`; add `--person jonathan-sr` for one individual or `--check`
 for validation without record output. This read-only command does not refresh
 archives. Manifest observations require retained original images under `sources/`.
 All records require a known person and registered source. Candidate identity,
 reported migration, country wording and unknown ports remain explicit.
 
-Run `poetry run python -m tools.render_travel` after reviewing travel data to
+Run `poetry run kinship-study travel` after reviewing travel data to
 regenerate the country/person graph, GraphML and evidence table. Add `--debug`
 for diagnostic logs on stderr. Six current observations concern five people;
 observations are not a count of distinct voyages. The
-[immigration scope](../research/immigration.md) records the actual port searches
+[immigration scope](../pkg/kinship-data/src/kinship_data/research/immigration.md) records the actual port searches
 and unresolved outbound, return and land-border checks.

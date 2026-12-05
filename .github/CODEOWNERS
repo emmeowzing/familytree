@@ -1,14 +1,9 @@
 # Review contact for maintained archive data, generators and research tooling.
 /.github/ @emmeowzing
-/scripts/ @emmeowzing
+/pkg/ @emmeowzing
 /tests/ @emmeowzing
-/tools/ @emmeowzing
-/research/ @emmeowzing
 /docs/ @emmeowzing
-/trees/ @emmeowzing
-/plots/ @emmeowzing
 /studies/ @emmeowzing
-/sources/ @emmeowzing
 /*.json @emmeowzing
 /*.md @emmeowzing
 /Brewfile @emmeowzing

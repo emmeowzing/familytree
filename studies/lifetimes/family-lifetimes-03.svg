@@ -355,7 +355,7 @@ z
    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.54" y="630" transform="rotate(-0 45.54 630)">Page 3   |   Filled: both endpoints   |   Hatched: estimated endpoint   |   Dashed: known portion only</text>
   </g>
   <g id="text_28">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.54" y="650.16" transform="rotate(-0 45.54 650.16)">Open circle: one observation. Missing endpoints are never extended to the present. All pages share the same year scale.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="45.54" y="650.16" transform="rotate(-0 45.54 650.16)">Open circle: one recorded year. Missing endpoints are never extended to the present. All pages share the same year scale.</text>
   </g>
  </g>
  <defs>

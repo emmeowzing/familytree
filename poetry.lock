@@ -407,6 +407,41 @@ files = [
 ]
 
 [[package]]
+name = "kinship"
+version = "0.1.0"
+description = "Research and render sourced family-history archives"
+optional = false
+python-versions = ">=3.13,<3.14"
+groups = ["main"]
+files = []
+develop = true
+
+[package.dependencies]
+attrs = "26.1.0"
+cattrs = "26.2.1"
+kinship-data = "0.1.0"
+matplotlib = "3.10.8"
+networkx = "3.5"
+
+[package.source]
+type = "directory"
+url = "pkg/kinship"
+
+[[package]]
+name = "kinship-data"
+version = "0.1.0"
+description = "Sourced records and evidence for the Kinship family-history archive"
+optional = false
+python-versions = ">=3.13,<3.14"
+groups = ["main"]
+files = []
+develop = true
+
+[package.source]
+type = "directory"
+url = "pkg/kinship-data"
+
+[[package]]
 name = "kiwisolver"
 version = "1.5.1"
 description = "A fast implementation of the Cassowary constraint solver"
@@ -1437,4 +1472,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "e1a361dfb148957fb636e7ea9b1f6217c2a66defa68af7581d9744cf888cf83c"
+content-hash = "27ad1d4f6776b32b6ee70605a4c333c41dc039db427af70450d6c848bd7ef423"

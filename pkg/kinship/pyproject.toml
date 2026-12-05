@@ -1,0 +1,23 @@
+[project]
+name = "kinship"
+version = "0.1.0"
+description = "Research and render sourced family-history archives"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "attrs==26.1.0",
+    "cattrs==26.2.1",
+    "matplotlib==3.10.8",
+    "networkx==3.5",
+    "kinship-data==0.1.0",
+]
+
+[project.scripts]
+kinship = "kinship.research:main"
+kinship-study = "kinship.studies:main"
+
+[tool.poetry]
+packages = [{ include = "kinship", from = "src" }]
+
+[build-system]
+requires = ["poetry-core==2.5.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,66 @@
+# John Philip Fackler Jr. & Mary A. Cook
+
+Married 1903; parents of J. Edward. Relationships here are transcription-supported; original records remain to verify.
+
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### John Philip Fackler Jr.
+
+John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. [S32](https://orleans.nygenweb.net/marriages/marrf.htm) [S48](https://orleans.nygenweb.net/census/sh1930f.htm) [S50](https://orleans.nygenweb.net/census/sh1915f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+
+Own obituary: **not-located**.
+
+
+Next records: Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict.
+
+Breadcrumb endpoint: John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents.
+
+Research remains open; this is not an exhausted trail.
+
+### Mary A. Cook
+
+Mary A. Cook, also Koch, was born in Barre around 1878. Her 1903 marriage transcription names William Cook and Augusta Lindke. She appears with four children in 1915; the cemetery reports death November 26, 1923. [S50](https://orleans.nygenweb.net/census/sh1915f.htm) [S51](https://orleans.nygenweb.net/marriages/marrc2.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+
+Own obituary: **not-located**.
+
+
+Next records: Find the original 1903 marriage and an earlier Barre Cook/Koch household.
+
+Breadcrumb endpoint: Mary A. Cook, also Koch, was born in Barre around 1878. Her 1903 marriage transcription names William Cook and Augusta Lindke. She appears with four children in 1915; the cemetery reports death November 26, 1923.
+
+Research remains open; this is not an exhausted trail.
+
+<!-- RESEARCH_END -->
+
+<!-- LIFE_TIMELINES_START -->
+## Life timeline
+
+\* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
+
+### John Philip Fackler Jr.
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| See cited records \* | John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. | [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm); Transcription-supported identity and relationships; original records remain to verify. |
+
+### Mary A. Cook
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| See cited records \* | Mary A. Cook, also Koch, was born in Barre around 1878. Her 1903 marriage transcription names William Cook and Augusta Lindke. She appears with four children in 1915; the cemetery reports death November 26, 1923. | [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S51](https://orleans.nygenweb.net/marriages/marrc2.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm); Transcription-supported identity and relationships; original records remain to verify. |
+<!-- LIFE_TIMELINES_END -->
+
+<!-- Generated navigation follows -->
+
+## Records and navigation
+
+- Parent level: [John Philip Fackler Sr. & Elizabeth Spies](../README.md).
+- Child level: [Dorothy Elizabeth Fackler](dorothy-elizabeth-fackler/README.md) (1904-1927; parentage transcribed).
+- Child level: [Ruth W. Fackler](ruth-w-fackler/README.md) (1906-1922; parentage transcribed).
+- Child level: [Helen M. Fackler](helen-m-fackler/README.md) (1910-1934; Helena in censuses).
+- [Branch index](../../README.md): chart and earliest supported generation.
+- [Source and photo register](../../../../sources/README.md): citations, files and image notes.
+- [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
+- [Unverified leads](../../../../../../../../SKILL.md): findings not promoted to this tree.

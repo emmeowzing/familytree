@@ -88,27 +88,98 @@
     "stem": "family-lifetimes-05",
     "branch": "Paternal",
     "people": [
-      "john-m-doyle",
+      "james-barry-1799",
+      "martha-bullock",
+      "lorenzo-aber",
+      "wesley-barry",
+      "george-n-aber",
+      "ann-hile",
+      "walter-lewis",
+      "walter-aber-infant",
+      "daniel-ganson-aber",
+      "wesley-alpheus-aber",
+      "abijah-lewis",
+      "edward-barry-infant",
+      "lillian-plummer",
+      "harriet-blissett",
+      "sylvester-lewis",
+      "john-m-doyle"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-06",
+    "branch": "Paternal",
+    "people": [
       "frances-e-doyle",
+      "jeanette-aber",
+      "ivan-barry",
+      "floyd-barry",
+      "pauline-lewis",
+      "laverne-lewis",
+      "david-laverne-barry",
       "william-doyle",
       "irene-doyle",
       "stanley-doyle",
       "edward-doyle",
       "earl-james-doyle",
+      "john-f-doyle",
       "thomas-doyle",
+      "jean-catherine-doyle",
+      "jerry-vernon-doyle"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-07",
+    "branch": "Paternal",
+    "people": [
       "jay-doyle",
       "janet-barry",
-      "ivan-barry",
+      "arthur-barry",
+      "byron-barry",
+      "catherine-lewis",
+      "charles-blissett",
+      "david-g-pratt",
+      "delphia-lewis",
+      "hannah-talbot",
+      "francis-blissett",
+      "hannah-tilling",
+      "hezekiah-bullock",
+      "ishiah-lewis",
       "doyle-start",
-      "pauline-lewis",
+      "james-talbot",
+      "jeanette-barry"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-08",
+    "branch": "Paternal",
+    "people": [
+      "joseph-hile",
+      "lola-barry",
+      "louis-lorenzo-barry",
+      "lydia-ann-aber",
+      "margie-barry",
+      "marjorie-lewis",
+      "marriet-tucker",
+      "melvin-barry",
+      "patience-irons",
       "frances-father"
     ]
   },
   {
-    "stem": "family-lifetimes-06",
+    "stem": "family-lifetimes-09",
     "branch": "Subject",
     "people": [
       "tree-proband"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-10",
+    "branch": "Unlinked research identities",
+    "people": [
+      "j-arthur-elson",
+      "john-1903",
+      "john-p-1903"
     ]
   }
 ]

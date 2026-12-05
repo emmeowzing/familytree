@@ -3,13 +3,13 @@ repos:
     hooks:
       - id: python-lint
         name: Python lint
-        entry: poetry run ruff check scripts tests tools
+        entry: poetry run ruff check pkg tests
         language: system
         pass_filenames: false
         always_run: true
       - id: python-format
         name: Python format
-        entry: poetry run ruff format --check scripts tests tools
+        entry: poetry run ruff format --check pkg tests
         language: system
         pass_filenames: false
         always_run: true
@@ -21,13 +21,13 @@ repos:
         always_run: true
       - id: research-docstrings
         name: Research docstrings
-        entry: poetry run pydocstyle scripts
+        entry: poetry run pydocstyle pkg/kinship/src/kinship pkg/kinship-data/src/kinship_data
         language: system
         pass_filenames: false
         always_run: true
       - id: research-contracts
         name: Research documentation contracts
-        entry: poetry run pydoclint scripts
+        entry: poetry run pydoclint pkg/kinship/src/kinship --exclude tools
         language: system
         pass_filenames: false
         always_run: true
@@ -39,25 +39,25 @@ repos:
         always_run: true
       - id: archive-integrity
         name: Archive links and graph integrity
-        entry: poetry run python tools/validate.py
+        entry: poetry run kinship-study validate
         language: system
         pass_filenames: false
         always_run: true
       - id: research-freshness
         name: Research output freshness
-        entry: poetry run python -m scripts.research render --check
+        entry: poetry run kinship --root . render --check
         language: system
         pass_filenames: false
         always_run: true
       - id: travel-evidence
         name: Travel evidence and retained originals
-        entry: poetry run python -m scripts.research travel --check
+        entry: poetry run kinship --root . travel --check
         language: system
         pass_filenames: false
         always_run: true
       - id: event-history-freshness
         name: Merged event history freshness
-        entry: poetry run python -m tools.render_history --check
+        entry: poetry run kinship-study history --check
         language: system
         pass_filenames: false
         always_run: true

@@ -15,51 +15,51 @@ A sourced family-history archive with individual timelines, obituary evidence an
 Use Python 3.13 and Poetry. On macOS, `brew bundle` installs the native prerequisites.
 
 ```sh
-poetry install --sync
-poetry run python -m scripts.research inventory
-poetry run python -m scripts.research render --check
+poetry sync
+poetry run kinship --root . inventory
+poetry run kinship --root . render --check
 ```
 
 ## Family tree
 
 [![Three-generation family pedigree](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-network.png)](studies/kinship-network/kinship-network.svg)
 
-The overview shows parents and grandparents. [All household diagrams](plots/README.md) keep every linked relative at readable scale. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
+The overview shows parents and grandparents. [All household diagrams](studies/households/README.md) keep every linked relative at readable scale. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
 
 ## Life and work
 
-[One merged event history](studies/event-history/README.md) traces every recorded life along a single tall, annotated timeline, from 2026 back to the provisional 1773 record. [Open the full SVG](studies/event-history/family-event-history.svg).
+[One merged event history](studies/event-history/README.md) traces every recorded life along a single tall, annotated timeline, from the latest dated observation back to the earliest. [Open the full SVG](studies/event-history/family-event-history.svg).
 
-[Every person's research and obituary status](research/README.md) links life summaries, individual profiles, sources and next records. A notice mentioning a relative is not that relative's own obituary. Searches and archive failures are retained in [bounded receipts](research/searches.jsonl).
+[Every person's research and obituary status](pkg/kinship-data/src/kinship_data/research/README.md) links life summaries, individual profiles, sources and next records. A notice mentioning a relative is not that relative's own obituary. Searches and archive failures are retained in [bounded receipts](pkg/kinship-data/src/kinship_data/research/searches.jsonl).
 
-[Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.
+[Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](pkg/kinship-data/src/kinship_data/research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.
 
-[Travel and migration](studies/travel/README.md) connects countries and travellers with retained manifest images, census-reported migration years and explicit candidate identities. [Port coverage](research/immigration.md) includes U.S. and Canadian arrivals, land borders, departures and returns.
+[Travel and migration](studies/travel/README.md) connects countries and travellers with retained manifest images, census-reported migration years and explicit candidate identities. [Port coverage](pkg/kinship-data/src/kinship_data/research/immigration.md) includes U.S. and Canadian arrivals, land borders, departures and returns.
 
 ## Branches and sources
 
-- [Maternal tree · Misso–Paolini and Fackler–Allis](trees/maternal-misso-paolini/README.md) · [chart PNG](plots/maternal-misso-paolini.png) · [chart SVG](plots/maternal-misso-paolini.svg)
-- [Paternal tree · Doyle](trees/paternal-doyle/README.md) · [chart PNG](plots/paternal-doyle.png) · [chart SVG](plots/paternal-doyle.svg)
+- [Maternal tree · Misso–Paolini and Fackler–Allis](pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/README.md) · [chart PNG](studies/households/maternal-misso-paolini.png) · [chart SVG](studies/households/maternal-misso-paolini.svg)
+- [Paternal tree · Doyle](pkg/kinship-data/src/kinship_data/trees/paternal-doyle/README.md) · [chart PNG](studies/households/paternal-doyle.png) · [chart SVG](studies/households/paternal-doyle.svg)
 
 [Country birthplace study](studies/country-density/README.md) · [NetworkX kinship graph](studies/kinship-network/README.md) · [Press and land records](studies/press-and-land/README.md)
 
-[Source register](sources/README.md) | [Portraits](sources/photos.md) | [Historical addresses](sources/historical-addresses.csv) | [Evidence and research skill](SKILL.md) | [Directory index](docs/tree-index.md)
+[Source register](pkg/kinship-data/src/kinship_data/sources/README.md) | [Portraits](pkg/kinship-data/src/kinship_data/sources/photos.md) | [Historical addresses](pkg/kinship-data/src/kinship_data/sources/historical-addresses.csv) | [Evidence and research skill](SKILL.md) | [Directory index](docs/tree-index.md)
 
 ## Maintain the archive
 
-Run the offline generators after reviewing source changes:
+The `kinship` package owns research and rendering code. `kinship-data` owns the bundled evidence under `pkg/kinship-data/src/kinship_data/`. Generated figures stay under `studies/`. Edit the data package in this checkout, then run the offline generators:
 
 ```sh
-poetry run python tools/render.py
-poetry run python tools/render_studies.py
-poetry run python tools/render_lifetimes.py
-poetry run python tools/render_fackler_leads.py
-poetry run python -m tools.render_travel
-poetry run python -m tools.render_history
-poetry run python tools/index_readmes.py
-poetry run python tools/timelines.py
-poetry run python -m scripts.research render
-poetry run python tools/validate.py
+poetry run kinship-study households
+poetry run kinship-study network
+poetry run kinship-study lifetimes
+poetry run kinship-study fackler
+poetry run kinship-study travel
+poetry run kinship-study history
+poetry run kinship-study index
+poetry run kinship-study timelines
+poetry run kinship --root . render
+poetry run kinship-study validate
 poetry run pytest
 ```
 

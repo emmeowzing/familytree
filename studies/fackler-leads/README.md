@@ -1,6 +1,6 @@
 # Albion Fackler research cluster
 
-[Working graph](fackler-leads.svg) · [GraphML](fackler-leads.graphml) · [Evidence and next checks, by person](relationships.json) · [Source register](../../sources/README.md)
+[Working graph](fackler-leads.svg) · [GraphML](fackler-leads.graphml) · [Evidence and next checks, by person](../../pkg/kinship-data/src/kinship_data/studies/fackler-leads/relationships.json) · [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
 
 This is a side study, **not an attachment of this family to J. Edward Fackler**. The two marriage entries list the same named parents, so Jonathan Phillip and Leonard are strong sibling candidates. A census or original certificates would help distinguish them from same-name people and confirm how the directory entries fit together.
 

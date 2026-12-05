@@ -6,10 +6,10 @@ description: Research and maintain this sourced family-history archive, its indi
 # Kinship research and maintenance
 
 Use this existing checkout to investigate historical lives. Begin with
-`python -m scripts.research inventory`, then inspect each person's entry in
-[`research/people.json`](research/people.json). The
+`kinship --root . inventory`, then inspect each person's entry in
+[`research/people.json`](pkg/kinship-data/src/kinship_data/research/people.json). The
 [research workflow](docs/research.md) documents searches, reviewed event updates
-and regeneration. The [archive catalog](research/archives.md) records actual
+and regeneration. The [archive catalog](pkg/kinship-data/src/kinship_data/research/archives.md) records actual
 access limits and title coverage.
 
 Keep every person independent of a shared household folder. Follow cited
@@ -31,7 +31,7 @@ incomplete search receipts. See the commands in [the README](README.md).
 
 The [merged event history](studies/event-history/README.md) combines all individual
 timelines, lifespan observations and travel records on one backward-running linear
-calendar. Regenerate it with `python -m tools.render_history`; use `--check` to
+calendar. Regenerate it with `kinship-study history`; use `--check` to
 verify its retained input and artifact hashes. Keep undated people in the appendix
 and preserve the distinction between dated claims and established identities.
 
@@ -90,7 +90,7 @@ The original 1923 New York birth index is a strong match for Otto and independen
 ## Ida Mead, Fackler and the earlier Allis branches
 
 - The 1954 state index lists Ida P. Allis, age 64, Albion, December 10, file 77915 (S26). This is a strong match, not the full death certificate. Her 1930 household gives Ohio for her birthplace, Vermont for her father and New Hampshire for her mother. The 1906 Clarence marriage and the full death record are the best routes to their names; none has been inferred from similar names.
-- Phyllis's father is J. Edward Fackler (S09, S10, S12). The later 1915 and 1930 census transcriptions and cemetery database support John Philip Jr. and Mary A. Cook as his parents (S48, S50, S52). These links are integrated with transcription-supported status; the original records remain to inspect. The 1903 directory alone did not establish that relationship. See the [Fackler evidence review](research/fackler-evidence.md).
+- Phyllis's father is J. Edward Fackler (S09, S10, S12). The later 1915 and 1930 census transcriptions and cemetery database support John Philip Jr. and Mary A. Cook as his parents (S48, S50, S52). These links are integrated with transcription-supported status; the original records remain to inspect. The 1903 directory alone did not establish that relationship. See the [Fackler evidence review](pkg/kinship-data/src/kinship_data/research/fackler-evidence.md).
 - Thomas Wells Allis personally reported Gorham, Ontario County, as his birthplace and November 1, 1798 as his birth date (S27), not Hopewell in Dutchess County. His father’s 1805 death aligns with the proposed Elijah, and the Childs sketch (S28) adds collateral support through Dimmis. Keep Elijah and Lydia Warren provisional: the 1917 Conway history assigns Elizabeth Clements’s husband to a same-name Thomas in Solomon’s branch, whereas the 1919 genealogy distinguishes that Thomas and his spouses from the Gorham-born man. The 1801 deed index and Lucius’s will finding aid (S29, S31) are leads, not proofs.
 - Inquiries sent December 5 to Clarence, SUNY Brockport, and Memorial Libraries (Deerfield) for the marriage record, newspaper notice and will respectively. No fees authorized and no scans received from those repositories yet.
 

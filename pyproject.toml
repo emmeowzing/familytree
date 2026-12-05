@@ -10,6 +10,8 @@ matplotlib = "3.10.8"
 networkx = "3.5"
 attrs = "26.1.0"
 cattrs = "26.2.1"
+kinship = { path = "pkg/kinship", develop = true }
+kinship-data = { path = "pkg/kinship-data", develop = true }
 
 [tool.poetry.group.dev.dependencies]
 pytest = "9.2.0"
@@ -29,13 +31,14 @@ select = ["E4", "E7", "E9", "F", "I", "UP"]
 [tool.mypy]
 python_version = "3.13"
 strict = true
-files = ["scripts", "tests"]
+files = ["pkg/kinship/src/kinship", "pkg/kinship-data/src/kinship_data/__init__.py", "tests"]
+exclude = ["pkg/kinship/src/kinship/tools/"]
 
 [tool.pydocstyle]
 convention = "google"
 add-select = ["D213"]
 add-ignore = ["D200", "D202", "D212"]
-match-dir = "scripts"
+match-dir = "(kinship|kinship_data)"
 
 [tool.pydoclint]
 style = "google"

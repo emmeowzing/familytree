@@ -1,0 +1,62 @@
+# Ishiah Lewis & Catherine
+
+Relationships are supported by the cited transcriptions. Original records remain to verify.
+
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Catherine Lewis
+
+Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm)
+
+Own obituary: **not-searched**.
+
+
+Next records: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household.
+
+Breadcrumb endpoint: Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. Next: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household.
+
+Research remains open; this is not an exhausted trail.
+
+### Ishiah Lewis
+
+Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm)
+
+Own obituary: **not-searched**.
+
+
+Next records: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality.
+
+Breadcrumb endpoint: Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. Next: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality.
+
+Research remains open; this is not an exhausted trail.
+
+<!-- RESEARCH_END -->
+
+<!-- LIFE_TIMELINES_START -->
+## Life timeline
+
+\* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
+
+### Ishiah Lewis
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| See cited records \* | Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. | [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
+
+### Catherine Lewis
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| See cited records \* | Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. | [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
+<!-- LIFE_TIMELINES_END -->
+
+<!-- Generated navigation follows -->
+
+## Records and navigation
+
+- [Branch index](../README.md): chart and earliest supported generation.
+- [Source and photo register](../../../sources/README.md): citations, files and image notes.
+- [Historical addresses](../../../sources/historical-addresses.csv): date and record locator.
+- [Unverified leads](../../../../../../../SKILL.md): findings not promoted to this tree.

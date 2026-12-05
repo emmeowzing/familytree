@@ -1,0 +1,13 @@
+[project]
+name = "kinship-data"
+version = "0.1.0"
+description = "Sourced records and evidence for the Kinship family-history archive"
+requires-python = ">=3.13,<3.14"
+
+[tool.poetry]
+packages = [{ include = "kinship_data", from = "src" }]
+exclude = ["**/__pycache__", "**/.cache", "**/*.pyc"]
+
+[build-system]
+requires = ["poetry-core==2.5.0"]
+build-backend = "poetry.core.masonry.api"
