@@ -2,6 +2,21 @@
 
 S01 lists John Jr., age 18, born in New York. Do not confuse this entry with his father, age 63. S04 names a brother John.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### John Misso Jr.
+
+1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -23,5 +38,5 @@ S01 lists John Jr., age 18, born in New York. Do not confuse this entry with his
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.
 - [Original 1940 census sheet 5B, Misso household](../../../../sources/nara-1940-ny-orleans-37-27-misso.jpg).

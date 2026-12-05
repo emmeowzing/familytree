@@ -614,6 +614,27 @@
               "description": "Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances"
             }
           ]
+        },
+        {
+          "id": "barry-lewis",
+          "label": "Ivan Barry & Pauline Lewis",
+          "folder": "trees/paternal-doyle/ivan-barry-and-pauline-lewis",
+          "status": "documented",
+          "detail": "Parents named in Janet's obituary",
+          "sources": [
+            "S38"
+          ]
+        },
+        {
+          "id": "janet-barry",
+          "label": "Janet Barry Doyle Wooldridge",
+          "folder": "trees/paternal-doyle/ivan-barry-and-pauline-lewis/1935-janet-barry",
+          "parent": "barry-lewis",
+          "status": "documented",
+          "detail": "1935-2021; nurse's aide",
+          "sources": [
+            "S38"
+          ]
         }
       ]
     }

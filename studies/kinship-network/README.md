@@ -2,20 +2,29 @@
 
 [PNG overview](kinship-network.png) · [SVG zoomable graph](kinship-network.svg) · [GraphML for further analysis](kinship-network.graphml) · [Structured tree data](../../family.json)
 
-This NetworkX view contains individual people, with identified couples expanded into separate nodes and a small household junction. It is complementary to the folder trees, which put a household together as one directory where useful. Solid edges are sourced relationships, dashed edges are owner-reported or research hypotheses, and gray nodes are not promoted to the documented tree. The two family branches meet at **Emma Doyle**, the tree’s subject, through two family-reported parent–child links. The subject’s dates are not stored. This node joins the graph without implying that the two parents share any earlier ancestor; the branch directories are still separate. Family-approved names are shown; unverified identities remain placeholders. See [the open-lead log](../../leads/README.md) for supporting records and explanations.
+[Complete aligned graph](kinship-complete.svg) retains the full generation layout,
+adjacent partner boxes and automatic label-collision checks. Use the overview and
+household pages for reading at ordinary screen size, or zoom the complete graph
+to follow relationships across the entire tree.
+
+The GraphML contains 58 individual people and eight household junctions. The overview shows seven people across three generations; [six household pages](../../plots/README.md) retain all 46 branch entries, including the expanded couples. The [lifetime pages](../lifetimes/README.md) retain all 58 people, including undated and provisional identities. The separate Fackler cluster is research evidence, not an asserted extension of the ancestry.
+
+Solid edges are sourced relationships and dashed edges are family-reported or provisional. The two branches meet at **Emma Doyle** through two family-reported parent-child links. The subject's dates are not stored. Family-approved names are shown; unverified identities remain placeholders. See [the research skill](../../SKILL.md) for supporting records and explanations.
 
 [Albion Fackler working graph](../fackler-leads/README.md) keeps the unlinked research cluster separate from the confirmed tree.
 
 
 ## Reading the layout
 
-The subject sits at the top. The maternal branch is on the left and the paternal branch on the right; both expand downward. Each row is a generation: moving down one row moves back one generation. Siblings sit side by side, and spouses and household connectors share their generation rather than taking another row. A spouse link that closes a cycle remains visible in violet. Rerender with `python tools/render_studies.py` after installing the Python requirements and Graphviz (`dot`). The renderer checks every pair of node and label boxes for overlap.
+The subject sits at the top, with maternal relatives on the left and paternal relatives on the right. Each row moves back one generation. Violet lines identify spouse links. The household pages put parents on the left and children in readable vertical lists. A child's spouse is not assigned the child's parents: the Allis lineage links to James, Oliver, Clement and Pearl individually.
+
+Rerender with `poetry run python tools/render_studies.py` and `poetry run python tools/render.py`. Matplotlib renders both views without Graphviz. Generation consistency and complete household coverage are checked before output; visual review checks the resulting labels and spacing.
 
 ## Multiple marriages and two descendant levels
 
 Keep one stable node per person, and a separate, source-backed relationship or household junction for each documented union. Where records establish two parents, link each child to the correct union; an unassigned child remains unassigned. Expand each union down to its documented children and then grandchildren (two descendant levels). Use dated events to distinguish spouses, later marriages, and other partnerships. An ended union remains historical evidence and does not change parentage. Do not infer a marriage or assign a child just because people lived in the same household.
 
-The present graph does not substantiate more than one marriage for Earl James Doyle. Unverified spouses are not plotted.
+Janet's obituary identifies Earl as her first husband and James Wooldridge as her second. The overview shows the Earl-Janet connection that leads to James Earl Doyle. James Wooldridge remains a follow-up identity in Janet's profile; no unsupported parentage is assigned to him.
 
 ### Examples already supported by the archive
 

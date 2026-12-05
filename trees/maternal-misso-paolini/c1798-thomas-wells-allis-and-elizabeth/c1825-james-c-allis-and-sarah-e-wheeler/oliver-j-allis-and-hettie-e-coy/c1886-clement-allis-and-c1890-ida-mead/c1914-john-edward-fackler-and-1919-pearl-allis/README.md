@@ -4,6 +4,31 @@ The 1950 census in Albion, Orleans County, ED 37-10, lists the head as **J. Edwa
 
 Their deceased children’s obituaries (S09, S10) call the parents John and Pearl Fackler; S09 gives Pearl’s maiden surname, **Allis**. Pearl’s [death notice](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2001/1029/deaths.html) gives April 1919 in Holley and October 15, 2001 in Medina. The census links the household to Phyllis Fackler Misso. The reported German roots are a family clue, not a documented birthplace.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### John Fackler
+
+Farmed in Albion in 1950 as J. Edward Fackler. His own parents and obituary remain unresolved; older Albion Facklers are separate research candidates. [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg)
+
+Own obituary: **not-located**.
+
+
+Next records: Find a childhood household or birth/marriage/death record that names his parents.
+
+### Pearl Allis
+
+Born in Holley in April 1919; documented with her parents in Barre and with John and their children in Albion. Died in Medina in October 2001. [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) [S11](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2001/1029/deaths.html) [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg) [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+
+Own obituary: **matched**.
+
+- [Pearl I. Fackler death notice](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2001/1029/deaths.html): Holley birth, spouse and family cluster agree.
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -40,7 +65,7 @@ Their deceased children’s obituaries (S09, S10) call the parents John and Pear
 - [Branch index](../../../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../../../SKILL.md): findings not promoted to this tree.
 - [1950 census sheet 13, line 30, head of household](../../../../../../../sources/nara-1950-ny-orleans-37-10-fackler-0013.jpg).
 - [1950 census sheet 14, continuation of household](../../../../../../../sources/nara-1950-ny-orleans-37-10-fackler-0014.jpg).
 - [Original West Barre census sheet 1A, household begins](../../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0702.jpg).

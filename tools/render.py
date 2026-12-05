@@ -1,75 +1,96 @@
-"""Render one horizontal evidence tree per branch, without network access."""
+"""
+Render every branch as paginated household diagrams with readable labels.
+
+Households are navigation groups. Only the identified child is connected to an
+ancestral household; a child's spouse is never silently assigned those parents.
+"""
+
 import json
-from collections import deque
+import logging
+import textwrap
 from pathlib import Path
+
 import matplotlib
-matplotlib.use("Agg")
-matplotlib.rcParams["svg.hashsalt"]="family-history"
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
+from plot_labels import check_labels, save_figure
+
+matplotlib.use("Agg")
+matplotlib.rcParams["svg.hashsalt"] = "kinship-households"
+matplotlib.rcParams["svg.fonttype"] = "none"
+
 
 ROOT = Path(__file__).resolve().parents[1]
-palette = {"documented": ("#DBF3EA", "#17674F"), "family-reported": ("#FBF0D8", "#80601D"), "unresolved": ("#E9EEF5", "#5B687F")}
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 data = json.loads((ROOT / "family.json").read_text())
+extra = json.loads((ROOT / "studies/network-overrides.json").read_text())
+labels = {key: name for members in extra["couples"].values() for key, name in members}
+manifest = {}
 for branch in data["branches"]:
-    nodes = {n["id"]: n for n in branch["people"]}
-    assert len(nodes) == len(branch["people"]), "Duplicate identifiers"
-    children = {n: [] for n in nodes}
-    for key, node in nodes.items():
-        if node.get("parent"):
-            children[node["parent"]].append(key)
-    roots = [k for k, n in nodes.items() if not n.get("parent")]
-    q = deque((n, 0) for n in roots)
-    levels = {}
-    while q:
-        n, level = q.popleft()
-        assert n not in levels, "Repeated node"
-        levels[n] = level
-        q.extend((c, level + 1) for c in children[n])
-    assert len(levels) == len(nodes), "Unreachable or cyclic node"
-    for n in nodes.values():
-        if n.get("folder"):
-            assert (ROOT / n["folder"] / "README.md").is_file(), n["folder"]
-    positions = {}
-    row = 0
-    def place(key):
-        global row
-        ys = [place(c) for c in children[key]]
-        if ys:
-            y = (ys[0] + ys[-1]) / 2
-        else:
-            y = row
-            row += 1
-        positions[key] = (levels[key] * 4, y)
-        return y
-    for root in roots:
-        place(root)
-    max_x = 4 * max(levels.values(), default=0)
-    fig, ax = plt.subplots(figsize=(max(9, max_x + 4), max(4.2, row * .8 + 2)))
-    fig.patch.set_facecolor("#F7F9FC")
-    ax.set_facecolor("#F7F9FC")
-    for k, (x, y) in positions.items():
-        p = nodes[k].get("parent")
-        if p:
-            px, py = positions[p]
-            dashed = nodes[k]["status"] != "documented"
-            ax.plot([px+1.52, px+2, px+2, x-1.52], [py,py,y,y], color="#70839A", lw=1.4, linestyle="--" if dashed else "-", zorder=0)
-    for k,(x,y) in positions.items():
-        n = nodes[k]
-        bg, edge = palette[n["status"]]
-        ax.add_patch(FancyBboxPatch((x-1.48,y-.32),2.96,.64,boxstyle="round,pad=0.04,rounding_size=0.10",facecolor=bg,edgecolor=edge,linewidth=1))
-        ax.text(x,y-.08,n["label"],ha="center",va="center",size=9.5,weight="bold",color="#172841")
-        ax.text(x,y+.14,n["detail"],ha="center",va="center",size=7.7,color=edge)
-    ax.set_xlim(-1.8,max_x+1.8)
-    ax.set_ylim(max(1,row-.47),-.55)
-    ax.axis("off")
-    fig.text(.05,.955,branch["title"],size=19,weight="bold",color="#172841",va="top")
-    fig.text(.05,.888,"Documented links are solid. Family-reported or unresolved links are dashed.",size=9,color="#526178",va="top")
-    fig.text(.05,.035,"Family-approved names are shown without added present-day details.",size=8,color="#526178")
-    fig.subplots_adjust(left=.035,right=.965,top=.83,bottom=.10)
-    for ext in ("png","svg"):
-        figure_path=ROOT/"plots"/f"{branch['id']}.{ext}"
-        fig.savefig(figure_path,dpi=170,metadata={"Date": None} if ext=="svg" else {})
-        if ext=="svg":
-            figure_path.write_text("\n".join(line.rstrip() for line in figure_path.read_text().splitlines())+"\n")
-    plt.close(fig)
+    nodes = {node["id"]: node for node in branch["people"]}
+    groups = [
+        (node, [child for child in nodes.values() if child.get("parent") == node["id"]])
+        for node in nodes.values()
+        if any(child.get("parent") == node["id"] for child in nodes.values())
+    ]
+    # Every folder must appear as a parent or child; coverage is checked before rendering.
+    shown = {node["id"] for node, children in groups} | {child["id"] for node, children in groups for child in children}
+    assert shown == set(nodes), set(nodes) - shown
+    pages = []
+    for page, offset in enumerate(range(0, len(groups), 2), 1):
+        selected = groups[offset : offset + 2]
+        heights = [max(2.3, len(children) * 0.62 + 0.9) for _, children in selected]
+        height = sum(heights) + 2.2
+        fig, ax = plt.subplots(figsize=(10.5, height), facecolor="#F7F9FC")
+        ax.set(xlim=(0, 10), ylim=(sum(heights), 0))
+        ax.axis("off")
+        top = 0
+        for (parent, children), panel_height in zip(selected, heights):
+            center = top + panel_height / 2
+            members = extra["couples"].get(parent["id"], [[parent["id"], parent["label"]]])
+            parent_label = "\n".join(name for key, name in members)
+            color = "#227D6A" if branch["id"] == "maternal-misso-paolini" else "#4668A2"
+            ax.add_patch(FancyBboxPatch((0.2, center - 0.55), 3.35, 1.1, boxstyle="round,pad=.04", facecolor="white", edgecolor=color))
+            ax.text(1.88, center, parent_label, ha="center", va="center", fontsize=11, weight="bold", color=color)
+            for index, child in enumerate(children):
+                y = top + 0.6 + index * 0.62
+                child_id = extra.get("lineage_person", {}).get(child["id"], child["id"])
+                name = labels.get(child_id, child["label"])
+                ax.plot(
+                    [3.6, 4.1, 4.1, 4.55],
+                    [center, center, y, y],
+                    color=color,
+                    linewidth=1.1,
+                    linestyle="-" if child["status"] == "documented" else "--",
+                    zorder=0,
+                )
+                ax.text(4.68, y, textwrap.fill(name, 40), va="center", fontsize=11, color="#183049")
+            top += panel_height
+            if top < sum(heights):
+                ax.axhline(top, color="#DCE5EF", linewidth=0.8)
+        fig.text(0.06, 1 - 0.42 / height, branch["title"], fontsize=19, weight="bold", color="#183049")
+        fig.text(0.06, 1 - 0.83 / height, "Which children are linked to each parent or household?", fontsize=11, color="#41546A")
+        fig.text(
+            0.06,
+            0.55 / height,
+            f"Page {page} of {(len(groups) + 1) // 2}   |   Solid: sourced   |   Dashed: family-reported or unresolved",
+            fontsize=10,
+            color="#41546A",
+        )
+        fig.text(
+            0.06,
+            0.23 / height,
+            "Only the identified child is connected. See profiles for spouses, dates, sources and disputed identities.",
+            fontsize=9,
+            color="#41546A",
+        )
+        fig.subplots_adjust(left=0.035, right=0.965, top=1 - 1.2 / height, bottom=1 / height)
+        check_labels(fig)
+        stem = branch["id"] + (f"-{page:02d}" if page > 1 else "")
+        for ext in ("png", "svg"):
+            save_figure(fig, ROOT / "plots" / f"{stem}.{ext}")
+        plt.close(fig)
+        pages.append(stem)
+    manifest[branch["id"]] = pages
+    logging.info("Rendered %s: %d household pages covering %d entries", branch["id"], len(pages), len(shown))
+(ROOT / "plots/pages.json").write_text(json.dumps(manifest, indent=2) + "\n")

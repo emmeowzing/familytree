@@ -4,6 +4,31 @@ The [1875 state census transcription](https://orleans.nygenweb.net/census/cl1875
 
 Source note: cited census and cemetery text is a published transcription unless an original image is separately attached.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### James C. Allis
+
+Clarendon farmer in the 1875 census. A library index locates two May 3, 1888 newspaper notices; the original pages still need review. [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm) [S22](https://archive.org/details/genealogyofwilli00alli) [S39](https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8)
+
+Own obituary: **candidate**.
+
+- [Indexed Brockport death notice](https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8): Name, place and date fit; original article and its identity evidence have not been examined.
+
+Next records: Read Brockport Republic, May 3, 1888, p. 2 col. 3 and p. 3 col. 5; reconcile May 1 versus May 2 death dates.
+
+### Sarah E. Wheeler
+
+Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -37,4 +62,4 @@ Source note: cited census and cemetery text is a published transcription unless 
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.

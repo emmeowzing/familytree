@@ -1,0 +1,1446 @@
+[
+  {
+    "person_id": "albert-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S16",
+      "S25"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "anna",
+    "aliases": [
+      "Anna Bernice Piazza"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Born in Medina in 1927; married Joseph Piazza in 1946 and raised her family in Brooklyn. Died in 2020.",
+    "sources": [
+      "S04",
+      "S13"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419",
+        "source_id": "S04",
+        "title": "Anna Bernice Piazza obituary",
+        "match": "Maiden name, parents John and Antina, Medina birth and siblings agree.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "antina-paolini",
+    "aliases": [
+      "Antina Misso",
+      "Antonia Misso"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953.",
+    "sources": [
+      "S01",
+      "S02",
+      "S04",
+      "S13"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Medina papers May 8-22, 1953, using maiden and married names."
+    ]
+  },
+  {
+    "person_id": "arlene-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S16",
+      "S25"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "bonnie",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Medina High School graduate who worked as a certified nursing assistant for 46 years in Brockport and Spencerport. Died in October 2026.",
+    "sources": [
+      "S09"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.newcomerrochester.com/obituaries/bonnie-stremich",
+        "source_id": "S09",
+        "title": "Bonnie Stremich obituary",
+        "match": "Parents John and Pearl and sibling cluster agree.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "celeste",
+    "aliases": [
+      "Celeste Rossi",
+      "Celeste Stornelli"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 17 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S01",
+      "S13",
+      "S45"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the Florida 2016 Celeste Rossi obituary for maiden name and parents; age/name alone are insufficient."
+    ]
+  },
+  {
+    "person_id": "charles-dayworker",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Elizabeth's father in her 1891 marriage transcription. Canadian locality and occupation remain unresolved.",
+    "sources": [
+      "S33"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check Niagara, Ontario records and distinguish the same-name directory listing."
+    ]
+  },
+  {
+    "person_id": "clark-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence.",
+    "sources": [
+      "S18",
+      "S40",
+      "S43",
+      "S44"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records."
+    ]
+  },
+  {
+    "person_id": "clement-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958.",
+    "sources": [
+      "S16",
+      "S17",
+      "S20",
+      "S21",
+      "S23",
+      "S25"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet."
+    ]
+  },
+  {
+    "person_id": "dorothy",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "A state index records Dorothy E. Fackler's death in Shelby in 1927. Parentage is unknown; an East Bloomfield census index is a candidate locator only.",
+    "sources": [
+      "S36"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check East Bloomfield 1925 census district 1 p. 20 against the Shelby 1927 death certificate; do not merge on name alone."
+    ]
+  },
+  {
+    "person_id": "doyle-start",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": false,
+    "reason": "Living person: retain approved name and relationships only.",
+    "summary": "Family-confirmed son of Earl and Janet. Only approved relationship information is retained.",
+    "sources": [
+      "S38"
+    ],
+    "obituary_status": "restricted",
+    "obituaries": [],
+    "next_steps": [
+      "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+    ]
+  },
+  {
+    "person_id": "earl-james-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "World War II Army veteran, buried at Mount Albion in 1999. A likely 1950 census entry records farm work; the age discrepancy remains qualified.",
+    "sources": [
+      "S05",
+      "S07",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records."
+    ]
+  },
+  {
+    "person_id": "edna-allis",
+    "aliases": [
+      "Edna Cusimano"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S16",
+      "S25"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record."
+    ]
+  },
+  {
+    "person_id": "edward-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S06",
+      "S08",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "ej-allis",
+    "aliases": [
+      "Jay E. Allis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved.",
+    "sources": [
+      "S18",
+      "S20",
+      "S41"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Read Democrat and Chronicle July 2, 1939 clippings in RVF Bio Men V.5, scrapbook p. 12; match Jay E. to the 1875 initials."
+    ]
+  },
+  {
+    "person_id": "elijah-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Provisional father of Thomas. A compiled genealogy describes a farmer who moved from Conway to Gorham and died in 1805; conflicting lineage sources prevent promotion.",
+    "sources": [
+      "S22"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "elizabeth-allis",
+    "aliases": [
+      "Elizabeth Clements"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Elizabeth Clements of Queensbury married Thomas in 1824. The compiled genealogy reports 1805-1888; her own obituary is not located.",
+    "sources": [
+      "S22",
+      "S27"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Medina papers February 9-23, 1888, with Clements and Allis variants."
+    ]
+  },
+  {
+    "person_id": "elizabeth-dayworker",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "An 1891 Albion marriage transcription gives Canadian birth and parents Charles Dayworker and Hannah Fisher. Original corroboration is pending.",
+    "sources": [
+      "S33"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Look for Charles and Hannah Fisher in Canadian census and church records."
+    ]
+  },
+  {
+    "person_id": "elizabeth-older",
+    "aliases": [
+      "Lizzie Fackler",
+      "Elizabeth Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as mother in Fackler marriage transcriptions. A Lizzie Fackler death-index entry in Albion in 1886 is a candidate only.",
+    "sources": [
+      "S32"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Compare the 1886 Albion Lizzie death entry against the family\u2019s 1870/1880 household."
+    ]
+  },
+  {
+    "person_id": "erma-allis",
+    "aliases": [
+      "Erma Emery"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S16",
+      "S25"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the candidate 1921-2005 Bates Road Cemetery record against parents and an original Albion obituary."
+    ]
+  },
+  {
+    "person_id": "frances-e-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Raised the Doyle household in Albion. The 1950 supplement reports an English-born father and U.S.-born mother; their names remain unknown.",
+    "sources": [
+      "S06",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "frances-father",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": false,
+    "reason": "Name unknown: identify through Frances's marriage or death record before searching.",
+    "summary": "Frances's 1950 census supplement reports England as her father's birthplace; his name is not established.",
+    "sources": [
+      "S06"
+    ],
+    "obituary_status": "restricted",
+    "obituaries": [],
+    "next_steps": [
+      "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+    ]
+  },
+  {
+    "person_id": "gordon-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S16",
+      "S25"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "grandmother-link",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": false,
+    "reason": "No death established; retain approved historical family references only.",
+    "summary": "Named as a daughter in the Fackler household and as Roger's wife in his obituary. Further public biographical research is restricted.",
+    "sources": [
+      "S03",
+      "S12"
+    ],
+    "obituary_status": "restricted",
+    "obituaries": [],
+    "next_steps": [
+      "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+    ]
+  },
+  {
+    "person_id": "hannah-fisher",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Elizabeth Dayworker's mother in the 1891 marriage transcription. Her own household and life dates remain unresolved.",
+    "sources": [
+      "S33"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Canadian spouse and daughter records before assigning birthplace."
+    ]
+  },
+  {
+    "person_id": "herbert-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S17"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "hettie-coy",
+    "aliases": [
+      "Hattie Coy Allis",
+      "Hettie Allis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Recorded as Oliver's wife in 1900. A death-index entry for Hattie Coy Allis points to the May 1, 1924 Brockport newspaper.",
+    "sources": [
+      "S17",
+      "S19",
+      "S39"
+    ],
+    "obituary_status": "candidate",
+    "obituaries": [
+      {
+        "url": "https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8",
+        "source_id": "S39",
+        "title": "Indexed Brockport death notice",
+        "match": "Name, place and date fit; original article and its identity evidence have not been examined.",
+        "status": "candidate"
+      }
+    ],
+    "next_steps": [
+      "Read Brockport Republic, May 1, 1924, p. 5 col. 3."
+    ]
+  },
+  {
+    "person_id": "ida-mead",
+    "aliases": [
+      "Ida Pearl Allis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Married Clement in 1906 and raised the Allis household in Clarendon and Barre. Her 1930 return gives Ohio birth; her parents remain unnamed.",
+    "sources": [
+      "S16",
+      "S20",
+      "S21",
+      "S25",
+      "S26"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Albion/Medina papers December 10-24, 1954; obtain the 1906 marriage or death record to identify parents."
+    ]
+  },
+  {
+    "person_id": "irene",
+    "aliases": [
+      "Irene Stornelli"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 15 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S13",
+      "S45"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Find a married-name record; reject the 1939-born Irene Misso as incompatible with age 15 in 1940."
+    ]
+  },
+  {
+    "person_id": "irene-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay\u2019s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S08",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "irvin-allis",
+    "aliases": [
+      "Irving Allis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S21"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "ivan-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Janet's father and deceased before her 2021 obituary. His life dates and occupation remain unverified.",
+    "sources": [
+      "S38"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "james-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Clarendon farmer in the 1875 census. A library index locates two May 3, 1888 newspaper notices; the original pages still need review.",
+    "sources": [
+      "S18",
+      "S19",
+      "S22",
+      "S39"
+    ],
+    "obituary_status": "candidate",
+    "obituaries": [
+      {
+        "url": "https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8",
+        "source_id": "S39",
+        "title": "Indexed Brockport death notice",
+        "match": "Name, place and date fit; original article and its identity evidence have not been examined.",
+        "status": "candidate"
+      }
+    ],
+    "next_steps": [
+      "Read Brockport Republic, May 3, 1888, p. 2 col. 3 and p. 3 col. 5; reconcile May 1 versus May 2 death dates."
+    ]
+  },
+  {
+    "person_id": "james-f",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Orleans County dispatcher, farmer, and collector of Massey Harris tractors; attended Trinity Lutheran Church. Lived in the Albion area throughout his life.",
+    "sources": [
+      "S10"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler",
+        "source_id": "S10",
+        "title": "James L. Fackler obituary",
+        "match": "Parents John and Pearl and sibling cluster agree; birth comes from body, not template heading.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "janet-barry",
+    "aliases": [
+      "Janet Wooldridge",
+      "Janet Doyle"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Medina-born nurse's aide at Orleans County Nursing Home. Her obituary distinguishes first husband Earl from second husband James Wooldridge. Lived 1935-2021.",
+    "sources": [
+      "S38"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge",
+        "source_id": "S38",
+        "title": "Janet Barry Doyle Wooldridge obituary",
+        "match": "Family confirmation and Earl/Jim Doyle relationships agree; body gives 1935 birth.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "jay-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Documented in the 1950 Doyle household. His 2004 notice identifies his siblings; no occupation is stated in the retained evidence.",
+    "sources": [
+      "S06",
+      "S08"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html",
+        "source_id": "S08",
+        "title": "Jay B. Doyle death notice",
+        "match": "Sibling names agree with the 1940/1950 household.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "john-1903",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Albion directory identity retained separately from Jonathan P. Sr.; a shared surname or address does not establish equivalence.",
+    "sources": [
+      "S30"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Test identity with Jonathan P. Sr. using a census household, not a shared address."
+    ]
+  },
+  {
+    "person_id": "john-fackler",
+    "aliases": [
+      "J. Edward Fackler",
+      "John Edward Fackler"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Farmed in Albion in 1950 as J. Edward Fackler. His own parents and obituary remain unresolved; older Albion Facklers are separate research candidates.",
+    "sources": [
+      "S10",
+      "S12"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Find a childhood household or birth/marriage/death record that names his parents."
+    ]
+  },
+  {
+    "person_id": "john-jr",
+    "aliases": [
+      "John J. Misso"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S01",
+      "S13"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "john-m-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved.",
+    "sources": [
+      "S06",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "john-misso",
+    "aliases": [
+      "Giovanni Misso"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Italian-born Medina resident; naturalized by 1940. That census records him as unable to work, without identifying a specific cause. Died in 1963.",
+    "sources": [
+      "S01",
+      "S02",
+      "S04",
+      "S13",
+      "S15"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Medina papers May 17-31, 1963, and naturalization indexes."
+    ]
+  },
+  {
+    "person_id": "john-p-1903",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Albion directory identity retained separately from Jonathan Phillip; occupation and household require an independent match.",
+    "sources": [
+      "S30"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Match the 1903 directory entry against Jonathan Phillip\u2019s marriage original."
+    ]
+  },
+  {
+    "person_id": "jonathan-jr",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "A marriage transcription identifies a 1903 marriage to Mary A. Cook and names his parents. His later household and own obituary remain unlocated.",
+    "sources": [
+      "S32"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Request the 1903 Shelby marriage original if approved; search 1910\u20131930 household."
+    ]
+  },
+  {
+    "person_id": "jonathan-sr",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as father in marriage transcriptions for Jonathan Phillip and Leonard. Identity with directory residents remains unproven.",
+    "sources": [
+      "S32"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the 1870/1880 household and Elizabeth\u2019s death entry."
+    ]
+  },
+  {
+    "person_id": "leonard",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "An 1891 marriage transcription names Elizabeth Dayworker; a candidate 1940 return records a 75-year-old widower at Niagara County Infirmary, formerly in Royalton.",
+    "sources": [
+      "S32",
+      "S35"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Royalton\u2019s 1930 returns and 1935-era records; confirm 1891 marriage in original."
+    ]
+  },
+  {
+    "person_id": "lydia-warren",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Provisional mother of Thomas in the compiled Allis genealogy. A reported later marriage to Daniel Bale is a research lead, not an established event.",
+    "sources": [
+      "S22"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "marguerite",
+    "aliases": [
+      "Marguerite Churchill"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1950: Age 11 in the Fackler household. Before 2026: Named as a sister who predeceased Bonnie. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S09",
+      "S12"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "mariea",
+    "aliases": [
+      "Mariea Draper",
+      "Maria Draper"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1950: Age 9 in the Fackler household. Before 2020: Named as a sister who predeceased James. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S10",
+      "S12"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Compare the candidate Monroe County probate index for Mariea J. Draper (death July 28, 2013) with her family and the original probate file; then search Rochester papers around that date."
+    ]
+  },
+  {
+    "person_id": "mary-cook",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named in the 1903 Shelby marriage transcription with Jonathan Phillip Fackler. Her maiden household and later life remain unresolved.",
+    "sources": [
+      "S32"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Find her maiden household and the couple\u2019s children."
+    ]
+  },
+  {
+    "person_id": "maternal-link",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": false,
+    "reason": "Living person: retain approved name and relationships only.",
+    "summary": "Family-confirmed daughter of Roger and Phyllis. Only approved relationship information is retained.",
+    "sources": [
+      "S03"
+    ],
+    "obituary_status": "restricted",
+    "obituaries": [],
+    "next_steps": [
+      "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+    ]
+  },
+  {
+    "person_id": "may-allis",
+    "aliases": [
+      "Mary Allis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S17"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "mildred",
+    "aliases": [
+      "Mildred Princiavelli",
+      "Mildred Prinizivalli"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 12 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S01",
+      "S13",
+      "S45"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "morris-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S21"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "nelson",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 5 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S01",
+      "S13"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "norman",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 9 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S13"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "oliver-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed.",
+    "sources": [
+      "S17",
+      "S18",
+      "S42"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "otto",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Medina-born Otto Misso (1923-1974) worked at Harrison Radiator in Lockport. His obituary reports World War II service and names John and Antina as his parents.",
+    "sources": [
+      "S13",
+      "S24",
+      "S45"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3",
+        "source_id": "S45",
+        "title": "Otto Misso Dies Suddenly At Age 50, August 29, 1974, p. 3",
+        "match": "Parents John and Antina, Medina birthplace, September 27, 1923 birth and sibling names agree with the household and birth index. Original page inspected.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Confirm the reported World War II service in an original military record and the planned Holy Sepulchre burial in a register."
+    ]
+  },
+  {
+    "person_id": "pauline-lewis",
+    "aliases": [
+      "Pauline Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Janet's mother, Pauline (Lewis) Barry, and deceased before her 2021 obituary. Her own life records remain unverified.",
+    "sources": [
+      "S38"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "pearl-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Born in Holley in April 1919; documented with her parents in Barre and with John and their children in Albion. Died in Medina in October 2001.",
+    "sources": [
+      "S09",
+      "S11",
+      "S12",
+      "S16",
+      "S25"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://westsidenewsny.com/pastarchives/OldSite/westside/news/2001/1029/deaths.html",
+        "source_id": "S11",
+        "title": "Pearl I. Fackler death notice",
+        "match": "Holley birth, spouse and family cluster agree.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "roger",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Medina-born Marine Corps veteran (1959-1963), Eastman Kodak employee, and active parish volunteer. His obituary also records hunting and a 56-year marriage.",
+    "sources": [
+      "S01",
+      "S03",
+      "S13"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso",
+        "source_id": "S03",
+        "title": "Roger L. Misso obituary",
+        "match": "Name, Medina birth, spouse Phyllis and sibling cluster agree.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "ruth-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S18"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Read the October 4, 1883 Brockport marriage notice for Ruth E. Allis and Herbert A. French; verify parentage."
+    ]
+  },
+  {
+    "person_id": "sarah-wheeler",
+    "aliases": [
+      "Sarah Allis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established.",
+    "sources": [
+      "S18"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "seth-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S18"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Read Brockport Republic October 21, 1886, p. 2 col. 4 and Clarendon directory 1903, printed p. 138."
+    ]
+  },
+  {
+    "person_id": "stanley-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 24, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S06",
+      "S08",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "thomas-allis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained.",
+    "sources": [
+      "S22",
+      "S27"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir."
+    ]
+  },
+  {
+    "person_id": "thomas-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 11, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S06",
+      "S08",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  },
+  {
+    "person_id": "tree-proband",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": false,
+    "reason": "Living person: retain approved name and relationships only.",
+    "summary": "Connects the two family branches through family-confirmed parentage. No private life details are retained.",
+    "sources": [],
+    "obituary_status": "restricted",
+    "obituaries": [],
+    "next_steps": [
+      "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+    ]
+  },
+  {
+    "person_id": "viola-allis",
+    "aliases": [
+      "Viola Lyons"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S21"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Check the candidate January 10, 2011 Batavia death date against parent/sibling names in a primary obituary."
+    ]
+  },
+  {
+    "person_id": "william-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "sources": [
+      "S06",
+      "S08",
+      "S14"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
+  }
+]

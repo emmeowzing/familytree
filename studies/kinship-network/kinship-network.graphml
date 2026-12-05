@@ -1,628 +1,675 @@
 <?xml version='1.0' encoding='utf-8'?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="kind" attr.type="string"/>
-<key id="d4" for="edge" attr.name="status" attr.type="string"/>
-<key id="d3" for="node" attr.name="folder" attr.type="string"/>
-<key id="d2" for="node" attr.name="branch" attr.type="string"/>
-<key id="d1" for="node" attr.name="status" attr.type="string"/>
-<key id="d0" for="node" attr.name="label" attr.type="string"/>
-<graph edgedefault="undirected"><node id="misso-paolini">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
-</node>
-<node id="john-misso">
-  <data key="d0">John Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
-</node>
-<node id="antina-paolini">
-  <data key="d0">Antina Paolini</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
-</node>
-<node id="celeste">
-  <data key="d0">Celeste M. Misso Rossi</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi</data>
-</node>
-<node id="otto">
-  <data key="d0">Otto Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/otto-misso</data>
-</node>
-<node id="anna">
-  <data key="d0">Anna Bernice Misso Piazza</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/anna-bernice-misso-piazza</data>
-</node>
-<node id="mildred">
-  <data key="d0">Mildred Misso Princiavelli</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli</data>
-</node>
-<node id="john-jr">
-  <data key="d0">John Misso Jr.</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr</data>
-</node>
-<node id="norman">
-  <data key="d0">Norman Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso</data>
-</node>
-<node id="nelson">
-  <data key="d0">Nelson C. Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso</data>
-</node>
-<node id="irene">
-  <data key="d0">Irene Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso</data>
-</node>
-<node id="roger">
-  <data key="d0">Roger L. Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso</data>
-</node>
-<node id="maternal-link">
-  <data key="d0">Patricia Ann Doyle</data>
-  <data key="d1">family-reported</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle</data>
-</node>
-<node id="fackler-allis">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
-</node>
-<node id="john-fackler">
-  <data key="d0">John Fackler</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
-</node>
-<node id="pearl-allis">
-  <data key="d0">Pearl Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
-</node>
-<node id="grandmother-link">
-  <data key="d0">Phyllis Fackler Misso</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso</data>
-</node>
-<node id="marguerite">
-  <data key="d0">Marguerite Fackler Churchill</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/marguerite-fackler-churchill</data>
-</node>
-<node id="mariea">
-  <data key="d0">Mariea Fackler Draper</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper</data>
-</node>
-<node id="bonnie">
-  <data key="d0">Bonnie Fackler Stremich</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/bonnie-fackler-stremich</data>
-</node>
-<node id="james-f">
-  <data key="d0">James L. Fackler</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/james-l-fackler</data>
-</node>
-<node id="thomas-allis-household">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
-</node>
-<node id="thomas-allis">
-  <data key="d0">Thomas W. Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
-</node>
-<node id="elizabeth-allis">
-  <data key="d0">Elizabeth Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
-</node>
-<node id="james-allis-household">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
-</node>
-<node id="james-allis">
-  <data key="d0">James C. Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
-</node>
-<node id="sarah-wheeler">
-  <data key="d0">Sarah E. Wheeler</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
-</node>
-<node id="oliver-allis-household">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
-</node>
-<node id="oliver-allis">
-  <data key="d0">Oliver J. Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
-</node>
-<node id="hettie-coy">
-  <data key="d0">Hettie E. Coy</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
-</node>
-<node id="clement-allis-household">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
-</node>
-<node id="clement-allis">
-  <data key="d0">Clement Coy Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
-</node>
-<node id="ida-mead">
-  <data key="d0">Ida Pearl Mead</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
-</node>
-<node id="ruth-allis">
-  <data key="d0">Ruth Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ruth-allis</data>
-</node>
-<node id="ej-allis">
-  <data key="d0">E. J. Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis</data>
-</node>
-<node id="seth-allis">
-  <data key="d0">Seth A. Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis</data>
-</node>
-<node id="clark-allis">
-  <data key="d0">Clark Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis</data>
-</node>
-<node id="herbert-allis">
-  <data key="d0">Herbert Coy Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis</data>
-</node>
-<node id="may-allis">
-  <data key="d0">May Coy Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis</data>
-</node>
-<node id="morris-allis">
-  <data key="d0">Morris Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/morris-allis</data>
-</node>
-<node id="albert-allis">
-  <data key="d0">Albert Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/albert-allis</data>
-</node>
-<node id="irvin-allis">
-  <data key="d0">Irvin Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis</data>
-</node>
-<node id="gordon-allis">
-  <data key="d0">Gordon Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/gordon-allis</data>
-</node>
-<node id="viola-allis">
-  <data key="d0">Viola Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/viola-allis</data>
-</node>
-<node id="erma-allis">
-  <data key="d0">Erma Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis</data>
-</node>
-<node id="arlene-allis">
-  <data key="d0">Arlene Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/arlene-allis</data>
-</node>
-<node id="edna-allis">
-  <data key="d0">Edna Allis</data>
-  <data key="d1">documented</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis</data>
-</node>
-<node id="doyle-parents">
-  <data key="d0"></data>
-  <data key="d1">junction</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
-</node>
-<node id="john-m-doyle">
-  <data key="d0">John M. Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
-</node>
-<node id="frances-e-doyle">
-  <data key="d0">Frances E. Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
-</node>
-<node id="earl-james-doyle">
-  <data key="d0">Earl James Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle</data>
-</node>
-<node id="doyle-start">
-  <data key="d0">James Earl Doyle</data>
-  <data key="d1">family-reported</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-earl-doyle</data>
-</node>
-<node id="william-doyle">
-  <data key="d0">William M. Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/william-doyle</data>
-</node>
-<node id="irene-doyle">
-  <data key="d0">Irene Doyle Brown</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/irene-doyle</data>
-</node>
-<node id="stanley-doyle">
-  <data key="d0">Stanley H. Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/stanley-doyle</data>
-</node>
-<node id="edward-doyle">
-  <data key="d0">Edward A. Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle</data>
-</node>
-<node id="thomas-doyle">
-  <data key="d0">Thomas Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/thomas-doyle</data>
-</node>
-<node id="jay-doyle">
-  <data key="d0">Jay B. Doyle</data>
-  <data key="d1">documented</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jay-doyle</data>
-</node>
-<node id="frances-father">
-  <data key="d0">Unnamed English-born father</data>
-  <data key="d1">unresolved</data>
-  <data key="d2">paternal-doyle</data>
-  <data key="d3"></data>
-</node>
-<node id="elijah-allis">
-  <data key="d0">Elijah Allis</data>
-  <data key="d1">unresolved</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3"></data>
-</node>
-<node id="lydia-warren">
-  <data key="d0">Lydia Warren</data>
-  <data key="d1">unresolved</data>
-  <data key="d2">maternal-misso-paolini</data>
-  <data key="d3"></data>
-</node>
-<node id="tree-proband">
-  <data key="d0">Emma Doyle</data>
-  <data key="d1">family-reported</data>
-  <data key="d2">both</data>
-  <data key="d3"></data>
-</node>
-<edge source="misso-paolini" target="john-misso">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="misso-paolini" target="antina-paolini">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="misso-paolini" target="celeste">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="otto">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="anna">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="mildred">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="john-jr">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="norman">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="nelson">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="irene">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="misso-paolini" target="roger">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="roger" target="maternal-link">
-  <data key="d4">family-reported</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="roger" target="grandmother-link">
-  <data key="d4">documented</data>
-  <data key="d5">spouse</data>
-</edge>
-<edge source="maternal-link" target="grandmother-link">
-  <data key="d4">family-reported</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="maternal-link" target="tree-proband">
-  <data key="d4">family-reported</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="fackler-allis" target="john-fackler">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="fackler-allis" target="pearl-allis">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="fackler-allis" target="clement-allis-household">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="fackler-allis" target="grandmother-link">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="fackler-allis" target="marguerite">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="fackler-allis" target="mariea">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="fackler-allis" target="bonnie">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="fackler-allis" target="james-f">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="thomas-allis-household" target="thomas-allis">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="thomas-allis-household" target="elizabeth-allis">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="thomas-allis-household" target="james-allis-household">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="thomas-allis-household" target="elijah-allis">
-  <data key="d4">unresolved</data>
-  <data key="d5">possible parent of Thomas</data>
-</edge>
-<edge source="thomas-allis-household" target="lydia-warren">
-  <data key="d4">unresolved</data>
-  <data key="d5">possible parent of Thomas</data>
-</edge>
-<edge source="james-allis-household" target="james-allis">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="james-allis-household" target="sarah-wheeler">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="james-allis-household" target="oliver-allis-household">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="james-allis-household" target="ruth-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="james-allis-household" target="ej-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="james-allis-household" target="seth-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="james-allis-household" target="clark-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="oliver-allis-household" target="oliver-allis">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="oliver-allis-household" target="hettie-coy">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="oliver-allis-household" target="clement-allis-household">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="oliver-allis-household" target="herbert-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="oliver-allis-household" target="may-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="clement-allis">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="clement-allis-household" target="ida-mead">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="clement-allis-household" target="morris-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="albert-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="irvin-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="gordon-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="viola-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="erma-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="arlene-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="clement-allis-household" target="edna-allis">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="john-m-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="doyle-parents" target="frances-e-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">household</data>
-</edge>
-<edge source="doyle-parents" target="earl-james-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="william-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="irene-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="stanley-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="edward-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="thomas-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-parents" target="jay-doyle">
-  <data key="d4">documented</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="frances-e-doyle" target="frances-father">
-  <data key="d4">unresolved</data>
-  <data key="d5">reported father</data>
-</edge>
-<edge source="earl-james-doyle" target="doyle-start">
-  <data key="d4">family-reported</data>
-  <data key="d5">parent-child</data>
-</edge>
-<edge source="doyle-start" target="tree-proband">
-  <data key="d4">family-reported</data>
-  <data key="d5">parent-child</data>
-</edge>
-</graph></graphml>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="kind" attr.type="string" />
+  <key id="d4" for="edge" attr.name="status" attr.type="string" />
+  <key id="d3" for="node" attr.name="folder" attr.type="string" />
+  <key id="d2" for="node" attr.name="branch" attr.type="string" />
+  <key id="d1" for="node" attr.name="status" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="misso-paolini">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
+    </node>
+    <node id="john-misso">
+      <data key="d0">John Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
+    </node>
+    <node id="antina-paolini">
+      <data key="d0">Antina Paolini</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
+    </node>
+    <node id="celeste">
+      <data key="d0">Celeste M. Misso Rossi</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi</data>
+    </node>
+    <node id="otto">
+      <data key="d0">Otto Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/otto-misso</data>
+    </node>
+    <node id="anna">
+      <data key="d0">Anna Bernice Misso Piazza</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/anna-bernice-misso-piazza</data>
+    </node>
+    <node id="mildred">
+      <data key="d0">Mildred Misso Princiavelli</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli</data>
+    </node>
+    <node id="john-jr">
+      <data key="d0">John Misso Jr.</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr</data>
+    </node>
+    <node id="norman">
+      <data key="d0">Norman Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso</data>
+    </node>
+    <node id="nelson">
+      <data key="d0">Nelson C. Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso</data>
+    </node>
+    <node id="irene">
+      <data key="d0">Irene Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso</data>
+    </node>
+    <node id="roger">
+      <data key="d0">Roger L. Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso</data>
+    </node>
+    <node id="maternal-link">
+      <data key="d0">Patricia Ann Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle</data>
+    </node>
+    <node id="fackler-allis">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
+    </node>
+    <node id="john-fackler">
+      <data key="d0">John Fackler</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
+    </node>
+    <node id="pearl-allis">
+      <data key="d0">Pearl Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
+    </node>
+    <node id="grandmother-link">
+      <data key="d0">Phyllis Fackler Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso</data>
+    </node>
+    <node id="marguerite">
+      <data key="d0">Marguerite Fackler Churchill</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/marguerite-fackler-churchill</data>
+    </node>
+    <node id="mariea">
+      <data key="d0">Mariea Fackler Draper</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper</data>
+    </node>
+    <node id="bonnie">
+      <data key="d0">Bonnie Fackler Stremich</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/bonnie-fackler-stremich</data>
+    </node>
+    <node id="james-f">
+      <data key="d0">James L. Fackler</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/james-l-fackler</data>
+    </node>
+    <node id="thomas-allis-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
+    </node>
+    <node id="thomas-allis">
+      <data key="d0">Thomas W. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
+    </node>
+    <node id="elizabeth-allis">
+      <data key="d0">Elizabeth Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
+    </node>
+    <node id="james-allis-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+    </node>
+    <node id="james-allis">
+      <data key="d0">James C. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+    </node>
+    <node id="sarah-wheeler">
+      <data key="d0">Sarah E. Wheeler</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+    </node>
+    <node id="oliver-allis-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
+    </node>
+    <node id="oliver-allis">
+      <data key="d0">Oliver J. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
+    </node>
+    <node id="hettie-coy">
+      <data key="d0">Hettie E. Coy</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
+    </node>
+    <node id="clement-allis-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
+    </node>
+    <node id="clement-allis">
+      <data key="d0">Clement Coy Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
+    </node>
+    <node id="ida-mead">
+      <data key="d0">Ida Pearl Mead</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
+    </node>
+    <node id="ruth-allis">
+      <data key="d0">Ruth Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ruth-allis</data>
+    </node>
+    <node id="ej-allis">
+      <data key="d0">E. J. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis</data>
+    </node>
+    <node id="seth-allis">
+      <data key="d0">Seth A. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis</data>
+    </node>
+    <node id="clark-allis">
+      <data key="d0">Clark Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis</data>
+    </node>
+    <node id="herbert-allis">
+      <data key="d0">Herbert Coy Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis</data>
+    </node>
+    <node id="may-allis">
+      <data key="d0">May Coy Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis</data>
+    </node>
+    <node id="morris-allis">
+      <data key="d0">Morris Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/morris-allis</data>
+    </node>
+    <node id="albert-allis">
+      <data key="d0">Albert Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/albert-allis</data>
+    </node>
+    <node id="irvin-allis">
+      <data key="d0">Irvin Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis</data>
+    </node>
+    <node id="gordon-allis">
+      <data key="d0">Gordon Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/gordon-allis</data>
+    </node>
+    <node id="viola-allis">
+      <data key="d0">Viola Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/viola-allis</data>
+    </node>
+    <node id="erma-allis">
+      <data key="d0">Erma Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis</data>
+    </node>
+    <node id="arlene-allis">
+      <data key="d0">Arlene Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/arlene-allis</data>
+    </node>
+    <node id="edna-allis">
+      <data key="d0">Edna Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis</data>
+    </node>
+    <node id="doyle-parents">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
+    </node>
+    <node id="john-m-doyle">
+      <data key="d0">John M. Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
+    </node>
+    <node id="frances-e-doyle">
+      <data key="d0">Frances E. Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
+    </node>
+    <node id="earl-james-doyle">
+      <data key="d0">Earl James Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle</data>
+    </node>
+    <node id="doyle-start">
+      <data key="d0">James Earl Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-earl-doyle</data>
+    </node>
+    <node id="william-doyle">
+      <data key="d0">William M. Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/william-doyle</data>
+    </node>
+    <node id="irene-doyle">
+      <data key="d0">Irene Doyle Brown</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/irene-doyle</data>
+    </node>
+    <node id="stanley-doyle">
+      <data key="d0">Stanley H. Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/stanley-doyle</data>
+    </node>
+    <node id="edward-doyle">
+      <data key="d0">Edward A. Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle</data>
+    </node>
+    <node id="thomas-doyle">
+      <data key="d0">Thomas Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/thomas-doyle</data>
+    </node>
+    <node id="jay-doyle">
+      <data key="d0">Jay B. Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jay-doyle</data>
+    </node>
+    <node id="barry-lewis">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
+    </node>
+    <node id="ivan-barry">
+      <data key="d0">Ivan Barry</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
+    </node>
+    <node id="pauline-lewis">
+      <data key="d0">Pauline Lewis</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
+    </node>
+    <node id="janet-barry">
+      <data key="d0">Janet Barry Doyle Wooldridge</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis/1935-janet-barry</data>
+    </node>
+    <node id="frances-father">
+      <data key="d0">Unnamed English-born father</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3" />
+    </node>
+    <node id="elijah-allis">
+      <data key="d0">Elijah Allis</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="lydia-warren">
+      <data key="d0">Lydia Warren</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+    </node>
+    <node id="tree-proband">
+      <data key="d0">Emma Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">both</data>
+      <data key="d3" />
+    </node>
+    <edge source="misso-paolini" target="john-misso">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="misso-paolini" target="antina-paolini">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="misso-paolini" target="celeste">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="otto">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="anna">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="mildred">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="john-jr">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="norman">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="nelson">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="irene">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="misso-paolini" target="roger">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="roger" target="maternal-link">
+      <data key="d4">family-reported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="roger" target="grandmother-link">
+      <data key="d4">documented</data>
+      <data key="d5">spouse</data>
+    </edge>
+    <edge source="maternal-link" target="grandmother-link">
+      <data key="d4">family-reported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="maternal-link" target="tree-proband">
+      <data key="d4">family-reported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-allis" target="john-fackler">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="fackler-allis" target="pearl-allis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="fackler-allis" target="grandmother-link">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-allis" target="marguerite">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-allis" target="mariea">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-allis" target="bonnie">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="fackler-allis" target="james-f">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="pearl-allis" target="clement-allis-household">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="thomas-allis-household" target="thomas-allis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="thomas-allis-household" target="elizabeth-allis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="thomas-allis-household" target="james-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="thomas-allis" target="elijah-allis">
+      <data key="d4">unresolved</data>
+      <data key="d5">possible parent of Thomas</data>
+    </edge>
+    <edge source="thomas-allis" target="lydia-warren">
+      <data key="d4">unresolved</data>
+      <data key="d5">possible parent of Thomas</data>
+    </edge>
+    <edge source="james-allis-household" target="james-allis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="james-allis-household" target="sarah-wheeler">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="james-allis-household" target="oliver-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="james-allis-household" target="ruth-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="james-allis-household" target="ej-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="james-allis-household" target="seth-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="james-allis-household" target="clark-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="oliver-allis-household" target="oliver-allis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="oliver-allis-household" target="hettie-coy">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="oliver-allis-household" target="clement-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="oliver-allis-household" target="herbert-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="oliver-allis-household" target="may-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="clement-allis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="clement-allis-household" target="ida-mead">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="clement-allis-household" target="morris-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="albert-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="irvin-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="gordon-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="viola-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="erma-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="arlene-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="clement-allis-household" target="edna-allis">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="john-m-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="doyle-parents" target="frances-e-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="doyle-parents" target="earl-james-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="william-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="irene-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="stanley-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="edward-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="thomas-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="jay-doyle">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="frances-e-doyle" target="frances-father">
+      <data key="d4">unresolved</data>
+      <data key="d5">reported father</data>
+    </edge>
+    <edge source="earl-james-doyle" target="doyle-start">
+      <data key="d4">family-reported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="earl-james-doyle" target="janet-barry">
+      <data key="d4">documented</data>
+      <data key="d5">spouse</data>
+    </edge>
+    <edge source="doyle-start" target="tree-proband">
+      <data key="d4">family-reported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-start" target="janet-barry">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-lewis" target="ivan-barry">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-lewis" target="pauline-lewis">
+      <data key="d4">documented</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-lewis" target="janet-barry">
+      <data key="d4">documented</data>
+      <data key="d5">parent-child</data>
+    </edge>
+  </graph>
+</graphml>

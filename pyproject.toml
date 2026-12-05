@@ -1,0 +1,49 @@
+[tool.poetry]
+name = "kinship-archive"
+version = "0.1.0"
+description = "Sourced family-history research and readable evidence diagrams"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.13,<3.14"
+matplotlib = "3.10.8"
+networkx = "3.5"
+attrs = "26.1.0"
+cattrs = "26.2.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "9.2.0"
+ruff = "0.17.6"
+mypy = "2.4.1"
+pydocstyle = "6.3.0"
+pydoclint = "0.12.0"
+pre-commit = "4.7.0"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["scripts", "tests"]
+
+[tool.pydocstyle]
+convention = "google"
+add-select = ["D213"]
+add-ignore = ["D200", "D202", "D212"]
+match-dir = "scripts"
+
+[tool.pydoclint]
+style = "google"
+arg-type-hints-in-docstring = true
+arg-type-hints-in-signature = true
+check-return-types = true
+check-arg-order = true
+require-return-section-when-returning-nothing = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

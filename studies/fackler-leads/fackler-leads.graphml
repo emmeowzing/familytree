@@ -1,118 +1,121 @@
 <?xml version='1.0' encoding='utf-8'?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="sources" attr.type="string"/>
-<key id="d4" for="edge" attr.name="confidence" attr.type="string"/>
-<key id="d3" for="edge" attr.name="relation" attr.type="string"/>
-<key id="d2" for="node" attr.name="next" attr.type="string"/>
-<key id="d1" for="node" attr.name="status" attr.type="string"/>
-<key id="d0" for="node" attr.name="label" attr.type="string"/>
-<graph edgedefault="undirected"><node id="jonathan-sr">
-  <data key="d0">Jonathan P. Fackler</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Check the 1870/1880 household and Elizabeth’s death entry.</data>
-</node>
-<node id="elizabeth-older">
-  <data key="d0">Elizabeth (surname unknown)</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Compare the 1886 Albion Lizzie death entry against the family’s 1870/1880 household.</data>
-</node>
-<node id="jonathan-jr">
-  <data key="d0">Jonathan Phillip Fackler</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Request the 1903 Shelby marriage original if approved; search 1910–1930 household.</data>
-</node>
-<node id="mary-cook">
-  <data key="d0">Mary A. Cook</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Find her maiden household and the couple’s children.</data>
-</node>
-<node id="leonard">
-  <data key="d0">Leonard Fackler</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Search Royalton’s 1930 returns and 1935-era records; confirm 1891 marriage in original.</data>
-</node>
-<node id="elizabeth-dayworker">
-  <data key="d0">Elizabeth Dayworker</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Look for Charles and Hannah Fisher in Canadian census and church records.</data>
-</node>
-<node id="charles-dayworker">
-  <data key="d0">Charles Dayworker</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Check Niagara, Ontario records and distinguish the same-name directory listing.</data>
-</node>
-<node id="hannah-fisher">
-  <data key="d0">Hannah Fisher</data>
-  <data key="d1">record-named</data>
-  <data key="d2">Search Canadian spouse and daughter records before assigning birthplace.</data>
-</node>
-<node id="john-1903">
-  <data key="d0">John Fackler (1903 directory)</data>
-  <data key="d1">unresolved</data>
-  <data key="d2">Test identity with Jonathan P. Sr. using a census household, not a shared address.</data>
-</node>
-<node id="john-p-1903">
-  <data key="d0">John P. Fackler (1903 directory)</data>
-  <data key="d1">unresolved</data>
-  <data key="d2">Match the 1903 directory entry against Jonathan Phillip’s marriage original.</data>
-</node>
-<node id="dorothy">
-  <data key="d0">Dorothy E. Fackler</data>
-  <data key="d1">unresolved</data>
-  <data key="d2">Use the 1927 death certificate or obituary to identify her parents.</data>
-</node>
-<node id="john-fackler">
-  <data key="d0">J. Edward Fackler</data>
-  <data key="d1">tree-anchor</data>
-  <data key="d2">Find a childhood household or birth/marriage/death record that names his parents.</data>
-</node>
-<edge source="jonathan-sr" target="jonathan-jr">
-  <data key="d3">reported father</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S32</data>
-</edge>
-<edge source="jonathan-sr" target="leonard">
-  <data key="d3">reported father</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S32</data>
-</edge>
-<edge source="elizabeth-older" target="jonathan-jr">
-  <data key="d3">reported mother</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S32</data>
-</edge>
-<edge source="elizabeth-older" target="leonard">
-  <data key="d3">reported mother</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S32</data>
-</edge>
-<edge source="jonathan-jr" target="mary-cook">
-  <data key="d3">marriage 1903</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S32</data>
-</edge>
-<edge source="jonathan-jr" target="john-p-1903">
-  <data key="d3">possible same person</data>
-  <data key="d4">unresolved</data>
-  <data key="d5">S30 S32</data>
-</edge>
-<edge source="leonard" target="elizabeth-dayworker">
-  <data key="d3">marriage 1891</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S32 S33</data>
-</edge>
-<edge source="elizabeth-dayworker" target="charles-dayworker">
-  <data key="d3">reported father</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S33</data>
-</edge>
-<edge source="elizabeth-dayworker" target="hannah-fisher">
-  <data key="d3">reported mother</data>
-  <data key="d4">transcription</data>
-  <data key="d5">S33</data>
-</edge>
-<edge source="john-1903" target="john-p-1903">
-  <data key="d3">shared address 1903</data>
-  <data key="d4">recorded</data>
-  <data key="d5">S30</data>
-</edge>
-</graph></graphml>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="sources" attr.type="string" />
+  <key id="d4" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d3" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d2" for="node" attr.name="next" attr.type="string" />
+  <key id="d1" for="node" attr.name="status" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="jonathan-sr">
+      <data key="d0">Jonathan P. Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Check the 1870/1880 household and Elizabeth’s death entry.</data>
+    </node>
+    <node id="elizabeth-older">
+      <data key="d0">Elizabeth (surname unknown)</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Compare the 1886 Albion Lizzie death entry against the family’s 1870/1880 household.</data>
+    </node>
+    <node id="jonathan-jr">
+      <data key="d0">Jonathan Phillip Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Request the 1903 Shelby marriage original if approved; search 1910–1930 household.</data>
+    </node>
+    <node id="mary-cook">
+      <data key="d0">Mary A. Cook</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Find her maiden household and the couple’s children.</data>
+    </node>
+    <node id="leonard">
+      <data key="d0">Leonard Fackler</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Search Royalton’s 1930 returns and 1935-era records; confirm 1891 marriage in original.</data>
+    </node>
+    <node id="elizabeth-dayworker">
+      <data key="d0">Elizabeth Dayworker</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Look for Charles and Hannah Fisher in Canadian census and church records.</data>
+    </node>
+    <node id="charles-dayworker">
+      <data key="d0">Charles Dayworker</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Check Niagara, Ontario records and distinguish the same-name directory listing.</data>
+    </node>
+    <node id="hannah-fisher">
+      <data key="d0">Hannah Fisher</data>
+      <data key="d1">record-named</data>
+      <data key="d2">Search Canadian spouse and daughter records before assigning birthplace.</data>
+    </node>
+    <node id="john-1903">
+      <data key="d0">John Fackler (1903 directory)</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">Test identity with Jonathan P. Sr. using a census household, not a shared address.</data>
+    </node>
+    <node id="john-p-1903">
+      <data key="d0">John P. Fackler (1903 directory)</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">Match the 1903 directory entry against Jonathan Phillip’s marriage original.</data>
+    </node>
+    <node id="dorothy">
+      <data key="d0">Dorothy E. Fackler</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">Use the 1927 death certificate or obituary to identify her parents.</data>
+    </node>
+    <node id="john-fackler">
+      <data key="d0">J. Edward Fackler</data>
+      <data key="d1">tree-anchor</data>
+      <data key="d2">Find a childhood household or birth/marriage/death record that names his parents.</data>
+    </node>
+    <edge source="jonathan-sr" target="jonathan-jr">
+      <data key="d3">reported father</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S32</data>
+    </edge>
+    <edge source="jonathan-sr" target="leonard">
+      <data key="d3">reported father</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S32</data>
+    </edge>
+    <edge source="elizabeth-older" target="jonathan-jr">
+      <data key="d3">reported mother</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S32</data>
+    </edge>
+    <edge source="elizabeth-older" target="leonard">
+      <data key="d3">reported mother</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S32</data>
+    </edge>
+    <edge source="jonathan-jr" target="mary-cook">
+      <data key="d3">marriage 1903</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S32</data>
+    </edge>
+    <edge source="jonathan-jr" target="john-p-1903">
+      <data key="d3">possible same person</data>
+      <data key="d4">unresolved</data>
+      <data key="d5">S30 S32</data>
+    </edge>
+    <edge source="leonard" target="elizabeth-dayworker">
+      <data key="d3">marriage 1891</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S32 S33</data>
+    </edge>
+    <edge source="elizabeth-dayworker" target="charles-dayworker">
+      <data key="d3">reported father</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S33</data>
+    </edge>
+    <edge source="elizabeth-dayworker" target="hannah-fisher">
+      <data key="d3">reported mother</data>
+      <data key="d4">transcription</data>
+      <data key="d5">S33</data>
+    </edge>
+    <edge source="john-1903" target="john-p-1903">
+      <data key="d3">shared address 1903</data>
+      <data key="d4">recorded</data>
+      <data key="d5">S30</data>
+    </edge>
+  </graph>
+</graphml>

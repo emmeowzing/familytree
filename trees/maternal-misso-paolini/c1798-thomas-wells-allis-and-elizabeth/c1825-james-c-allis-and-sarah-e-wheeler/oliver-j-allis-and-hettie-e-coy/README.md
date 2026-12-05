@@ -4,6 +4,31 @@ Oliver is listed as a son in the 1875 state census transcription and head of the
 
 Source note: cited census and cemetery text is a published transcription unless an original image is separately attached.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Hettie E. Coy
+
+Recorded as Oliver's wife in 1900. A death-index entry for Hattie Coy Allis points to the May 1, 1924 Brockport newspaper. [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm) [S39](https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8)
+
+Own obituary: **candidate**.
+
+- [Indexed Brockport death notice](https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8): Name, place and date fit; original article and its identity evidence have not been examined.
+
+Next records: Read Brockport Republic, May 1, 1924, p. 5 col. 3.
+
+### Oliver J. Allis
+
+Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S42](https://upload.wikimedia.org/wikipedia/commons/a/a8/History_of_Clarendon_from_1810_to_1888%3B_%28IA_historyofclarend00copel%29.pdf#page=141)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -35,4 +60,4 @@ Source note: cited census and cemetery text is a published transcription unless 
 - [Branch index](../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../SKILL.md): findings not promoted to this tree.

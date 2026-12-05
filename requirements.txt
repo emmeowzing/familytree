@@ -1,2 +1,4 @@
 matplotlib==3.10.8
 networkx==3.5
+attrs==26.1.0
+cattrs==26.2.1

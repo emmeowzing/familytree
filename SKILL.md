@@ -1,3 +1,34 @@
+---
+name: kinship
+description: Research and maintain this sourced family-history archive, its individual timelines, obituary evidence and diagrams.
+---
+
+# Kinship research and maintenance
+
+Use this existing checkout to investigate historical lives. Begin with
+`python -m scripts.research inventory`, then inspect each person's entry in
+[`research/people.json`](research/people.json). The
+[research workflow](docs/research.md) documents searches, reviewed event updates
+and regeneration. The [archive catalog](research/archives.md) records actual
+access limits and title coverage.
+
+Keep every person independent of a shared household folder. Follow cited
+relationships recursively, retain unresolved identities separately, and check
+name, dates, locality and relatives before merging records. Cite the original
+page where available; label indexes, transcriptions and family reports accurately.
+Never fill a lineage gap using an unrelated older namesake.
+
+Use free archives. Reading this skill does not authorize purchases, subscriptions,
+accounts, messages to repositories, or publication of private family material.
+Maintain approved name-only living-person records; exclude current addresses,
+contact details and sensitive personal history. Store obituary URLs and concise
+paraphrases with identity assessments, not copied articles or unlicensed photos.
+
+Update `family.json`, `timelines.json`, `research/people.json` and the relevant
+source register together. Per-person obituary sections and research indexes are
+generated; edit their structured inputs. Preserve source disagreements and
+incomplete search receipts. See the commands in [the README](README.md).
+
 # Open research questions
 
 Evidence below is not encoded as a relationship or as a fact on a person’s page until its status changes.
@@ -24,7 +55,7 @@ The 1940 original (S14) directly identifies Earl’s parents. The older lead con
 
 ## Fackler–Allis research
 
-The family’s German-origin recollection belongs to the maternal grandmother’s side. S09 and S12 anchor her parents, John and Pearl; they do not prove German origin or which earlier ancestor carried it. See the [country study](../studies/country-density/README.md). No attempt was made to locate or disclose a living relative’s current address.
+The family’s German-origin recollection belongs to the maternal grandmother’s side. S09 and S12 anchor her parents, John and Pearl; they do not prove German origin or which earlier ancestor carried it. See the [country study](studies/country-density/README.md). No attempt was made to locate or disclose a living relative’s current address.
 
 The Western District federal naturalization name index produced only Frank for exact Misso and no aligned John/Giovanni under Musso or Antina under Paolini in the visible results. This does not rule out county court naturalization, another district, derivative citizenship, or other variants.
 
@@ -59,4 +90,4 @@ For each identified person, follow the parents, children, siblings, spouses and 
 
 Marriage links two people without merging their identities. A divorce, if documented, ends the marriage relation without deleting that historical link or changing parentage. Only the directed ancestry layer would normally be expected to be acyclic; the whole kinship and association graph need not be. This is a distinction for reading evidence, not a graph-shape requirement.
 
-See the separate [Albion Fackler research cluster](../studies/fackler-leads/README.md) for the first pass.
+See the separate [Albion Fackler research cluster](studies/fackler-leads/README.md) for the first pass.

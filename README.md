@@ -1,94 +1,64 @@
-# Family history archive
+# Kinship
 
-Two browsable branch trees join through Emma Doyle in the kinship graph. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.
+A sourced family-history archive with individual timelines, obituary evidence and readable household diagrams. The maternal Misso-Paolini and Fackler-Allis branches and paternal Doyle and Barry branches connect through Emma Doyle. Unconfirmed identities remain explicit research leads.
+
+## Contents
+
+- [Quick start](#quick-start)
+- [Family tree](#family-tree)
+- [Life and work](#life-and-work)
+- [Branches and sources](#branches-and-sources)
+- [Maintain the archive](#maintain-the-archive)
+
+## Quick start
+
+Use Python 3.13 and Poetry. On macOS, `brew bundle` installs the native prerequisites.
+
+```sh
+poetry install --sync
+poetry run python -m scripts.research inventory
+poetry run python -m scripts.research render --check
+```
 
 ## Family tree
 
-[![Family tree: Emma Doyle at the top, with maternal and paternal branches](studies/kinship-network/kinship-network.png)](studies/kinship-network/kinship-network.svg)
+[![Three-generation family pedigree](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-network.png)](studies/kinship-network/kinship-network.svg)
 
-Select the image for the zoomable SVG. Each row is one generation.
+The overview shows parents and grandparents. [All household diagrams](plots/README.md) keep every linked relative at readable scale. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
 
-## Lifetimes by calendar year
+## Life and work
 
-[![Family lifetimes: vertical boxes on a calendar-year axis](studies/lifetimes/family-lifetimes.png)](studies/lifetimes/family-lifetimes.svg)
+[Every person's research and obituary status](research/README.md) links life summaries, individual profiles, sources and next records. A notice mentioning a relative is not that relative's own obituary. Searches and archive failures are retained in [bounded receipts](research/searches.jsonl).
 
-Scroll downward to go back in time. A dashed box is only the portion supported by available records. See the [timeline notes and sources](studies/lifetimes/README.md).
+[Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.
 
-## Start here
+## Branches and sources
 
 - [Maternal tree · Misso–Paolini and Fackler–Allis](trees/maternal-misso-paolini/README.md) · [chart PNG](plots/maternal-misso-paolini.png) · [chart SVG](plots/maternal-misso-paolini.svg)
 - [Paternal tree · Doyle](trees/paternal-doyle/README.md) · [chart PNG](plots/paternal-doyle.png) · [chart SVG](plots/paternal-doyle.svg)
 
 [Country birthplace study](studies/country-density/README.md) · [NetworkX kinship graph](studies/kinship-network/README.md) · [Press and land records](studies/press-and-land/README.md)
 
-[Source register](sources/README.md) · [Portraits](sources/photos.md) · [Historical addresses](sources/historical-addresses.csv) · [Evidence and open leads](leads/README.md) · [Structured family records](family.json) · [Machine-readable life timelines](timelines.json)
+[Source register](sources/README.md) | [Portraits](sources/photos.md) | [Historical addresses](sources/historical-addresses.csv) | [Evidence and research skill](SKILL.md) | [Directory index](docs/tree-index.md)
 
-## Directory structure
+## Maintain the archive
 
-From the repository root, run `tree -d --noreport trees`:
-
-```text
-trees
-├── maternal-misso-paolini
-│   ├── c1798-thomas-wells-allis-and-elizabeth
-│   │   └── c1825-james-c-allis-and-sarah-e-wheeler
-│   │       ├── clark-allis
-│   │       ├── ej-allis
-│   │       ├── oliver-j-allis-and-hettie-e-coy
-│   │       │   ├── c1886-clement-allis-and-c1890-ida-mead
-│   │       │   │   ├── albert-allis
-│   │       │   │   ├── arlene-allis
-│   │       │   │   ├── c1914-john-edward-fackler-and-1919-pearl-allis
-│   │       │   │   │   ├── bonnie-fackler-stremich
-│   │       │   │   │   ├── james-l-fackler
-│   │       │   │   │   ├── marguerite-fackler-churchill
-│   │       │   │   │   ├── mariea-fackler-draper
-│   │       │   │   │   └── phyllis-fackler-misso
-│   │       │   │   ├── edna-allis
-│   │       │   │   ├── erma-allis
-│   │       │   │   ├── gordon-allis
-│   │       │   │   ├── irvin-allis
-│   │       │   │   ├── morris-allis
-│   │       │   │   └── viola-allis
-│   │       │   ├── herbert-allis
-│   │       │   └── may-allis
-│   │       ├── ruth-allis
-│   │       └── seth-allis
-│   └── c1887-john-misso-and-c1900-antina-paolini
-│       ├── anna-bernice-misso-piazza
-│       ├── celeste-misso-rossi
-│       ├── irene-misso
-│       ├── john-misso-jr
-│       ├── mildred-misso-princiavelli
-│       ├── nelson-c-misso
-│       ├── norman-misso
-│       ├── otto-misso
-│       └── roger-l-misso
-│           └── patricia-ann-doyle
-└── paternal-doyle
-    └── c1886-john-m-doyle-and-c1894-frances-e-doyle
-        ├── 1926-earl-james-doyle
-        │   └── james-earl-doyle
-        ├── edward-doyle
-        ├── irene-doyle
-        ├── jay-doyle
-        ├── stanley-doyle
-        ├── thomas-doyle
-        └── william-doyle
-```
-
-## Regenerate
+Run the offline generators after reviewing source changes:
 
 ```sh
-python -m pip install -r requirements.txt
-python tools/render.py
-python tools/render_studies.py
-python tools/render_lifetimes.py
-python tools/index_readmes.py
-python tools/timelines.py
-python tools/validate.py
+poetry run python tools/render.py
+poetry run python tools/render_studies.py
+poetry run python tools/render_lifetimes.py
+poetry run python tools/render_fackler_leads.py
+poetry run python tools/index_readmes.py
+poetry run python tools/timelines.py
+poetry run python -m scripts.research render
+poetry run python tools/validate.py
+poetry run pytest
 ```
 
-To add a person, create the child folder and README, add a stable ID and cited relationship to family.json, append sourced events to timelines.json, and add only supported birthplace evidence to the study CSV, and regenerate and validate. Keep unverified parent hypotheses in leads and optionally add dashed edges in studies/network-overrides.json.
+[Research commands](docs/research.md) document inventory, query planning, bounded free searches, receipt recording and reviewed event updates. [The project skill](SKILL.md) preserves open questions, conflicting records and the recursive research workflow.
 
-Historical addresses are tied to their contemporary records; no present-day address or detailed profile for a living person is stored in the tree. Newspaper and memorial images are linked when redistribution rights are unclear. Census scans are the original pages, not redrawn proxies.
+Add stable IDs and cited relationships to `family.json`, events to `timelines.json`, and per-person obituary assessments to `research/people.json`. Regenerate navigation and charts. The folder tree groups households; the graph and research records keep people separate.
+
+Historical addresses belong to dated records. Current contact information and private living-person details are excluded. Original newspaper pages and memorial images are linked when redistribution rights are unclear.

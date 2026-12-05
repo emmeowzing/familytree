@@ -1,25 +1,21 @@
-"""Render the evidence graph as a top-down tree without changing relationships."""
-from collections import defaultdict, deque
-from itertools import combinations
-import json
-import shlex
-import subprocess
-import textwrap
+"""
+Render a compact pedigree while retaining the complete relationship graph.
 
+The overview deliberately ends at grandparents. Household pages preserve the
+remaining people at readable scale; GraphML remains the full evidence model.
+"""
+
+import logging
+import textwrap
+from collections import defaultdict, deque
+
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+from plot_labels import check_labels, save_figure
 
 ROOT = "tree-proband"
 LEFT = "maternal-link"
 RIGHT = "doyle-start"
-
-
-def _quote(value):
-    return json.dumps(value, ensure_ascii=False)
-
-
-def _graphviz(source, kind):
-    return subprocess.check_output(
-        ["dot", f"-T{kind}"], input=source.encode("utf-8")
-    )
 
 
 def _generations(graph, generation_links):
@@ -45,122 +41,73 @@ def _generations(graph, generation_links):
 
 
 def render_kinship_tree(graph, destination, generation_links):
-    # The vertical coordinate follows parentage, not graph-distance. A couple
-    # and its household dot share a generation; only parentage advances it.
-    depth = _generations(graph, generation_links)
-    order = {ROOT: 0, LEFT: 1, RIGHT: 2}
-    def key(node):
-        n = graph.nodes[node]
-        return (depth[node], order.get(node, 3), n["branch"], n["label"], node)
-    ordered = sorted(graph, key=key)
-    lines = [
-        'digraph Kinship {',
-        'graph [rankdir=TB, ordering=out, nodesep=0.18, ranksep="3.15 equally", pad=0.30,',
-        '       splines=polyline, outputorder=edgesfirst, bgcolor="#F7F9FC",',
-        '       label="Solid: documented   ·   Dashed: family-reported or provisional   ·   Violet: spouse link   ·   Small blue dot: household",',
-        '       labelloc=b, labeljust=l, fontname="DejaVu Sans", fontsize=12, fontcolor="#3E5269"];',
-        'node [shape=box, style="rounded,filled", margin="0.15,0.09",',
-        '      fontname="DejaVu Sans", fontsize=12, fontcolor="#182C44", penwidth=1.15];',
-        'edge [arrowhead=none, color="#687E95", penwidth=1.25];',
-    ]
-    colors = {
-        'documented': ('#E8F4EF', '#6DAD98'),
-        'family-reported': ('#FFF3DB', '#C79A4D'),
-        'unresolved': ('#EDF1F6', '#98AAC0'),
-    }
-    for node in ordered:
-        data = graph.nodes[node]
-        node_id = _quote(node)
-        if data["status"] == "junction":
-            lines.append(f'{node_id} [shape=point, width=0.11, height=0.11, color="#4F6E8C", fillcolor="#4F6E8C", label=""];')
-        elif node == ROOT:
-            lines.append(f'{node_id} [label={_quote(data["label"])}, fontsize=18, fillcolor="#1C415D", color="#1C415D", fontcolor=white, width=1.40];')
-        else:
-            fill, border = colors[data["status"]]
-            branch_hint = {LEFT: "Maternal branch", RIGHT: "Paternal branch"}.get(node)
-            wrapped = "\n".join(textwrap.wrap(data["label"], width=17, break_long_words=False, break_on_hyphens=False))
-            if branch_hint:
-                wrapped += "\n" + branch_hint
-            lines.append(f'{node_id} [label={_quote(wrapped)}, fillcolor="{fill}", color="{border}"];')
-    def draw_edge(a, b, cross=False):
-        evidence = graph[a][b]
-        options = []
-        if evidence["kind"] == "spouse":
-            options += ['color="#875AB5"', "penwidth=1.6"]
-        if evidence["status"] != "documented":
-            options.append("style=dashed")
-        if cross:
-            options += ["constraint=false", "weight=0"]
-        lines.append(f'{_quote(a)} -> {_quote(b)} [{", ".join(options)}];')
-    relations = [tuple(sorted((a,b), key=key)) for a,b in graph.edges]
-    for a,b in sorted(relations, key=lambda edge: (key(edge[0]), key(edge[1]))):
-        draw_edge(a,b,cross=(depth[a]==depth[b]))
-    # A hidden divider keeps maternal and paternal nodes on their own side
-    # even on rows where only one branch has surviving evidence.
-    levels = defaultdict(list)
-    for node in ordered:
-        levels[depth[node]].append(node)
-    ancestors_of = defaultdict(list)
-    for younger, older, offset in generation_links:
-        if offset:
-            ancestors_of[younger].append(older)
-    dividers = {0: ROOT}
-    for level, nodes in levels.items():
-        if not level:
-            continue
-        divider = dividers[level] = f"layout-divider-{level}"
-        left = [n for n in nodes if graph.nodes[n]["branch"] == "maternal-misso-paolini"]
-        right = [n for n in nodes if graph.nodes[n]["branch"] == "paternal-doyle"]
-        assert len(left) + len(right) == len(nodes), nodes
-        def household_key(node):
-            if graph.nodes[node]["status"] == "junction":
-                return (node, "", node)
-            incident = [
-                k for k, evidence in graph[node].items()
-                if graph.nodes[k]["status"] == "junction" and evidence["kind"] == "household"
-            ]
-            family = ancestors_of[node] or incident
-            return (min(family, default=node), graph.nodes[node]["label"], node)
-        row = sorted(left, key=household_key) + [divider] + sorted(right, key=household_key)
-        lines.append(f'{_quote(divider)} [shape=point, width=0.02, label="", style=invis, group="divider"];')
-        lines.append("{ rank=same; " + "; ".join(map(_quote, row)) + "; }")
-        for a,b in zip(row,row[1:]):
-            lines.append(f'{_quote(a)} -> {_quote(b)} [style=invis, weight=150];')
-        lines.append(f'{_quote(dividers[level-1])} -> {_quote(divider)} [style=invis, weight=200];')
-    lines.append("}")
-    dot = "\n".join(lines) + "\n"
+    """
+    Save a three-generation view after validating all generation constraints.
 
-    bounds = {}
-    for line in _graphviz(dot, "plain").decode().splitlines():
-        if line.startswith("node "):
-            _, key, x, y, w, h, *_ = shlex.split(line)
-            bounds[key] = tuple(map(float, (x,y,w,h)))
-    assert set(bounds) == set(graph) | (set(dividers.values()) - {ROOT})
-    for node in graph:
-        if node == ROOT:
-            continue
-        x = bounds[node][0]
-        pivot_x = bounds[dividers[depth[node]]][0]
-        is_maternal = graph.nodes[node]["branch"] == "maternal-misso-paolini"
-        assert (x < pivot_x if is_maternal else x > pivot_x), node
-    bounds = {key: box for key, box in bounds.items() if key in graph}
-    assert bounds[LEFT][0] < bounds[ROOT][0] < bounds[RIGHT][0], bounds
-    row_y = []
-    for nodes in levels.values():
-        ys = [bounds[n][1] for n in nodes]
-        assert max(ys) - min(ys) < 1e-3, nodes
-        row_y.append(ys[0])
-    assert all(y > next_y for y,next_y in zip(row_y, row_y[1:]))
-    for younger, older, delta in generation_links:
-        assert depth[older] - depth[younger] == delta
-        if delta:
-            assert bounds[younger][1] > bounds[older][1], (younger, older)
-    for (a,(x,y,w,h)), (b,(u,v,s,t)) in combinations(bounds.items(),2):
-        assert (abs(x-u) >= (w+s)/2 - 1e-3 or abs(y-v) >= (h+t)/2 - 1e-3), (a,b)
-    for kind in ("png", "svg"):
-        target = destination / f"kinship-network.{kind}"
-        output = _graphviz(dot, kind)
-        if kind == "svg":
-            output = ("\n".join(line.rstrip() for line in output.decode().splitlines()) + "\n").encode()
-        target.write_bytes(output)
-    print(f"{len(bounds)} positioned nodes, one aligned row per generation, no overlapping labels")
+    Args:
+        graph: Full NetworkX evidence graph, preserved without mutation.
+        destination: Existing output directory.
+        generation_links: Younger/older IDs and generation offsets.
+
+    Returns:
+        None: Writes PNG and SVG companions.
+    """
+    depth = _generations(graph, generation_links)
+    positions = {
+        ROOT: (5, 0.8),
+        LEFT: (2.5, 2.5),
+        RIGHT: (7.5, 2.5),
+        "roger": (1.25, 4.4),
+        "grandmother-link": (3.75, 4.4),
+        "earl-james-doyle": (6.25, 4.4),
+        "janet-barry": (8.75, 4.4),
+    }
+    ancestors = {ROOT}
+    frontier = {ROOT}
+    for _ in range(2):
+        frontier = {older for younger, older, delta in generation_links if younger in frontier and delta == 1}
+        ancestors.update(frontier)
+    assert set(positions) == ancestors
+    fig, ax = plt.subplots(figsize=(11, 6.7), facecolor="#F7F9FC")
+    ax.set(xlim=(-0.1, 10.1), ylim=(5.2, -0.1))
+    ax.axis("off")
+    # Draw edges first so parentage ends beneath the corresponding person card.
+    for a, b, edge in graph.subgraph(positions).edges(data=True):
+        x, y = positions[a]
+        u, v = positions[b]
+        color = "#875AB5" if edge["kind"] == "spouse" else "#73879B"
+        ax.plot([x, u], [y, v], color=color, linewidth=1.6, linestyle="-" if edge["status"] == "documented" else "--", zorder=1)
+    for key, (x, y) in positions.items():
+        data = graph.nodes[key]
+        color = "#227D6A" if data["branch"] == "maternal-misso-paolini" else "#4668A2"
+        if key == ROOT:
+            color = "#665987"
+        ax.add_patch(
+            FancyBboxPatch(
+                (x - 1.12, y - 0.43),
+                2.24,
+                0.86,
+                boxstyle="round,pad=0.03,rounding_size=.08",
+                facecolor="#FFFFFF",
+                edgecolor=color,
+                zorder=2,
+            )
+        )
+        label = textwrap.fill(data["label"], 20, break_long_words=False)
+        ax.text(x, y, label, ha="center", va="center", color=color, fontsize=11, weight="bold", zorder=3)
+    fig.text(0.055, 0.95, "Kinship", fontsize=24, weight="bold", color="#183049")
+    fig.text(0.055, 0.893, "How do the maternal and paternal branches connect through three generations?", fontsize=11, color="#41546A")
+    fig.text(0.055, 0.065, "Solid: sourced link   |   Dashed: family-reported link   |   Violet: spouse link", fontsize=10, color="#41546A")
+    fig.text(
+        0.055,
+        0.03,
+        "Overview: 7 people. All relatives and provisional ancestors remain in the household views and GraphML.",
+        fontsize=9,
+        color="#41546A",
+    )
+    fig.subplots_adjust(left=0.03, right=0.97, top=0.84, bottom=0.12)
+    check_labels(fig)
+    for ext in ("png", "svg"):
+        save_figure(fig, destination / f"kinship-network.{ext}")
+    plt.close(fig)
+    logging.info("Rendered 7-person overview; validated %d full-graph generation positions", len(depth))

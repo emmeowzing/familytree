@@ -2,6 +2,21 @@
 
 The [census transcription](https://orleans.nygenweb.net/census/cl1875a.htm) (S18) places this child in the James C. Allis & Sarah E. Wheeler household, age 22, born in the United States. This entry does not infer a death date or spouse.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Ruth Allis
+
+1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
+
+Own obituary: **not-located**.
+
+
+Next records: Read the October 4, 1883 Brockport marriage notice for Ruth E. Allis and Herbert A. French; verify parentage.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -22,4 +37,4 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1875a.htm) (S18
 - [Branch index](../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../SKILL.md): findings not promoted to this tree.

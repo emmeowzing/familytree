@@ -2,6 +2,21 @@
 
 The [census transcription](https://orleans.nygenweb.net/census/ba1930a.htm) (S16) places this child in the Clement Coy Allis & Ida Pearl Mead household, age 20, born in the United States. This entry does not infer a death date or spouse.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Albert Allis
+
+1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -22,6 +37,6 @@ The [census transcription](https://orleans.nygenweb.net/census/ba1930a.htm) (S16
 - [Branch index](../../../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../../../SKILL.md): findings not promoted to this tree.
 - [Original West Barre census sheet 1A, household begins](../../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0702.jpg).
 - [Original West Barre census sheet 1B, family continues](../../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0703.jpg).

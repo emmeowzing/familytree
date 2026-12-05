@@ -4,6 +4,21 @@ The owner confirmed Earl as her paternal grandfather. The [Mount Albion Cemetery
 
 The 1940 census (S14, line 27) lists Earl, age 13, as John and Frances’s son. His stated age agrees with the burial dates. In the 1950 census (S05, lines 3–4), a likely Earl J. was the New York-born farm helper, age 22, in Albion. That age is one year less than the age implied by his burial date; his household pairing with Kathleen A. is not used to assert a marriage or identify the next generation.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Earl James Doyle
+
+World War II Army veteran, buried at Mount Albion in 1999. A likely 1950 census entry records farm work; the age discrepancy remains qualified. [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg) [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm) [S14](https://catalog.archives.gov/id/133758767)
+
+Own obituary: **not-located**.
+
+
+Next records: Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -29,6 +44,6 @@ The 1940 census (S14, line 27) lists Earl, age 13, as John and Frances’s son. 
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.
 - [Original 1950 census scan of likely Earl J. (age discrepancy noted)](../../../../sources/nara-1950-ny-orleans-37-6-earl-doyle.jpg).
 - [Original 1940 census page listing Earl as son of John and Frances](../../../../sources/nara-1940-ny-orleans-37-4-doyle.jpg).

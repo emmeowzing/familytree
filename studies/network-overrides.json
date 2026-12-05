@@ -69,6 +69,16 @@
         "ida-mead",
         "Ida Pearl Mead"
       ]
+    ],
+    "barry-lewis": [
+      [
+        "ivan-barry",
+        "Ivan Barry"
+      ],
+      [
+        "pauline-lewis",
+        "Pauline Lewis"
+      ]
     ]
   },
   "candidate_nodes": [
@@ -109,13 +119,13 @@
     },
     {
       "a": "elijah-allis",
-      "b": "thomas-allis-household",
+      "b": "thomas-allis",
       "kind": "possible parent of Thomas",
       "status": "unresolved"
     },
     {
       "a": "lydia-warren",
-      "b": "thomas-allis-household",
+      "b": "thomas-allis",
       "kind": "possible parent of Thomas",
       "status": "unresolved"
     },
@@ -130,6 +140,24 @@
       "b": "tree-proband",
       "kind": "parent-child",
       "status": "family-reported"
+    },
+    {
+      "a": "earl-james-doyle",
+      "b": "janet-barry",
+      "kind": "spouse",
+      "status": "documented",
+      "sources": [
+        "S38"
+      ]
+    },
+    {
+      "a": "janet-barry",
+      "b": "doyle-start",
+      "kind": "parent-child",
+      "status": "documented",
+      "sources": [
+        "S38"
+      ]
     }
   ],
   "relationship_nodes": [
@@ -139,5 +167,11 @@
       "branch": "both",
       "status": "family-reported"
     }
-  ]
+  ],
+  "lineage_person": {
+    "james-allis-household": "james-allis",
+    "oliver-allis-household": "oliver-allis",
+    "clement-allis-household": "clement-allis",
+    "fackler-allis": "pearl-allis"
+  }
 }

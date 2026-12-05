@@ -2,6 +2,22 @@
 
 S04 gives April 12, 1927 in Medina and November 7, 2020, identifies her parents, and names her spouse Joseph Piazza. The obituary and memorial photos are linked in S04.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Anna Bernice Misso Piazza
+
+Born in Medina in 1927; married Joseph Piazza in 1946 and raised her family in Brooklyn. Died in 2020. [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+
+Own obituary: **matched**.
+
+- [Anna Bernice Piazza obituary](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419): Maiden name, parents John and Antina, Medina birth and siblings agree.
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -25,6 +41,6 @@ S04 gives April 12, 1927 in Medina and November 7, 2020, identifies her parents,
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.
 - [Original 1940 census sheet 5B, Misso household](../../../../sources/nara-1940-ny-orleans-37-27-misso.jpg).
 - [Original portrait link and identity notes](../../../../sources/photos.md).

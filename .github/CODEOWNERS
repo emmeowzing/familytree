@@ -1,0 +1,19 @@
+# Review contact for maintained archive data, generators and research tooling.
+/.github/ @emmeowzing
+/scripts/ @emmeowzing
+/tests/ @emmeowzing
+/tools/ @emmeowzing
+/research/ @emmeowzing
+/docs/ @emmeowzing
+/trees/ @emmeowzing
+/plots/ @emmeowzing
+/studies/ @emmeowzing
+/sources/ @emmeowzing
+/*.json @emmeowzing
+/*.md @emmeowzing
+/Brewfile @emmeowzing
+/pyproject.toml @emmeowzing
+/poetry.lock @emmeowzing
+/requirements.txt @emmeowzing
+/.pre-commit-config.yaml @emmeowzing
+/.gitignore @emmeowzing

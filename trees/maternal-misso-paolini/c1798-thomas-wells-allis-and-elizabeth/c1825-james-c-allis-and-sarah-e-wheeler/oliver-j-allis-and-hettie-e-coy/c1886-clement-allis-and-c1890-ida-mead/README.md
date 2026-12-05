@@ -4,6 +4,30 @@ The [1930 federal census transcription](https://orleans.nygenweb.net/census/ba19
 
 Source note: cited census and cemetery text is a published transcription unless an original image is separately attached.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Clement Coy Allis
+
+Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S21](https://orleans.nygenweb.net/census/cl1915a.htm) [S23](https://health.data.ny.gov/resource/vafa-pf2s.json?decedent_ln=ALLIS&decedent_fn=CLEMENT) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+
+Own obituary: **not-located**.
+
+
+Next records: Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet.
+
+### Ida Pearl Mead
+
+Married Clement in 1906 and raised the Allis household in Clarendon and Barre. Her 1930 return gives Ohio birth; her parents remain unnamed. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S21](https://orleans.nygenweb.net/census/cl1915a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) [S26](https://archive.org/details/New_York_State_Death_Index_1954/page/n20/mode/1up)
+
+Own obituary: **not-located**.
+
+
+Next records: Search Albion/Medina papers December 10-24, 1954; obtain the 1906 marriage or death record to identify parents.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -49,6 +73,6 @@ Source note: cited census and cemetery text is a published transcription unless 
 - [Branch index](../../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../../SKILL.md): findings not promoted to this tree.
 - [Original West Barre census sheet 1A, household begins](../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0702.jpg).
 - [Original West Barre census sheet 1B, family continues](../../../../../../sources/nara-1930-ny-orleans-37-9-allis-0703.jpg).

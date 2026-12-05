@@ -6,6 +6,30 @@ Frances was selected for the supplemental questions on line 7 in 1950. Her fathe
 
 Jay’s [2004 death notice](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) ties Earl, William, Stanley, Edward, Thomas and Irene to the sibling group. [John’s memorial](https://peoplelegacy.com/john_martin_doyle-2S0B7Q) gives the fuller name John Martin Doyle and records 1886–1968 and the same Mount Albion plot identifier as Earl and Stanley; it is a memorial transcription, not his birth certificate.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Frances E. Doyle
+
+Raised the Doyle household in Albion. The 1950 supplement reports an English-born father and U.S.-born mother; their names remain unknown. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+### John M. Doyle
+
+Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -43,6 +67,6 @@ Jay’s [2004 death notice](https://westsidenewsny.com/pastarchives/OldSite/west
 - [Branch index](../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../SKILL.md): findings not promoted to this tree.
 - [Original 1940 census page listing Earl as son of John and Frances](../../../sources/nara-1940-ny-orleans-37-4-doyle.jpg).
 - [Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances](../../../sources/nara-1950-ny-orleans-37-6-john-doyle.jpg).

@@ -2,6 +2,22 @@
 
 [Obituary and portrait](https://www.newcomerrochester.com/obituaries/bonnie-stremich). Born December 28, 1950 in Medina, after the census visit; died October 15, 2026. The obituary gives the mother’s maiden surname.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Bonnie Fackler Stremich
+
+Medina High School graduate who worked as a certified nursing assistant for 46 years in Brockport and Spencerport. Died in October 2026. [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich)
+
+Own obituary: **matched**.
+
+- [Bonnie Stremich obituary](https://www.newcomerrochester.com/obituaries/bonnie-stremich): Parents John and Pearl and sibling cluster agree.
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -13,6 +29,7 @@
 | --- | --- | --- |
 | 1950-12-28 | Born in Medina. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich); [John Fackler](../README.md), [Pearl Allis](../README.md) |
 | 2026-10-15 | Died at age 75. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) |
+| Date not stated | Worked as a certified nursing assistant for 46 years in Brockport and Spencerport. | [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->
@@ -23,5 +40,5 @@
 - [Branch index](../../../../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../../../../SKILL.md): findings not promoted to this tree.
 - [Original portrait link and identity notes](../../../../../../../../sources/photos.md).

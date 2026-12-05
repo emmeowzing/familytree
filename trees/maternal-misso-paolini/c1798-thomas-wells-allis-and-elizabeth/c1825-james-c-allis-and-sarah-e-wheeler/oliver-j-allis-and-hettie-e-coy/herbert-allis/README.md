@@ -2,6 +2,21 @@
 
 The [census transcription](https://orleans.nygenweb.net/census/cl1900a.htm) (S17) places this child in the Oliver J. Allis & Hettie E. Coy household, age 15, born in the United States. This entry does not infer a death date or spouse.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Herbert Coy Allis
+
+1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S17](https://orleans.nygenweb.net/census/cl1900a.htm)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -22,4 +37,4 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1900a.htm) (S17
 - [Branch index](../../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../../SKILL.md): findings not promoted to this tree.

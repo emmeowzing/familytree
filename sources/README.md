@@ -12,7 +12,7 @@
 
 No military portrait or photo of John or Antina has been authenticated. Private family photos should be supplied with permission and a caption identifying their subjects and approximate date. Where redistributing a scan or portrait is not clearly permitted, the archive records a link rather than a copy.
 
-[Historical address register](historical-addresses.csv) · [Death-index extract](death-index-extract.csv) · [Research log and unresolved leads](../leads/README.md)
+[Historical address register](historical-addresses.csv) · [Death-index extract](death-index-extract.csv) · [Research log and unresolved leads](../SKILL.md)
 
 ## Doyle and Fackler–Allis records
 
@@ -54,3 +54,16 @@ No military portrait or photo of John or Antina has been authenticated. Private 
 
 
 [Photographs of identified people](photos.md) · [Checksums for downloaded record images](checksums.sha256)
+
+## Continued life and newspaper research
+
+| ID | Record | What is preserved |
+| --- | --- | --- |
+| S38 | [Janet Barry Doyle Wooldridge obituary](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge) | Body gives January 16, 1935 birth and August 1, 2021 death, parents Ivan Barry and Pauline Lewis, work as a nurse's aide, and first husband Earl. Heading conflicts with the body. Citation and short paraphrase only. |
+| S39 | [Brockport Republic death index, 1856-1925](https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf#page=8) | Index locators for James C. Allis, May 3, 1888, p. 2 col. 3 and p. 3 col. 5; Hattie Coy Allis, May 1, 1924, p. 5 col. 3. Original notices not yet examined. |
+| S40 | [Clark E. Allis biography, Political Graveyard](https://politicalgraveyard.com/bio/allensworth-allis.html) | Secondary biography identifies parents James Clement Allis and Sarah Elizabeth Wheeler, fruit growing, banking, and 1912/1922 candidacies. Original election and newspaper records remain to be checked. |
+| S41 | [Rochester men's vertical-file index](https://roccitylibrary.org/wp-content/uploads/mens_names_index.pdf#page=10) | Two Jay E. Allis fruit-grower clipping entries, Democrat and Chronicle, July 2, 1939, scrapbook p. 12, RVF Bio Men V.5. Identity with E. J. Allis remains provisional; clipping text not examined. |
+| S42 | [History of Clarendon, printed p. 125](https://upload.wikimedia.org/wikipedia/commons/a/a8/History_of_Clarendon_from_1810_to_1888%3B_%28IA_historyofclarend00copel%29.pdf#page=141) | Contemporary local history describes Oliver Allis occupying the former Samuel Coy property on Byron Road. Name/place fit; exact household identity still requires corroboration. |
+| S43 | [Genoa Tribune, March 8, 1912, fifth PDF page, col. 3](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5) | Original page image inspected. Local-news paragraph reports Clark Allis monitoring Medina peach-crop damage after severe weather. Link retained; no modern image alterations. |
+| S44 | [Orleans County Historian on the 1912 fruit-growers convention](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/) | Catherine Cooper, August 16, 2023: identifies Clark Allis as association president and describes the orchard tour. Secondary historical account. |
+| S45 | [Otto Misso obituary, Medina Journal-Register, August 29, 1974, p. 3 col. 2](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3) | Original page image inspected. Parents John and Antina, Medina birth on September 27, 1923, and sibling names agree with S24 and the household evidence. Reports death the previous day, Harrison Radiator employment, World War II veteran status and planned Holy Sepulchre burial in Cheektowaga. Service and burial registers remain unchecked. |

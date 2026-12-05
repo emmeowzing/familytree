@@ -2,6 +2,22 @@
 
 [Obituary and portrait](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler). Born August 12, 1953 in Albion; died March 28, 2020. The obituary body identifies his parents; disregard the inconsistent template birth heading.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### James L. Fackler
+
+Orleans County dispatcher, farmer, and collector of Massey Harris tractors; attended Trinity Lutheran Church. Lived in the Albion area throughout his life. [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler)
+
+Own obituary: **matched**.
+
+- [James L. Fackler obituary](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler): Parents John and Pearl and sibling cluster agree; birth comes from body, not template heading.
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -13,6 +29,8 @@
 | --- | --- | --- |
 | 1953-08-12 | Born in Albion. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler); [John Fackler](../README.md), [Pearl Allis](../README.md) |
 | 2020-03-28 | Died at age 66 in Medina. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |
+| Date not stated | Worked as an Orleans County dispatcher and operated a 60-acre farm. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |
+| Date not stated | Collected Massey Harris tractors and attended Trinity Lutheran Church. | [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->
@@ -23,5 +41,5 @@
 - [Branch index](../../../../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../../../../SKILL.md): findings not promoted to this tree.
 - [Original portrait link and identity notes](../../../../../../../../sources/photos.md).

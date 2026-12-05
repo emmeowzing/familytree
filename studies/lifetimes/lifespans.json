@@ -53,12 +53,14 @@
   "otto": {
     "sources": [
       "S24",
-      "S13"
+      "S13",
+      "S45"
     ],
     "birth_year": 1923,
     "observed_years": [
       1940
-    ]
+    ],
+    "death_year": 1974
   },
   "irene": {
     "sources": [
@@ -499,14 +501,16 @@
   },
   "clark-allis": {
     "sources": [
-      "S18"
+      "S18",
+      "S43"
     ],
     "birth_year": 1866,
     "observed_years": [
-      1875
+      1875,
+      1912
     ],
     "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "note": "The 1912 newspaper names Clark Allis of Medina; the identity match remains qualified in the timeline."
   },
   "herbert-allis": {
     "sources": [
@@ -617,5 +621,24 @@
     ],
     "estimated_birth": true,
     "note": "Birth year estimated from reported age."
+  },
+  "janet-barry": {
+    "birth_year": 1935,
+    "death_year": 2021,
+    "sources": [
+      "S38"
+    ]
+  },
+  "ivan-barry": {
+    "observed_years": [],
+    "sources": [
+      "S38"
+    ]
+  },
+  "pauline-lewis": {
+    "observed_years": [],
+    "sources": [
+      "S38"
+    ]
   }
 }

@@ -1,0 +1,51 @@
+repos:
+  - repo: local
+    hooks:
+      - id: python-lint
+        name: Python lint
+        entry: poetry run ruff check scripts tests tools
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: python-format
+        name: Python format
+        entry: poetry run ruff format --check scripts tests tools
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: research-types
+        name: Research types
+        entry: poetry run mypy
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: research-docstrings
+        name: Research docstrings
+        entry: poetry run pydocstyle scripts
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: research-contracts
+        name: Research documentation contracts
+        entry: poetry run pydoclint scripts
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: research-tests
+        name: Research boundary tests
+        entry: poetry run pytest -q
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: archive-integrity
+        name: Archive links and graph integrity
+        entry: poetry run python tools/validate.py
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: research-freshness
+        name: Research output freshness
+        entry: poetry run python -m scripts.research render --check
+        language: system
+        pass_filenames: false
+        always_run: true

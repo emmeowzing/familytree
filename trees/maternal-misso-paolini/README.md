@@ -8,5 +8,5 @@
 ## Records and research
 
 - [Source register](../../sources/README.md): originals, citations and image rights.
-- [Open leads](../../leads/README.md): competing identities and next evidence.
-- [Matplotlib overview](../../plots/maternal-misso-paolini.png): generations and evidence status.
+- [Open leads](../../SKILL.md): competing identities and next evidence.
+- [Household diagrams](../../plots/README.md): complete numbered pages and evidence status.

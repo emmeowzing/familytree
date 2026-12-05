@@ -2,6 +2,21 @@
 
 S14 lists Irene in the Doyle household. S08 identifies Jay’s deceased sister as Irene Brown.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Irene Doyle Brown
+
+1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay’s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established. [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) [S14](https://catalog.archives.gov/id/133758767)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -23,5 +38,5 @@ S14 lists Irene in the Doyle household. S08 identifies Jay’s deceased sister a
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.
 - [Original 1940 census page listing Earl as son of John and Frances](../../../../sources/nara-1940-ny-orleans-37-4-doyle.jpg).

@@ -1,0 +1,90 @@
+[
+  {
+    "stem": "family-lifetimes",
+    "branch": "Maternal",
+    "people": [
+      "thomas-allis",
+      "elizabeth-allis",
+      "james-allis",
+      "sarah-wheeler",
+      "ruth-allis",
+      "hettie-coy",
+      "oliver-allis",
+      "ej-allis",
+      "seth-allis",
+      "clark-allis",
+      "herbert-allis",
+      "clement-allis",
+      "john-misso",
+      "ida-mead",
+      "may-allis",
+      "antina-paolini"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-02",
+    "branch": "Maternal",
+    "people": [
+      "morris-allis",
+      "albert-allis",
+      "irvin-allis",
+      "gordon-allis",
+      "viola-allis",
+      "john-fackler",
+      "pearl-allis",
+      "erma-allis",
+      "arlene-allis",
+      "celeste",
+      "otto",
+      "irene",
+      "edna-allis",
+      "anna",
+      "mildred",
+      "norman"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-03",
+    "branch": "Maternal",
+    "people": [
+      "john-jr",
+      "nelson",
+      "marguerite",
+      "roger",
+      "mariea",
+      "bonnie",
+      "grandmother-link",
+      "james-f",
+      "maternal-link",
+      "elijah-allis",
+      "lydia-warren"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-04",
+    "branch": "Paternal",
+    "people": [
+      "john-m-doyle",
+      "frances-e-doyle",
+      "william-doyle",
+      "irene-doyle",
+      "stanley-doyle",
+      "edward-doyle",
+      "earl-james-doyle",
+      "thomas-doyle",
+      "jay-doyle",
+      "janet-barry",
+      "ivan-barry",
+      "doyle-start",
+      "pauline-lewis",
+      "frances-father"
+    ]
+  },
+  {
+    "stem": "family-lifetimes-05",
+    "branch": "Subject",
+    "people": [
+      "tree-proband"
+    ]
+  }
+]

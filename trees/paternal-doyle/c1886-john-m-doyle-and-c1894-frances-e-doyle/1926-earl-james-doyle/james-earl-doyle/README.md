@@ -2,6 +2,21 @@
 
 Family confirmation identifies James Earl Doyle as Earl James Doyle’s son. The 2018 obituary (S03) lists Jim Doyle alongside Roger’s daughter; it does not identify Jim’s parents. Current locations and other personal details are not included.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### James Earl Doyle
+
+Family-confirmed son of Earl and Janet. Only approved relationship information is retained. [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge)
+
+Own obituary: **restricted**.
+
+
+Next records: Resolve identity or obtain family-approved historical evidence before expanding this profile.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -12,6 +27,7 @@ Family confirmation identifies James Earl Doyle as Earl James Doyle’s son. The
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | Undated \* | Family confirmation identifies James Earl Doyle as Earl James Doyle’s son. | No living person’s date or location retained.; [Earl James Doyle](../README.md) |
+| 2021 \* | Named as son Jim Doyle in Janet's obituary. | [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge); Family identification connects Jim to James Earl Doyle; no private dates or address are added. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->
@@ -22,4 +38,4 @@ Family confirmation identifies James Earl Doyle as Earl James Doyle’s son. The
 - [Branch index](../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../SKILL.md): findings not promoted to this tree.

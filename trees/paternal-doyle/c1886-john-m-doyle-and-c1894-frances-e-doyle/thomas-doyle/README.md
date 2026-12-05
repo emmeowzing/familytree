@@ -2,6 +2,21 @@
 
 S14 and S06 list Thomas. S08 names him among Jay’s brothers. The handwriting of his middle initial in 1950 is not certain.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Thomas Doyle
+
+1940: Age 11, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) [S14](https://catalog.archives.gov/id/133758767)
+
+Own obituary: **not-located**.
+
+
+Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -24,5 +39,5 @@ S14 and S06 list Thomas. S08 names him among Jay’s brothers. The handwriting o
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.
 - [Original 1950 census, sheet 10, including supplemental parent-birthplace answers for Frances](../../../../sources/nara-1950-ny-orleans-37-6-john-doyle.jpg).

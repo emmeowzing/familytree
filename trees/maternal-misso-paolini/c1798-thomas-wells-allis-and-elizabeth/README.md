@@ -4,6 +4,30 @@ The [Hillside Cemetery transcription](https://orleans.nygenweb.net/cemeteries/hl
 
 Source note: cited census and cemetery text is a published transcription unless an original image is separately attached.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Elizabeth Allis
+
+Elizabeth Clements of Queensbury married Thomas in 1824. The compiled genealogy reports 1805-1888; her own obituary is not located. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
+
+Own obituary: **not-located**.
+
+
+Next records: Search Medina papers February 9-23, 1888, with Clements and Allis variants.
+
+### Thomas W. Allis
+
+Farmer and pioneer memoirist. Moved to Kendall in 1820, rebuilt after an 1826 house fire, and moved to Albion in 1860. His 1863 first-person account is the strongest life narrative retained. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
+
+Own obituary: **not-located**.
+
+
+Next records: Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -39,4 +63,4 @@ Source note: cited census and cemetery text is a published transcription unless 
 - [Branch index](../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../SKILL.md): findings not promoted to this tree.

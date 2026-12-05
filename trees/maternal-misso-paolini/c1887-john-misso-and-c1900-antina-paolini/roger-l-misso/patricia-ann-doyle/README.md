@@ -2,6 +2,21 @@
 
 Family confirmation identifies Patricia Ann Doyle as the daughter of Roger L. Misso and Phyllis Fackler Misso. Roger’s obituary (S03) lists her as Patti Doyle. Current locations and other personal details are not included.
 
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Patricia Ann Doyle
+
+Family-confirmed daughter of Roger and Phyllis. Only approved relationship information is retained. [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso)
+
+Own obituary: **restricted**.
+
+
+Next records: Resolve identity or obtain family-approved historical evidence before expanding this profile.
+
+<!-- RESEARCH_END -->
+
 <!-- LIFE_TIMELINES_START -->
 ## Life timeline
 
@@ -22,4 +37,4 @@ Family confirmation identifies Patricia Ann Doyle as the daughter of Roger L. Mi
 - [Branch index](../../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../../sources/historical-addresses.csv): date and record locator.
-- [Unverified leads](../../../../../leads/README.md): findings not promoted to this tree.
+- [Unverified leads](../../../../../SKILL.md): findings not promoted to this tree.
