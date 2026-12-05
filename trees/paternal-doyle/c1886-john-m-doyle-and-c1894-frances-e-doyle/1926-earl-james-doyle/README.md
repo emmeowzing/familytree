@@ -25,7 +25,7 @@ The 1940 census (S14, line 27) lists Earl, age 13, as John and Frances’s son. 
 ## Records and navigation
 
 - Parent level: [John M. Doyle & Frances E. Doyle](../README.md).
-- Child level: [Paternal starting point](paternal-starting-point/README.md) (Son of Earl · family-confirmed).
+- Child level: [James Early Doyle](james-early-doyle/README.md) (Son of Earl · family-confirmed).
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.

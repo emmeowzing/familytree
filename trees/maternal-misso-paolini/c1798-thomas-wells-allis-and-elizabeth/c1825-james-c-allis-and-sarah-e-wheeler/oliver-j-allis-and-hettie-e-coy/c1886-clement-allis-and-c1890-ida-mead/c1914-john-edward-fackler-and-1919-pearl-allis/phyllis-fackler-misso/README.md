@@ -1,4 +1,4 @@
-# Maternal grandmother
+# Phyllis Fackler Misso
 
 The original census and the obituaries of her deceased siblings document the connection to John Fackler and Pearl Allis. Her husband is [Roger L. Misso](../../../../../../c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/README.md). The shared descendant link is listed under Roger to keep the directory tree from duplicating a branch. Present-day details are not exported.
 
@@ -7,11 +7,11 @@ The original census and the obituaries of her deceased siblings document the con
 
 \* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
 
-### Maternal grandmother
+### Phyllis Fackler Misso
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| 1950 | Recorded in her parents’ farm household (living-person details omitted). | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Fackler](../README.md), [Pearl Allis](../README.md) |
+| 1950 | Recorded as Phyllis in her parents’ farm household. | [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg); [John Fackler](../README.md), [Pearl Allis](../README.md) |
 | 2018 | Identified in Roger’s obituary as his wife. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso); [Roger L. Misso](../../../../../../c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/README.md) |
 <!-- LIFE_TIMELINES_END -->
 

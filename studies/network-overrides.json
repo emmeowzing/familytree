@@ -135,7 +135,7 @@
   "relationship_nodes": [
     {
       "id": "tree-proband",
-      "label": "You · shared descendant",
+      "label": "Emma Doyle",
       "branch": "both",
       "status": "family-reported"
     }

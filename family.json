@@ -148,8 +148,8 @@
           "status": "documented",
           "records": [
             {
-              "path": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother/README.md",
-              "description": "Spouse link to the maternal grandmother’s separate Fackler–Allis household"
+              "path": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso/README.md",
+              "description": "Phyllis Fackler Misso’s separate Fackler–Allis household"
             },
             {
               "path": "sources/nara-1940-ny-orleans-37-27-misso.jpg",
@@ -163,9 +163,9 @@
         },
         {
           "id": "maternal-link",
-          "label": "Maternal link",
-          "detail": "Family-confirmed · private",
-          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/maternal-link",
+          "label": "Patricia Ann Doyle",
+          "detail": "Daughter of Roger and Phyllis",
+          "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle",
           "parent": "roger",
           "status": "family-reported"
         },
@@ -197,9 +197,9 @@
         },
         {
           "id": "grandmother-link",
-          "label": "Maternal grandmother",
-          "detail": "Relationship documented",
-          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother",
+          "label": "Phyllis Fackler Misso",
+          "detail": "Daughter of John and Pearl",
+          "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso",
           "parent": "fackler-allis",
           "status": "documented",
           "records": [
@@ -525,9 +525,9 @@
         },
         {
           "id": "doyle-start",
-          "label": "Paternal starting point",
+          "label": "James Early Doyle",
           "detail": "Son of Earl · family-confirmed",
-          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/paternal-starting-point",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-early-doyle",
           "parent": "earl-james-doyle",
           "status": "family-reported"
         },

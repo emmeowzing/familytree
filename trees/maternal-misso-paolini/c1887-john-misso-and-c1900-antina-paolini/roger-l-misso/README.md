@@ -15,7 +15,7 @@ S01 lists Roger L., age 10. S03 gives birth February 19, 1940 in Medina and deat
 | 1940-02-19 | Born in Medina. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso); [John Misso](../README.md), [Antina Paolini](../README.md) |
 | 1950 | Age 10 at the family’s South Main Street address. | [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) |
 | 1959–1963 | Served in the U.S. Marine Corps. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) |
-| c. 1962 \* | Married; his obituary records a 56-year marriage. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso); Year is calculated from stated duration, not a marriage record.; [Maternal grandmother](../../c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother/README.md) |
+| c. 1962 \* | Married; his obituary records a 56-year marriage. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso); Year is calculated from stated duration, not a marriage record.; [Phyllis Fackler Misso](../../c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso/README.md) |
 | 2018-10-11 | Died at home in Albion; obituary records a burial service at St. Joseph’s Cemetery. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) |
 | Date not stated | Worked at Eastman Kodak. | [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) |
 <!-- LIFE_TIMELINES_END -->
@@ -25,11 +25,11 @@ S01 lists Roger L., age 10. S03 gives birth February 19, 1940 in Medina and deat
 ## Records and navigation
 
 - Parent level: [John Misso & Antina Paolini](../README.md).
-- Child level: [Maternal link](maternal-link/README.md) (Family-confirmed · private).
+- Child level: [Patricia Ann Doyle](patricia-ann-doyle/README.md) (Daughter of Roger and Phyllis).
 - [Branch index](../../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
 - [Unverified leads](../../../../leads/README.md): findings not promoted to this tree.
-- [Spouse link to the maternal grandmother’s separate Fackler–Allis household](../../c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother/README.md).
+- [Phyllis Fackler Misso’s separate Fackler–Allis household](../../c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso/README.md).
 - [Original 1940 census sheet 5B, Misso household](../../../../sources/nara-1940-ny-orleans-37-27-misso.jpg).
 - [Original portrait link and identity notes](../../../../sources/photos.md).

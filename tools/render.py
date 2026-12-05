@@ -65,7 +65,7 @@ for branch in data["branches"]:
     ax.axis("off")
     fig.text(.05,.955,branch["title"],size=19,weight="bold",color="#172841",va="top")
     fig.text(.05,.888,"Documented links are solid. Family-reported or unresolved links are dashed.",size=9,color="#526178",va="top")
-    fig.text(.05,.035,"Living people are represented only by relationship placeholders.",size=8,color="#526178")
+    fig.text(.05,.035,"Family-approved names are shown without added present-day details.",size=8,color="#526178")
     fig.subplots_adjust(left=.035,right=.965,top=.83,bottom=.10)
     for ext in ("png","svg"):
         figure_path=ROOT/"plots"/f"{branch['id']}.{ext}"

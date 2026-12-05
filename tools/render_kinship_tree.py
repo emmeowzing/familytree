@@ -55,7 +55,7 @@ def render_kinship_tree(graph, destination, generation_links):
     ordered = sorted(graph, key=key)
     lines = [
         'digraph Kinship {',
-        'graph [rankdir=TB, ordering=out, nodesep=0.18, ranksep=0.58, pad=0.30,',
+        'graph [rankdir=TB, ordering=out, nodesep=0.18, ranksep="3.15 equally", pad=0.30,',
         '       splines=polyline, outputorder=edgesfirst, bgcolor="#F7F9FC",',
         '       label="Solid: documented   ·   Dashed: family-reported or provisional   ·   Violet: spouse link   ·   Small blue dot: household",',
         '       labelloc=b, labeljust=l, fontname="DejaVu Sans", fontsize=12, fontcolor="#3E5269"];',
@@ -74,11 +74,13 @@ def render_kinship_tree(graph, destination, generation_links):
         if data["status"] == "junction":
             lines.append(f'{node_id} [shape=point, width=0.11, height=0.11, color="#4F6E8C", fillcolor="#4F6E8C", label=""];')
         elif node == ROOT:
-            lines.append(f'{node_id} [label="You", fontsize=18, fillcolor="#1C415D", color="#1C415D", fontcolor=white, width=1.40];')
+            lines.append(f'{node_id} [label={_quote(data["label"])}, fontsize=18, fillcolor="#1C415D", color="#1C415D", fontcolor=white, width=1.40];')
         else:
             fill, border = colors[data["status"]]
-            label = {LEFT: "Maternal branch", RIGHT: "Paternal branch"}.get(node, data["label"])
-            wrapped = "\n".join(textwrap.wrap(label, width=17, break_long_words=False, break_on_hyphens=False))
+            branch_hint = {LEFT: "Maternal branch", RIGHT: "Paternal branch"}.get(node)
+            wrapped = "\n".join(textwrap.wrap(data["label"], width=17, break_long_words=False, break_on_hyphens=False))
+            if branch_hint:
+                wrapped += "\n" + branch_hint
             lines.append(f'{node_id} [label={_quote(wrapped)}, fillcolor="{fill}", color="{border}"];')
     def draw_edge(a, b, cross=False):
         evidence = graph[a][b]

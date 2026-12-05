@@ -1,6 +1,12 @@
 # Family history archive
 
-Two browsable branch trees join through the shared descendant in the kinship graph. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.
+Two browsable branch trees join through Emma Doyle in the kinship graph. The maternal branch includes the Misso–Paolini and Fackler–Allis lines; the paternal branch follows the Doyle household. Older linked people may be supported by published transcriptions rather than an original image. “Earliest” means the earliest generation the evidence can connect, not the date the modern digital scan was published. No unlinked older person is inserted to fill a gap.
+
+## Family tree
+
+[![Family tree: Emma Doyle at the top, with maternal and paternal branches](studies/kinship-network/kinship-network.png)](studies/kinship-network/kinship-network.svg)
+
+Select the image for the zoomable SVG. Each row is one generation.
 
 ## Start here
 
@@ -31,7 +37,7 @@ trees
 │   │       │   │   │   ├── james-l-fackler
 │   │       │   │   │   ├── marguerite-fackler-churchill
 │   │       │   │   │   ├── mariea-fackler-draper
-│   │       │   │   │   └── maternal-grandmother
+│   │       │   │   │   └── phyllis-fackler-misso
 │   │       │   │   ├── edna-allis
 │   │       │   │   ├── erma-allis
 │   │       │   │   ├── gordon-allis
@@ -52,11 +58,11 @@ trees
 │       ├── norman-misso
 │       ├── otto-misso
 │       └── roger-l-misso
-│           └── maternal-link
+│           └── patricia-ann-doyle
 └── paternal-doyle
     └── c1886-john-m-doyle-and-c1894-frances-e-doyle
         ├── 1926-earl-james-doyle
-        │   └── paternal-starting-point
+        │   └── james-early-doyle
         ├── edward-doyle
         ├── irene-doyle
         ├── jay-doyle

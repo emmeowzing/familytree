@@ -880,7 +880,7 @@
   "grandmother-link": [
     {
       "date": "1950",
-      "event": "Recorded in her parents’ farm household (living-person details omitted).",
+      "event": "Recorded as Phyllis in her parents’ farm household.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -905,12 +905,12 @@
   "maternal-link": [
     {
       "date": "Undated",
-      "event": "Owner confirms the maternal descent through Roger.",
+      "event": "Family confirmation identifies Patricia Ann Doyle as the daughter of Roger and Phyllis.",
       "status": "family-reported",
       "sources": [
         "S03"
       ],
-      "basis": "Personal details suppressed.",
+      "basis": "Roger’s obituary identifies her as Patti Doyle.",
       "related": [
         "roger",
         "grandmother-link"
@@ -920,7 +920,7 @@
   "doyle-start": [
     {
       "date": "Undated",
-      "event": "Owner confirms he was Earl’s son.",
+      "event": "Family confirmation identifies James Early Doyle as Earl James Doyle’s son.",
       "status": "family-reported",
       "sources": [],
       "basis": "No living person’s date or location retained.",

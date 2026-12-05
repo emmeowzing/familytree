@@ -2,7 +2,7 @@
 
 [PNG overview](kinship-network.png) · [SVG zoomable graph](kinship-network.svg) · [GraphML for further analysis](kinship-network.graphml) · [Structured tree data](../../family.json)
 
-This NetworkX view contains individual people, with identified couples expanded into separate nodes and a small household junction. It is complementary to the folder trees, which put a household together as one directory where useful. Solid edges are sourced relationships, dashed edges are owner-reported or research hypotheses, and gray nodes are not promoted to the documented tree. The two family branches meet at **You · shared descendant**, the tree’s subject, through two family-reported parent–child links. The subject’s name and dates are not stored. This node joins the graph without implying that the two parents share any earlier ancestor; the branch directories are still separate. Living people are relationship placeholders. See [the open-lead log](../../leads/README.md) for supporting records and explanations.
+This NetworkX view contains individual people, with identified couples expanded into separate nodes and a small household junction. It is complementary to the folder trees, which put a household together as one directory where useful. Solid edges are sourced relationships, dashed edges are owner-reported or research hypotheses, and gray nodes are not promoted to the documented tree. The two family branches meet at **Emma Doyle**, the tree’s subject, through two family-reported parent–child links. The subject’s dates are not stored. This node joins the graph without implying that the two parents share any earlier ancestor; the branch directories are still separate. Family-approved names are shown; unverified identities remain placeholders. See [the open-lead log](../../leads/README.md) for supporting records and explanations.
 
 [Albion Fackler working graph](../fackler-leads/README.md) keeps the unlinked research cluster separate from the confirmed tree.
 
@@ -23,7 +23,7 @@ The present graph does not substantiate more than one marriage for Earl James Do
 | --- | --- | --- |
 | Thomas Wells Allis and Elizabeth Clements | James C. Allis | Oliver J. Allis, through James |
 | Clement Coy Allis and Ida Pearl Mead | Pearl Allis and siblings | The Fackler children shown on the graph, through Pearl |
-| John M. Doyle and Frances E. Doyle | Earl James Doyle and siblings | A family-reported child of Earl, shown without identifying details |
-| John Edward Fackler and Pearl Allis | The Fackler children shown on the graph | The maternal starting point, shown without identifying details |
+| John M. Doyle and Frances E. Doyle | Earl James Doyle and siblings | James Early Doyle, whose relationship to Earl is family-reported |
+| John Edward Fackler and Pearl Allis | The Fackler children shown on the graph | Patricia Ann Doyle, through Phyllis Fackler Misso |
 
 These rows illustrate linked descendants, not a count of everyone in each family. Other linked relatives remain visible in the graph or branch folders.

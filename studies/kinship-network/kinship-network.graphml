@@ -78,10 +78,10 @@
   <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso</data>
 </node>
 <node id="maternal-link">
-  <data key="d0">Maternal link</data>
+  <data key="d0">Patricia Ann Doyle</data>
   <data key="d1">family-reported</data>
   <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/maternal-link</data>
+  <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle</data>
 </node>
 <node id="fackler-allis">
   <data key="d0"></data>
@@ -102,10 +102,10 @@
   <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
 </node>
 <node id="grandmother-link">
-  <data key="d0">Maternal grandmother</data>
+  <data key="d0">Phyllis Fackler Misso</data>
   <data key="d1">documented</data>
   <data key="d2">maternal-misso-paolini</data>
-  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/maternal-grandmother</data>
+  <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso</data>
 </node>
 <node id="marguerite">
   <data key="d0">Marguerite Fackler Churchill</data>
@@ -312,10 +312,10 @@
   <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle</data>
 </node>
 <node id="doyle-start">
-  <data key="d0">Paternal starting point</data>
+  <data key="d0">James Early Doyle</data>
   <data key="d1">family-reported</data>
   <data key="d2">paternal-doyle</data>
-  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/paternal-starting-point</data>
+  <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-early-doyle</data>
 </node>
 <node id="william-doyle">
   <data key="d0">William M. Doyle</data>
@@ -372,7 +372,7 @@
   <data key="d3"></data>
 </node>
 <node id="tree-proband">
-  <data key="d0">You · shared descendant</data>
+  <data key="d0">Emma Doyle</data>
   <data key="d1">family-reported</data>
   <data key="d2">both</data>
   <data key="d3"></data>
