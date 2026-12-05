@@ -154,15 +154,18 @@
   },
   "frances-e-doyle": {
     "sources": [
+      "S06",
       "S14",
-      "S06"
+      "S68",
+      "S69"
     ],
-    "birth_year": 1894,
+    "birth_year": 1893,
     "observed_years": [
       1940,
       1950
     ],
-    "estimated_birth": true
+    "estimated_birth": true,
+    "death_year": 1983
   },
   "william-doyle": {
     "sources": [
@@ -634,14 +637,25 @@
   "ivan-barry": {
     "observed_years": [],
     "sources": [
-      "S38"
-    ]
+      "S38",
+      "S63",
+      "S64",
+      "S79"
+    ],
+    "birth_year": 1899,
+    "death_year": 1950
   },
   "pauline-lewis": {
     "observed_years": [],
     "sources": [
-      "S38"
-    ]
+      "S38",
+      "S63",
+      "S64",
+      "S67",
+      "S71"
+    ],
+    "birth_year": 1907,
+    "death_year": 1963
   },
   "jonathan-sr": {
     "sources": [
@@ -827,6 +841,344 @@
       "S33",
       "S52"
     ],
+    "observed_years": []
+  },
+  "hezekiah-bullock": {
+    "sources": [
+      "S65"
+    ],
+    "observed_years": []
+  },
+  "james-talbot": {
+    "sources": [
+      "S75",
+      "S76"
+    ],
+    "observed_years": []
+  },
+  "floyd-barry": {
+    "sources": [
+      "S63",
+      "S65",
+      "S70"
+    ],
+    "observed_years": [],
+    "birth_year": 1901,
+    "death_year": 1968
+  },
+  "david-laverne-barry": {
+    "sources": [
+      "S64",
+      "S70"
+    ],
+    "observed_years": [],
+    "birth_year": 1913,
+    "death_year": 1938
+  },
+  "lola-barry": {
+    "sources": [
+      "S70"
+    ],
+    "observed_years": []
+  },
+  "byron-barry": {
+    "sources": [
+      "S63",
+      "S70"
+    ],
+    "observed_years": []
+  },
+  "margie-barry": {
+    "sources": [
+      "S70"
+    ],
+    "observed_years": []
+  },
+  "jeanette-barry": {
+    "sources": [
+      "S70"
+    ],
+    "observed_years": []
+  },
+  "melvin-barry": {
+    "sources": [
+      "S72"
+    ],
+    "observed_years": []
+  },
+  "louis-lorenzo-barry": {
+    "sources": [
+      "S64",
+      "S72"
+    ],
+    "observed_years": []
+  },
+  "edward-barry-infant": {
+    "sources": [
+      "S65"
+    ],
+    "observed_years": [],
+    "birth_year": 1870,
+    "death_year": 1871
+  },
+  "walter-aber-infant": {
+    "sources": [
+      "S78"
+    ],
+    "observed_years": [],
+    "birth_year": 1856,
+    "death_year": 1857
+  },
+  "marjorie-lewis": {
+    "sources": [
+      "S67",
+      "S71"
+    ],
+    "observed_years": []
+  },
+  "laverne-lewis": {
+    "sources": [
+      "S66",
+      "S67",
+      "S71"
+    ],
+    "observed_years": [],
+    "birth_year": 1912,
+    "death_year": 1984
+  },
+  "sylvester-lewis": {
+    "sources": [
+      "S66",
+      "S77"
+    ],
+    "observed_years": [],
+    "birth_year": 1880,
+    "death_year": 1956
+  },
+  "delphia-lewis": {
+    "sources": [
+      "S77"
+    ],
+    "observed_years": []
+  },
+  "jean-catherine-doyle": {
+    "sources": [
+      "S69"
+    ],
+    "observed_years": [],
+    "birth_year": 1932,
+    "death_year": 1932
+  },
+  "jerry-vernon-doyle": {
+    "sources": [
+      "S69"
+    ],
+    "observed_years": [],
+    "birth_year": 1932,
+    "death_year": 1932
+  },
+  "john-f-doyle": {
+    "sources": [
+      "S69"
+    ],
+    "observed_years": [],
+    "death_year": 1928
+  },
+  "david-g-pratt": {
+    "sources": [
+      "S68"
+    ],
+    "observed_years": []
+  },
+  "arthur-barry": {
+    "sources": [
+      "S63",
+      "S64",
+      "S70",
+      "S72"
+    ],
+    "observed_years": [],
+    "death_year": 1965
+  },
+  "lillian-plummer": {
+    "sources": [
+      "S63",
+      "S64",
+      "S70"
+    ],
+    "observed_years": [],
+    "birth_year": 1874,
+    "death_year": 1942
+  },
+  "wesley-barry": {
+    "sources": [
+      "S64",
+      "S65",
+      "S72"
+    ],
+    "observed_years": [],
+    "birth_year": 1839,
+    "death_year": 1920
+  },
+  "jeanette-aber": {
+    "sources": [
+      "S64",
+      "S65",
+      "S72"
+    ],
+    "observed_years": [],
+    "death_year": 1895
+  },
+  "james-barry-1799": {
+    "sources": [
+      "S63",
+      "S65"
+    ],
+    "observed_years": [],
+    "birth_year": 1799,
+    "death_year": 1889
+  },
+  "martha-bullock": {
+    "sources": [
+      "S63",
+      "S65"
+    ],
+    "observed_years": [],
+    "birth_year": 1806,
+    "death_year": 1896
+  },
+  "lorenzo-aber": {
+    "sources": [
+      "S65",
+      "S78"
+    ],
+    "observed_years": [],
+    "birth_year": 1822,
+    "death_year": 1863
+  },
+  "lydia-ann-aber": {
+    "sources": [
+      "S65",
+      "S78"
+    ],
+    "observed_years": []
+  },
+  "abijah-lewis": {
+    "sources": [
+      "S64",
+      "S66",
+      "S67",
+      "S71"
+    ],
+    "observed_years": [],
+    "birth_year": 1870,
+    "death_year": 1947
+  },
+  "harriet-blissett": {
+    "sources": [
+      "S64",
+      "S66",
+      "S67",
+      "S71",
+      "S73"
+    ],
+    "observed_years": [],
+    "birth_year": 1876,
+    "death_year": 1942
+  },
+  "walter-lewis": {
+    "sources": [
+      "S66",
+      "S71",
+      "S77",
+      "S67"
+    ],
+    "observed_years": [],
+    "birth_year": 1846,
+    "death_year": 1927
+  },
+  "ann-hile": {
+    "sources": [
+      "S66",
+      "S71",
+      "S77"
+    ],
+    "observed_years": [],
+    "birth_year": 1846,
+    "death_year": 1908
+  },
+  "ishiah-lewis": {
+    "sources": [
+      "S66"
+    ],
+    "observed_years": []
+  },
+  "catherine-lewis": {
+    "sources": [
+      "S66"
+    ],
+    "observed_years": []
+  },
+  "joseph-hile": {
+    "sources": [
+      "S66"
+    ],
+    "observed_years": []
+  },
+  "marriet-tucker": {
+    "sources": [
+      "S66"
+    ],
+    "observed_years": []
+  },
+  "charles-blissett": {
+    "sources": [
+      "S73",
+      "S74",
+      "S75",
+      "S76"
+    ],
+    "observed_years": []
+  },
+  "hannah-talbot": {
+    "sources": [
+      "S73",
+      "S74",
+      "S75",
+      "S76"
+    ],
+    "observed_years": []
+  },
+  "francis-blissett": {
+    "sources": [
+      "S75",
+      "S76"
+    ],
+    "observed_years": []
+  },
+  "hannah-tilling": {
+    "sources": [
+      "S75",
+      "S76"
+    ],
+    "observed_years": []
+  },
+  "george-n-aber": {
+    "sources": ["S80"],
+    "birth_year": 1842,
+    "observed_years": [1862, 1864, 1865],
+    "estimated_birth": false
+  },
+  "daniel-ganson-aber": {
+    "sources": ["S80", "S81"],
+    "observed_years": [1864, 1865]
+  },
+  "wesley-alpheus-aber": {
+    "sources": ["S80", "S81"],
+    "observed_years": [1864, 1865]
+  },
+  "patience-irons": {
+    "sources": ["S83", "S85"],
     "observed_years": []
   }
 }

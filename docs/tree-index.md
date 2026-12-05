@@ -54,15 +54,49 @@ trees
 │   │   └── robert-p-fackler
 │   └── william-cook-and-augusta-lindke
 └── paternal-doyle
+    ├── aber-household
+    │   ├── daniel-ganson-aber
+    │   ├── george-n-aber
+    │   ├── walter-aber-infant
+    │   └── wesley-alpheus-aber
+    ├── barry-aber
+    │   ├── edward-barry-infant
+    │   ├── louis-lorenzo-barry
+    │   └── melvin-barry
+    ├── barry-bullock
+    ├── barry-plummer
+    │   ├── byron-barry
+    │   ├── david-laverne-barry
+    │   ├── floyd-barry
+    │   ├── jeanette-barry
+    │   ├── lola-barry
+    │   └── margie-barry
+    ├── blissett-talbot
+    ├── blissett-tilling
     ├── c1886-john-m-doyle-and-c1894-frances-e-doyle
     │   ├── 1926-earl-james-doyle
     │   │   └── james-earl-doyle
     │   ├── edward-doyle
     │   ├── irene-doyle
     │   ├── jay-doyle
+    │   ├── jean-catherine-doyle
+    │   ├── jerry-vernon-doyle
+    │   ├── john-f-doyle
     │   ├── stanley-doyle
     │   ├── thomas-doyle
     │   └── william-doyle
-    └── ivan-barry-and-pauline-lewis
-        └── 1935-janet-barry
+    ├── david-g-pratt
+    ├── hezekiah-bullock
+    │   └── patience-irons
+    ├── hile-tucker
+    ├── ivan-barry-and-pauline-lewis
+    │   └── 1935-janet-barry
+    ├── james-talbot
+    ├── lewis-blissett
+    │   ├── laverne-lewis
+    │   └── marjorie-lewis
+    ├── lewis-earlier
+    └── lewis-hile
+        ├── delphia-lewis
+        └── sylvester-lewis
 ```

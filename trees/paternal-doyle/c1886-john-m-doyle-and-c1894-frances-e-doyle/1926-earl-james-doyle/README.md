@@ -33,7 +33,7 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1926-11-22 | Born in New York. | [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm), [S14](https://catalog.archives.gov/id/133758767) |
-| 1940 | Age 13, listed as son in the John and Frances Doyle home in Albion. | [S14](https://catalog.archives.gov/id/133758767); [John M. Doyle](../README.md), [Frances E. Doyle](../README.md) |
+| 1940 | Age 13, listed as son in the John and Frances Doyle home in Albion. | [S14](https://catalog.archives.gov/id/133758767); [John Martin Doyle](../README.md), [Frances Ellen Pratt](../README.md) |
 | 1950 \* | Likely listed as a New York–born farm helper in Albion. | [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg); Same name and place; age recorded as 22 instead of expected 23. |
 | 1999-11-24 | Died and was buried at Mount Albion Cemetery. | [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm) |
 | 1940s (World War II) | Served in the U.S. Army; identified as PFC in the burial index. | [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm) |

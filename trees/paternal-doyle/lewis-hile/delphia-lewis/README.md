@@ -1,0 +1,44 @@
+# Delphia Lewis
+
+Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York.
+
+
+<!-- RESEARCH_START -->
+## Research and obituaries
+
+### Delphia Lewis
+
+Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. [S77](https://orleans.nygenweb.net/census/ya1900l.htm)
+
+Own obituary: **not-searched**.
+
+
+Next records: Identify the married name from a marriage record or the parents' full obituaries.
+
+Breadcrumb endpoint: Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. Next: Identify the married name from a marriage record or the parents' full obituaries.
+
+Research remains open; this is not an exhausted trail.
+
+<!-- RESEARCH_END -->
+
+<!-- LIFE_TIMELINES_START -->
+## Life timeline
+
+\* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
+
+### Delphia Lewis
+
+| Date | Event | Evidence and related lives |
+| --- | --- | --- |
+| See cited records \* | Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. | [S77](https://orleans.nygenweb.net/census/ya1900l.htm); Compiled cemetery, newspaper or census transcription; original remains to inspect. |
+<!-- LIFE_TIMELINES_END -->
+
+<!-- Generated navigation follows -->
+
+## Records and navigation
+
+- Parent level: [Walter M. Lewis & Ann Elizabeth Hile](../README.md).
+- [Branch index](../../README.md): chart and earliest supported generation.
+- [Source and photo register](../../../../sources/README.md): citations, files and image notes.
+- [Historical addresses](../../../../sources/historical-addresses.csv): date and record locator.
+- [Unverified leads](../../../../SKILL.md): findings not promoted to this tree.

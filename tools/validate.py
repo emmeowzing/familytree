@@ -24,8 +24,13 @@ for b in doc["branches"]:
     for n in rooted.values():
         f = root / n["folder"]
         assert (f / "README.md").is_file(), f
-        if n.get("parent"):
-            assert f.parent == root / rooted[n["parent"]]["folder"], f
+        # A declared research grouping does not promote uncertain parentage.
+        # Both forms still require the exact registered parent directory.
+        if n.get("directory_parent"):
+            assert not n.get("parent") and n["status"] == "unresolved", n["id"]
+        directory_parent = n.get("parent") or n.get("directory_parent")
+        if directory_parent:
+            assert f.parent == root / rooted[directory_parent]["folder"], f
         else:
             assert f.parent == root / "trees" / b["id"], f
 assert len(people) == len(set(people))

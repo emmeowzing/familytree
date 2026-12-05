@@ -28,6 +28,8 @@ The overview shows parents and grandparents. [All household diagrams](plots/READ
 
 ## Life and work
 
+[One merged event history](studies/event-history/README.md) traces every recorded life along a single tall, annotated timeline, from 2026 back to the provisional 1773 record. [Open the full SVG](studies/event-history/family-event-history.svg).
+
 [Every person's research and obituary status](research/README.md) links life summaries, individual profiles, sources and next records. A notice mentioning a relative is not that relative's own obituary. Searches and archive failures are retained in [bounded receipts](research/searches.jsonl).
 
 [Lifetime charts](studies/lifetimes/README.md) use horizontal names and numbered pages, including people with no dates. [Archive coverage](research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.
@@ -53,6 +55,7 @@ poetry run python tools/render_studies.py
 poetry run python tools/render_lifetimes.py
 poetry run python tools/render_fackler_leads.py
 poetry run python -m tools.render_travel
+poetry run python -m tools.render_history
 poetry run python tools/index_readmes.py
 poetry run python tools/timelines.py
 poetry run python -m scripts.research render

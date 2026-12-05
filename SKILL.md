@@ -29,6 +29,16 @@ source register together. Per-person obituary sections and research indexes are
 generated; edit their structured inputs. Preserve source disagreements and
 incomplete search receipts. See the commands in [the README](README.md).
 
+The [merged event history](studies/event-history/README.md) combines all individual
+timelines, lifespan observations and travel records on one backward-running linear
+calendar. Regenerate it with `python -m tools.render_history`; use `--check` to
+verify its retained input and artifact hashes. Keep undated people in the appendix
+and preserve the distinction between dated claims and established identities.
+
+For an unresolved person grouped beneath a research household, `directory_parent`
+declares only the folder owner. It never supplies a genealogical parent; keep
+`parent` empty until the evidence supports that link.
+
 # Open research questions
 
 Evidence below is not encoded as a relationship or as a fact on a person’s page until its status changes.

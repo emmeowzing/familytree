@@ -1,5 +1,38 @@
 [
   {
+    "person_id": "abijah-lewis",
+    "aliases": [
+      "Abija M. Lewis",
+      "Abijah M. Lewis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Abijah M. Lewis, 1870-1947, carpenter and husband of Harriet Emma Blissett. Cemetery names Walter Lewis and Ann Elizabeth Hile as parents; the 1915 household also names father Walter. A brief personal death notice survives in transcription.",
+    "sources": [
+      "S64",
+      "S66",
+      "S67",
+      "S71"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitl.htm#LEWIS",
+        "source_id": "S67",
+        "title": "Abijah Lewis, 1947, transcribed death announcement",
+        "match": "Name, death date and burial locator match; fuller notice remains to obtain.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Read the fuller December 4, 1947 Lyndonville Enterprise notice promised by the November 27 announcement, then inspect the Indiana birth."
+    ],
+    "breadcrumb": "Abijah M. Lewis, 1870-1947, carpenter and husband of Harriet Emma Blissett. Cemetery names Walter Lewis and Ann Elizabeth Hile as parents; the 1915 household also names father Walter. A brief personal death notice survives in transcription. Next: Read the fuller December 4, 1947 Lyndonville Enterprise notice promised by the November 27 announcement, then inspect the Indiana birth."
+  },
+  {
     "person_id": "albert-allis",
     "aliases": [],
     "places": [
@@ -17,6 +50,31 @@
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
+  },
+  {
+    "person_id": "ann-hile",
+    "aliases": [
+      "Ann E. Hile",
+      "Annaliza Heler",
+      "Ann Elizabeth Lewis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Ann Elizabeth Hile, 1846-1908, wife of Walter. Cemetery names Joseph Raver Hile and Marriet Tucker as parents; the 1900 transcription instead calls her Annaliza (Heler), Ohio-born. Spelling differences remain unresolved.",
+    "sources": [
+      "S66",
+      "S71",
+      "S77"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the 1908 obituary or marriage original and locate the Ohio childhood household."
+    ],
+    "breadcrumb": "Ann Elizabeth Hile, 1846-1908, wife of Walter. Cemetery names Joseph Raver Hile and Marriet Tucker as parents; the 1900 transcription instead calls her Annaliza (Heler), Ohio-born. Spelling differences remain unresolved. Next: Read the 1908 obituary or marriage original and locate the Ohio childhood household."
   },
   {
     "person_id": "anna",
@@ -93,6 +151,32 @@
     ]
   },
   {
+    "person_id": "arthur-barry",
+    "aliases": [
+      "Arthur J. Barry",
+      "Arthur James Barry",
+      "James Arthur Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965.",
+    "sources": [
+      "S63",
+      "S64",
+      "S70",
+      "S72"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year."
+    ],
+    "breadcrumb": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Next: Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year."
+  },
+  {
     "person_id": "augusta-lindke",
     "aliases": [
       "Augusta Koch",
@@ -142,6 +226,26 @@
     ]
   },
   {
+    "person_id": "byron-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona.",
+    "sources": [
+      "S63",
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian."
+    ],
+    "breadcrumb": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Next: Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian."
+  },
+  {
     "person_id": "carl-fackler",
     "aliases": [],
     "places": [
@@ -158,6 +262,27 @@
     "next_steps": [
       "Check the 1894 death register or funeral record."
     ]
+  },
+  {
+    "person_id": "catherine-lewis",
+    "aliases": [
+      "Catherine Lewis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown.",
+    "sources": [
+      "S66"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household."
+    ],
+    "breadcrumb": "Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. Next: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household."
   },
   {
     "person_id": "celeste",
@@ -181,6 +306,38 @@
     "next_steps": [
       "Check the Florida 2016 Celeste Rossi obituary for maiden name and parents; age/name alone are insufficient."
     ]
+  },
+  {
+    "person_id": "charles-blissett",
+    "aliases": [
+      "Charles C. Blissett"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875.",
+    "sources": [
+      "S73",
+      "S74",
+      "S75",
+      "S76"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT",
+        "source_id": "S76",
+        "title": "Charles C. Blissett, 1913, transcribed notice",
+        "match": "Carlton burial and dates agree; the link to Harriet remains provisional.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
+    ],
+    "breadcrumb": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
   },
   {
     "person_id": "charles-dayworker",
@@ -246,6 +403,64 @@
     "next_steps": [
       "Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet."
     ]
+  },
+  {
+    "person_id": "david-g-pratt",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established.",
+    "sources": [
+      "S68"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County."
+    ],
+    "breadcrumb": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Next: Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County."
+  },
+  {
+    "person_id": "david-laverne-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Laverne in the 1915 household; the cemetery names his parents and reports 1913-1938.",
+    "sources": [
+      "S64",
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the October 1938 death notice and certificate."
+    ],
+    "breadcrumb": "Laverne in the 1915 household; the cemetery names his parents and reports 1913-1938. Next: Read the October 1938 death notice and certificate."
+  },
+  {
+    "person_id": "delphia-lewis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York.",
+    "sources": [
+      "S77"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Identify the married name from a marriage record or the parents' full obituaries."
+    ],
+    "breadcrumb": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. Next: Identify the married name from a marriage record or the parents' full obituaries."
   },
   {
     "person_id": "dorothy",
@@ -327,6 +542,25 @@
     "next_steps": [
       "Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record."
     ]
+  },
+  {
+    "person_id": "edward-barry-infant",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery names Wesley and Jeanette as parents; January 1870 to February 17, 1871.",
+    "sources": [
+      "S65"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Locate the original burial register or family Bible."
+    ],
+    "breadcrumb": "Cemetery names Wesley and Jeanette as parents; January 1870 to February 17, 1871. Next: Locate the original burial register or family Bible."
   },
   {
     "person_id": "edward-doyle",
@@ -476,23 +710,51 @@
     ]
   },
   {
-    "person_id": "frances-e-doyle",
+    "person_id": "floyd-barry",
     "aliases": [],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Raised the Doyle household in Albion. The 1950 supplement reports an English-born father and U.S.-born mother; their names remain unknown.",
+    "summary": "Named son of James Arthur Barry and Lillian Plummer; the cemetery reports 1901-1968 and wife Minnie E. Smith.",
+    "sources": [
+      "S63",
+      "S65",
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the August 1968 notice and marriage record, then follow Minnie Smith's named parents."
+    ],
+    "breadcrumb": "Named son of James Arthur Barry and Lillian Plummer; the cemetery reports 1901-1968 and wife Minnie E. Smith. Next: Read the August 1968 notice and marriage record, then follow Minnie Smith's named parents."
+  },
+  {
+    "person_id": "frances-e-doyle",
+    "aliases": [
+      "Frances Ellen Pratt",
+      "Frances Ellen Doyle",
+      "Frances Pratt"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed.",
     "sources": [
       "S06",
-      "S14"
+      "S14",
+      "S68",
+      "S69"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+      "Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt."
+    ],
+    "breadcrumb": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Next: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt."
   },
   {
     "person_id": "frances-father",
@@ -511,6 +773,28 @@
     "next_steps": [
       "Resolve identity or obtain family-approved historical evidence before expanding this profile."
     ]
+  },
+  {
+    "person_id": "francis-blissett",
+    "aliases": [
+      "Francis Blissett"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as father of Charles and Frederick Francis Blissett in the Carlton cemetery compilation. Historical identity in England remains to establish; the route to Harriet is provisional.",
+    "sources": [
+      "S75",
+      "S76"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Seek the Charles and Frederick English baptisms naming Francis and Hannah Anne Tilling."
+    ],
+    "breadcrumb": "Named as father of Charles and Frederick Francis Blissett in the Carlton cemetery compilation. Historical identity in England remains to establish; the route to Harriet is provisional. Next: Seek the Charles and Frederick English baptisms naming Francis and Hannah Anne Tilling."
   },
   {
     "person_id": "gordon-allis",
@@ -571,6 +855,98 @@
     "next_steps": [
       "Find the Canadian family household and the Charles-Hannah marriage."
     ]
+  },
+  {
+    "person_id": "hannah-talbot",
+    "aliases": [
+      "Elisabeth Hannah Talbot",
+      "Elizabeth Hannah Talbot",
+      "Hannah Elizabeth Blissett"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional.",
+    "sources": [
+      "S73",
+      "S74",
+      "S75",
+      "S76"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT",
+        "source_id": "S76",
+        "title": "Elisabeth Hannah Talbot Blissett, 1916, transcribed notice",
+        "match": "Widow of Charles and Carlton burial agree; one-day death disagreement retained.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement."
+    ],
+    "breadcrumb": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Next: Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement."
+  },
+  {
+    "person_id": "hannah-tilling",
+    "aliases": [
+      "Hannah Anne Tilling",
+      "Hannah Tilling"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as mother of Charles and Frederick Francis Blissett; spouse Francis. No original English record is in hand, and the family route through Harriet remains provisional.",
+    "sources": [
+      "S75",
+      "S76"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find the Francis-Hannah marriage and the children's English baptism entries."
+    ],
+    "breadcrumb": "Named as mother of Charles and Frederick Francis Blissett; spouse Francis. No original English record is in hand, and the family route through Harriet remains provisional. Next: Find the Francis-Hannah marriage and the children's English baptism entries."
+  },
+  {
+    "person_id": "harriet-blissett",
+    "aliases": [
+      "Emma Harriet Lewis",
+      "Harriet Emma Lewis",
+      "Emma Blissett"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Yates-born Harriet Emma Blissett, 1876-1942, wife of Abijah; her personal notice names children Pauline, Marjorie and Laverne and siblings Fred, Arthur, Frank, Louise Cain and a sister married to William Mahnke. The Emma in Charles and Hannah's 1892 household is a plausible but still provisional parentage bridge.",
+    "sources": [
+      "S64",
+      "S66",
+      "S67",
+      "S71",
+      "S73"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitl.htm#LEWIS",
+        "source_id": "S67",
+        "title": "Harriet Emma Blissett Lewis, 1942, transcribed obituary",
+        "match": "Spouse Abijah and daughter Pauline Barry agree with the cemetery and household.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Obtain the Lewis-Blissett marriage or death record to establish her parents directly; inspect the 1892 original and resolve its age discrepancy."
+    ],
+    "breadcrumb": "Yates-born Harriet Emma Blissett, 1876-1942, wife of Abijah; her personal notice names children Pauline, Marjorie and Laverne and siblings Fred, Arthur, Frank, Louise Cain and a sister married to William Mahnke. The Emma in Charles and Hannah's 1892 household is a plausible but still provisional parentage bridge. Next: Obtain the Lewis-Blissett marriage or death record to establish her parents directly; inspect the 1892 original and resolve its age discrepancy."
   },
   {
     "person_id": "helen-infant-fackler",
@@ -685,6 +1061,25 @@
     ]
   },
   {
+    "person_id": "hezekiah-bullock",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Martha Bullock Barry's father in the cemetery compilation. S84 locates a namesake in White Oak, Michigan, War of 1812 claim 7318. His match to that claimant and the compiled Patience Irons marriage remain unverified.",
+    "sources": [
+      "S65"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect A3352-85 claim 7318, box 29 folder 3, microfilm roll 39, then compare Martha's Bible/probate with Yates 1830 p. 113 and the Unadilla households."
+    ],
+    "breadcrumb": "Official index supplies claim 7318 for a White Oak namesake. Next: read the claim and establish the identity bridge to Martha; Patience remains provisional."
+  },
+  {
     "person_id": "ida-mead",
     "aliases": [
       "Ida Pearl Allis"
@@ -737,7 +1132,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay\u2019s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay’s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
     "sources": [
       "S08",
       "S14"
@@ -769,22 +1164,58 @@
     ]
   },
   {
-    "person_id": "ivan-barry",
-    "aliases": [],
+    "person_id": "ishiah-lewis",
+    "aliases": [
+      "Ishiah Lewis"
+    ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as Janet's father and deceased before her 2021 obituary. His life dates and occupation remain unverified.",
+    "summary": "Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected.",
     "sources": [
-      "S38"
+      "S66"
     ],
-    "obituary_status": "not-located",
+    "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
-      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+      "Use Walter's original death, pension or childhood census to verify spelling, spouse and locality."
+    ],
+    "breadcrumb": "Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. Next: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality."
+  },
+  {
+    "person_id": "ivan-barry",
+    "aliases": [
+      "Ivan Hugh Barry",
+      "Ivan H. Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Ivan Hugh Barry, Yates-born carpenter and Yates Baptist Church member, 1899-1950. His own transcribed notice names parents Arthur and Lillian, wife Pauline Lewis, daughter Janet and the sibling cluster.",
+    "sources": [
+      "S38",
+      "S63",
+      "S64",
+      "S79"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitb.htm#BARRY",
+        "source_id": "S63",
+        "title": "Ivan Hugh Barry, 1950, transcribed notice",
+        "match": "Wife Pauline Lewis, daughter Janet, Yates locality and cemetery identity agree.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Obtain the November 27, 1950 original clipping and September 1925 marriage record."
+    ],
+    "breadcrumb": "Ivan Hugh Barry, Yates-born carpenter and Yates Baptist Church member, 1899-1950. His own transcribed notice names parents Arthur and Lillian, wife Pauline Lewis, daughter Janet and the sibling cluster. Next: Obtain the November 27, 1950 original clipping and September 1925 marriage record."
   },
   {
     "person_id": "j-arthur-elson",
@@ -838,6 +1269,28 @@
     ]
   },
   {
+    "person_id": "james-barry-1799",
+    "aliases": [
+      "James Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Husband of Martha Bullock and father of Wesley in the cemetery compilation; dates June 16, 1799 to April 9, 1889. A family Bible index is a concrete lead, but his parents are not yet verified.",
+    "sources": [
+      "S63",
+      "S65"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Locate the James and Martha Bible in DAR New York report S1 V186, page 93, and read the April 1889 obituary."
+    ],
+    "breadcrumb": "Husband of Martha Bullock and father of Wesley in the cemetery compilation; dates June 16, 1799 to April 9, 1889. A family Bible index is a concrete lead, but his parents are not yet verified. Next: Locate the James and Martha Bible in DAR New York report S1 V186, page 93, and read the April 1889 obituary."
+  },
+  {
     "person_id": "james-f",
     "aliases": [],
     "places": [
@@ -862,6 +1315,26 @@
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
+  },
+  {
+    "person_id": "james-talbot",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an editorial note. Earlier English identity is not established.",
+    "sources": [
+      "S75",
+      "S76"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Identify Hannah's English birth or marriage record before following another James Talbot."
+    ],
+    "breadcrumb": "Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an editorial note. Earlier English identity is not established. Next: Identify Hannah's English birth or marriage record before following another James Talbot."
   },
   {
     "person_id": "janet-barry",
@@ -920,6 +1393,87 @@
     ]
   },
   {
+    "person_id": "jean-catherine-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932.",
+    "sources": [
+      "S69"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find the original December 1932 notices and burial record."
+    ],
+    "breadcrumb": "Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932. Next: Find the original December 1932 notices and burial record."
+  },
+  {
+    "person_id": "jeanette-aber",
+    "aliases": [
+      "Janette Aber",
+      "Jeanette Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death.",
+    "sources": [
+      "S64",
+      "S65",
+      "S72"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the 1895 notice and original burial register; find her childhood household."
+    ],
+    "breadcrumb": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Next: Read the 1895 notice and original burial register; find her childhood household."
+  },
+  {
+    "person_id": "jeanette-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity.",
+    "sources": [
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Seek the Kenneth Neal marriage record with the Barry parents."
+    ],
+    "breadcrumb": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Next: Seek the Kenneth Neal marriage record with the Barry parents."
+  },
+  {
+    "person_id": "jerry-vernon-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery identifies John and Frances's twin son, born May 1932 and died December 28, 1932.",
+    "sources": [
+      "S69"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find the original December 1932 notices and burial record."
+    ],
+    "breadcrumb": "Cemetery identifies John and Frances's twin son, born May 1932 and died December 28, 1932. Next: Find the original December 1932 notices and burial record."
+  },
+  {
     "person_id": "john-1903",
     "aliases": [],
     "places": [
@@ -936,6 +1490,25 @@
     "next_steps": [
       "Test identity with Jonathan P. Sr. using a census household, not a shared address."
     ]
+  },
+  {
+    "person_id": "john-f-doyle",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted.",
+    "sources": [
+      "S69"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the 1928 original burial/death record; do not silently replace 1817 with 1917."
+    ],
+    "breadcrumb": "Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted. Next: Read the 1928 original burial/death record; do not silently replace 1817 with 1917."
   },
   {
     "person_id": "john-fackler",
@@ -1041,7 +1614,7 @@
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Match the 1903 directory entry against Jonathan Phillip\u2019s marriage original."
+      "Match the 1903 directory entry against Jonathan Phillip’s marriage original."
     ]
   },
   {
@@ -1095,6 +1668,48 @@
     ]
   },
   {
+    "person_id": "joseph-hile",
+    "aliases": [
+      "Joseph Raver Hile"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Ann Elizabeth Hile's father in the cemetery compilation. The middle name is transcribed Raver and requires original verification.",
+    "sources": [
+      "S66"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find Ann's Ohio birth or childhood household and the Joseph-Marriet marriage."
+    ],
+    "breadcrumb": "Named as Ann Elizabeth Hile's father in the cemetery compilation. The middle name is transcribed Raver and requires original verification. Next: Find Ann's Ohio birth or childhood household and the Joseph-Marriet marriage."
+  },
+  {
+    "person_id": "laverne-lewis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named son of Abijah and Harriet; cemetery reports 1912-1984 and wife Harriet Haight.",
+    "sources": [
+      "S66",
+      "S67",
+      "S71"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the October 1984 obituary and the marriage record; follow Haight parentage separately."
+    ],
+    "breadcrumb": "Named son of Abijah and Harriet; cemetery reports 1912-1984 and wife Harriet Haight. Next: Read the October 1984 obituary and the marriage record; follow Haight parentage separately."
+  },
+  {
     "person_id": "leonard",
     "aliases": [
       "Leonard Fackler"
@@ -1121,6 +1736,30 @@
     ]
   },
   {
+    "person_id": "lillian-plummer",
+    "aliases": [
+      "Lillian F. Barry",
+      "Lillian Plummer"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Wife of James Arthur Barry and mother of Ivan; cemetery reports February 22, 1874 to May 14, 1942. Her parents remain unidentified. The English-parent statement in the 1930 transcription conflicts with New York parents in 1900.",
+    "sources": [
+      "S63",
+      "S64",
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the May 1942 obituary or original marriage before choosing among the local Plummer families."
+    ],
+    "breadcrumb": "Wife of James Arthur Barry and mother of Ivan; cemetery reports February 22, 1874 to May 14, 1942. Her parents remain unidentified. The English-parent statement in the 1930 transcription conflicts with New York parents in 1900. Next: Read the May 1942 obituary or original marriage before choosing among the local Plummer families."
+  },
+  {
     "person_id": "lizzie-fackler",
     "aliases": [
       "Elizabeth Fackler"
@@ -1141,6 +1780,90 @@
     ]
   },
   {
+    "person_id": "lola-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned.",
+    "sources": [
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge."
+    ],
+    "breadcrumb": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Next: Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge."
+  },
+  {
+    "person_id": "lorenzo-aber",
+    "aliases": [
+      "Lorenzo C. Aber"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery names him as Lydia Ann's husband, 1822-1863; Jeanette's cemetery entry supplies the parent-child link. An original 1867 report names a Lorenzo and Lydia Ann Covert as parents of three Yates soldiers. Their identification as this couple remains provisional.",
+    "sources": [
+      "S65",
+      "S78"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read the 1850/1855/1860 Yates households or August 1863 probate for Jeanette alongside George N., Daniel Ganson and Wesley Alpheus Aber (S80)."
+    ],
+    "breadcrumb": "S80 names Lorenzo and Lydia Ann Covert as parents of three Yates soldiers. Next: prove the household bridge to Jeanette before accepting the proposed brothers."
+  },
+  {
+    "person_id": "louis-lorenzo-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open.",
+    "sources": [
+      "S64",
+      "S72"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names."
+    ],
+    "breadcrumb": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Next: Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names."
+  },
+  {
+    "person_id": "lydia-ann-aber",
+    "aliases": [
+      "Lydia Ann",
+      "Lydia A. Aber"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Lorenzo C. Aber's wife and Jeanette's mother in the cemetery compilation. S80 gives Lydia Ann Covert as mother of three Yates soldiers; Covert is a strong candidate maiden name, pending a household bridge to Jeanette. Life dates remain unknown.",
+    "sources": [
+      "S65",
+      "S78"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Test Covert using the Lorenzo-Lydia marriage, Jeanette's original record and the soldiers' childhood household; see S80 and research/aber-bullock-evidence.md."
+    ],
+    "breadcrumb": "Lydia Ann Covert appears in the original 1867 military report. Next: establish that the soldiers' mother is Jeanette's mother; the maiden-name match remains provisional."
+  },
+  {
     "person_id": "lydia-warren",
     "aliases": [],
     "places": [
@@ -1157,6 +1880,25 @@
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
+  },
+  {
+    "person_id": "margie-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Age six, daughter in Arthur and Lillian's 1915 Yates household.",
+    "sources": [
+      "S70"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Identify a marriage record and adult name before accepting later notices."
+    ],
+    "breadcrumb": "Age six, daughter in Arthur and Lillian's 1915 Yates household. Next: Identify a marriage record and adult name before accepting later notices."
   },
   {
     "person_id": "marguerite",
@@ -1200,6 +1942,77 @@
     "next_steps": [
       "Compare the candidate Monroe County probate index for Mariea J. Draper (death July 28, 2013) with her family and the original probate file; then search Rochester papers around that date."
     ]
+  },
+  {
+    "person_id": "marjorie-lewis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription.",
+    "sources": [
+      "S67",
+      "S71"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find the Hutchison marriage and a personal obituary."
+    ],
+    "breadcrumb": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Next: Find the Hutchison marriage and a personal obituary."
+  },
+  {
+    "person_id": "marriet-tucker",
+    "aliases": [
+      "Marriet Tucker"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is retained as transcribed; no normalized given name is assumed.",
+    "sources": [
+      "S66"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Verify the name in an original Ohio record before searching an earlier Tucker lineage."
+    ],
+    "breadcrumb": "Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is retained as transcribed; no normalized given name is assumed. Next: Verify the name in an original Ohio record before searching an earlier Tucker lineage."
+  },
+  {
+    "person_id": "martha-bullock",
+    "aliases": [
+      "Martha Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Palmyra-born Martha Bullock, 1806-1896, wife of James Barry and mother of twelve children. Her transcribed personal notice describes Lyndonville and Knowlesville Methodist church involvement; cemetery names her father Hezekiah.",
+    "sources": [
+      "S63",
+      "S65"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitb.htm#BARRY",
+        "source_id": "S63",
+        "title": "Martha Bullock Barry, 1896, transcribed notice",
+        "match": "Spouse James, daughter Louisa, dates and cemetery identity agree; newspaper is unidentified.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Test Patience Irons (S83) in an original family Bible, marriage or probate; compare the White Oak Hezekiah claimant, A3352 claim 7318 (S84), without assuming identity."
+    ],
+    "breadcrumb": "Martha's obituary and cemetery anchor Hezekiah. Next: test Patience Irons and the White Oak claimant using an original Bible, probate or claim file."
   },
   {
     "person_id": "mary-cook",
@@ -1262,6 +2075,25 @@
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
+  },
+  {
+    "person_id": "melvin-barry",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T.",
+    "sources": [
+      "S72"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial."
+    ],
+    "breadcrumb": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Next: Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial."
   },
   {
     "person_id": "mildred",
@@ -1392,22 +2224,29 @@
   {
     "person_id": "pauline-lewis",
     "aliases": [
-      "Pauline Barry"
+      "Pauline Barry",
+      "Pauline Lillian Barry",
+      "Pauline L. Lewis"
     ],
     "places": [
       "Orleans County, New York"
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as Janet's mother, Pauline (Lewis) Barry, and deceased before her 2021 obituary. Her own life records remain unverified.",
+    "summary": "Pauline Lillian Lewis, 1907-1963, wife of Ivan. Cemetery and household transcriptions name parents Abijah Lewis and Harriet Emma Blissett; Harriet's own notice corroborates daughter Pauline Barry.",
     "sources": [
-      "S38"
+      "S38",
+      "S63",
+      "S64",
+      "S67",
+      "S71"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+      "Read the January 1963 obituary and original marriage; follow the Lewis and Blissett records."
+    ],
+    "breadcrumb": "Pauline Lillian Lewis, 1907-1963, wife of Ivan. Cemetery and household transcriptions name parents Abijah Lewis and Harriet Emma Blissett; Harriet's own notice corroborates daughter Pauline Barry. Next: Read the January 1963 obituary and original marriage; follow the Lewis and Blissett records."
   },
   {
     "person_id": "pearl-allis",
@@ -1585,6 +2424,26 @@
     ]
   },
   {
+    "person_id": "sylvester-lewis",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Indiana-born son of Walter and Ann, reported 1880-1956; husband of Anna Marie Long.",
+    "sources": [
+      "S66",
+      "S77"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the Indiana birth, 1900 household and the 1956 obituary; Anna's English immigration is a separate route."
+    ],
+    "breadcrumb": "Indiana-born son of Walter and Ann, reported 1880-1956; husband of Anna Marie Long. Next: Inspect the Indiana birth, 1900 household and the 1956 obituary; Anna's English immigration is a separate route."
+  },
+  {
     "person_id": "thomas-allis",
     "aliases": [],
     "places": [
@@ -1660,6 +2519,81 @@
     ]
   },
   {
+    "person_id": "walter-aber-infant",
+    "aliases": [],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Cemetery names Lorenzo C. and Lydia A. as parents; July 11, 1856 to January 26, 1857.",
+    "sources": [
+      "S78"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Locate the original burial register and the parents' household."
+    ],
+    "breadcrumb": "Cemetery names Lorenzo C. and Lydia A. as parents; July 11, 1856 to January 26, 1857. Next: Locate the original burial register and the parents' household."
+  },
+  {
+    "person_id": "walter-lewis",
+    "aliases": [
+      "Walter M. Lewis"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence.",
+    "sources": [
+      "S66",
+      "S71",
+      "S77",
+      "S67"
+    ],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://orleans.nygenweb.net/obits/obitl.htm#LEWIS",
+        "source_id": "S67",
+        "title": "Walter M. Lewis, 1927, transcribed notice",
+        "match": "Age, date and Lynhaven burial match the cemetery; the notice itself does not name his children.",
+        "status": "matched"
+      }
+    ],
+    "next_steps": [
+      "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
+    ],
+    "breadcrumb": "Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence. Next: Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
+  },
+  {
+    "person_id": "wesley-barry",
+    "aliases": [
+      "Wesley F. Barry",
+      "Westley Barry"
+    ],
+    "places": [
+      "Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation.",
+    "sources": [
+      "S64",
+      "S65",
+      "S72"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Verify the 1920 obituary, original military service and the parents' family Bible."
+    ],
+    "breadcrumb": "Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation. Next: Verify the 1920 obituary, original military service and the parents' family Bible."
+  },
+  {
     "person_id": "william-cook",
     "aliases": [
       "William Koch"
@@ -1699,5 +2633,57 @@
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
+  },
+  {
+    "person_id": "george-n-aber",
+    "aliases": ["George N. Aber", "George Nephen Aber"],
+    "places": ["Yates, Orleans County, New York"],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Original 1867 report: Yates-born farmer, September 10, 1842; son of Lorenzo and Lydia Ann Covert; 8th Artillery, Company A. His identification as Jeanette's brother remains provisional. The compiled Bath death and Rochester household are leads.",
+    "sources": ["S80", "S82"],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": ["Read the 8th Artillery roster, Bath soldiers' home register and July 1915 death record; inspect the 1905 Rochester household before adding Mary Jane Baker or their proposed children."],
+    "breadcrumb": "Original military identity established; family bridge to Jeanette and later household unresolved. Next: childhood census and Bath register."
+  },
+  {
+    "person_id": "daniel-ganson-aber",
+    "aliases": ["Daniel Ganson Aber", "Daniel G. Aber"],
+    "places": ["Yates, Orleans County, New York", "Rochester, New York"],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved.",
+    "sources": ["S80", "S81"],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": ["Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching."],
+    "breadcrumb": "Enlistment and battery agree; age and end-of-service dates conflict. Next: muster roll and household bridge to Jeanette."
+  },
+  {
+    "person_id": "wesley-alpheus-aber",
+    "aliases": ["Wesley Alpheus Aber", "Wesley A. Aber", "Wesley A. Abner"],
+    "places": ["Yates, Orleans County, New York", "Rochester, New York"],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry.",
+    "sources": ["S80", "S81"],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": ["Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry."],
+    "breadcrumb": "Cigar-making occupation and service recorded; family bridge remains provisional. Next: childhood and postwar households."
+  },
+  {
+    "person_id": "patience-irons",
+    "aliases": ["Patience Irons", "Patience Bullock"],
+    "places": ["Orleans County, New York", "White Oak, Ingham County, Michigan"],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Compiled sources propose her as Hezekiah Bullock's wife and Martha's mother. No original parentage record has been read. Place and date claims remain leads and are excluded from accepted residence observations.",
+    "sources": ["S83", "S85"],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": ["Retrieve the Bullock Bible and original marriage/probate; compare Yates 1830 p. 113 and Unadilla 1850 p. 365 without treating household proximity as parentage."],
+    "breadcrumb": "Provisional mother from compiled trees. Next: original Bullock Bible, marriage or probate, with independent identity comparison."
   }
 ]

@@ -434,13 +434,13 @@
       <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
     </node>
     <node id="john-m-doyle">
-      <data key="d0">John M. Doyle</data>
+      <data key="d0">John Martin Doyle</data>
       <data key="d1">documented</data>
       <data key="d2">paternal-doyle</data>
       <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
     </node>
     <node id="frances-e-doyle">
-      <data key="d0">Frances E. Doyle</data>
+      <data key="d0">Frances Ellen Pratt</data>
       <data key="d1">documented</data>
       <data key="d2">paternal-doyle</data>
       <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
@@ -500,13 +500,13 @@
       <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
     </node>
     <node id="ivan-barry">
-      <data key="d0">Ivan Barry</data>
+      <data key="d0">Ivan Hugh Barry</data>
       <data key="d1">documented</data>
       <data key="d2">paternal-doyle</data>
       <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
     </node>
     <node id="pauline-lewis">
-      <data key="d0">Pauline Lewis</data>
+      <data key="d0">Pauline Lillian Lewis</data>
       <data key="d1">documented</data>
       <data key="d2">paternal-doyle</data>
       <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
@@ -516,6 +516,330 @@
       <data key="d1">documented</data>
       <data key="d2">paternal-doyle</data>
       <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis/1935-janet-barry</data>
+    </node>
+    <node id="barry-plummer">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer</data>
+    </node>
+    <node id="arthur-barry">
+      <data key="d0">James Arthur Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer</data>
+    </node>
+    <node id="lillian-plummer">
+      <data key="d0">Lillian F. Plummer</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer</data>
+    </node>
+    <node id="barry-aber">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber</data>
+    </node>
+    <node id="wesley-barry">
+      <data key="d0">Wesley F. Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber</data>
+    </node>
+    <node id="jeanette-aber">
+      <data key="d0">Jeanette Aber</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber</data>
+    </node>
+    <node id="barry-bullock">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-bullock</data>
+    </node>
+    <node id="james-barry-1799">
+      <data key="d0">James Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-bullock</data>
+    </node>
+    <node id="martha-bullock">
+      <data key="d0">Martha Bullock</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-bullock</data>
+    </node>
+    <node id="aber-household">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household</data>
+    </node>
+    <node id="lorenzo-aber">
+      <data key="d0">Lorenzo C. Aber</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household</data>
+    </node>
+    <node id="lydia-ann-aber">
+      <data key="d0">Lydia Ann Aber</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household</data>
+    </node>
+    <node id="lewis-blissett">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
+    </node>
+    <node id="abijah-lewis">
+      <data key="d0">Abijah M. Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
+    </node>
+    <node id="harriet-blissett">
+      <data key="d0">Harriet Emma Blissett</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
+    </node>
+    <node id="lewis-hile">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile</data>
+    </node>
+    <node id="walter-lewis">
+      <data key="d0">Walter M. Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile</data>
+    </node>
+    <node id="ann-hile">
+      <data key="d0">Ann Elizabeth Hile</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile</data>
+    </node>
+    <node id="lewis-earlier">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
+    </node>
+    <node id="ishiah-lewis">
+      <data key="d0">Ishiah Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
+    </node>
+    <node id="catherine-lewis">
+      <data key="d0">Catherine Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
+    </node>
+    <node id="hile-tucker">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hile-tucker</data>
+    </node>
+    <node id="joseph-hile">
+      <data key="d0">Joseph Raver Hile</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hile-tucker</data>
+    </node>
+    <node id="marriet-tucker">
+      <data key="d0">Marriet Tucker</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hile-tucker</data>
+    </node>
+    <node id="blissett-talbot">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
+    </node>
+    <node id="charles-blissett">
+      <data key="d0">Charles C. Blissett *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
+    </node>
+    <node id="hannah-talbot">
+      <data key="d0">Elisabeth Hannah Talbot *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
+    </node>
+    <node id="blissett-tilling">
+      <data key="d0" />
+      <data key="d1">junction</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
+    </node>
+    <node id="francis-blissett">
+      <data key="d0">Francis Blissett *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
+    </node>
+    <node id="hannah-tilling">
+      <data key="d0">Hannah Anne Tilling *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
+    </node>
+    <node id="hezekiah-bullock">
+      <data key="d0">Hezekiah Bullock</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hezekiah-bullock</data>
+    </node>
+    <node id="james-talbot">
+      <data key="d0">James Talbot *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/james-talbot</data>
+    </node>
+    <node id="floyd-barry">
+      <data key="d0">Floyd W. Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer/floyd-barry</data>
+    </node>
+    <node id="david-laverne-barry">
+      <data key="d0">David Laverne Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer/david-laverne-barry</data>
+    </node>
+    <node id="lola-barry">
+      <data key="d0">Lola Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer/lola-barry</data>
+    </node>
+    <node id="byron-barry">
+      <data key="d0">Byron A. Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer/byron-barry</data>
+    </node>
+    <node id="margie-barry">
+      <data key="d0">Margie Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer/margie-barry</data>
+    </node>
+    <node id="jeanette-barry">
+      <data key="d0">Jeanette S. Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer/jeanette-barry</data>
+    </node>
+    <node id="melvin-barry">
+      <data key="d0">Melvin F. Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber/melvin-barry</data>
+    </node>
+    <node id="louis-lorenzo-barry">
+      <data key="d0">Louis Lorenzo Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber/louis-lorenzo-barry</data>
+    </node>
+    <node id="edward-barry-infant">
+      <data key="d0">Edward Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber/edward-barry-infant</data>
+    </node>
+    <node id="walter-aber-infant">
+      <data key="d0">Walter Aber</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household/walter-aber-infant</data>
+    </node>
+    <node id="marjorie-lewis">
+      <data key="d0">Marjorie Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett/marjorie-lewis</data>
+    </node>
+    <node id="laverne-lewis">
+      <data key="d0">Laverne A. Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett/laverne-lewis</data>
+    </node>
+    <node id="sylvester-lewis">
+      <data key="d0">Sylvester S. Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile/sylvester-lewis</data>
+    </node>
+    <node id="delphia-lewis">
+      <data key="d0">Delphia Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile/delphia-lewis</data>
+    </node>
+    <node id="jean-catherine-doyle">
+      <data key="d0">Jean Catherine Doyle</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jean-catherine-doyle</data>
+    </node>
+    <node id="jerry-vernon-doyle">
+      <data key="d0">Jerry Vernon Doyle</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jerry-vernon-doyle</data>
+    </node>
+    <node id="john-f-doyle">
+      <data key="d0">John F. Doyle</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/john-f-doyle</data>
+    </node>
+    <node id="david-g-pratt">
+      <data key="d0">David G. Pratt</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/david-g-pratt</data>
+    </node>
+    <node id="george-n-aber">
+      <data key="d0">George N. Aber *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household/george-n-aber</data>
+    </node>
+    <node id="daniel-ganson-aber">
+      <data key="d0">Daniel Ganson Aber *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household/daniel-ganson-aber</data>
+    </node>
+    <node id="wesley-alpheus-aber">
+      <data key="d0">Wesley Alpheus Aber *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household/wesley-alpheus-aber</data>
+    </node>
+    <node id="patience-irons">
+      <data key="d0">Patience Irons *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hezekiah-bullock/patience-irons</data>
     </node>
     <node id="frances-father">
       <data key="d0">Unnamed English-born father</data>
@@ -881,9 +1205,29 @@
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
     </edge>
+    <edge source="doyle-parents" target="jean-catherine-doyle">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="jerry-vernon-doyle">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="doyle-parents" target="john-f-doyle">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="john-m-doyle" target="david-g-pratt">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">recorded brother-in-law</data>
+    </edge>
     <edge source="frances-e-doyle" target="frances-father">
       <data key="d4">unresolved</data>
       <data key="d5">reported father</data>
+    </edge>
+    <edge source="frances-e-doyle" target="david-g-pratt">
+      <data key="d4">unresolved</data>
+      <data key="d5">possible sibling</data>
     </edge>
     <edge source="earl-james-doyle" target="doyle-start">
       <data key="d4">family-reported</data>
@@ -912,6 +1256,262 @@
     <edge source="barry-lewis" target="janet-barry">
       <data key="d4">documented</data>
       <data key="d5">parent-child</data>
+    </edge>
+    <edge source="ivan-barry" target="arthur-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="ivan-barry" target="lillian-plummer">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="pauline-lewis" target="abijah-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="pauline-lewis" target="harriet-blissett">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-plummer" target="arthur-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-plummer" target="lillian-plummer">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-plummer" target="floyd-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-plummer" target="david-laverne-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-plummer" target="lola-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-plummer" target="byron-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-plummer" target="margie-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-plummer" target="jeanette-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="arthur-barry" target="wesley-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="arthur-barry" target="jeanette-aber">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-aber" target="wesley-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-aber" target="jeanette-aber">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-aber" target="melvin-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-aber" target="louis-lorenzo-barry">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-aber" target="edward-barry-infant">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="wesley-barry" target="james-barry-1799">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="wesley-barry" target="martha-bullock">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="jeanette-aber" target="lorenzo-aber">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="jeanette-aber" target="lydia-ann-aber">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="barry-bullock" target="james-barry-1799">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="barry-bullock" target="martha-bullock">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="martha-bullock" target="patience-irons">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="martha-bullock" target="hezekiah-bullock">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="aber-household" target="lorenzo-aber">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="aber-household" target="lydia-ann-aber">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="aber-household" target="walter-aber-infant">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lorenzo-aber" target="george-n-aber">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lorenzo-aber" target="daniel-ganson-aber">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lorenzo-aber" target="wesley-alpheus-aber">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lydia-ann-aber" target="george-n-aber">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lydia-ann-aber" target="daniel-ganson-aber">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lydia-ann-aber" target="wesley-alpheus-aber">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lewis-blissett" target="abijah-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="lewis-blissett" target="harriet-blissett">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="lewis-blissett" target="marjorie-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lewis-blissett" target="laverne-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="abijah-lewis" target="walter-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="abijah-lewis" target="ann-hile">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="harriet-blissett" target="charles-blissett">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="harriet-blissett" target="hannah-talbot">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lewis-hile" target="walter-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="lewis-hile" target="ann-hile">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="lewis-hile" target="sylvester-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lewis-hile" target="delphia-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="walter-lewis" target="ishiah-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="walter-lewis" target="catherine-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="ann-hile" target="joseph-hile">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="ann-hile" target="marriet-tucker">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="lewis-earlier" target="ishiah-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="lewis-earlier" target="catherine-lewis">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="hile-tucker" target="joseph-hile">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="hile-tucker" target="marriet-tucker">
+      <data key="d4">transcription-supported</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="blissett-talbot" target="charles-blissett">
+      <data key="d4">unresolved</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="blissett-talbot" target="hannah-talbot">
+      <data key="d4">unresolved</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="charles-blissett" target="francis-blissett">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="charles-blissett" target="hannah-tilling">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="hannah-talbot" target="james-talbot">
+      <data key="d4">unresolved</data>
+      <data key="d5">parent-child</data>
+    </edge>
+    <edge source="blissett-tilling" target="francis-blissett">
+      <data key="d4">unresolved</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="blissett-tilling" target="hannah-tilling">
+      <data key="d4">unresolved</data>
+      <data key="d5">household</data>
+    </edge>
+    <edge source="hezekiah-bullock" target="patience-irons">
+      <data key="d4">unresolved</data>
+      <data key="d5">spouse</data>
     </edge>
   </graph>
 </graphml>

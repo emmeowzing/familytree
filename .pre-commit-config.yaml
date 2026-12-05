@@ -55,3 +55,9 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: event-history-freshness
+        name: Merged event history freshness
+        entry: poetry run python -m tools.render_history --check
+        language: system
+        pass_filenames: false
+        always_run: true

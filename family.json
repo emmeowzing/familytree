@@ -830,6 +830,404 @@
           "sources": [
             "S38"
           ]
+        },
+        {
+          "id": "barry-plummer",
+          "label": "James Arthur Barry & Lillian F. Plummer",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/barry-plummer",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S63",
+            "S64",
+            "S70"
+          ]
+        },
+        {
+          "id": "barry-aber",
+          "label": "Wesley F. Barry & Jeanette Aber",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/barry-aber",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S64",
+            "S65",
+            "S72"
+          ]
+        },
+        {
+          "id": "barry-bullock",
+          "label": "James Barry & Martha Bullock",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/barry-bullock",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S63",
+            "S65"
+          ]
+        },
+        {
+          "id": "aber-household",
+          "label": "Lorenzo C. Aber & Lydia Ann",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/aber-household",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S65",
+            "S78"
+          ]
+        },
+        {
+          "id": "lewis-blissett",
+          "label": "Abijah M. Lewis & Harriet Emma Blissett",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/lewis-blissett",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S64",
+            "S66",
+            "S67",
+            "S71"
+          ]
+        },
+        {
+          "id": "lewis-hile",
+          "label": "Walter M. Lewis & Ann Elizabeth Hile",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/lewis-hile",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S66",
+            "S71",
+            "S77"
+          ]
+        },
+        {
+          "id": "lewis-earlier",
+          "label": "Ishiah Lewis & Catherine",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/lewis-earlier",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S66"
+          ]
+        },
+        {
+          "id": "hile-tucker",
+          "label": "Joseph Raver Hile & Marriet Tucker",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/hile-tucker",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S66"
+          ]
+        },
+        {
+          "id": "blissett-talbot",
+          "label": "Charles C. Blissett & Elisabeth Hannah Talbot *",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/blissett-talbot",
+          "parent": null,
+          "status": "unresolved",
+          "sources": [
+            "S73",
+            "S74",
+            "S75",
+            "S76"
+          ]
+        },
+        {
+          "id": "blissett-tilling",
+          "label": "Francis Blissett & Hannah Anne Tilling *",
+          "detail": "Transcribed family records; originals remain to verify",
+          "folder": "trees/paternal-doyle/blissett-tilling",
+          "parent": null,
+          "status": "unresolved",
+          "sources": [
+            "S75",
+            "S76"
+          ]
+        },
+        {
+          "id": "hezekiah-bullock",
+          "label": "Hezekiah Bullock",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/hezekiah-bullock",
+          "parent": null,
+          "status": "transcription-supported",
+          "sources": [
+            "S65"
+          ]
+        },
+        {
+          "id": "james-talbot",
+          "label": "James Talbot *",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/james-talbot",
+          "parent": null,
+          "status": "unresolved",
+          "sources": [
+            "S75",
+            "S76"
+          ]
+        },
+        {
+          "id": "floyd-barry",
+          "label": "Floyd W. Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-plummer/floyd-barry",
+          "parent": "barry-plummer",
+          "status": "transcription-supported",
+          "sources": [
+            "S63",
+            "S65",
+            "S70"
+          ]
+        },
+        {
+          "id": "david-laverne-barry",
+          "label": "David Laverne Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-plummer/david-laverne-barry",
+          "parent": "barry-plummer",
+          "status": "transcription-supported",
+          "sources": [
+            "S64",
+            "S70"
+          ]
+        },
+        {
+          "id": "lola-barry",
+          "label": "Lola Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-plummer/lola-barry",
+          "parent": "barry-plummer",
+          "status": "transcription-supported",
+          "sources": [
+            "S70"
+          ]
+        },
+        {
+          "id": "byron-barry",
+          "label": "Byron A. Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-plummer/byron-barry",
+          "parent": "barry-plummer",
+          "status": "transcription-supported",
+          "sources": [
+            "S63",
+            "S70"
+          ]
+        },
+        {
+          "id": "margie-barry",
+          "label": "Margie Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-plummer/margie-barry",
+          "parent": "barry-plummer",
+          "status": "transcription-supported",
+          "sources": [
+            "S70"
+          ]
+        },
+        {
+          "id": "jeanette-barry",
+          "label": "Jeanette S. Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-plummer/jeanette-barry",
+          "parent": "barry-plummer",
+          "status": "transcription-supported",
+          "sources": [
+            "S70"
+          ]
+        },
+        {
+          "id": "melvin-barry",
+          "label": "Melvin F. Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-aber/melvin-barry",
+          "parent": "barry-aber",
+          "status": "transcription-supported",
+          "sources": [
+            "S72"
+          ]
+        },
+        {
+          "id": "louis-lorenzo-barry",
+          "label": "Louis Lorenzo Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-aber/louis-lorenzo-barry",
+          "parent": "barry-aber",
+          "status": "transcription-supported",
+          "sources": [
+            "S64",
+            "S72"
+          ]
+        },
+        {
+          "id": "edward-barry-infant",
+          "label": "Edward Barry",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/barry-aber/edward-barry-infant",
+          "parent": "barry-aber",
+          "status": "transcription-supported",
+          "sources": [
+            "S65"
+          ]
+        },
+        {
+          "id": "walter-aber-infant",
+          "label": "Walter Aber",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/aber-household/walter-aber-infant",
+          "parent": "aber-household",
+          "status": "transcription-supported",
+          "sources": [
+            "S78"
+          ]
+        },
+        {
+          "id": "marjorie-lewis",
+          "label": "Marjorie Lewis",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/lewis-blissett/marjorie-lewis",
+          "parent": "lewis-blissett",
+          "status": "transcription-supported",
+          "sources": [
+            "S67",
+            "S71"
+          ]
+        },
+        {
+          "id": "laverne-lewis",
+          "label": "Laverne A. Lewis",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/lewis-blissett/laverne-lewis",
+          "parent": "lewis-blissett",
+          "status": "transcription-supported",
+          "sources": [
+            "S66",
+            "S67",
+            "S71"
+          ]
+        },
+        {
+          "id": "sylvester-lewis",
+          "label": "Sylvester S. Lewis",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/lewis-hile/sylvester-lewis",
+          "parent": "lewis-hile",
+          "status": "transcription-supported",
+          "sources": [
+            "S66",
+            "S77"
+          ]
+        },
+        {
+          "id": "delphia-lewis",
+          "label": "Delphia Lewis",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/lewis-hile/delphia-lewis",
+          "parent": "lewis-hile",
+          "status": "transcription-supported",
+          "sources": [
+            "S77"
+          ]
+        },
+        {
+          "id": "jean-catherine-doyle",
+          "label": "Jean Catherine Doyle",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jean-catherine-doyle",
+          "parent": "doyle-parents",
+          "status": "transcription-supported",
+          "sources": [
+            "S69"
+          ]
+        },
+        {
+          "id": "jerry-vernon-doyle",
+          "label": "Jerry Vernon Doyle",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/jerry-vernon-doyle",
+          "parent": "doyle-parents",
+          "status": "transcription-supported",
+          "sources": [
+            "S69"
+          ]
+        },
+        {
+          "id": "john-f-doyle",
+          "label": "John F. Doyle",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/john-f-doyle",
+          "parent": "doyle-parents",
+          "status": "transcription-supported",
+          "sources": [
+            "S69"
+          ]
+        },
+        {
+          "id": "david-g-pratt",
+          "label": "David G. Pratt",
+          "detail": "See individual evidence and open records",
+          "folder": "trees/paternal-doyle/david-g-pratt",
+          "parent": null,
+          "status": "unresolved",
+          "sources": [
+            "S68"
+          ]
+        },
+        {
+          "id": "george-n-aber",
+          "label": "George N. Aber *",
+          "detail": "Civil War soldier; proposed brother of Jeanette",
+          "folder": "trees/paternal-doyle/aber-household/george-n-aber",
+          "parent": null,
+          "directory_parent": "aber-household",
+          "status": "unresolved",
+          "sources": ["S80", "S82"],
+          "records": [{"path": "sources/ny-1867-military-p486.png", "description": "1867 official military report, printed p. 486"}]
+        },
+        {
+          "id": "daniel-ganson-aber",
+          "label": "Daniel Ganson Aber *",
+          "detail": "Civil War soldier; proposed brother of Jeanette",
+          "folder": "trees/paternal-doyle/aber-household/daniel-ganson-aber",
+          "parent": null,
+          "directory_parent": "aber-household",
+          "status": "unresolved",
+          "sources": ["S80", "S81"],
+          "records": [{"path": "sources/ny-1897-first-artillery-abers.png", "description": "Official First Artillery register, published 1897"}]
+        },
+        {
+          "id": "wesley-alpheus-aber",
+          "label": "Wesley Alpheus Aber *",
+          "detail": "Civil War soldier; proposed brother of Jeanette",
+          "folder": "trees/paternal-doyle/aber-household/wesley-alpheus-aber",
+          "parent": null,
+          "directory_parent": "aber-household",
+          "status": "unresolved",
+          "sources": ["S80", "S81"],
+          "records": [{"path": "sources/ny-1867-military-p486.png", "description": "1867 official military report, printed p. 486"}]
+        },
+        {
+          "id": "patience-irons",
+          "label": "Patience Irons *",
+          "detail": "Proposed mother of Martha Bullock; compiled-tree lead",
+          "folder": "trees/paternal-doyle/hezekiah-bullock/patience-irons",
+          "parent": null,
+          "directory_parent": "hezekiah-bullock",
+          "status": "unresolved",
+          "sources": ["S83", "S85"]
         }
       ]
     }

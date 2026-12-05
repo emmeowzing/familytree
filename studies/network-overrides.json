@@ -23,11 +23,11 @@
     "doyle-parents": [
       [
         "john-m-doyle",
-        "John M. Doyle"
+        "John Martin Doyle"
       ],
       [
         "frances-e-doyle",
-        "Frances E. Doyle"
+        "Frances Ellen Pratt"
       ]
     ],
     "thomas-allis-household": [
@@ -73,11 +73,11 @@
     "barry-lewis": [
       [
         "ivan-barry",
-        "Ivan Barry"
+        "Ivan Hugh Barry"
       ],
       [
         "pauline-lewis",
-        "Pauline Lewis"
+        "Pauline Lillian Lewis"
       ]
     ],
     "fackler-sr-household": [
@@ -129,6 +129,106 @@
         "hannah-fisher",
         "Hannah Fisher"
       ]
+    ],
+    "barry-plummer": [
+      [
+        "arthur-barry",
+        "James Arthur Barry"
+      ],
+      [
+        "lillian-plummer",
+        "Lillian F. Plummer"
+      ]
+    ],
+    "barry-aber": [
+      [
+        "wesley-barry",
+        "Wesley F. Barry"
+      ],
+      [
+        "jeanette-aber",
+        "Jeanette Aber"
+      ]
+    ],
+    "barry-bullock": [
+      [
+        "james-barry-1799",
+        "James Barry"
+      ],
+      [
+        "martha-bullock",
+        "Martha Bullock"
+      ]
+    ],
+    "aber-household": [
+      [
+        "lorenzo-aber",
+        "Lorenzo C. Aber"
+      ],
+      [
+        "lydia-ann-aber",
+        "Lydia Ann Aber"
+      ]
+    ],
+    "lewis-blissett": [
+      [
+        "abijah-lewis",
+        "Abijah M. Lewis"
+      ],
+      [
+        "harriet-blissett",
+        "Harriet Emma Blissett"
+      ]
+    ],
+    "lewis-hile": [
+      [
+        "walter-lewis",
+        "Walter M. Lewis"
+      ],
+      [
+        "ann-hile",
+        "Ann Elizabeth Hile"
+      ]
+    ],
+    "lewis-earlier": [
+      [
+        "ishiah-lewis",
+        "Ishiah Lewis"
+      ],
+      [
+        "catherine-lewis",
+        "Catherine Lewis"
+      ]
+    ],
+    "hile-tucker": [
+      [
+        "joseph-hile",
+        "Joseph Raver Hile"
+      ],
+      [
+        "marriet-tucker",
+        "Marriet Tucker"
+      ]
+    ],
+    "blissett-talbot": [
+      [
+        "charles-blissett",
+        "Charles C. Blissett *"
+      ],
+      [
+        "hannah-talbot",
+        "Elisabeth Hannah Talbot *"
+      ]
+    ],
+    "blissett-tilling": [
+      [
+        "francis-blissett",
+        "Francis Blissett *"
+      ],
+      [
+        "hannah-tilling",
+        "Hannah Anne Tilling *"
+      ]
     ]
   },
   "candidate_nodes": [
@@ -149,6 +249,14 @@
     }
   ],
   "extra_edges": [
+    {"a": "lorenzo-aber", "b": "george-n-aber", "kind": "parent-child", "status": "unresolved", "sources": ["S65", "S80", "S82"]},
+    {"a": "lydia-ann-aber", "b": "george-n-aber", "kind": "parent-child", "status": "unresolved", "sources": ["S65", "S80", "S82"]},
+    {"a": "lorenzo-aber", "b": "daniel-ganson-aber", "kind": "parent-child", "status": "unresolved", "sources": ["S65", "S80", "S82"]},
+    {"a": "lydia-ann-aber", "b": "daniel-ganson-aber", "kind": "parent-child", "status": "unresolved", "sources": ["S65", "S80", "S82"]},
+    {"a": "lorenzo-aber", "b": "wesley-alpheus-aber", "kind": "parent-child", "status": "unresolved", "sources": ["S65", "S80", "S82"]},
+    {"a": "lydia-ann-aber", "b": "wesley-alpheus-aber", "kind": "parent-child", "status": "unresolved", "sources": ["S65", "S80", "S82"]},
+    {"a": "patience-irons", "b": "martha-bullock", "kind": "parent-child", "status": "unresolved", "sources": ["S83"]},
+    {"a": "hezekiah-bullock", "b": "patience-irons", "kind": "spouse", "status": "unresolved", "sources": ["S83", "S85"]},
     {
       "a": "roger",
       "b": "grandmother-link",
@@ -268,6 +376,240 @@
       "sources": [
         "S33",
         "S52"
+      ]
+    },
+    {
+      "a": "arthur-barry",
+      "b": "ivan-barry",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S63",
+        "S64"
+      ]
+    },
+    {
+      "a": "lillian-plummer",
+      "b": "ivan-barry",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S63",
+        "S64"
+      ]
+    },
+    {
+      "a": "wesley-barry",
+      "b": "arthur-barry",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S64",
+        "S65",
+        "S72"
+      ]
+    },
+    {
+      "a": "jeanette-aber",
+      "b": "arthur-barry",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S64",
+        "S65",
+        "S72"
+      ]
+    },
+    {
+      "a": "james-barry-1799",
+      "b": "wesley-barry",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "a": "martha-bullock",
+      "b": "wesley-barry",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "a": "lorenzo-aber",
+      "b": "jeanette-aber",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "a": "lydia-ann-aber",
+      "b": "jeanette-aber",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "a": "abijah-lewis",
+      "b": "pauline-lewis",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S64",
+        "S67",
+        "S71"
+      ]
+    },
+    {
+      "a": "harriet-blissett",
+      "b": "pauline-lewis",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S64",
+        "S67",
+        "S71"
+      ]
+    },
+    {
+      "a": "walter-lewis",
+      "b": "abijah-lewis",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S66",
+        "S71"
+      ]
+    },
+    {
+      "a": "ann-hile",
+      "b": "abijah-lewis",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "a": "ishiah-lewis",
+      "b": "walter-lewis",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "a": "catherine-lewis",
+      "b": "walter-lewis",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "a": "joseph-hile",
+      "b": "ann-hile",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "a": "marriet-tucker",
+      "b": "ann-hile",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S66"
+      ]
+    },
+    {
+      "a": "charles-blissett",
+      "b": "harriet-blissett",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S67",
+        "S73",
+        "S74"
+      ]
+    },
+    {
+      "a": "hannah-talbot",
+      "b": "harriet-blissett",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S67",
+        "S73",
+        "S74"
+      ]
+    },
+    {
+      "a": "francis-blissett",
+      "b": "charles-blissett",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S75",
+        "S76"
+      ]
+    },
+    {
+      "a": "hannah-tilling",
+      "b": "charles-blissett",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S75",
+        "S76"
+      ]
+    },
+    {
+      "a": "hezekiah-bullock",
+      "b": "martha-bullock",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "a": "james-talbot",
+      "b": "hannah-talbot",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S75",
+        "S76"
+      ]
+    },
+    {
+      "a": "david-g-pratt",
+      "b": "john-m-doyle",
+      "kind": "recorded brother-in-law",
+      "status": "transcription-supported",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "a": "david-g-pratt",
+      "b": "frances-e-doyle",
+      "kind": "possible sibling",
+      "status": "unresolved",
+      "sources": [
+        "S68"
       ]
     }
   ],

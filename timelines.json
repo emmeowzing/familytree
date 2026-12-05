@@ -1,7 +1,7 @@
 {
   "john-misso": [
     {
-      "date": "c. 1886\u20131887",
+      "date": "c. 1886–1887",
       "event": "Born in Italy.",
       "status": "approximate",
       "sources": [
@@ -73,7 +73,7 @@
   ],
   "antina-paolini": [
     {
-      "date": "c. 1900\u20131901",
+      "date": "c. 1900–1901",
       "event": "Born in Italy.",
       "status": "approximate",
       "sources": [
@@ -88,7 +88,7 @@
     },
     {
       "date": "1927",
-      "event": "Daughter Anna born in Medina; her obituary identifies Antina\u2019s maiden name.",
+      "event": "Daughter Anna born in Medina; her obituary identifies Antina’s maiden name.",
       "status": "recorded",
       "sources": [
         "S04"
@@ -104,7 +104,7 @@
       "sources": [
         "S13"
       ],
-      "basis": "The 1940 census reports \u201cSame House.\u201d"
+      "basis": "The 1940 census reports “Same House.”"
     },
     {
       "date": "1940",
@@ -161,14 +161,14 @@
     },
     {
       "date": "1950",
-      "event": "Age 10 at the family\u2019s South Main Street address.",
+      "event": "Age 10 at the family’s South Main Street address.",
       "status": "recorded",
       "sources": [
         "S01"
       ]
     },
     {
-      "date": "1959\u20131963",
+      "date": "1959–1963",
       "event": "Served in the U.S. Marine Corps.",
       "status": "recorded",
       "sources": [
@@ -189,7 +189,7 @@
     },
     {
       "date": "2018-10-11",
-      "event": "Died at home in Albion; obituary records a burial service at St. Joseph\u2019s Cemetery.",
+      "event": "Died at home in Albion; obituary records a burial service at St. Joseph’s Cemetery.",
       "status": "recorded",
       "sources": [
         "S03"
@@ -452,7 +452,7 @@
     },
     {
       "date": "1950",
-      "event": "Likely listed as a New York\u2013born farm helper in Albion.",
+      "event": "Likely listed as a New York–born farm helper in Albion.",
       "status": "inferred",
       "sources": [
         "S05"
@@ -549,12 +549,24 @@
     },
     {
       "date": "1950",
-      "event": "Census supplement gives father\u2019s birthplace as England, mother\u2019s as U.S.",
+      "event": "Census supplement gives father’s birthplace as England, mother’s as U.S.",
       "status": "recorded",
       "sources": [
         "S06"
       ],
-      "basis": "This is a birthplace report; the father\u2019s name and town are unknown."
+      "basis": "This is a birthplace report; the father’s name and town are unknown."
+    },
+    {
+      "date": "See cited records",
+      "event": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed.",
+      "status": "inferred",
+      "sources": [
+        "S06",
+        "S14",
+        "S68",
+        "S69"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
     }
   ],
   "william-doyle": [
@@ -579,7 +591,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -603,7 +615,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -635,7 +647,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -667,7 +679,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -699,7 +711,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -737,7 +749,7 @@
   "john-fackler": [
     {
       "date": "1950",
-      "event": "Age 36, New York\u2013born, farming in Albion; listed as J. Edward Fackler.",
+      "event": "Age 36, New York–born, farming in Albion; listed as J. Edward Fackler.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -840,14 +852,14 @@
     },
     {
       "date": "2026-12-05",
-      "event": "The family identified Pearl Allis as the maternal grandmother of the next generation (Phyllis\u2019s mother).",
+      "event": "The family identified Pearl Allis as the maternal grandmother of the next generation (Phyllis’s mother).",
       "status": "family-reported",
       "sources": [
         "S09",
         "S12",
         "S25"
       ],
-      "basis": "Family recollection corroborates the 1950 household and sibling obituaries. The 1930 census separately places Pearle as Ida Pearl Mead\u2019s daughter.",
+      "basis": "Family recollection corroborates the 1950 household and sibling obituaries. The 1930 census separately places Pearle as Ida Pearl Mead’s daughter.",
       "related": [
         "grandmother-link",
         "ida-mead"
@@ -969,7 +981,7 @@
   "grandmother-link": [
     {
       "date": "1950",
-      "event": "Recorded as Phyllis in her parents\u2019 farm household.",
+      "event": "Recorded as Phyllis in her parents’ farm household.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -981,7 +993,7 @@
     },
     {
       "date": "2018",
-      "event": "Identified in Roger\u2019s obituary as his wife.",
+      "event": "Identified in Roger’s obituary as his wife.",
       "status": "recorded",
       "sources": [
         "S03"
@@ -999,7 +1011,7 @@
       "sources": [
         "S03"
       ],
-      "basis": "Roger\u2019s obituary identifies her as Patti Doyle.",
+      "basis": "Roger’s obituary identifies her as Patti Doyle.",
       "related": [
         "roger",
         "grandmother-link"
@@ -1009,10 +1021,10 @@
   "doyle-start": [
     {
       "date": "Undated",
-      "event": "Family confirmation identifies James Earl Doyle as Earl James Doyle\u2019s son.",
+      "event": "Family confirmation identifies James Earl Doyle as Earl James Doyle’s son.",
       "status": "family-reported",
       "sources": [],
-      "basis": "No living person\u2019s date or location retained.",
+      "basis": "No living person’s date or location retained.",
       "related": [
         "earl-james-doyle"
       ]
@@ -1035,7 +1047,7 @@
       "sources": [
         "S27"
       ],
-      "basis": "Thomas\u2019s own 1863 account; no contemporaneous registration located. Distinguish the same-name man associated with Conway."
+      "basis": "Thomas’s own 1863 account; no contemporaneous registration located. Distinguish the same-name man associated with Conway."
     },
     {
       "date": "1805",
@@ -1222,7 +1234,7 @@
   "hettie-coy": [
     {
       "date": "1900",
-      "event": "Age 43, wife in Oliver\u2019s household; June 1856 birth month recorded.",
+      "event": "Age 43, wife in Oliver’s household; June 1856 birth month recorded.",
       "status": "recorded",
       "sources": [
         "S17"
@@ -1650,6 +1662,18 @@
       "sources": [
         "S38"
       ]
+    },
+    {
+      "date": "See cited records",
+      "event": "Ivan Hugh Barry, Yates-born carpenter and Yates Baptist Church member, 1899-1950. His own transcribed notice names parents Arthur and Lillian, wife Pauline Lewis, daughter Janet and the sibling cluster.",
+      "status": "inferred",
+      "sources": [
+        "S38",
+        "S63",
+        "S64",
+        "S79"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
     }
   ],
   "pauline-lewis": [
@@ -1668,6 +1692,19 @@
       "sources": [
         "S38"
       ]
+    },
+    {
+      "date": "See cited records",
+      "event": "Pauline Lillian Lewis, 1907-1963, wife of Ivan. Cemetery and household transcriptions name parents Abijah Lewis and Harriet Emma Blissett; Harriet's own notice corroborates daughter Pauline Barry.",
+      "status": "inferred",
+      "sources": [
+        "S38",
+        "S63",
+        "S64",
+        "S67",
+        "S71"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
     }
   ],
   "jonathan-sr": [
@@ -1899,6 +1936,672 @@
         "S49"
       ],
       "basis": "Transcription-supported identity and relationships; original records remain to verify."
+    }
+  ],
+  "hezekiah-bullock": [
+    {
+      "date": "See cited records",
+      "event": "Named as Martha Bullock Barry's father in the cemetery compilation. His dates, wife and earlier parents remain to verify.",
+      "status": "inferred",
+      "sources": [
+        "S65"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    },
+    {
+      "date": "1857-1861 (index series dates)",
+      "event": "A namesake in White Oak, Michigan is indexed for War of 1812 claim 7318, A3352-85, box 29, folder 3, microfilm roll 39.",
+      "status": "inferred",
+      "sources": [
+        "S84"
+      ],
+      "basis": "Official index inspected. Claim date and contents are unread; identity with Martha's father is a candidate, not an accepted service or residence event."
+    }
+  ],
+  "james-talbot": [
+    {
+      "date": "See cited records",
+      "event": "Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an editorial note. Earlier English identity is not established.",
+      "status": "inferred",
+      "sources": [
+        "S75",
+        "S76"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "floyd-barry": [
+    {
+      "date": "See cited records",
+      "event": "Named son of James Arthur Barry and Lillian Plummer; the cemetery reports 1901-1968 and wife Minnie E. Smith.",
+      "status": "inferred",
+      "sources": [
+        "S63",
+        "S65",
+        "S70"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "david-laverne-barry": [
+    {
+      "date": "See cited records",
+      "event": "Laverne in the 1915 household; the cemetery names his parents and reports 1913-1938.",
+      "status": "inferred",
+      "sources": [
+        "S64",
+        "S70"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "lola-barry": [
+    {
+      "date": "See cited records",
+      "event": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned.",
+      "status": "inferred",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "byron-barry": [
+    {
+      "date": "See cited records",
+      "event": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona.",
+      "status": "inferred",
+      "sources": [
+        "S63",
+        "S70"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "margie-barry": [
+    {
+      "date": "See cited records",
+      "event": "Age six, daughter in Arthur and Lillian's 1915 Yates household.",
+      "status": "inferred",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "jeanette-barry": [
+    {
+      "date": "See cited records",
+      "event": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity.",
+      "status": "inferred",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "melvin-barry": [
+    {
+      "date": "See cited records",
+      "event": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T.",
+      "status": "inferred",
+      "sources": [
+        "S72"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "louis-lorenzo-barry": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open.",
+      "status": "inferred",
+      "sources": [
+        "S64",
+        "S72"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "edward-barry-infant": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery names Wesley and Jeanette as parents; January 1870 to February 17, 1871.",
+      "status": "inferred",
+      "sources": [
+        "S65"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "walter-aber-infant": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery names Lorenzo C. and Lydia A. as parents; July 11, 1856 to January 26, 1857.",
+      "status": "inferred",
+      "sources": [
+        "S78"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "marjorie-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription.",
+      "status": "inferred",
+      "sources": [
+        "S67",
+        "S71"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "laverne-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Named son of Abijah and Harriet; cemetery reports 1912-1984 and wife Harriet Haight.",
+      "status": "inferred",
+      "sources": [
+        "S66",
+        "S67",
+        "S71"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "sylvester-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Indiana-born son of Walter and Ann, reported 1880-1956; husband of Anna Marie Long.",
+      "status": "inferred",
+      "sources": [
+        "S66",
+        "S77"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "delphia-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York.",
+      "status": "inferred",
+      "sources": [
+        "S77"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "jean-catherine-doyle": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "jerry-vernon-doyle": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery identifies John and Frances's twin son, born May 1932 and died December 28, 1932.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "john-f-doyle": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "david-g-pratt": [
+    {
+      "date": "See cited records",
+      "event": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established.",
+      "status": "inferred",
+      "sources": [
+        "S68"
+      ],
+      "basis": "Compiled cemetery, newspaper or census transcription; original remains to inspect."
+    }
+  ],
+  "arthur-barry": [
+    {
+      "date": "See cited records",
+      "event": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965.",
+      "status": "inferred",
+      "sources": [
+        "S63",
+        "S64",
+        "S70",
+        "S72"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "lillian-plummer": [
+    {
+      "date": "See cited records",
+      "event": "Wife of James Arthur Barry and mother of Ivan; cemetery reports February 22, 1874 to May 14, 1942. Her parents remain unidentified. The English-parent statement in the 1930 transcription conflicts with New York parents in 1900.",
+      "status": "inferred",
+      "sources": [
+        "S63",
+        "S64",
+        "S70"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "wesley-barry": [
+    {
+      "date": "See cited records",
+      "event": "Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation.",
+      "status": "inferred",
+      "sources": [
+        "S64",
+        "S65",
+        "S72"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "jeanette-aber": [
+    {
+      "date": "See cited records",
+      "event": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death.",
+      "status": "inferred",
+      "sources": [
+        "S64",
+        "S65",
+        "S72"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "james-barry-1799": [
+    {
+      "date": "See cited records",
+      "event": "Husband of Martha Bullock and father of Wesley in the cemetery compilation; dates June 16, 1799 to April 9, 1889. A family Bible index is a concrete lead, but his parents are not yet verified.",
+      "status": "inferred",
+      "sources": [
+        "S63",
+        "S65"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "martha-bullock": [
+    {
+      "date": "See cited records",
+      "event": "Palmyra-born Martha Bullock, 1806-1896, wife of James Barry and mother of twelve children. Her transcribed personal notice describes Lyndonville and Knowlesville Methodist church involvement; cemetery names her father Hezekiah.",
+      "status": "inferred",
+      "sources": [
+        "S63",
+        "S65"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "lorenzo-aber": [
+    {
+      "date": "See cited records",
+      "event": "Cemetery names him as Lydia Ann's husband, 1822-1863; Jeanette's cemetery entry supplies the parent-child link. Earlier parents are not named in these records.",
+      "status": "inferred",
+      "sources": [
+        "S65",
+        "S78"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "lydia-ann-aber": [
+    {
+      "date": "See cited records",
+      "event": "Named as Lorenzo C. Aber's wife and Jeanette's mother in the cemetery compilation. Maiden name and life dates remain unknown.",
+      "status": "inferred",
+      "sources": [
+        "S65",
+        "S78"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "abijah-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Abijah M. Lewis, 1870-1947, carpenter and husband of Harriet Emma Blissett. Cemetery names Walter Lewis and Ann Elizabeth Hile as parents; the 1915 household also names father Walter. A brief personal death notice survives in transcription.",
+      "status": "inferred",
+      "sources": [
+        "S64",
+        "S66",
+        "S67",
+        "S71"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "harriet-blissett": [
+    {
+      "date": "See cited records",
+      "event": "Yates-born Harriet Emma Blissett, 1876-1942, wife of Abijah; her personal notice names children Pauline, Marjorie and Laverne and siblings Fred, Arthur, Frank, Louise Cain and a sister married to William Mahnke. The Emma in Charles and Hannah's 1892 household is a plausible but still provisional parentage bridge.",
+      "status": "inferred",
+      "sources": [
+        "S64",
+        "S66",
+        "S67",
+        "S71",
+        "S73"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "walter-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence.",
+      "status": "inferred",
+      "sources": [
+        "S66",
+        "S67",
+        "S71",
+        "S77"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "ann-hile": [
+    {
+      "date": "See cited records",
+      "event": "Ann Elizabeth Hile, 1846-1908, wife of Walter. Cemetery names Joseph Raver Hile and Marriet Tucker as parents; the 1900 transcription instead calls her Annaliza (Heler), Ohio-born. Spelling differences remain unresolved.",
+      "status": "inferred",
+      "sources": [
+        "S66",
+        "S77"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "ishiah-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected.",
+      "status": "inferred",
+      "sources": [
+        "S66"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "catherine-lewis": [
+    {
+      "date": "See cited records",
+      "event": "Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown.",
+      "status": "inferred",
+      "sources": [
+        "S66"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "joseph-hile": [
+    {
+      "date": "See cited records",
+      "event": "Named as Ann Elizabeth Hile's father in the cemetery compilation. The middle name is transcribed Raver and requires original verification.",
+      "status": "inferred",
+      "sources": [
+        "S66"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "marriet-tucker": [
+    {
+      "date": "See cited records",
+      "event": "Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is retained as transcribed; no normalized given name is assumed.",
+      "status": "inferred",
+      "sources": [
+        "S66"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "charles-blissett": [
+    {
+      "date": "See cited records",
+      "event": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875.",
+      "status": "inferred",
+      "sources": [
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "hannah-talbot": [
+    {
+      "date": "See cited records",
+      "event": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional.",
+      "status": "inferred",
+      "sources": [
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "francis-blissett": [
+    {
+      "date": "See cited records",
+      "event": "Named as father of Charles and Frederick Francis Blissett in the Carlton cemetery compilation. Historical identity in England remains to establish; the route to Harriet is provisional.",
+      "status": "inferred",
+      "sources": [
+        "S75",
+        "S76"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "hannah-tilling": [
+    {
+      "date": "See cited records",
+      "event": "Named as mother of Charles and Frederick Francis Blissett; spouse Francis. No original English record is in hand, and the family route through Harriet remains provisional.",
+      "status": "inferred",
+      "sources": [
+        "S75",
+        "S76"
+      ],
+      "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    }
+  ],
+  "george-n-aber": [
+    {
+      "date": "1842-09-10",
+      "event": "Born in Yates to Lorenzo and Lydia Ann Covert, according to the official 1867 report.",
+      "status": "recorded",
+      "sources": [
+        "S80"
+      ],
+      "basis": "Original printed page inspected. The soldier is documented; his connection to Jeanette's family remains provisional.",
+      "related": [
+        "jeanette-aber"
+      ]
+    },
+    {
+      "date": "1862-07-21",
+      "event": "Enlisted in the 8th Artillery, Company A; the official report gives his occupation as farmer.",
+      "status": "recorded",
+      "sources": ["S80"],
+      "basis": "Original printed page inspected; the family connection to Jeanette remains provisional."
+    },
+    {
+      "date": "1864-06-03",
+      "event": "Wounded at Cold Harbor, as recorded in the official report.",
+      "status": "recorded",
+      "sources": ["S80"]
+    },
+    {
+      "date": "1865-06-05",
+      "event": "Discharged, according to the official 1867 report.",
+      "status": "recorded",
+      "sources": ["S80"]
+    }
+  ],
+  "daniel-ganson-aber": [
+    {
+      "date": "1840-12-24",
+      "event": "S80 gives birth in Yates to Lorenzo and Lydia Ann Covert; S81's age 20 at enlistment in 1864 conflicts with this date.",
+      "status": "disputed",
+      "sources": [
+        "S80",
+        "S81"
+      ],
+      "basis": "Both scanned pages inspected; neither the age nor the end-of-service discrepancy is resolved. The family bridge to Jeanette remains provisional.",
+      "related": [
+        "jeanette-aber"
+      ]
+    },
+    {
+      "date": "1864-09-02",
+      "event": "Enlisted at Rochester in Battery K, 1st Artillery; both official publications agree on the date and unit.",
+      "status": "recorded",
+      "sources": ["S80", "S81"],
+      "basis": "The soldier's connection to Jeanette remains provisional."
+    },
+    {
+      "date": "1865-06-20",
+      "event": "Mustered out at Elmira according to S81; S80 instead reports June 23 discharge.",
+      "status": "disputed",
+      "sources": ["S80", "S81"],
+      "basis": "Both printed originals inspected; the differing dates remain unresolved."
+    },
+    {
+      "date": "1865-06-23",
+      "event": "Discharged according to S80; S81 instead reports June 20 muster-out at Elmira.",
+      "status": "disputed",
+      "sources": ["S80", "S81"],
+      "basis": "Alternative date for the same end of service, not a second established discharge."
+    }
+  ],
+  "wesley-alpheus-aber": [
+    {
+      "date": "1846-12-22",
+      "event": "S80 gives birth in Yates to Lorenzo and Lydia Ann Covert; the age 18 at enlistment in S81 conflicts with the age implied by this date.",
+      "status": "disputed",
+      "sources": [
+        "S80",
+        "S81"
+      ],
+      "basis": "Both original printed pages inspected; S81's age differs from the age implied by S80. Proposed connection to Jeanette remains unproved.",
+      "related": [
+        "jeanette-aber"
+      ]
+    },
+    {
+      "date": "1864-09-02",
+      "event": "Enlisted at Rochester in Battery E, 1st Artillery; S80 records a cigar-making occupation.",
+      "status": "recorded",
+      "sources": ["S80", "S81"],
+      "basis": "Both reports agree on the date and unit; the family connection to Jeanette remains provisional."
+    },
+    {
+      "date": "1865-06-16",
+      "event": "Mustered out at Elmira according to the First Artillery register.",
+      "status": "recorded",
+      "sources": ["S81"]
+    }
+  ],
+  "patience-irons": [
+    {
+      "date": "Undated compiled parentage claim",
+      "event": "Proposed as Hezekiah Bullock's wife and Martha Bullock's mother.",
+      "status": "inferred",
+      "sources": [
+        "S83",
+        "S85"
+      ],
+      "basis": "Compiled-tree leads only; no original establishing Martha's maternity has been inspected.",
+      "related": [
+        "hezekiah-bullock",
+        "martha-bullock"
+      ]
+    }
+  ],
+  "elijah-allis": [
+    {
+      "date": "1773-12-05",
+      "event": "Compiled genealogy reports birth in Conway, Massachusetts.",
+      "status": "inferred",
+      "sources": ["S22"],
+      "basis": "Printed pp. 56-57, entry 161. Elijah's identification as Thomas Wells Allis's father remains provisional; no original parentage record is in hand.",
+      "related": ["thomas-allis", "lydia-warren"]
+    },
+    {
+      "date": "1805",
+      "event": "The compiled genealogy reports Elijah's death after moving from Conway to Gorham.",
+      "status": "inferred",
+      "sources": ["S22", "S27"],
+      "basis": "Thomas independently dates his unnamed father's death to 1805. Agreement in year does not prove that the father was Elijah.",
+      "related": ["thomas-allis"]
+    }
+  ],
+  "john-1903": [
+    {
+      "date": "1903",
+      "event": "Named as John Fackler in the Albion directory.",
+      "status": "recorded",
+      "sources": ["S30"],
+      "basis": "Retained as an independent directory identity; equivalence with John Philip Sr. is not established."
+    }
+  ],
+  "john-p-1903": [
+    {
+      "date": "1903",
+      "event": "Named as John P. Fackler in the Albion directory.",
+      "status": "recorded",
+      "sources": ["S30"],
+      "basis": "Retained as an independent directory identity; equivalence with John Philip Jr. is not established."
+    }
+  ],
+  "j-arthur-elson": [
+    {
+      "date": "1882-12",
+      "event": "Reported born in Canada in the 1900 Albion census transcription.",
+      "status": "inferred",
+      "sources": ["S49"],
+      "basis": "Census-reported month and year; original remains to inspect."
+    },
+    {
+      "date": "1900",
+      "event": "Listed as a nephew in Leonard Fackler's household in the Albion census transcription.",
+      "status": "inferred",
+      "sources": ["S49"],
+      "basis": "The particular uncle or aunt and his parents remain unresolved."
+    }
+  ],
+  "frances-father": [
+    {
+      "date": "1950",
+      "event": "Frances's census supplement reports that her father was born in England.",
+      "status": "recorded",
+      "sources": ["S06"],
+      "basis": "Date of the daughter's report, not her father's birth or proof he was then alive. His name remains unknown.",
+      "related": ["frances-e-doyle"]
     }
   ]
 }

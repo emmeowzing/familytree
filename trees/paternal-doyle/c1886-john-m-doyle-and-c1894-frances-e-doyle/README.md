@@ -10,20 +10,20 @@ Jay’s [2004 death notice](https://westsidenewsny.com/pastarchives/OldSite/west
 <!-- RESEARCH_START -->
 ## Research and obituaries
 
-### Frances E. Doyle
+### Frances Ellen Pratt
 
-Raised the Doyle household in Albion. The 1950 supplement reports an English-born father and U.S.-born mother; their names remain unknown. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767)
+Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767) [S68](https://orleans.nygenweb.net/census/al1930d.htm) [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm)
 
 Own obituary: **not-located**.
 
 
-Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+Next records: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt.
 
-Breadcrumb endpoint: Raised the Doyle household in Albion. The 1950 supplement reports an English-born father and U.S.-born mother; their names remain unknown.
+Breadcrumb endpoint: Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Next: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt.
 
 Research remains open; this is not an exhausted trail.
 
-### John M. Doyle
+### John Martin Doyle
 
 Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767)
 
@@ -43,7 +43,7 @@ Research remains open; this is not an exhausted trail.
 
 \* = approximate, family-reported, disputed or inferred. The evidence column explains the reason. An empty period does not imply nothing happened.
 
-### John M. Doyle
+### John Martin Doyle
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ Research remains open; this is not an exhausted trail.
 | 1940 | Age 54, lived with spouse and children at 147 McKinstry Street, Albion. | [S14](https://catalog.archives.gov/id/133758767); [Earl James Doyle](1926-earl-james-doyle/README.md) |
 | 1950 | Recorded in the Albion household with spouse and five sons. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg); [Jay B. Doyle](jay-doyle/README.md) |
 
-### Frances E. Doyle
+### Frances Ellen Pratt
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
@@ -59,6 +59,7 @@ Research remains open; this is not an exhausted trail.
 | 1940 | Age 46, lived with spouse and children at 147 McKinstry Street, Albion. | [S14](https://catalog.archives.gov/id/133758767); [Earl James Doyle](1926-earl-james-doyle/README.md) |
 | 1950 | Recorded in the Albion household with spouse and five sons. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg); [Jay B. Doyle](jay-doyle/README.md) |
 | 1950 | Census supplement gives father’s birthplace as England, mother’s as U.S. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg); This is a birthplace report; the father’s name and town are unknown. |
+| See cited records \* | Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg), [S14](https://catalog.archives.gov/id/133758767), [S68](https://orleans.nygenweb.net/census/al1930d.htm), [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->
@@ -72,6 +73,9 @@ Research remains open; this is not an exhausted trail.
 - Child level: [Edward A. Doyle](edward-doyle/README.md) (Son in both censuses).
 - Child level: [Thomas Doyle](thomas-doyle/README.md) (Son in both censuses).
 - Child level: [Jay B. Doyle](jay-doyle/README.md) (1940/1950 census · d. 2004).
+- Child level: [Jean Catherine Doyle](jean-catherine-doyle/README.md) (See individual evidence and open records).
+- Child level: [Jerry Vernon Doyle](jerry-vernon-doyle/README.md) (See individual evidence and open records).
+- Child level: [John F. Doyle](john-f-doyle/README.md) (See individual evidence and open records).
 - [Branch index](../README.md): chart and earliest supported generation.
 - [Source and photo register](../../../sources/README.md): citations, files and image notes.
 - [Historical addresses](../../../sources/historical-addresses.csv): date and record locator.
