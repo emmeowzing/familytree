@@ -10,7 +10,7 @@ work. It does not certify complete research, full standards compliance or hosted
   the spouse and unallocated grandchildren retain their stated scope.
 - Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- One hundred twenty tests pass, covering existing research boundaries plus generation
+- One hundred twenty-five tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
@@ -22,6 +22,14 @@ work. It does not certify complete research, full standards compliance or hosted
 - The ancestry plot retains 55 identities with name-only current anchors. The
   complete plot retains all 265 active identities. Both run top-down and use the
   original Matplotlib evidence palette and person cards, with 240-dpi PNG and SVG.
+- Partner junctions now sit between adjacent spouse cards; the full and ancestral
+  views pass adjacency, node overlap and generation-order checks.
+- The complete Mermaid page retains all 265 people and all 349 source edges.
+  Its linked register covers every person; the recursive directory covers all
+  54 recorded ancestors. The pinned local Mermaid render passes.
+- Python modules are grouped recursively by domain, storage, graph, research,
+  analysis, presentation, validation and CLI responsibility. Questionnaire
+  models, persistence, workflow and command composition have separate owners.
 - Households, relationships and lifetimes each render on one complete plot.
   The relationship figure has 297 relationship or unlinked-person rows.
 - Forty-two lifetime records were reviewed and updated. The lifetime view now
@@ -45,7 +53,7 @@ work. It does not certify complete research, full standards compliance or hosted
   source checksums, local links and complete inventory checks passed. No new
   visual inspection or hosted CI pass is claimed.
 - Core modules pass strict mypy and documentation checks. All Python files pass
-  the configured Ruff lint and format checks. The twelve repository hooks are
+  the configured Ruff lint and format checks. The fourteen repository hooks are
   run against the final candidate before publication.
 - All three local distributions build as wheels and source archives. New schemas and
   pinned geographic assets are included; tests and caches are excluded.

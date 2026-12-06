@@ -8,6 +8,7 @@ Each study has a rendered figure and a stated evidence scope. Domain-specific st
 | [Households](households/README.md) | One complete chart with parent and household ownership |
 | [Relationships](current-relatives/README.md) | One complete relationship and unlinked-person chart |
 | [Lifetimes](lifetimes/README.md) | One calendar for every identity, including unknown dates |
+| [Complete Mermaid family tree and directory](family-tree/README.md) | Every identity and source relationship, plus the recursive ancestor directory |
 | [Merged event history](event-history/README.md) | Every retained dated and undated life observation |
 | [World map](world-map/README.md) | Reviewed physical presence, property, document origins and explicit movements |
 | [Birthplace coverage](country-density/README.md) | Known, candidate, unknown and restricted birthplace evidence |

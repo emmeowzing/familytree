@@ -6,7 +6,7 @@ requires-python = ">=3.13,<3.14"
 dependencies = ["kinship==0.1.0", "attrs==26.1.0", "cattrs==26.2.1"]
 
 [project.scripts]
-kinship-questions = "kinship_questions.cli:main"
+kinship-questions = "kinship_questions.cli.main:main"
 
 [tool.poetry]
 packages = [{ include = "kinship_questions", from = "src" }]

@@ -33,10 +33,12 @@ files to match their current model definitions.
 | `RelationshipClaim` | A relationship and the exact archive input selector from which it was loaded. |
 | `ArchiveContract` | Complete normalized export with one record per identity, all households, lineage links and relationship claims. |
 
-The domain records live in [models.py](../pkg/kinship/src/kinship/models.py).
-[layout.py](../pkg/kinship/src/kinship/layout.py) describes the existing directory,
+The domain records are grouped into [people and profiles](../pkg/kinship/src/kinship/domain/people.py),
+[relationships](../pkg/kinship/src/kinship/domain/relationships.py) and
+[life events](../pkg/kinship/src/kinship/domain/events.py).
+[layout.py](../pkg/kinship/src/kinship/domain/layout.py) describes the existing directory,
 household and candidate-cluster input formats.
-[topology.py](../pkg/kinship/src/kinship/topology.py) compiles those sources without
+[topology.py](../pkg/kinship/src/kinship/graph/topology.py) compiles those sources without
 turning folder ownership into genealogy.
 
 People retain independent IDs even when they share a profile directory. A
@@ -111,7 +113,7 @@ Living-person search restrictions continue to be checked by the research loader.
 ## Python use
 
 ```python
-from kinship.models import Relationship
+from kinship.domain.relationships import Relationship
 from kinship.schema import Codec
 from kinship.serialization import CONVERTER
 
@@ -138,7 +140,7 @@ Processing does not mutate the inputs.
 ## Schemas and changes
 
 The package ships thirteen generated schemas, including the
-[complete archive schema](../pkg/kinship/src/kinship/schemas/archive.schema.json):
+[complete archive schema](../pkg/kinship/src/kinship/validation/schemas/archive.schema.json):
 person, person record, research profiles, relationship, timeline events, lifespans,
 family layout, network input, research cluster, topology and complete archive.
 The small generator supports the annotations used by these models and rejects

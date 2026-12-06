@@ -9,12 +9,13 @@ from pathlib import Path
 
 import pytest
 from attrs import evolve
+from kinship.analysis.geography import Geography, LocationObservation, Place, birthplace_coverage, load_geography, validate_geography
+from kinship.domain.people import Person, Profile
+from kinship.domain.relationships import Relationship
 from kinship.exceptions import ContractError
-from kinship.geography import Geography, LocationObservation, Place, birthplace_coverage, load_geography, validate_geography
-from kinship.hierarchy import ancestor_ids, hierarchy_levels
-from kinship.households import household_panels
-from kinship.models import Person, Profile, Relationship
-from kinship.topology import Household, RelationshipClaim, Topology, load_topology
+from kinship.graph.hierarchy import ancestor_ids, hierarchy_levels
+from kinship.graph.households import household_panels
+from kinship.graph.topology import Household, RelationshipClaim, Topology, load_topology
 
 
 def synthetic(*relationships: Relationship) -> Topology:

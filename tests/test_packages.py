@@ -8,8 +8,9 @@ import json
 from pathlib import Path
 
 import pytest
-from kinship.paths import bundled_root, data_root, repository_root
-from kinship.research import inventory, main
+from kinship.cli.research import main
+from kinship.research.inventory import inventory
+from kinship.storage.paths import bundled_root, data_root, repository_root
 
 
 def test_bundled_inventory_outside_checkout(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:

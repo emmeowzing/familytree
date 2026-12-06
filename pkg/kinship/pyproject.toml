@@ -15,8 +15,8 @@ dependencies = [
 ]
 
 [project.scripts]
-kinship = "kinship.research:main"
-kinship-study = "kinship.studies:main"
+kinship = "kinship.cli.research:main"
+kinship-study = "kinship.cli.studies:main"
 
 [tool.poetry]
 packages = [{ include = "kinship", from = "src" }]

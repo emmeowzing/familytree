@@ -155,7 +155,7 @@ kinship --root . record --input reviewed-searches.json
 ```
 
 The input is a JSON array matching the `Attempt` record in
-[`scripts/research.py`](../pkg/kinship/src/kinship/research.py). Each receipt has `person_ids`,
+[`research/models.py`](../pkg/kinship/src/kinship/research/models.py). Each receipt has `person_ids`,
 `provider`, actual `queries`, `observed_at`, `outcome`, `scope`, `notes`, `hits`
 and `pages`. Each hit has `url`, `title` and optional `date`. Allowed outcomes
 are `results`, `no-match`, `partial`, `denied` and `error`.

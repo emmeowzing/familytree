@@ -7,7 +7,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import pytest
-from kinship import research
+from kinship.storage.json import write_json as research_write_json
 
 
 @pytest.fixture
@@ -45,7 +45,7 @@ def archive(tmp_path: Path) -> Path:
         "research/people.json": [{"person_id": key} for key in ("parent-a", "parent-b", "child")],
     }
     for name, content in documents.items():
-        research.write_json(tmp_path / name, content)
+        research_write_json(tmp_path / name, content)
     (tmp_path / "sources").mkdir()
     (tmp_path / "sources/README.md").write_text("| S01 | [Example record](https://example.org/record) |\n")
     for folder in ("trees/parents", "trees/parents/child"):

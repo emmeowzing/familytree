@@ -9,11 +9,12 @@ import json
 from pathlib import Path
 
 import pytest
-from kinship import research
+from kinship.cli.research import main as research_main
+from kinship.domain.events import Lifespan
 from kinship.exceptions import ContractError
-from kinship.lifetimes import REGISTER, coverage_rows
-from kinship.models import Lifespan
-from kinship.schema import Codec
+from kinship.research.lifetimes import REGISTER, coverage_rows
+from kinship.storage.json import write_json as research_write_json
+from kinship.storage.schema import Codec
 
 
 @pytest.mark.parametrize(
@@ -73,7 +74,7 @@ def lifetime_archive(archive: Path) -> Path:
     Returns:
         Path: Existing archive with complete lifespan-register coverage.
     """
-    research.write_json(
+    research_write_json(
         archive / REGISTER,
         {
             "parent-a": {"sources": ["S01"], "birth_year": 1800, "death_year": 1870},
@@ -81,7 +82,7 @@ def lifetime_archive(archive: Path) -> Path:
             "child": {"sources": []},
         },
     )
-    research.write_json(
+    research_write_json(
         archive / "research/people.json",
         [
             {"person_id": key, "search_allowed": key != "child", "reason": "Approved name only." if key == "child" else ""}
@@ -109,12 +110,12 @@ def test_audit_covers_every_person_without_writes(lifetime_archive: Path, capsys
         "parent-a": "both-endpoints",
         "parent-b": "partial",
     }
-    assert research.main(["--root", str(lifetime_archive), "lifetimes", "audit", "--gaps"]) == 0
+    assert research_main(["--root", str(lifetime_archive), "lifetimes", "audit", "--gaps"]) == 0
     result = json.loads(capsys.readouterr().out)
     assert result["people"] == 3
     assert [row["person_id"] for row in result["rows"]] == ["parent-b"]
     assert (lifetime_archive / REGISTER).read_bytes() == before
-    assert research.main(["--root", str(lifetime_archive), "lifetimes", "audit", "--person", "missing"]) == 2
+    assert research_main(["--root", str(lifetime_archive), "lifetimes", "audit", "--person", "missing"]) == 2
 
 
 def test_reviewed_update_and_concurrent_revision(lifetime_archive: Path, tmp_path: Path) -> None:
@@ -133,19 +134,19 @@ def test_reviewed_update_and_concurrent_revision(lifetime_archive: Path, tmp_pat
     digest = hashlib.sha256(before).hexdigest()
     batch = tmp_path / "reviewed.json"
     update = {"sources": ["S01"], "birth_year_range": [1801, 1802], "death_year": 1871, "note": "Two source dates disagree."}
-    research.write_json(batch, {"parent-b": update})
+    research_write_json(batch, {"parent-b": update})
     command = ["--root", str(lifetime_archive), "lifetimes", "record", "--input", str(batch)]
-    assert research.main(command) == 0
+    assert research_main(command) == 0
     assert register.read_bytes() == before
-    assert research.main([*command, "--apply"]) == 2
-    assert research.main([*command, "--apply", "--expected-digest", "0" * 64]) == 2
+    assert research_main([*command, "--apply"]) == 2
+    assert research_main([*command, "--apply", "--expected-digest", "0" * 64]) == 2
     assert register.read_bytes() == before
-    assert research.main([*command, "--apply", "--expected-digest", digest]) == 0
+    assert research_main([*command, "--apply", "--expected-digest", digest]) == 0
     result = json.loads(register.read_bytes())
     assert result["parent-b"] == update
     assert result["parent-a"] == json.loads(before)["parent-a"]
     saved = register.read_bytes()
-    assert research.main([*command, "--apply", "--expected-digest", digest]) == 2
+    assert research_main([*command, "--apply", "--expected-digest", digest]) == 2
     assert register.read_bytes() == saved
 
 
@@ -174,6 +175,6 @@ def test_update_scope_and_citation_guards(lifetime_archive: Path, tmp_path: Path
     register = lifetime_archive / REGISTER
     before = register.read_bytes()
     batch = tmp_path / "invalid.json"
-    research.write_json(batch, updates)
-    assert research.main(["--root", str(lifetime_archive), "lifetimes", "record", "--input", str(batch)]) == 2
+    research_write_json(batch, updates)
+    assert research_main(["--root", str(lifetime_archive), "lifetimes", "record", "--input", str(batch)]) == 2
     assert register.read_bytes() == before

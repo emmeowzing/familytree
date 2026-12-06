@@ -16,17 +16,20 @@ from threading import Barrier
 
 import pytest
 from attrs import evolve
-from kinship.models import Person, Relationship
-from kinship.research import write_json
-from kinship.schema import Codec, schema_for
-from kinship.serialization import CONVERTER
-from kinship.topology import RelationshipClaim, Topology
-from kinship_questions.cli import main
-from kinship_questions.context import digest, evidence_digest, traversal
-from kinship_questions.engine import load_state, put_questions, record_responses, seed_retained, synchronize
+from kinship.domain.people import Person
+from kinship.domain.relationships import Relationship
+from kinship.graph.topology import RelationshipClaim, Topology
+from kinship.storage.json import write_json
+from kinship.storage.schema import Codec, schema_for
+from kinship.storage.serialization import CONVERTER
+from kinship_questions.cli.main import main
+from kinship_questions.domain.models import Evidence, Question, Record, Response
 from kinship_questions.exceptions import QuestionError
-from kinship_questions.models import Evidence, Question, Record, Response
-from kinship_questions.storage import atomic_write, read_journal
+from kinship_questions.storage.journal import atomic_write, read_journal
+from kinship_questions.workflow.context import digest, evidence_digest, traversal
+from kinship_questions.workflow.mutations import put_questions, record_responses, synchronize
+from kinship_questions.workflow.seed import seed_retained
+from kinship_questions.workflow.state import load_state
 
 QUESTIONS = (
     Question("identity.test", "identity", "Which identity is recorded?", "Cite the reviewed identity.", "identity"),
@@ -392,7 +395,7 @@ def test_blocking_process_interrupt_and_resume(questionnaire: Path) -> None:
     Returns:
         None: Asserts no early success, durable first response and success only after all six.
     """
-    command = [sys.executable, "-m", "kinship_questions.cli", "--root", str(questionnaire), "run", "--actor", "example-researcher"]
+    command = [sys.executable, "-m", "kinship_questions.cli.main", "--root", str(questionnaire), "run", "--actor", "example-researcher"]
     with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True) as process:
         assert process.stdin is not None and process.stdout is not None
         packet = json.loads(process.stdout.readline())

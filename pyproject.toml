@@ -38,13 +38,13 @@ select = ["E4", "E7", "E9", "F", "I", "UP"]
 python_version = "3.13"
 strict = true
 files = ["pkg/kinship/src/kinship", "pkg/kinship-questions/src/kinship_questions", "pkg/kinship-data/src/kinship_data/__init__.py", "tests"]
-exclude = ["pkg/kinship/src/kinship/tools/"]
+exclude = ["pkg/kinship/src/kinship/presentation/", "pkg/kinship/src/kinship/validation/outputs.py"]
 
 [tool.pydocstyle]
 convention = "google"
 add-select = ["D213"]
 add-ignore = ["D200", "D202", "D212"]
-match-dir = "(kinship|kinship_data|kinship_questions)"
+match-dir = "^(?!(__pycache__|presentation)$).*"
 
 [tool.pydoclint]
 style = "google"

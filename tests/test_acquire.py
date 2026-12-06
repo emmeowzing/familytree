@@ -9,8 +9,8 @@ from pathlib import Path
 from zipfile import ZipFile
 
 import pytest
-from kinship.acquire import FILES, retain, validate_payload
-from kinship.research import main
+from kinship.cli.research import main
+from kinship.research.acquire import FILES, retain, validate_payload
 
 
 @pytest.mark.parametrize("format", ["pdf", "xlsx", "csv"])
@@ -63,7 +63,7 @@ def test_catalog_is_offline(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, cap
     def reject_network(*args: object, **kwargs: object) -> None:
         raise AssertionError("Listing sources must not contact a server")
 
-    monkeypatch.setattr("kinship.acquire.urlopen", reject_network)
+    monkeypatch.setattr("kinship.research.acquire.urlopen", reject_network)
     assert main(["--root", str(tmp_path), "acquire", "--list"]) == 0
     assert set(json.loads(capsys.readouterr().out)) == set(FILES)
     assert not list(tmp_path.iterdir())

@@ -13,10 +13,21 @@ from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlsplit
 
 import pytest
-from kinship import research
-from kinship.archive_scan import extract_pages, matching_pages
+from kinship.analysis.travel import load_records
+from kinship.cli.commands.documents import command_render as research_command_render
+from kinship.cli.commands.events import command_event as research_command_event
+from kinship.cli.research import main as research_main
+from kinship.domain.people import Person as research_Person
 from kinship.exceptions import ContractError
-from kinship.travel import load_records
+from kinship.research.inventory import inventory as research_inventory
+from kinship.research.inventory import inventory_graph as research_inventory_graph
+from kinship.research.inventory import profiles as research_profiles
+from kinship.research.inventory import research_routes as research_research_routes
+from kinship.research.journal import load_attempts as research_load_attempts
+from kinship.research.scan import extract_pages, matching_pages
+from kinship.research.search import query_url as research_query_url
+from kinship.research.search import search_loc as research_search_loc
+from kinship.storage.json import write_json as research_write_json
 
 
 def test_every_couple_member_is_separate_and_traversal_terminates(archive: Path) -> None:
@@ -30,10 +41,10 @@ def test_every_couple_member_is_separate_and_traversal_terminates(archive: Path)
         None: Asserts the same connected inventory from either parent.
     """
     expected = {"parent-a", "parent-b", "child"}
-    assert {person.id for person in research.inventory(archive)} == expected
-    assert len(research.inventory(archive, "parent-b")) == len(expected)
+    assert {person.id for person in research_inventory(archive)} == expected
+    assert len(research_inventory(archive, "parent-b")) == len(expected)
     with pytest.raises(ValueError, match="Unknown person"):
-        research.inventory(archive, "missing")
+        research_inventory(archive, "missing")
 
 
 def test_research_routes_reach_inlaws_through_their_partner(archive: Path) -> None:
@@ -48,19 +59,19 @@ def test_research_routes_reach_inlaws_through_their_partner(archive: Path) -> No
     """
     family = json.loads((archive / "family.json").read_text())
     family["branches"][0]["people"][1]["id"] = "young-household"
-    research.write_json(archive / "family.json", family)
+    research_write_json(archive / "family.json", family)
     path = archive / "studies/network-overrides.json"
     extra = json.loads(path.read_text())
     extra["couples"]["young-household"] = [["child", "Casey Example"], ["partner", "Taylor Example"]]
     extra["lineage_person"] = {"young-household": "child"}
-    research.write_json(path, extra)
-    _, adjacent = research.inventory_graph(archive)
+    research_write_json(path, extra)
+    _, adjacent = research_inventory_graph(archive)
     assert "partner" not in adjacent["parent-a"]
-    assert research.research_routes(adjacent, "parent-a", 25)["partner"] == ["parent-a", "child", "partner"]
+    assert research_research_routes(adjacent, "parent-a", 25)["partner"] == ["parent-a", "child", "partner"]
     extra["lineage_person"]["young-household"] = "missing"
-    research.write_json(path, extra)
+    research_write_json(path, extra)
     with pytest.raises(ValueError, match="Lineage person"):
-        research.inventory_graph(archive)
+        research_inventory_graph(archive)
 
 
 def test_frontier_bounds_cycles_without_claiming_exhaustion(archive: Path, capsys: pytest.CaptureFixture[str]) -> None:
@@ -76,15 +87,15 @@ def test_frontier_bounds_cycles_without_claiming_exhaustion(archive: Path, capsy
     """
     graph = {"a": {"b", "c"}, "b": {"a", "c"}, "c": {"a", "b", "d"}, "d": {"c"}}
     before = {key: set(neighbors) for key, neighbors in graph.items()}
-    assert research.research_routes(graph, "a", 0) == {"a": ["a"]}
-    assert research.research_routes(graph, "a", 1) == {"a": ["a"], "b": ["a", "b"], "c": ["a", "c"]}
-    assert research.research_routes(graph, "a", 25)["d"] == ["a", "c", "d"]
+    assert research_research_routes(graph, "a", 0) == {"a": ["a"]}
+    assert research_research_routes(graph, "a", 1) == {"a": ["a"], "b": ["a", "b"], "c": ["a", "c"]}
+    assert research_research_routes(graph, "a", 25)["d"] == ["a", "c", "d"]
     assert graph == before
     with pytest.raises(ValueError, match="max-depth"):
-        research.research_routes(graph, "a", 26)
+        research_research_routes(graph, "a", 26)
     with pytest.raises(ValueError, match="Dangling"):
-        research.research_routes({"a": {"missing"}}, "a", 25)
-    assert research.main(["--root", str(archive), "frontier", "--start", "child", "--max-depth", "0"]) == 0
+        research_research_routes({"a": {"missing"}}, "a", 25)
+    assert research_main(["--root", str(archive), "frontier", "--start", "child", "--max-depth", "0"]) == 0
     rows = json.loads(capsys.readouterr().out)["people"]
     assert all(row["exhausted"] is False for row in rows)
     assert {row["person_id"] for row in rows if row["scope"] == "within-depth"} == {"child"}
@@ -101,8 +112,8 @@ def test_malformed_archive_response_is_not_no_match(response: object) -> None:
     Returns:
         None: Asserts an error with no successfully retrieved page.
     """
-    result = research.search_loc(
-        research.Person("test", "Example", "branch", "", "documented"), "Example", "2026-12-05", 1, fetch=lambda _: response
+    result = research_search_loc(
+        research_Person("test", "Example", "branch", "", "documented"), "Example", "2026-12-05", 1, fetch=lambda _: response
     )
     assert result.outcome == "error"
     assert result.pages == 0
@@ -145,7 +156,7 @@ def test_pagination_preserves_partial_results_after_denial() -> None:
             raise response
         return response
 
-    result = research.search_loc(research.Person("test", "Example", "branch", "", "documented"), "Example", "2026-12-05", 2, fetch)
+    result = research_search_loc(research_Person("test", "Example", "branch", "", "documented"), "Example", "2026-12-05", 2, fetch)
     assert result.outcome == "partial"
     assert result.pages == 1
     assert len(result.hits) == 1
@@ -159,8 +170,8 @@ def test_ignored_query_cannot_be_recorded_as_a_successful_search() -> None:
         None: Verifies a successful response with an empty query remains an error.
     """
     payload = {"results": [], "pagination": {"next": None}, "search": {"query": ""}}
-    result = research.search_loc(
-        research.Person("test", "Example", "branch", "", "documented"), "Example", "2026-12-05", 1, lambda _: payload
+    result = research_search_loc(
+        research_Person("test", "Example", "branch", "", "documented"), "Example", "2026-12-05", 1, lambda _: payload
     )
     assert result.outcome == "error"
     assert "did not acknowledge" in result.notes
@@ -173,7 +184,7 @@ def test_page_queries_and_local_dates_preserve_search_scope() -> None:
     Returns:
         None: Checks encoded expressions, newspaper scope and date boundaries.
     """
-    parameters = parse_qs(urlsplit(research.query_url('"Alex Example"', lccn="sn12345678")).query)
+    parameters = parse_qs(urlsplit(research_query_url('"Alex Example"', lccn="sn12345678")).query)
     assert parameters["q"] == ['"Alex Example"']
     assert parameters["dl"] == ["page"]
     assert parameters["fa"] == ["number_lccn:sn12345678"]
@@ -185,8 +196,8 @@ def test_page_queries_and_local_dates_preserve_search_scope() -> None:
             for year in (1899, 1900, 1901)
         ],
     }
-    result = research.search_loc(
-        research.Person("test", "Alex Example", "branch", "", "documented"),
+    result = research_search_loc(
+        research_Person("test", "Alex Example", "branch", "", "documented"),
         '"Alex Example"',
         "2026-12-05",
         1,
@@ -214,12 +225,12 @@ def test_local_scan_retains_citations_and_excludes_restricted_people(archive: Pa
     rows[1]["search_allowed"] = False
     rows[1]["obituary_status"] = "restricted"
     rows[1]["reason"] = "Name-only synthetic living-person record"
-    research.write_json(archive / "research/people.json", rows)
+    research_write_json(archive / "research/people.json", rows)
     (archive / "issue.txt").write_text("Alex\nExample worked at a synthetic mill. Bailey Example.\fCasey Example")
     manifest = archive / "manifest.json"
-    research.write_json(manifest, [{"file": "issue.txt", "url": "https://example.org/issue", "title": "Example Gazette"}])
-    assert research.main(["--root", str(archive), "scan", "--all", "--manifest", str(manifest)]) == 0
-    attempts = research.load_attempts(archive)
+    research_write_json(manifest, [{"file": "issue.txt", "url": "https://example.org/issue", "title": "Example Gazette"}])
+    assert research_main(["--root", str(archive), "scan", "--all", "--manifest", str(manifest)]) == 0
+    attempts = research_load_attempts(archive)
     assert {item.person_ids[0] for item in attempts} == {"parent-a", "child"}
     assert all(item.outcome == "results" for item in attempts)
     assert "synthetic mill" not in (archive / "research/searches.jsonl").read_text()
@@ -237,9 +248,9 @@ def test_empty_or_truncated_text_remains_partial(archive: Path) -> None:
     """
     (archive / "issue.txt").write_text("\fAlex Example\fCasey Example")
     manifest = archive / "manifest.json"
-    research.write_json(manifest, [{"file": "issue.txt", "url": "https://example.org/issue", "title": "Example Gazette"}])
-    assert research.main(["--root", str(archive), "scan", "--person", "parent-a", "--manifest", str(manifest), "--max-pages", "1"]) == 1
-    result = research.load_attempts(archive)[0]
+    research_write_json(manifest, [{"file": "issue.txt", "url": "https://example.org/issue", "title": "Example Gazette"}])
+    assert research_main(["--root", str(archive), "scan", "--person", "parent-a", "--manifest", str(manifest), "--max-pages", "1"]) == 1
+    result = research_load_attempts(archive)[0]
     assert result.outcome == "partial"
     assert "Truncated: True" in result.notes
 
@@ -276,9 +287,9 @@ def test_profile_permission_is_not_coerced_from_text(archive: Path) -> None:
     path = archive / "research/people.json"
     rows = json.loads(path.read_text())
     rows[0]["search_allowed"] = "false"
-    research.write_json(path, rows)
+    research_write_json(path, rows)
     with pytest.raises(ContractError, match="0/search_allowed: type"):
-        research.profiles(archive)
+        research_profiles(archive)
 
 
 @pytest.mark.parametrize("value", ["", "Example", {}])
@@ -296,9 +307,9 @@ def test_profile_sequences_require_json_arrays(archive: Path, value: object) -> 
     path = archive / "research/people.json"
     rows = json.loads(path.read_text())
     rows[0]["aliases"] = value
-    research.write_json(path, rows)
+    research_write_json(path, rows)
     with pytest.raises(ContractError, match="0/aliases: type"):
-        research.profiles(archive)
+        research_profiles(archive)
 
 
 def test_query_override_cannot_attribute_one_query_to_every_person(archive: Path) -> None:
@@ -311,7 +322,7 @@ def test_query_override_cannot_attribute_one_query_to_every_person(archive: Path
     Returns:
         None: Checks failure and absence of a receipt file.
     """
-    assert research.main(["--root", str(archive), "search", "--all", "--query", "Example"]) == 2
+    assert research_main(["--root", str(archive), "search", "--all", "--query", "Example"]) == 2
     assert not (archive / "research/searches.jsonl").exists()
 
 
@@ -326,15 +337,15 @@ def test_render_and_reviewed_event_are_idempotent(archive: Path) -> None:
         None: Checks stable regeneration and event preview/apply behavior.
     """
     args = argparse.Namespace(root=archive, check=False)
-    assert research.command_render(args) == 0
-    assert research.command_render(argparse.Namespace(root=archive, check=True)) == 0
+    assert research_command_render(args) == 0
+    assert research_command_render(argparse.Namespace(root=archive, check=True)) == 0
     path = archive / "event.json"
-    research.write_json(path, {"date": "1900", "event": "Appeared in a record", "status": "recorded", "sources": ["S01"]})
+    research_write_json(path, {"date": "1900", "event": "Appeared in a record", "status": "recorded", "sources": ["S01"]})
     event_args = argparse.Namespace(root=archive, person="child", input=path, apply=False)
-    assert research.command_event(event_args) == 0
+    assert research_command_event(event_args) == 0
     assert json.loads((archive / "timelines.json").read_text()) == {}
     event_args.apply = True
-    assert research.command_event(event_args) == research.command_event(event_args) == 0
+    assert research_command_event(event_args) == research_command_event(event_args) == 0
     assert len(json.loads((archive / "timelines.json").read_text())["child"]) == 1
 
 
@@ -370,7 +381,7 @@ def test_failed_atomic_replace_keeps_source_and_cleans_temporary_file(archive: P
 
     monkeypatch.setattr(Path, "replace", fail_replace)
     with pytest.raises(OSError, match="simulated"):
-        research.write_json(path, {"changed": True})
+        research_write_json(path, {"changed": True})
     assert path.read_bytes() == before
     assert not list(archive.glob(".research-*"))
 
@@ -406,23 +417,23 @@ def test_travel_retains_candidate_identity_and_requires_original_images(archive:
         "note": "No family identity bridge established.",
     }
     path = archive / "research/travel.json"
-    research.write_json(path, [row])
+    research_write_json(path, [row])
     with pytest.raises(ValueError, match="retained original"):
         load_records(archive)
     row["images"] = ["../outside.jpg"]
-    research.write_json(path, [row])
+    research_write_json(path, [row])
     with pytest.raises(ValueError, match="under sources"):
         load_records(archive)
     (archive / "sources/example.jpg").write_bytes(b"synthetic image fixture")
     row["images"] = ["sources/example.jpg"]
-    research.write_json(path, [row])
+    research_write_json(path, [row])
     before = path.read_bytes()
     assert load_records(archive)[0].identity == "candidate"
     assert path.read_bytes() == before
-    research.write_json(path, [row, row])
+    research_write_json(path, [row, row])
     with pytest.raises(ValueError, match="unique"):
         load_records(archive)
     row["sources"] = ["S999"]
-    research.write_json(path, [row])
+    research_write_json(path, [row])
     with pytest.raises(ValueError, match="Unregistered"):
         load_records(archive)

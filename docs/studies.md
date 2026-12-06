@@ -26,7 +26,13 @@ rounded person cards and 240-dpi PNG exports. SVG remains scalable. Canvas width
 grows to keep names at the same font size.
 
 Graphviz computes orthogonal geometry; Matplotlib applies the established chart
-style. Generation constraints describe layout, not birth dates or newly inferred
+style. Partner chains occupy adjacent positions on the same row. A small junction
+sits between each pair, with shared child paths attached only when both parent
+roles are already recorded. A later spouse stays separate from an earlier
+spouse's parentage. Mechanical checks verify adjacency, junction placement and
+the absence of unrelated people between a pair.
+
+Generation constraints describe layout, not birth dates or newly inferred
 parents. A separate GraphML retains every source edge and its direction. Shared
 lines can represent duplicate claims or an existing ancestry path; coverage
 receipts account for every statement, and the statement register retains its
@@ -36,6 +42,29 @@ Households, relationships and lifetimes each produce one complete figure.
 Household panels keep person-specific parentage separate from a partner's
 children. Unknown dates and unlinked people remain visible. Each generator
 removes only its superseded numbered outputs after saving the replacement.
+
+## Complete Mermaid navigation
+
+The [complete family tree](../studies/family-tree/README.md) includes every active
+identity, including disconnected candidates, and every source relationship. Its
+[person register](../studies/family-tree/people.md) links citations and preserves
+the direction, wording and status of each claim. The
+[ancestor directory](../studies/family-tree/directory.md) follows recorded ancestry
+recursively from the subject; repeated routes link to the same identity.
+
+```sh
+npm ci --prefix .config/diagrams
+poetry run kinship-study family
+poetry run kinship-study family --check
+poetry run kinship-study diagrams
+```
+
+The pinned Mermaid renderer validates the complete source and retains a local
+SVG in `.cache/diagrams/`. It uses an isolated browser profile. GitHub supports
+[Mermaid code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+Diagram link behavior depends on the viewer's
+[Mermaid security configuration](https://mermaid.js.org/syntax/flowchart.html#interaction),
+so the directory and register also provide ordinary Markdown links.
 
 ## Geographic and documentary evidence
 

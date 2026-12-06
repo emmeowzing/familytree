@@ -27,7 +27,7 @@ repos:
         always_run: true
       - id: research-contracts
         name: Research documentation contracts
-        entry: poetry run pydoclint pkg/kinship/src/kinship pkg/kinship-questions/src/kinship_questions --exclude tools
+        entry: poetry run pydoclint pkg/kinship/src/kinship pkg/kinship-questions/src/kinship_questions --exclude "(presentation|validation/outputs.py)"
         language: system
         pass_filenames: false
         always_run: true
@@ -70,6 +70,18 @@ repos:
       - id: question-state
         name: Questionnaire data and evidence contracts
         entry: poetry run kinship-questions --root . validate
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: family-navigation
+        name: Complete family navigation freshness
+        entry: poetry run kinship-study family --check
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: mermaid-syntax
+        name: Complete family Mermaid syntax and rendering
+        entry: poetry run kinship-study diagrams
         language: system
         pass_filenames: false
         always_run: true

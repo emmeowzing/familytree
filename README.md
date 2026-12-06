@@ -26,7 +26,7 @@ poetry run kinship --root . render --check
 
 [![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
 
-The ancestry view follows the recorded ancestral line with approved name-only current anchors. [The complete network, including current relatives](studies/kinship-network/kinship-network.svg), uses the same top-down hierarchy. [One household chart](studies/households/README.md) and [one relationship chart](studies/current-relatives/README.md) retain the complete active inventory. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
+The ancestry view follows the recorded ancestral line with approved name-only current anchors. [The complete network, including current relatives](studies/kinship-network/kinship-network.svg), uses the same top-down hierarchy. Spouses sit side by side with adjoining junctions. [The complete Mermaid family tree](studies/family-tree/README.md) links every person to sources, and the [ancestor directory](studies/family-tree/directory.md) provides clickable hierarchical navigation. [One household chart](studies/households/README.md) and [one relationship chart](studies/current-relatives/README.md) retain the complete active inventory. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
 
 ## Life and work
 
@@ -83,7 +83,7 @@ poetry run kinship --root . contracts schema --name relationship
 
 ## Maintain the archive
 
-The `kinship` package owns research and rendering code. `kinship-data` owns the bundled evidence under `pkg/kinship-data/src/kinship_data/`. Generated figures stay under `studies/`. Edit the data package in this checkout, then run the offline generators:
+The `kinship` package separates domain records, storage, graphs, research, analysis, presentation, validation and CLI composition. `kinship-questions` separates questionnaire models, persistence, workflow and commands. `kinship-data` owns the bundled evidence under `pkg/kinship-data/src/kinship_data/`. Generated figures stay under `studies/`. See the [package hierarchy](docs/architecture.md). Edit the data package in this checkout, then run the offline generators:
 
 ```sh
 poetry run kinship-study all

@@ -12,3 +12,5 @@
 /requirements.txt @emmeowzing
 /.pre-commit-config.yaml @emmeowzing
 /.gitignore @emmeowzing
+/.config/diagrams/ @emmeowzing
+/.tool-versions @emmeowzing

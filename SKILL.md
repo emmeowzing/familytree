@@ -47,6 +47,17 @@ link is provisional. Respect the existing name-only scope for current relatives.
 The [military review](pkg/kinship-data/src/kinship_data/research/military-review.md)
 covers every recorded ancestor identity and retains unresolved unit searches.
 
+Follow the [package hierarchy](docs/architecture.md) when changing code. Keep
+domain records, storage, graph operations, research, analysis, presentation and
+command composition with their declared owners. Preserve archive resource paths
+and append-only questionnaire history when reorganizing Python modules.
+
+Regenerate the complete Mermaid page, linked people and recursive ancestor
+directory with `kinship-study family`; use `--check` for freshness and
+`kinship-study diagrams` for local Mermaid validation. Keep all independent
+identities and source edges. Partner cards must be adjacent with an intervening
+junction; only recorded shared parentage may use that junction for a child path.
+
 # Open research questions
 
 The common [questionnaire](docs/questions.md) tracks 65 questions for every

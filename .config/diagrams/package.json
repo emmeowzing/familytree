@@ -1,0 +1,11 @@
+{
+  "name": "kinship-diagram-checks",
+  "private": true,
+  "description": "Pinned local Mermaid rendering for the family archive",
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

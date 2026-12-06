@@ -14,15 +14,19 @@ from attrs import evolve
 from hypothesis import given
 from hypothesis import strategies as st
 from jsonschema import Draft202012Validator
-from kinship import contracts, research
-from kinship.contract_migration import migrate_relationships
-from kinship.contracts import ArchiveContract, schema_documents
+from kinship.cli.research import main as research_main
+from kinship.domain.layout import Family, NetworkOverrides, ResearchCluster
+from kinship.domain.people import Person, Profile
+from kinship.domain.relationships import Relationship
+from kinship.domain.types import RelationshipKind
 from kinship.exceptions import ContractError
-from kinship.layout import Family, NetworkOverrides, ResearchCluster
-from kinship.models import Person, Profile, Relationship, RelationshipKind
-from kinship.schema import Codec, schema_for, validate_value
-from kinship.serialization import CONVERTER
-from kinship.topology import Household, RelationshipClaim, Topology, build_topology, validate_topology
+from kinship.graph.topology import Household, RelationshipClaim, Topology, build_topology, validate_topology
+from kinship.storage.json import write_json as research_write_json
+from kinship.storage.schema import Codec, schema_for, validate_value
+from kinship.storage.serialization import CONVERTER
+from kinship.validation import contracts
+from kinship.validation.contracts import ArchiveContract, schema_documents
+from kinship.validation.migration import migrate_relationships
 
 
 def people() -> tuple[Person, ...]:
@@ -268,16 +272,16 @@ def test_contract_cli_reads_every_person_and_requires_explicit_writes(archive: P
         None: Checks coverage, export shape, unsupported selection and write protection.
     """
     before = {path: path.read_bytes() for path in archive.rglob("*") if path.is_file()}
-    assert research.main(["--root", str(archive), "contracts", "check"]) == 0
+    assert research_main(["--root", str(archive), "contracts", "check"]) == 0
     assert json.loads(capsys.readouterr().out)["people"] == 3
-    assert research.main(["--root", str(archive), "contracts", "export"]) == 0
+    assert research_main(["--root", str(archive), "contracts", "export"]) == 0
     exported = Codec(ArchiveContract).decode(json.loads(capsys.readouterr().out))
     assert {record.person.id for record in exported.people} == {"parent-a", "parent-b", "child"}
     assert before == {path: path.read_bytes() for path in archive.rglob("*") if path.is_file()}
-    assert research.main(["contracts", "schema", "--write"]) == 2
-    assert research.main(["contracts", "migrate", "--apply"]) == 2
+    assert research_main(["contracts", "schema", "--write"]) == 2
+    assert research_main(["contracts", "migrate", "--apply"]) == 2
     with pytest.raises(SystemExit):
-        research.main(["contracts"])
+        research_main(["contracts"])
 
 
 def test_schema_freshness_rejects_missing_or_changed_outputs(archive: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -293,13 +297,13 @@ def test_schema_freshness_rejects_missing_or_changed_outputs(archive: Path, tmp_
         None: Asserts both missing inventory and altered document diagnostics.
     """
     monkeypatch.setattr(contracts, "__file__", str(tmp_path / "contracts.py"))
-    assert research.main(["--root", str(archive), "contracts", "check"]) == 2
+    assert research_main(["--root", str(archive), "contracts", "check"]) == 2
     destination = tmp_path / "schemas"
     destination.mkdir()
     for name, contents in schema_documents().items():
         (destination / name).write_text(contents)
     (destination / "person.schema.json").write_text("{}\n")
-    assert research.main(["--root", str(archive), "contracts", "check"]) == 2
+    assert research_main(["--root", str(archive), "contracts", "check"]) == 2
 
 
 def test_unsupported_annotations_fail_instead_of_opening_the_schema() -> None:
@@ -344,11 +348,11 @@ def test_person_export_checks_life_records_and_exact_lifespan_coverage(archive: 
         None: Checks event/source identity and missing-versus-empty register semantics.
     """
     spans = archive / "studies/lifetimes/lifespans.json"
-    research.write_json(spans, {})
+    research_write_json(spans, {})
     with pytest.raises(ContractError, match="cover every person"):
         contracts.load_contract(archive)
-    research.write_json(spans, {key: {"sources": []} for key in ("parent-a", "parent-b", "child")})
-    research.write_json(
+    research_write_json(spans, {key: {"sources": []} for key in ("parent-a", "parent-b", "child")})
+    research_write_json(
         archive / "timelines.json",
         {"child": [{"date": "1900", "event": "Synthetic census observation", "status": "recorded", "sources": ["S01"]}]},
     )

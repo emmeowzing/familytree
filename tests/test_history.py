@@ -9,9 +9,10 @@ from datetime import date
 from pathlib import Path
 
 import pytest
-from kinship.history import Lifespan, calendar_position, date_window, load_history, pack_labels
-from kinship.paths import data_root
-from kinship.research import inventory
+from kinship.analysis.history import calendar_position, date_window, load_history, pack_labels
+from kinship.domain.events import Lifespan
+from kinship.research.inventory import inventory
+from kinship.storage.paths import data_root
 
 
 @pytest.mark.parametrize(

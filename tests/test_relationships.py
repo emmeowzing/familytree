@@ -5,7 +5,7 @@ Protect uncertain and descendant relationships from ancestor-layout assumptions.
 from __future__ import annotations
 
 import pytest
-from kinship.relationships import Relationship, relationship_rows
+from kinship.graph.relationships import Relationship, relationship_rows
 
 
 def test_preserves_relationship_types_direction_and_evidence() -> None:
