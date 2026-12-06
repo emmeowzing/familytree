@@ -8,14 +8,14 @@ Age four, daughter in the 1915 household. Jeanette Neal in later Yates records i
 
 ### Jeanette S. Barry
 
-Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
+Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Lifetime review: Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead. [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Seek the Kenneth Neal marriage record with the Barry parents.
 
-Breadcrumb endpoint: Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Next: Seek the Kenneth Neal marriage record with the Barry parents.
+Breadcrumb endpoint: Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Lifetime review: Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead. Next: Seek the Kenneth Neal marriage record with the Barry parents.
 
 Research remains open; this is not an exhausted trail.
 

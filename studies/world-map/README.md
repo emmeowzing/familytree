@@ -4,7 +4,7 @@ Where do the retained records place historical relatives, and which movements ar
 
 [![World map](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](world-map.svg)
 
-38 places and 242 observations cover 93 historical identities. 13 explicit movement statements are drawn. The [coverage receipt](coverage.json) classifies every one of the 265 active identities, including unknown and restricted records.
+38 places and 243 observations cover 93 historical identities. 13 explicit movement statements are drawn. The [coverage receipt](coverage.json) classifies every one of the 265 active identities, including unknown and restricted records.
 
 Markers distinguish physical presence, property associations and document origins. A book publication office, a filing office or an employer headquarters never establishes that a person visited that place. Journeys use source-supported endpoints; connecting arcs are schematic, not reconstructed itineraries. Candidate passengers remain dashed and cannot establish family origins.
 
@@ -317,5 +317,6 @@ Coordinates represent the named locality, county, region or country. [Coordinate
 | John Misso | 1911-08-29 | New York City, New York | presence; arrival | candidate; original; S57: Line 20, age 24, married, peasant; Centola for residence and birthplace. No prior U.S. stay reported. New York friend is not securely transcribed. No Medina or independently known family bridge; departure-port disagreement retained. |
 | John Misso | 1911 | Centola, Salerno, Italy | presence; residence | candidate; original; S57: Candidate Giovanni Misso manifest reports last residence and birthplace Centola; no Medina or independently known family bridge. |
 | John Misso | 1911 | Genoa, Italy | presence; departure | candidate; index; S57: Index says Genoa while the original says Naples. Retained as a conflicting candidate observation, not an additional voyage. |
+| Walter M. Lewis | 1864-09-16 | Rochester, New York | presence; enlistment | matched; original; S90, S92: Both official publications place enlistment at Rochester; the roster identifies initial Battery K and later Battery H. |
 
 Regenerate with `poetry run kinship-study geography`. The command reads pinned local assets and performs no geocoding or network requests.

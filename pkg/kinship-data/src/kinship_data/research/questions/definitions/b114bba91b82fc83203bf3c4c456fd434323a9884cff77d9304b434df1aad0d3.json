@@ -1,0 +1,7 @@
+{
+  "id": "property.probate",
+  "topic": "property",
+  "prompt": "What wills, probate files, estates or inheritance records exist?",
+  "criteria": "Retain original file locators, named relatives and status; an index or finding aid is not the full file.",
+  "scope": "historical"
+}

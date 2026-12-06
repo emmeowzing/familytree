@@ -13,6 +13,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
 from kinship.history import Lifespan
+from kinship.lifetimes import coverage_rows
 from kinship.paths import data_root, repository_root
 from kinship.research import CONVERTER, inventory
 from kinship.tools.plot_labels import NODE_FONT_SIZE, check_labels, save_figure
@@ -42,6 +43,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     data = CONVERTER.structure(json.loads((archive / "studies/lifetimes/lifespans.json").read_text()), dict[str, Lifespan])
     sources = set(re.findall(r"^\| (S\d+) \|", (archive / "sources" / "README.md").read_text(), re.M))
     people = {person.id: {"label": person.name, "branch": person.branch} for person in inventory(archive)}
+    rows = {row.person_id: row for row in coverage_rows(archive)}
+    counts = {status: sum(row.status == status for row in rows.values()) for status in sorted({row.status for row in rows.values()})}
     assert set(people) == set(data), (set(people) - set(data), set(data) - set(people))
 
     branches = {
@@ -55,7 +58,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
 
     def kind(k):
         a = data[k]
-        if a.birth_year is None or a.death_year is None:
+        if a.endpoint("birth") is None or a.endpoint("death") is None:
             return "partial"
         return "estimated" if (a.estimated_birth or a.estimated_death) else "complete"
 
@@ -105,7 +108,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     for key, label, y, edge, fill in lanes:
         span = spans[key]
         if span is None:
-            ax.text(lo + 3, y, "No dates recorded", va="center", fontsize=NODE_FONT_SIZE, color="#657386")
+            label = "Name-only scope" if rows[key].status == "scope-limited" else "No supported dates yet"
+            ax.text(lo + 3, y, label, va="center", fontsize=NODE_FONT_SIZE, color="#657386")
             continue
         start, end = span
         state = kind(key)
@@ -125,16 +129,52 @@ def main(root: Path | None = None, debug: bool = False) -> int:
                     zorder=3,
                 )
             )
+        # Mark the actual uncertainty window at each endpoint instead of
+        # selecting one of two conflicting dates as the canonical year.
+        for interval in (data[key].birth_year_range, data[key].death_year_range):
+            if interval is not None:
+                ax.add_patch(
+                    Rectangle(
+                        (interval[0], y - 0.16),
+                        interval[1] - interval[0],
+                        0.32,
+                        facecolor=fill,
+                        edgecolor=edge,
+                        hatch="////",
+                        linewidth=1.0,
+                        zorder=4,
+                    )
+                )
     fig.text(0.045, 1 - 0.35 / height, "Family lifetimes", fontsize=23, weight="bold", color="#183049")
     fig.text(0.045, 1 - 0.77 / height, "Which recorded lives and dated observations overlap in time?", fontsize=12, color="#41546A")
+    fig.text(
+        0.045,
+        1 - 1.04 / height,
+        f"{counts.get('both-endpoints', 0)} with both endpoints | {counts.get('partial', 0)} partial | "
+        f"{counts.get('undated', 0)} undated | {counts.get('scope-limited', 0)} name-only",
+        fontsize=10,
+        color="#41546A",
+    )
     fig.text(0.045, 0.51 / height, "Filled: both endpoints   |   Hatched: estimated endpoint   |   Dashed: known portion only", fontsize=10)
-    fig.text(0.045, 0.22 / height, "Open circle: one recorded year. Missing endpoints are never extended to the present.", fontsize=10)
-    fig.subplots_adjust(left=0.36, right=0.96, top=1 - 1.25 / height, bottom=1.25 / height)
+    fig.text(
+        0.045,
+        0.22 / height,
+        "Hatched end caps: conflicting or bounded years. Open circle: one year. Unknown dates are never extended to the present.",
+        fontsize=10,
+    )
+    fig.subplots_adjust(left=0.36, right=0.96, top=1 - 1.55 / height, bottom=1.25 / height)
     check_labels(fig)
     for ext in ("png", "svg"):
         save_figure(fig, OUT / f"family-lifetimes.{ext}")
     plt.close(fig)
-    coverage = {"stem": "family-lifetimes", "people": covered, "groups": groups, "year_bounds": [lo, hi]}
+    coverage = {
+        "stem": "family-lifetimes",
+        "people": covered,
+        "groups": groups,
+        "year_bounds": [lo, hi],
+        "counts": counts,
+        "records": CONVERTER.unstructure(tuple(rows.values())),
+    }
     (OUT / "coverage.json").write_text(json.dumps(coverage, indent=2) + "\n")
     for obsolete in OUT.iterdir():
         if re.fullmatch(r"family-lifetimes-\d+\.(png|svg)", obsolete.name) or obsolete.name == "pages.json":
@@ -150,17 +190,36 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         f"All {len(people)} independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.",
         "",
         "- **Filled box:** birth to death where both years are supported. Hatching flags an approximate endpoint.",
+        "- **Hatched end cap:** the inclusive range of supported years for that endpoint. Conflicting records are not silently reconciled.",
         "- **Dashed box:** only the record-supported portion of a life. An uncertain endpoint is not a birth or death year.",
         "- **Open circle:** one recorded year, including birth and death within the same calendar year.",
-        "- **No dates recorded:** the identity is retained without an invented lifespan.",
+        "- **No supported dates yet:** the identity remains visible while endpoint research is incomplete.",
+        "- **Name-only scope:** dates have not been researched under the approved privacy boundary.",
         "",
         "Census-derived years are estimates. No box extends to the present by default, and being named as having predeceased someone does not establish a death year. Family-approved names do not authorize unpublished birth dates.",
         "",
         "Regenerate from the data package: `poetry run kinship-study lifetimes`.",
         "",
-        "[The coverage manifest](coverage.json) preserves every person ID and the common calendar bounds.",
+        f"Coverage: **{counts.get('both-endpoints', 0)} with both endpoints**, **{counts.get('partial', 0)} partial**, "
+        f"**{counts.get('undated', 0)} undated** and **{counts.get('scope-limited', 0)} name-only**. "
+        "Both endpoints can still be approximate, conflicting, or attached to a provisional family link.",
         "",
+        "Inspect or record reviewed dates with `poetry run kinship --root . lifetimes audit --gaps` and "
+        "`lifetimes record`; see [the research workflow](../../docs/research.md#lifetime-coverage). "
+        "[The coverage manifest](coverage.json) retains every person ID, source, qualification and next record.",
+        "",
+        "## Every person's retained dates",
+        "",
+        "| Person | Birth year | Death year | Coverage | Sources and qualifications |",
+        "| --- | --- | --- | --- | --- |",
     ]
+    for row in rows.values():
+        endpoints = [str(value[0]) if value[0] == value[1] else f"{value[0]}-{value[1]}" for value in (row.birth, row.death) if value]
+        birth = endpoints[0] if row.birth else "Unknown"
+        death = endpoints[-1] if row.death else "Unknown"
+        note = f"{', '.join(row.sources)}. {row.note}".strip(". ").replace("|", "\\|").replace("\n", " ")
+        readme.append(f"| {row.name} | {birth} | {death} | {row.status} | {note} |")
+    readme.append("")
     (OUT / "README.md").write_text("\n".join(readme))
     logging.info("Rendered one lifetime plot with %d people and %d dated lanes", len(people), sum(v is not None for v in spans.values()))
 

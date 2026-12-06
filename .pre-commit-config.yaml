@@ -21,13 +21,13 @@ repos:
         always_run: true
       - id: research-docstrings
         name: Research docstrings
-        entry: poetry run pydocstyle pkg/kinship/src/kinship pkg/kinship-data/src/kinship_data
+        entry: poetry run pydocstyle pkg/kinship/src/kinship pkg/kinship-data/src/kinship_data pkg/kinship-questions/src/kinship_questions
         language: system
         pass_filenames: false
         always_run: true
       - id: research-contracts
         name: Research documentation contracts
-        entry: poetry run pydoclint pkg/kinship/src/kinship --exclude tools
+        entry: poetry run pydoclint pkg/kinship/src/kinship pkg/kinship-questions/src/kinship_questions --exclude tools
         language: system
         pass_filenames: false
         always_run: true
@@ -64,6 +64,12 @@ repos:
       - id: event-history-freshness
         name: Merged event history freshness
         entry: poetry run kinship-study history --check
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: question-state
+        name: Questionnaire data and evidence contracts
+        entry: poetry run kinship-questions --root . validate
         language: system
         pass_filenames: false
         always_run: true

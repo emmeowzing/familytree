@@ -1,0 +1,7 @@
+{
+  "id": "life.public-office",
+  "topic": "life",
+  "prompt": "Did this person hold public office or make a documented public contribution?",
+  "criteria": "Distinguish civil office from military service; cite the specific role and period.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "life.portraits",
+  "topic": "life",
+  "prompt": "Are correctly identified portraits, photographs or personal artifacts available?",
+  "criteria": "Preserve provenance, identification uncertainty and redistribution limits.",
+  "scope": "historical"
+}

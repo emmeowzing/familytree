@@ -8,27 +8,27 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 ### Jeanette Aber
 
-Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
+Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Lifetime review: Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Read the 1895 notice and original burial register; find her childhood household.
 
-Breadcrumb endpoint: Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Next: Read the 1895 notice and original burial register; find her childhood household.
+Breadcrumb endpoint: Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Lifetime review: Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date. Next: Read the 1895 notice and original burial register; find her childhood household.
 
 Research remains open; this is not an exhausted trail.
 
 ### Wesley F. Barry
 
-Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
+Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm) [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128) [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21)
 
 Own obituary: **not-searched**.
 
 
-Next records: Verify the 1920 obituary, original military service and the parents' family Bible.
+Next records: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies.
 
-Breadcrumb endpoint: Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation. Next: Verify the 1920 obituary, original military service and the parents' family Bible.
+Breadcrumb endpoint: Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. Next: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies.
 
 Research remains open; this is not an exhausted trail.
 
@@ -44,6 +44,10 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | See cited records \* | Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation. | [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
+| 1863-03-02 | Enlisted as a private in Company A, 8th New York Artillery; previously a farmer. | [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21); S89 says Medina; S91 says Yates. S91 prints age 3 and muster-in March 24, 1864, retained as printed anomalies. |
+| 1864-05-19 | The official report records participation at Pine Forest. | [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128); Printed 1867 report; no additional battle narrative inferred. |
+| 1865-06-05 to 1865-06-07 \* | Transferred to Company K, 10th Infantry. | [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21); S91 gives June 5; S89 gives June 7. The range preserves disagreement rather than a two-day transfer duration. |
+| 1865-07-03 | Discharged from military service. | [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128); Date from the printed 1867 report; original discharge record remains to obtain. |
 
 ### Jeanette Aber
 

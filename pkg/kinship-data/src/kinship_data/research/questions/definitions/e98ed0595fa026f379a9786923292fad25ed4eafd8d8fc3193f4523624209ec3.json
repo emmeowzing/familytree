@@ -1,0 +1,7 @@
+{
+  "id": "vital.birth-date",
+  "topic": "vital",
+  "prompt": "When was this person born?",
+  "criteria": "Retain source dates, precision and conflicts; estimates remain estimates.",
+  "scope": "historical"
+}

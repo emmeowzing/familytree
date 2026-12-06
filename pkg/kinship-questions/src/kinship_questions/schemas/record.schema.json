@@ -1,0 +1,116 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "detail": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "reference",
+        "detail",
+        "sha256"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Record": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "type": "string"
+        },
+        "recorded_at": {
+          "type": "string"
+        },
+        "response": {
+          "$ref": "#/$defs/Response"
+        },
+        "sequence": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "sequence",
+        "recorded_at",
+        "actor",
+        "response"
+      ],
+      "title": "Record",
+      "type": "object"
+    },
+    "Response": {
+      "additionalProperties": false,
+      "properties": {
+        "context_digest": {
+          "type": "string"
+        },
+        "coverage": {
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "type": "array"
+        },
+        "expected_revision": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "findings": {
+          "type": "string"
+        },
+        "next_step": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "question_digest": {
+          "type": "string"
+        },
+        "question_id": {
+          "type": "string"
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "partial",
+            "blocked",
+            "answered",
+            "dead-end",
+            "not-applicable",
+            "scope-limited"
+          ]
+        }
+      },
+      "required": [
+        "person_id",
+        "question_id",
+        "context_digest",
+        "question_digest",
+        "status",
+        "findings"
+      ],
+      "title": "Response",
+      "type": "object"
+    }
+  },
+  "$ref": "#/$defs/Record",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

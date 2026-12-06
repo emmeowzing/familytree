@@ -1,0 +1,7 @@
+{
+  "id": "evidence.originals",
+  "topic": "evidence",
+  "prompt": "Which retained claims still need inspection of their original record?",
+  "criteria": "Distinguish originals, transcriptions, indexes, member trees and family reports.",
+  "scope": "identity"
+}

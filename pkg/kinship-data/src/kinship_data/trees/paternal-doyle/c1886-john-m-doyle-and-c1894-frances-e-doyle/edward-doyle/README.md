@@ -8,14 +8,14 @@ S14 and S06 list Edward in the household. S08 reports him as one of Jay’s brot
 
 ### Edward A. Doyle
 
-1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) [S14](https://catalog.archives.gov/id/133758767)
+1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) [S14](https://catalog.archives.gov/id/133758767) [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: 1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -33,6 +33,7 @@ Research remains open; this is not an exhausted trail.
 | 1940 | Age 18, listed as a child of John and Frances in Albion. | [S14](https://catalog.archives.gov/id/133758767); [Earl James Doyle](../1926-earl-james-doyle/README.md) |
 | 1950 | Recorded in the same family household in Albion. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) |
 | 2004 | Named in Jay’s death notice as a sibling who predeceased him. | [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html); [Jay B. Doyle](../jay-doyle/README.md) |
+| 1975-08-04 \* | Death reported in the cited record. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm); Cemetery compilation names John M. Doyle and Frances E. Pratt as parents. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

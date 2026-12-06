@@ -1,0 +1,7 @@
+{
+  "id": "vital.baptism",
+  "topic": "vital",
+  "prompt": "Is there a baptism or other contemporaneous birth record?",
+  "criteria": "Identify the original register, date, parents and identity match, or document bounded attempts.",
+  "scope": "historical"
+}

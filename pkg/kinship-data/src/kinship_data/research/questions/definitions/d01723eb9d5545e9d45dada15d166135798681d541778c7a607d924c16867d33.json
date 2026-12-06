@@ -1,0 +1,7 @@
+{
+  "id": "life.newspapers",
+  "topic": "life",
+  "prompt": "What contemporaneous newspaper reports concern this person?",
+  "criteria": "Read relevant pages, match identity, retain dates and distinguish OCR/index leads from inspected text.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "military.awards",
+  "topic": "military",
+  "prompt": "What decorations, citations or military honors are documented?",
+  "criteria": "Separate awarded decorations from burial or funeral honors and retain the supporting record.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "family.partners",
+  "topic": "family",
+  "prompt": "Who were this person's spouses or partners?",
+  "criteria": "Keep each person separate, distinguish marriage from companionship, and retain sources and uncertainty.",
+  "scope": "identity"
+}

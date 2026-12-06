@@ -281,7 +281,8 @@
     "john-misso-naples-departure-239",
     "john-misso-new-york-city-arrival-240",
     "john-misso-centola-residence-241",
-    "john-misso-genoa-departure-242"
+    "john-misso-genoa-departure-242",
+    "walter-lewis-rochester-enlistment-239"
   ],
   "journeys": [
     "elijah-allis-conway-gorham-01",
@@ -565,6 +566,6 @@
     "william-cook": "historical-no-reviewed-location",
     "william-doyle": "mapped"
   },
-  "source_sha256": "cb032e87a30ff806c61fc4a5926906ba5f59bfb74720af322e21791bb2b06adb",
+  "source_sha256": "b0ffa7454e4bf119230ce1dc9091cc4203a581adfac389fb5a7b1a215e5b6a2b",
   "png_dpi": 240
 }

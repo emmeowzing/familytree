@@ -1,0 +1,7 @@
+{
+  "id": "family.marriages",
+  "topic": "family",
+  "prompt": "When and where did each marriage occur and what original record exists?",
+  "criteria": "Distinguish marriage, license and announcement; preserve each union and its evidence.",
+  "scope": "historical"
+}

@@ -24,14 +24,14 @@ Research remains open; this is not an exhausted trail.
 
 ### Sarah E. Wheeler
 
-Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
+Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. Lifetime review: Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830. [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established.
+Breadcrumb endpoint: Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. Lifetime review: Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -55,6 +55,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1875 | Age 45, wife in the James Allis household in Clarendon. | [S18](https://orleans.nygenweb.net/census/cl1875a.htm); Published census transcription.; [Oliver J. Allis](oliver-j-allis-and-hettie-e-coy/README.md) |
+| 1829-03-20 \* | Birth reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery identifies wife of James C.; census-age estimate retains lower precision. |
+| 1907-06-28 \* | Death reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery identifies wife of James C.; census-age estimate retains lower precision. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

@@ -1,0 +1,7 @@
+{
+  "id": "evidence.next-record",
+  "topic": "evidence",
+  "prompt": "What is the next concrete record needed to extend this person's history?",
+  "criteria": "Name the archive, record type and identifying evidence needed; retain blocked routes and alternatives.",
+  "scope": "identity"
+}

@@ -8,14 +8,14 @@ Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix,
 
 ### Byron A. Barry
 
-Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
+Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Lifetime review: Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved. [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian.
 
-Breadcrumb endpoint: Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Next: Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian.
+Breadcrumb endpoint: Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Lifetime review: Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved. Next: Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian.
 
 Research remains open; this is not an exhausted trail.
 

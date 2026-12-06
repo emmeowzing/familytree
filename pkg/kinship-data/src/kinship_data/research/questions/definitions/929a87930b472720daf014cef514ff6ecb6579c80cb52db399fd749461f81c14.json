@@ -1,0 +1,7 @@
+{
+  "id": "vital.funeral",
+  "topic": "vital",
+  "prompt": "What funeral, survivors or memorial details are documented?",
+  "criteria": "Retain dated, sourced details and uncertainties about survivors' relationships.",
+  "scope": "historical"
+}

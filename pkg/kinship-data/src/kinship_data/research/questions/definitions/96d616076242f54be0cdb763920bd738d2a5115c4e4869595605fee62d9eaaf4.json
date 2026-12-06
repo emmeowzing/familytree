@@ -1,0 +1,7 @@
+{
+  "id": "vital.death-place",
+  "topic": "vital",
+  "prompt": "Where did this person die?",
+  "criteria": "Distinguish death location from last residence, funeral place and burial.",
+  "scope": "historical"
+}

@@ -8,14 +8,14 @@ Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transc
 
 ### Marjorie Lewis
 
-Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS) [S71](https://orleans.nygenweb.net/census/ya1915l.htm)
+Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Lifetime review: Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved. [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS) [S71](https://orleans.nygenweb.net/census/ya1915l.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Find the Hutchison marriage and a personal obituary.
 
-Breadcrumb endpoint: Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Next: Find the Hutchison marriage and a personal obituary.
+Breadcrumb endpoint: Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Lifetime review: Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved. Next: Find the Hutchison marriage and a personal obituary.
 
 Research remains open; this is not an exhausted trail.
 

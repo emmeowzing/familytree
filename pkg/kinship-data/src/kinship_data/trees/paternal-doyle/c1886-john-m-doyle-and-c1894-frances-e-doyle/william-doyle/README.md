@@ -8,14 +8,14 @@ The 1940 and 1950 census sheets place him in his parents’ household (S14 and S
 
 ### William M. Doyle
 
-1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) [S14](https://catalog.archives.gov/id/133758767)
+1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html) [S14](https://catalog.archives.gov/id/133758767) [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: 1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -33,6 +33,7 @@ Research remains open; this is not an exhausted trail.
 | 1940 | Age 27, listed as a child of John and Frances in Albion. | [S14](https://catalog.archives.gov/id/133758767); [Earl James Doyle](../1926-earl-james-doyle/README.md) |
 | 1950 | Recorded in the same family household in Albion. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) |
 | 2004 | Named in Jay’s death notice as a sibling who predeceased him. | [S08](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2004/1107/deaths.html); [Jay B. Doyle](../jay-doyle/README.md) |
+| 1994-07-14 \* | Death reported in the cited record. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm); Cemetery names both parents; original death record remains to inspect. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

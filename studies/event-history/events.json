@@ -612,6 +612,169 @@
     "input": "studies/lifetimes/lifespans.json#john-francis-panek/death_year"
   },
   {
+    "id": "lifespan:barbara-shuler:death_year",
+    "person": {
+      "id": "barbara-shuler",
+      "name": "Barbara Ann Shuler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "2013",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S88",
+        "S94"
+      ],
+      "basis": "Own obituary body gives December 11, 1935 and June 2, 2013; its 1969 template heading is inconsistent with both the body and age 77.",
+      "related": []
+    },
+    "window": {
+      "start": 2013.0,
+      "end": 2014.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#barbara-shuler/death_year"
+  },
+  {
+    "id": "timeline:barbara-shuler:2",
+    "person": {
+      "id": "barbara-shuler",
+      "name": "Barbara Ann Shuler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "2013-06-02",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S94"
+      ],
+      "basis": "Matched personal obituary body; heading and marriage-duration conflicts retained separately.",
+      "related": []
+    },
+    "window": {
+      "start": 2013.4164383561645,
+      "end": 2013.4164383561645,
+      "kind": "exact"
+    },
+    "input": "timelines.json#barbara-shuler/2"
+  },
+  {
+    "id": "timeline:edna-allis:2",
+    "person": {
+      "id": "edna-allis",
+      "name": "Edna Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2011-11-05",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S96"
+      ],
+      "basis": "Cemetery compilation names both parents and spouse; census-derived birth year has lower precision.",
+      "related": []
+    },
+    "window": {
+      "start": 2011.8438356164384,
+      "end": 2011.8438356164384,
+      "kind": "exact"
+    },
+    "input": "timelines.json#edna-allis/2"
+  },
+  {
+    "id": "lifespan:edna-allis:death_year",
+    "person": {
+      "id": "edna-allis",
+      "name": "Edna Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2011",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S16",
+        "S25",
+        "S11",
+        "S96"
+      ],
+      "basis": "Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926.",
+      "related": []
+    },
+    "window": {
+      "start": 2011.0,
+      "end": 2012.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#edna-allis/death_year"
+  },
+  {
+    "id": "lifespan:erma-allis:death_year",
+    "person": {
+      "id": "erma-allis",
+      "name": "Erma Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2005",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S16",
+        "S25",
+        "S11",
+        "S95"
+      ],
+      "basis": "Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery.",
+      "related": []
+    },
+    "window": {
+      "start": 2005.0,
+      "end": 2006.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#erma-allis/death_year"
+  },
+  {
+    "id": "timeline:erma-allis:2",
+    "person": {
+      "id": "erma-allis",
+      "name": "Erma Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2005-04-12",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S95"
+      ],
+      "basis": "Cemetery compilation names Clement and Ida Mead as parents; original vital records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 2005.2767123287672,
+      "end": 2005.2767123287672,
+      "kind": "exact"
+    },
+    "input": "timelines.json#erma-allis/2"
+  },
+  {
     "id": "timeline:jay-doyle:1",
     "person": {
       "id": "jay-doyle",
@@ -860,6 +1023,64 @@
     "input": "studies/lifetimes/lifespans.json#bonnie/observed_years"
   },
   {
+    "id": "lifespan:edna-allis:observed:2001",
+    "person": {
+      "id": "edna-allis",
+      "name": "Edna Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2001",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S16",
+        "S25",
+        "S11",
+        "S96"
+      ],
+      "basis": "Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926.",
+      "related": []
+    },
+    "window": {
+      "start": 2001.0,
+      "end": 2002.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#edna-allis/observed_years"
+  },
+  {
+    "id": "lifespan:erma-allis:observed:2001",
+    "person": {
+      "id": "erma-allis",
+      "name": "Erma Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2001",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S16",
+        "S25",
+        "S11",
+        "S95"
+      ],
+      "basis": "Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery.",
+      "related": []
+    },
+    "window": {
+      "start": 2001.0,
+      "end": 2002.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#erma-allis/observed_years"
+  },
+  {
     "id": "lifespan:james-f:observed:2001",
     "person": {
       "id": "james-f",
@@ -981,12 +1202,12 @@
     },
     "record": {
       "date": "1999-11-24",
-      "event": "Died and was buried at Mount Albion Cemetery.",
+      "event": "Died; the VA-derived burial listing gives November 24, 1999.",
       "status": "recorded",
       "sources": [
         "S07"
       ],
-      "basis": "",
+      "basis": "This is the death date; the listing does not supply a burial date.",
       "related": []
     },
     "window": {
@@ -1024,6 +1245,114 @@
     "input": "studies/lifetimes/lifespans.json#earl-james-doyle/death_year"
   },
   {
+    "id": "timeline:william-doyle:3",
+    "person": {
+      "id": "william-doyle",
+      "name": "William M. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/william-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1994-07-14",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery names both parents; original death record remains to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1994.531506849315,
+      "end": 1994.531506849315,
+      "kind": "exact"
+    },
+    "input": "timelines.json#william-doyle/3"
+  },
+  {
+    "id": "lifespan:william-doyle:death_year",
+    "person": {
+      "id": "william-doyle",
+      "name": "William M. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/william-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1994",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S06",
+        "S08",
+        "S14",
+        "S69"
+      ],
+      "basis": "Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913.",
+      "related": []
+    },
+    "window": {
+      "start": 1994.0,
+      "end": 1995.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#william-doyle/death_year"
+  },
+  {
+    "id": "timeline:irvin-allis:2",
+    "person": {
+      "id": "irvin-allis",
+      "name": "Irvin Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1984-12-26",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Irving R. cemetery entry names both parents; census Irvin age five permits 1909-1910.",
+      "related": []
+    },
+    "window": {
+      "start": 1984.983606557377,
+      "end": 1984.983606557377,
+      "kind": "exact"
+    },
+    "input": "timelines.json#irvin-allis/2"
+  },
+  {
+    "id": "lifespan:irvin-allis:death_year",
+    "person": {
+      "id": "irvin-allis",
+      "name": "Irvin Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1984",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S21",
+        "S97"
+      ],
+      "basis": "Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910.",
+      "related": []
+    },
+    "window": {
+      "start": 1984.0,
+      "end": 1985.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#irvin-allis/death_year"
+  },
+  {
     "id": "lifespan:laverne-lewis:death_year",
     "person": {
       "id": "laverne-lewis",
@@ -1052,6 +1381,32 @@
     "input": "studies/lifetimes/lifespans.json#laverne-lewis/death_year"
   },
   {
+    "id": "timeline:stanley-doyle:3",
+    "person": {
+      "id": "stanley-doyle",
+      "name": "Stanley H. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/stanley-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1983-12-11",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery names both parents and the nickname Bob.",
+      "related": []
+    },
+    "window": {
+      "start": 1983.9424657534246,
+      "end": 1983.9424657534246,
+      "kind": "exact"
+    },
+    "input": "timelines.json#stanley-doyle/3"
+  },
+  {
     "id": "lifespan:frances-e-doyle:death_year",
     "person": {
       "id": "frances-e-doyle",
@@ -1070,7 +1425,7 @@
         "S68",
         "S69"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity.",
       "related": []
     },
     "window": {
@@ -1079,6 +1434,35 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#frances-e-doyle/death_year"
+  },
+  {
+    "id": "lifespan:stanley-doyle:death_year",
+    "person": {
+      "id": "stanley-doyle",
+      "name": "Stanley H. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/stanley-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1983",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S06",
+        "S08",
+        "S14",
+        "S69"
+      ],
+      "basis": "Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916.",
+      "related": []
+    },
+    "window": {
+      "start": 1983.0,
+      "end": 1984.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#stanley-doyle/death_year"
   },
   {
     "id": "lifespan:john-fackler:death_year",
@@ -1135,6 +1519,61 @@
     "input": "timelines.json#john-fackler/4"
   },
   {
+    "id": "timeline:edward-doyle:3",
+    "person": {
+      "id": "edward-doyle",
+      "name": "Edward A. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1975-08-04",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery compilation names John M. Doyle and Frances E. Pratt as parents.",
+      "related": []
+    },
+    "window": {
+      "start": 1975.5890410958905,
+      "end": 1975.5890410958905,
+      "kind": "exact"
+    },
+    "input": "timelines.json#edward-doyle/3"
+  },
+  {
+    "id": "lifespan:edward-doyle:death_year",
+    "person": {
+      "id": "edward-doyle",
+      "name": "Edward A. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1975",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S06",
+        "S08",
+        "S14",
+        "S69"
+      ],
+      "basis": "Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision.",
+      "related": []
+    },
+    "window": {
+      "start": 1975.0,
+      "end": 1976.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#edward-doyle/death_year"
+  },
+  {
     "id": "timeline:otto:4",
     "person": {
       "id": "otto",
@@ -1189,6 +1628,59 @@
     "input": "studies/lifetimes/lifespans.json#otto/death_year"
   },
   {
+    "id": "lifespan:may-allis:death_year",
+    "person": {
+      "id": "may-allis",
+      "name": "May Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1971",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S17",
+        "S19"
+      ],
+      "basis": "Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890.",
+      "related": []
+    },
+    "window": {
+      "start": 1971.0,
+      "end": 1972.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#may-allis/death_year"
+  },
+  {
+    "id": "timeline:may-allis:2",
+    "person": {
+      "id": "may-allis",
+      "name": "May Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1971",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names both parents; the census-derived birth estimate is retained as a range.",
+      "related": []
+    },
+    "window": {
+      "start": 1971.0,
+      "end": 1972.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#may-allis/2"
+  },
+  {
     "id": "lifespan:floyd-barry:death_year",
     "person": {
       "id": "floyd-barry",
@@ -1217,6 +1709,61 @@
     "input": "studies/lifetimes/lifespans.json#floyd-barry/death_year"
   },
   {
+    "id": "lifespan:john-m-doyle:death_year",
+    "person": {
+      "id": "john-m-doyle",
+      "name": "John Martin Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1968",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S06",
+        "S14",
+        "S68",
+        "S69"
+      ],
+      "basis": "Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1968.0,
+      "end": 1969.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#john-m-doyle/death_year"
+  },
+  {
+    "id": "timeline:john-m-doyle:3",
+    "person": {
+      "id": "john-m-doyle",
+      "name": "John Martin Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1968-04-14",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery compilation matches spouse Frances Ellen Pratt; original death record remains to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1968.2841530054645,
+      "end": 1968.2841530054645,
+      "kind": "exact"
+    },
+    "input": "timelines.json#john-m-doyle/3"
+  },
+  {
     "id": "lifespan:arthur-barry:death_year",
     "person": {
       "id": "arthur-barry",
@@ -1235,7 +1782,7 @@
         "S70",
         "S72"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement.",
       "related": []
     },
     "window": {
@@ -1261,9 +1808,10 @@
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim.",
       "related": []
     },
     "window": {
@@ -1397,13 +1945,14 @@
       "event": "Death year in the lifespan register.",
       "status": "register",
       "sources": [
+        "S16",
         "S17",
-        "S20",
         "S21",
+        "S23",
         "S25",
-        "S23"
+        "S99"
       ],
-      "basis": "The 1958 index age implies a somewhat later birth year.",
+      "basis": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
       "related": []
     },
     "window": {
@@ -1493,6 +2042,59 @@
     "input": "timelines.json#ida-mead/5"
   },
   {
+    "id": "timeline:herbert-allis:2",
+    "person": {
+      "id": "herbert-allis",
+      "name": "Herbert Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1954-07-28",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names Oliver J. Allis and Hettie Coy as parents.",
+      "related": []
+    },
+    "window": {
+      "start": 1954.5698630136985,
+      "end": 1954.5698630136985,
+      "kind": "exact"
+    },
+    "input": "timelines.json#herbert-allis/2"
+  },
+  {
+    "id": "lifespan:herbert-allis:death_year",
+    "person": {
+      "id": "herbert-allis",
+      "name": "Herbert Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1954",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S17",
+        "S19"
+      ],
+      "basis": "Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents.",
+      "related": []
+    },
+    "window": {
+      "start": 1954.0,
+      "end": 1955.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#herbert-allis/death_year"
+  },
+  {
     "id": "lifespan:ida-mead:death_year",
     "person": {
       "id": "ida-mead",
@@ -1566,9 +2168,10 @@
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration.",
       "related": []
     },
     "window": {
@@ -1658,6 +2261,59 @@
     "input": "studies/lifetimes/lifespans.json#richard-miller/birth_year"
   },
   {
+    "id": "timeline:seth-allis:2",
+    "person": {
+      "id": "seth-allis",
+      "name": "Seth A. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1951-11-03",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names James C. Allis and Sarah Wheeler as parents.",
+      "related": []
+    },
+    "window": {
+      "start": 1951.8383561643836,
+      "end": 1951.8383561643836,
+      "kind": "exact"
+    },
+    "input": "timelines.json#seth-allis/2"
+  },
+  {
+    "id": "lifespan:seth-allis:death_year",
+    "person": {
+      "id": "seth-allis",
+      "name": "Seth A. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1951",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S18",
+        "S19"
+      ],
+      "basis": "Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951.",
+      "related": []
+    },
+    "window": {
+      "start": 1951.0,
+      "end": 1952.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#seth-allis/death_year"
+  },
+  {
     "id": "timeline:bonnie:0",
     "person": {
       "id": "bonnie",
@@ -1702,9 +2358,10 @@
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "",
+      "basis": "Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration.",
       "related": []
     },
     "window": {
@@ -1768,6 +2425,33 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#bonnie/birth_year"
+  },
+  {
+    "id": "lifespan:byron-barry:observed:1950",
+    "person": {
+      "id": "byron-barry",
+      "name": "Byron A. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/byron-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1950",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S63",
+        "S70"
+      ],
+      "basis": "Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1950.0,
+      "end": 1951.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#byron-barry/observed_years"
   },
   {
     "id": "lifespan:celeste:observed:1950",
@@ -1864,11 +2548,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision.",
       "related": []
     },
     "window": {
@@ -1923,7 +2608,7 @@
         "S68",
         "S69"
       ],
-      "basis": "",
+      "basis": "Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity.",
       "related": []
     },
     "window": {
@@ -2143,10 +2828,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S06",
         "S14",
-        "S06"
+        "S68",
+        "S69"
       ],
-      "basis": "",
+      "basis": "Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect.",
       "related": []
     },
     "window": {
@@ -2201,9 +2888,10 @@
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "",
+      "basis": "Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim.",
       "related": []
     },
     "window": {
@@ -2700,11 +3388,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916.",
       "related": []
     },
     "window": {
@@ -2836,11 +3525,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913.",
       "related": []
     },
     "window": {
@@ -2877,6 +3567,59 @@
     "input": "timelines.json#william-doyle/1"
   },
   {
+    "id": "lifespan:ej-allis:death_year",
+    "person": {
+      "id": "ej-allis",
+      "name": "E. J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1948",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S18",
+        "S98"
+      ],
+      "basis": "Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1948.0,
+      "end": 1949.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#ej-allis/death_year"
+  },
+  {
+    "id": "timeline:ej-allis:2",
+    "person": {
+      "id": "ej-allis",
+      "name": "E. J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1948-01-24",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S98"
+      ],
+      "basis": "Jay E. cemetery entry names James C. and Sarah Wheeler, supporting the E. J. census identity; original records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1948.0628415300546,
+      "end": 1948.0628415300546,
+      "kind": "exact"
+    },
+    "input": "timelines.json#ej-allis/2"
+  },
+  {
     "id": "lifespan:abijah-lewis:death_year",
     "person": {
       "id": "abijah-lewis",
@@ -2906,6 +3649,33 @@
     "input": "studies/lifetimes/lifespans.json#abijah-lewis/death_year"
   },
   {
+    "id": "lifespan:louis-lorenzo-barry:death_year",
+    "person": {
+      "id": "louis-lorenzo-barry",
+      "name": "Louis Lorenzo Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber/louis-lorenzo-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1947",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S64",
+        "S72"
+      ],
+      "basis": "Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains.",
+      "related": []
+    },
+    "window": {
+      "start": 1947.0,
+      "end": 1948.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#louis-lorenzo-barry/death_year"
+  },
+  {
     "id": "timeline:anna:2",
     "person": {
       "id": "anna",
@@ -2930,6 +3700,32 @@
       "kind": "year"
     },
     "input": "timelines.json#anna/2"
+  },
+  {
+    "id": "lifespan:joseph-piazza-sr:observed:1946",
+    "person": {
+      "id": "joseph-piazza-sr",
+      "name": "Joseph Piazza",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1946",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S04"
+      ],
+      "basis": "Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date.",
+      "related": []
+    },
+    "window": {
+      "start": 1946.0,
+      "end": 1947.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#joseph-piazza-sr/observed_years"
   },
   {
     "id": "timeline:earl-james-doyle:4",
@@ -2958,6 +3754,32 @@
     "input": "timelines.json#earl-james-doyle/4"
   },
   {
+    "id": "timeline:oliver-allis:3",
+    "person": {
+      "id": "oliver-allis",
+      "name": "Oliver J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1944-09-12",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names spouse Hettie Coy; census-derived birth estimate is retained.",
+      "related": []
+    },
+    "window": {
+      "start": 1944.6967213114754,
+      "end": 1944.6967213114754,
+      "kind": "exact"
+    },
+    "input": "timelines.json#oliver-allis/3"
+  },
+  {
     "id": "lifespan:jonathan-jr:death_year",
     "person": {
       "id": "jonathan-jr",
@@ -2976,7 +3798,7 @@
         "S50",
         "S52"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year.",
       "related": []
     },
     "window": {
@@ -2985,6 +3807,34 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#jonathan-jr/death_year"
+  },
+  {
+    "id": "lifespan:oliver-allis:death_year",
+    "person": {
+      "id": "oliver-allis",
+      "name": "Oliver J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1944",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "basis": "Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856.",
+      "related": []
+    },
+    "window": {
+      "start": 1944.0,
+      "end": 1945.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#oliver-allis/death_year"
   },
   {
     "id": "lifespan:harriet-blissett:death_year",
@@ -3045,6 +3895,33 @@
     "input": "studies/lifetimes/lifespans.json#lillian-plummer/death_year"
   },
   {
+    "id": "lifespan:marjorie-lewis:observed:1942",
+    "person": {
+      "id": "marjorie-lewis",
+      "name": "Marjorie Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-blissett/marjorie-lewis",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1942",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S67",
+        "S71"
+      ],
+      "basis": "Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1942.0,
+      "end": 1943.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#marjorie-lewis/observed_years"
+  },
+  {
     "id": "timeline:otto:3",
     "person": {
       "id": "otto",
@@ -3090,7 +3967,7 @@
         "S49",
         "S52"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
       "related": []
     },
     "window": {
@@ -3200,9 +4077,10 @@
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "",
+      "basis": "Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration.",
       "related": []
     },
     "window": {
@@ -3366,11 +4244,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision.",
       "related": []
     },
     "window": {
@@ -3427,7 +4306,7 @@
         "S68",
         "S69"
       ],
-      "basis": "",
+      "basis": "Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity.",
       "related": []
     },
     "window": {
@@ -3590,10 +4469,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S06",
         "S14",
-        "S06"
+        "S68",
+        "S69"
       ],
-      "basis": "",
+      "basis": "Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect.",
       "related": []
     },
     "window": {
@@ -3648,9 +4529,10 @@
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "",
+      "basis": "Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim.",
       "related": []
     },
     "window": {
@@ -3765,7 +4647,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
       "related": []
     },
     "window": {
@@ -4066,11 +4948,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916.",
       "related": []
     },
     "window": {
@@ -4178,11 +5061,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913.",
       "related": []
     },
     "window": {
@@ -4305,6 +5189,58 @@
     "input": "studies/lifetimes/lifespans.json#david-laverne-barry/death_year"
   },
   {
+    "id": "timeline:barbara-shuler:1",
+    "person": {
+      "id": "barbara-shuler",
+      "name": "Barbara Ann Shuler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1935-12-11",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S94"
+      ],
+      "basis": "Matched personal obituary body; heading and marriage-duration conflicts retained separately.",
+      "related": []
+    },
+    "window": {
+      "start": 1935.9424657534246,
+      "end": 1935.9424657534246,
+      "kind": "exact"
+    },
+    "input": "timelines.json#barbara-shuler/1"
+  },
+  {
+    "id": "timeline:clark-allis:3",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1935-11-20",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Cemetery and secondary biography identify the same two spouses; census-age estimate differs by a year.",
+      "related": []
+    },
+    "window": {
+      "start": 1935.8849315068494,
+      "end": 1935.8849315068494,
+      "kind": "exact"
+    },
+    "input": "timelines.json#clark-allis/3"
+  },
+  {
     "id": "timeline:antina-paolini:2",
     "person": {
       "id": "antina-paolini",
@@ -4329,6 +5265,62 @@
       "kind": "year"
     },
     "input": "timelines.json#antina-paolini/2"
+  },
+  {
+    "id": "lifespan:barbara-shuler:birth_year",
+    "person": {
+      "id": "barbara-shuler",
+      "name": "Barbara Ann Shuler",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1935",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S88",
+        "S94"
+      ],
+      "basis": "Own obituary body gives December 11, 1935 and June 2, 2013; its 1969 template heading is inconsistent with both the body and age 77.",
+      "related": []
+    },
+    "window": {
+      "start": 1935.0,
+      "end": 1936.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#barbara-shuler/birth_year"
+  },
+  {
+    "id": "lifespan:clark-allis:death_year",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1935",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S18",
+        "S40",
+        "S43",
+        "S97"
+      ],
+      "basis": "Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
+      "related": []
+    },
+    "window": {
+      "start": 1935.0,
+      "end": 1936.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#clark-allis/death_year"
   },
   {
     "id": "timeline:ivan-barry:0",
@@ -4853,13 +5845,14 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S16",
         "S17",
-        "S20",
         "S21",
+        "S23",
         "S25",
-        "S23"
+        "S99"
       ],
-      "basis": "The 1958 index age implies a somewhat later birth year.",
+      "basis": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
       "related": []
     },
     "window": {
@@ -4899,6 +5892,32 @@
     "input": "timelines.json#clement-allis/4"
   },
   {
+    "id": "lifespan:david-g-pratt:observed:1930",
+    "person": {
+      "id": "david-g-pratt",
+      "name": "David G. Pratt",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/david-g-pratt",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1930",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S68"
+      ],
+      "basis": "Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1930.0,
+      "end": 1931.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#david-g-pratt/observed_years"
+  },
+  {
     "id": "lifespan:edna-allis:observed:1930",
     "person": {
       "id": "edna-allis",
@@ -4912,9 +5931,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S25"
+        "S16",
+        "S25",
+        "S11",
+        "S96"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926.",
       "related": []
     },
     "window": {
@@ -4968,9 +5990,12 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S25"
+        "S16",
+        "S25",
+        "S11",
+        "S95"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery.",
       "related": []
     },
     "window": {
@@ -5227,7 +6252,7 @@
         "S50",
         "S52"
       ],
-      "basis": "",
+      "basis": "Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year.",
       "related": []
     },
     "window": {
@@ -5341,7 +6366,7 @@
         "S49",
         "S52"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928.",
       "related": []
     },
     "window": {
@@ -5530,11 +6555,13 @@
       "status": "register",
       "sources": [
         "S66",
+        "S67",
         "S71",
         "S77",
-        "S67"
+        "S90",
+        "S92"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery/obituary give April 1846, S90 April 21, 1847, and S92 age 18 in September 1864 implies 1845-1846. Death January 8, 1927. No preferred birth year selected.",
       "related": []
     },
     "window": {
@@ -5628,7 +6655,7 @@
     "input": "studies/lifetimes/lifespans.json#earl-james-doyle/birth_year"
   },
   {
-    "id": "lifespan:edna-allis:birth_year",
+    "id": "lifespan:edna-allis:birth_year_range",
     "person": {
       "id": "edna-allis",
       "name": "Edna Allis",
@@ -5637,21 +6664,50 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1926",
-      "event": "Birth year in the lifespan register.",
+      "date": "1925-1926",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
-        "S25"
+        "S16",
+        "S25",
+        "S11",
+        "S96"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926.",
       "related": []
     },
     "window": {
-      "start": 1926.0,
+      "start": 1925.0,
       "end": 1927.0,
-      "kind": "approximate"
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#edna-allis/birth_year"
+    "input": "studies/lifetimes/lifespans.json#edna-allis/birth_year_range"
+  },
+  {
+    "id": "timeline:edna-allis:1",
+    "person": {
+      "id": "edna-allis",
+      "name": "Edna Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/edna-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1925-08-20",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S96"
+      ],
+      "basis": "Cemetery compilation names both parents and spouse; census-derived birth year has lower precision.",
+      "related": []
+    },
+    "window": {
+      "start": 1925.6328767123289,
+      "end": 1925.6328767123289,
+      "kind": "exact"
+    },
+    "input": "timelines.json#edna-allis/1"
   },
   {
     "id": "lifespan:irene:birth_year",
@@ -5901,34 +6957,6 @@
     "input": "studies/lifetimes/lifespans.json#otto/birth_year"
   },
   {
-    "id": "lifespan:edward-doyle:birth_year",
-    "person": {
-      "id": "edward-doyle",
-      "name": "Edward A. Doyle",
-      "branch": "paternal-doyle",
-      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle",
-      "status": "documented"
-    },
-    "record": {
-      "date": "c. 1922",
-      "event": "Birth year in the lifespan register.",
-      "status": "approximate",
-      "sources": [
-        "S14",
-        "S06",
-        "S08"
-      ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
-      "related": []
-    },
-    "window": {
-      "start": 1922.0,
-      "end": 1923.0,
-      "kind": "approximate"
-    },
-    "input": "studies/lifetimes/lifespans.json#edward-doyle/birth_year"
-  },
-  {
     "id": "lifespan:ruth-fackler:death_year",
     "person": {
       "id": "ruth-fackler",
@@ -5956,6 +6984,61 @@
     "input": "studies/lifetimes/lifespans.json#ruth-fackler/death_year"
   },
   {
+    "id": "lifespan:edward-doyle:birth_year_range",
+    "person": {
+      "id": "edward-doyle",
+      "name": "Edward A. Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/edward-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1921-1922",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S06",
+        "S08",
+        "S14",
+        "S69"
+      ],
+      "basis": "Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision.",
+      "related": []
+    },
+    "window": {
+      "start": 1921.0,
+      "end": 1923.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#edward-doyle/birth_year_range"
+  },
+  {
+    "id": "timeline:erma-allis:1",
+    "person": {
+      "id": "erma-allis",
+      "name": "Erma Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/erma-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1921-11-08",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S95"
+      ],
+      "basis": "Cemetery compilation names Clement and Ida Mead as parents; original vital records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1921.8520547945207,
+      "end": 1921.8520547945207,
+      "kind": "exact"
+    },
+    "input": "timelines.json#erma-allis/1"
+  },
+  {
     "id": "lifespan:erma-allis:birth_year",
     "person": {
       "id": "erma-allis",
@@ -5965,19 +7048,22 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1921",
+      "date": "1921",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
-        "S25"
+        "S16",
+        "S25",
+        "S11",
+        "S95"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery.",
       "related": []
     },
     "window": {
       "start": 1921.0,
       "end": 1922.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#erma-allis/birth_year"
   },
@@ -5997,9 +7083,11 @@
       "sources": [
         "S64",
         "S65",
-        "S72"
+        "S72",
+        "S89",
+        "S91"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Birth year 1839 agrees, but S89 gives January 24 and cemetery gives June. Death May 31, 1920. Official military dates and printed anomalies remain qualified in the timeline.",
       "related": []
     },
     "window": {
@@ -6064,7 +7152,36 @@
     "input": "timelines.json#pearl-allis/0"
   },
   {
-    "id": "lifespan:stanley-doyle:birth_year",
+    "id": "lifespan:hannah-talbot:death_year",
+    "person": {
+      "id": "hannah-talbot",
+      "name": "Elisabeth Hannah Talbot *",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/blissett-talbot",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1916",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "basis": "Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1916.0,
+      "end": 1917.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#hannah-talbot/death_year"
+  },
+  {
+    "id": "lifespan:stanley-doyle:birth_year_range",
     "person": {
       "id": "stanley-doyle",
       "name": "Stanley H. Doyle",
@@ -6073,23 +7190,51 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1916",
-      "event": "Birth year in the lifespan register.",
+      "date": "1915-1916",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916.",
       "related": []
     },
     "window": {
-      "start": 1916.0,
+      "start": 1915.0,
       "end": 1917.0,
-      "kind": "approximate"
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#stanley-doyle/birth_year"
+    "input": "studies/lifetimes/lifespans.json#stanley-doyle/birth_year_range"
+  },
+  {
+    "id": "lifespan:byron-barry:observed:1915",
+    "person": {
+      "id": "byron-barry",
+      "name": "Byron A. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/byron-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1915",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S63",
+        "S70"
+      ],
+      "basis": "Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1915.0,
+      "end": 1916.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#byron-barry/observed_years"
   },
   {
     "id": "lifespan:clement-allis:observed:1915",
@@ -6105,13 +7250,14 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S16",
         "S17",
-        "S20",
         "S21",
+        "S23",
         "S25",
-        "S23"
+        "S99"
       ],
-      "basis": "The 1958 index age implies a somewhat later birth year.",
+      "basis": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
       "related": []
     },
     "window": {
@@ -6274,9 +7420,10 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S21"
+        "S21",
+        "S97"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910.",
       "related": []
     },
     "window": {
@@ -6314,6 +7461,32 @@
       "kind": "year"
     },
     "input": "timelines.json#irvin-allis/0"
+  },
+  {
+    "id": "lifespan:jeanette-barry:observed:1915",
+    "person": {
+      "id": "jeanette-barry",
+      "name": "Jeanette S. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/jeanette-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1915",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead.",
+      "related": []
+    },
+    "window": {
+      "start": 1915.0,
+      "end": 1916.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#jeanette-barry/observed_years"
   },
   {
     "id": "timeline:john-fackler:2",
@@ -6364,7 +7537,7 @@
         "S50",
         "S52"
       ],
-      "basis": "",
+      "basis": "Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year.",
       "related": []
     },
     "window": {
@@ -6373,6 +7546,85 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#jonathan-jr/observed_years"
+  },
+  {
+    "id": "lifespan:lola-barry:observed:1915",
+    "person": {
+      "id": "lola-barry",
+      "name": "Lola Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/lola-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1915",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned.",
+      "related": []
+    },
+    "window": {
+      "start": 1915.0,
+      "end": 1916.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#lola-barry/observed_years"
+  },
+  {
+    "id": "lifespan:margie-barry:observed:1915",
+    "person": {
+      "id": "margie-barry",
+      "name": "Margie Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/margie-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1915",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1915.0,
+      "end": 1916.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#margie-barry/observed_years"
+  },
+  {
+    "id": "lifespan:marjorie-lewis:observed:1915",
+    "person": {
+      "id": "marjorie-lewis",
+      "name": "Marjorie Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-blissett/marjorie-lewis",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1915",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S67",
+        "S71"
+      ],
+      "basis": "Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1915.0,
+      "end": 1916.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#marjorie-lewis/observed_years"
   },
   {
     "id": "lifespan:mary-cook:observed:1915",
@@ -6557,7 +7809,7 @@
         "S49",
         "S52"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914.",
       "related": []
     },
     "window": {
@@ -6623,6 +7875,35 @@
     "input": "studies/lifetimes/lifespans.json#john-fackler/birth_year"
   },
   {
+    "id": "lifespan:charles-blissett:death_year",
+    "person": {
+      "id": "charles-blissett",
+      "name": "Charles C. Blissett *",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/blissett-talbot",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1913",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "basis": "Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1913.0,
+      "end": 1914.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#charles-blissett/death_year"
+  },
+  {
     "id": "lifespan:david-laverne-barry:birth_year",
     "person": {
       "id": "david-laverne-barry",
@@ -6676,7 +7957,7 @@
     "input": "studies/lifetimes/lifespans.json#viola-allis/birth_year"
   },
   {
-    "id": "lifespan:william-doyle:birth_year",
+    "id": "lifespan:william-doyle:birth_year_range",
     "person": {
       "id": "william-doyle",
       "name": "William M. Doyle",
@@ -6685,23 +7966,24 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1913",
-      "event": "Birth year in the lifespan register.",
+      "date": "1912-1913",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
-        "S14",
         "S06",
-        "S08"
+        "S08",
+        "S14",
+        "S69"
       ],
-      "basis": "Reported to have died before Jay in 2004; death year unknown.",
+      "basis": "Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913.",
       "related": []
     },
     "window": {
-      "start": 1913.0,
+      "start": 1912.0,
       "end": 1914.0,
-      "kind": "approximate"
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#william-doyle/birth_year"
+    "input": "studies/lifetimes/lifespans.json#william-doyle/birth_year_range"
   },
   {
     "id": "lifespan:clark-allis:observed:1912",
@@ -6718,9 +8000,11 @@
       "status": "register",
       "sources": [
         "S18",
-        "S43"
+        "S40",
+        "S43",
+        "S97"
       ],
-      "basis": "The 1912 newspaper names Clark Allis of Medina; the identity match remains qualified in the timeline.",
+      "basis": "Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
       "related": []
     },
     "window": {
@@ -6838,6 +8122,32 @@
     "input": "studies/lifetimes/lifespans.json#gordon-allis/birth_year"
   },
   {
+    "id": "lifespan:jeanette-barry:birth_year_range",
+    "person": {
+      "id": "jeanette-barry",
+      "name": "Jeanette S. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/jeanette-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1910-1911",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead.",
+      "related": []
+    },
+    "window": {
+      "start": 1910.0,
+      "end": 1912.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#jeanette-barry/birth_year_range"
+  },
+  {
     "id": "lifespan:albert-allis:birth_year",
     "person": {
       "id": "albert-allis",
@@ -6892,32 +8202,6 @@
     "input": "studies/lifetimes/lifespans.json#helen-m-fackler/birth_year"
   },
   {
-    "id": "lifespan:irvin-allis:birth_year",
-    "person": {
-      "id": "irvin-allis",
-      "name": "Irvin Allis",
-      "branch": "maternal-misso-paolini",
-      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis",
-      "status": "documented"
-    },
-    "record": {
-      "date": "c. 1910",
-      "event": "Birth year in the lifespan register.",
-      "status": "approximate",
-      "sources": [
-        "S21"
-      ],
-      "basis": "Birth year estimated from reported age.",
-      "related": []
-    },
-    "window": {
-      "start": 1910.0,
-      "end": 1911.0,
-      "kind": "approximate"
-    },
-    "input": "studies/lifetimes/lifespans.json#irvin-allis/birth_year"
-  },
-  {
     "id": "lifespan:jonathan-sr:death_year",
     "person": {
       "id": "jonathan-sr",
@@ -6944,6 +8228,112 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#jonathan-sr/death_year"
+  },
+  {
+    "id": "lifespan:irvin-allis:birth_year_range",
+    "person": {
+      "id": "irvin-allis",
+      "name": "Irvin Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1909-1910",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S21",
+        "S97"
+      ],
+      "basis": "Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910.",
+      "related": []
+    },
+    "window": {
+      "start": 1909.0,
+      "end": 1911.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#irvin-allis/birth_year_range"
+  },
+  {
+    "id": "lifespan:marjorie-lewis:birth_year_range",
+    "person": {
+      "id": "marjorie-lewis",
+      "name": "Marjorie Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-blissett/marjorie-lewis",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1909-1910",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S67",
+        "S71"
+      ],
+      "basis": "Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1909.0,
+      "end": 1911.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#marjorie-lewis/birth_year_range"
+  },
+  {
+    "id": "timeline:irvin-allis:1",
+    "person": {
+      "id": "irvin-allis",
+      "name": "Irvin Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/irvin-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1909",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Irving R. cemetery entry names both parents; census Irvin age five permits 1909-1910.",
+      "related": []
+    },
+    "window": {
+      "start": 1909.0,
+      "end": 1910.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#irvin-allis/1"
+  },
+  {
+    "id": "lifespan:margie-barry:birth_year_range",
+    "person": {
+      "id": "margie-barry",
+      "name": "Margie Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/margie-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1908-1909",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1908.0,
+      "end": 1910.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#margie-barry/birth_year_range"
   },
   {
     "id": "lifespan:ann-hile:death_year",
@@ -7030,6 +8420,86 @@
     "input": "studies/lifetimes/lifespans.json#pauline-lewis/birth_year"
   },
   {
+    "id": "lifespan:sarah-wheeler:death_year",
+    "person": {
+      "id": "sarah-wheeler",
+      "name": "Sarah E. Wheeler",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1907",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S18",
+        "S19"
+      ],
+      "basis": "Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830.",
+      "related": []
+    },
+    "window": {
+      "start": 1907.0,
+      "end": 1908.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#sarah-wheeler/death_year"
+  },
+  {
+    "id": "timeline:sarah-wheeler:2",
+    "person": {
+      "id": "sarah-wheeler",
+      "name": "Sarah E. Wheeler",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1907-06-28",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery identifies wife of James C.; census-age estimate retains lower precision.",
+      "related": []
+    },
+    "window": {
+      "start": 1907.4876712328767,
+      "end": 1907.4876712328767,
+      "kind": "exact"
+    },
+    "input": "timelines.json#sarah-wheeler/2"
+  },
+  {
+    "id": "lifespan:byron-barry:birth_year_range",
+    "person": {
+      "id": "byron-barry",
+      "name": "Byron A. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/byron-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1906-1907",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S63",
+        "S70"
+      ],
+      "basis": "Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1906.0,
+      "end": 1908.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#byron-barry/birth_year_range"
+  },
+  {
     "id": "timeline:clement-allis:2",
     "person": {
       "id": "clement-allis",
@@ -7099,13 +8569,14 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S16",
         "S17",
-        "S20",
         "S21",
+        "S23",
         "S25",
-        "S23"
+        "S99"
       ],
-      "basis": "The 1958 index age implies a somewhat later birth year.",
+      "basis": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
       "related": []
     },
     "window": {
@@ -7322,7 +8793,7 @@
         "S50",
         "S52"
       ],
-      "basis": "",
+      "basis": "Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year.",
       "related": []
     },
     "window": {
@@ -7352,7 +8823,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
       "related": []
     },
     "window": {
@@ -7449,6 +8920,32 @@
     "input": "timelines.json#antina-paolini/0"
   },
   {
+    "id": "timeline:antina-paolini:6",
+    "person": {
+      "id": "antina-paolini",
+      "name": "Antina Paolini",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1900-12-12",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S100"
+      ],
+      "basis": "Cemetery compilation, not an original birth certificate. Its Popoli birthplace is an unverified municipality claim.",
+      "related": []
+    },
+    "window": {
+      "start": 1900.945205479452,
+      "end": 1900.945205479452,
+      "kind": "exact"
+    },
+    "input": "timelines.json#antina-paolini/6"
+  },
+  {
     "id": "timeline:leonard:1",
     "person": {
       "id": "leonard",
@@ -7484,21 +8981,22 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1900",
+      "date": "1900",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration.",
       "related": []
     },
     "window": {
       "start": 1900.0,
       "end": 1901.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#antina-paolini/birth_year"
   },
@@ -7516,13 +9014,14 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S16",
         "S17",
-        "S20",
         "S21",
+        "S23",
         "S25",
-        "S23"
+        "S99"
       ],
-      "basis": "The 1958 index age implies a somewhat later birth year.",
+      "basis": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
       "related": []
     },
     "window": {
@@ -7562,6 +9061,32 @@
     "input": "timelines.json#clement-allis/1"
   },
   {
+    "id": "lifespan:delphia-lewis:observed:1900",
+    "person": {
+      "id": "delphia-lewis",
+      "name": "Delphia Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-hile/delphia-lewis",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S77"
+      ],
+      "basis": "The 1900 Yates transcription explicitly reports December 1886 birth; later married name and death remain unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#delphia-lewis/observed_years"
+  },
+  {
     "id": "lifespan:elizabeth-dayworker:observed:1900",
     "person": {
       "id": "elizabeth-dayworker",
@@ -7579,7 +9104,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928.",
       "related": []
     },
     "window": {
@@ -7607,7 +9132,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914.",
       "related": []
     },
     "window": {
@@ -7631,9 +9156,10 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S17"
+        "S17",
+        "S19"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents.",
       "related": []
     },
     "window": {
@@ -7853,7 +9379,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
       "related": []
     },
     "window": {
@@ -7877,9 +9403,10 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S17"
+        "S17",
+        "S19"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890.",
       "related": []
     },
     "window": {
@@ -7932,10 +9459,11 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S17",
         "S18",
-        "S17"
+        "S19"
       ],
-      "basis": "",
+      "basis": "Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856.",
       "related": []
     },
     "window": {
@@ -7973,6 +9501,32 @@
       "kind": "year"
     },
     "input": "timelines.json#oliver-allis/1"
+  },
+  {
+    "id": "lifespan:david-g-pratt:birth_year_range",
+    "person": {
+      "id": "david-g-pratt",
+      "name": "David G. Pratt",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/david-g-pratt",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1899-1900",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S68"
+      ],
+      "basis": "Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1899.0,
+      "end": 1901.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#david-g-pratt/birth_year_range"
   },
   {
     "id": "lifespan:ivan-barry:birth_year",
@@ -8126,7 +9680,7 @@
         "S65",
         "S72"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date.",
       "related": []
     },
     "window": {
@@ -8161,6 +9715,32 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#robert-fackler/death_year"
+  },
+  {
+    "id": "lifespan:lola-barry:birth_year_range",
+    "person": {
+      "id": "lola-barry",
+      "name": "Lola Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer/lola-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1894-1895",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S70"
+      ],
+      "basis": "Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned.",
+      "related": []
+    },
+    "window": {
+      "start": 1894.0,
+      "end": 1896.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#lola-barry/birth_year_range"
   },
   {
     "id": "lifespan:carl-fackler:death_year",
@@ -8242,7 +9822,7 @@
     "input": "studies/lifetimes/lifespans.json#helen-infant-fackler/birth_year"
   },
   {
-    "id": "lifespan:frances-e-doyle:birth_year",
+    "id": "lifespan:frances-e-doyle:birth_year_range",
     "person": {
       "id": "frances-e-doyle",
       "name": "Frances Ellen Pratt",
@@ -8251,8 +9831,8 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1893",
-      "event": "Birth year in the lifespan register.",
+      "date": "1893-1894",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
         "S06",
@@ -8260,15 +9840,15 @@
         "S68",
         "S69"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity.",
       "related": []
     },
     "window": {
       "start": 1893.0,
-      "end": 1894.0,
-      "kind": "approximate"
+      "end": 1895.0,
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#frances-e-doyle/birth_year"
+    "input": "studies/lifetimes/lifespans.json#frances-e-doyle/birth_year_range"
   },
   {
     "id": "lifespan:carl-fackler:birth_year",
@@ -8314,7 +9894,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914.",
       "related": []
     },
     "window": {
@@ -8372,7 +9952,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
       "related": []
     },
     "window": {
@@ -8381,6 +9961,32 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#leonard/observed_years"
+  },
+  {
+    "id": "lifespan:melvin-barry:observed:1892",
+    "person": {
+      "id": "melvin-barry",
+      "name": "Melvin F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber/melvin-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1892",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S72"
+      ],
+      "basis": "Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions.",
+      "related": []
+    },
+    "window": {
+      "start": 1892.0,
+      "end": 1893.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#melvin-barry/observed_years"
   },
   {
     "id": "lifespan:elizabeth-dayworker:observed:1891",
@@ -8400,7 +10006,7 @@
         "S49",
         "S52"
       ],
-      "basis": "",
+      "basis": "Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928.",
       "related": []
     },
     "window": {
@@ -8467,7 +10073,7 @@
     "input": "timelines.json#ida-mead/0"
   },
   {
-    "id": "lifespan:may-allis:birth_year",
+    "id": "lifespan:may-allis:birth_year_range",
     "person": {
       "id": "may-allis",
       "name": "May Coy Allis",
@@ -8476,21 +10082,48 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1890",
-      "event": "Birth year in the lifespan register.",
+      "date": "1889-1890",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
-        "S17"
+        "S17",
+        "S19"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890.",
       "related": []
     },
     "window": {
-      "start": 1890.0,
+      "start": 1889.0,
       "end": 1891.0,
-      "kind": "approximate"
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#may-allis/birth_year"
+    "input": "studies/lifetimes/lifespans.json#may-allis/birth_year_range"
+  },
+  {
+    "id": "timeline:may-allis:1",
+    "person": {
+      "id": "may-allis",
+      "name": "May Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/may-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1889-09",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names both parents; the census-derived birth estimate is retained as a range.",
+      "related": []
+    },
+    "window": {
+      "start": 1889.6657534246576,
+      "end": 1889.7479452054795,
+      "kind": "month"
+    },
+    "input": "timelines.json#may-allis/1"
   },
   {
     "id": "lifespan:james-barry-1799:death_year",
@@ -8635,23 +10268,81 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1887",
+      "date": "1887",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
         "S13",
         "S01",
-        "S02"
+        "S02",
+        "S100"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim.",
       "related": []
     },
     "window": {
       "start": 1887.0,
       "end": 1888.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#john-misso/birth_year"
+  },
+  {
+    "id": "timeline:john-misso:6",
+    "person": {
+      "id": "john-misso",
+      "name": "John Misso",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1887-02-22",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S100"
+      ],
+      "basis": "Cemetery compilation, not an original birth certificate. Its Naples birthplace is an unverified municipality claim.",
+      "related": []
+    },
+    "window": {
+      "start": 1887.1424657534246,
+      "end": 1887.1424657534246,
+      "kind": "exact"
+    },
+    "input": "timelines.json#john-misso/6"
+  },
+  {
+    "id": "lifespan:clement-allis:birth_year_range",
+    "person": {
+      "id": "clement-allis",
+      "name": "Clement Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1886-1887",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S16",
+        "S17",
+        "S21",
+        "S23",
+        "S25",
+        "S99"
+      ],
+      "basis": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1886.0,
+      "end": 1888.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#clement-allis/birth_year_range"
   },
   {
     "id": "timeline:john-misso:0",
@@ -8710,34 +10401,30 @@
     "input": "timelines.json#clement-allis/0"
   },
   {
-    "id": "lifespan:clement-allis:birth_year",
+    "id": "lifespan:delphia-lewis:birth_year",
     "person": {
-      "id": "clement-allis",
-      "name": "Clement Coy Allis",
-      "branch": "maternal-misso-paolini",
-      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead",
-      "status": "documented"
+      "id": "delphia-lewis",
+      "name": "Delphia Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-hile/delphia-lewis",
+      "status": "transcription-supported"
     },
     "record": {
-      "date": "c. 1886",
+      "date": "1886",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
-        "S17",
-        "S20",
-        "S21",
-        "S25",
-        "S23"
+        "S77"
       ],
-      "basis": "The 1958 index age implies a somewhat later birth year.",
+      "basis": "The 1900 Yates transcription explicitly reports December 1886 birth; later married name and death remain unresolved.",
       "related": []
     },
     "window": {
       "start": 1886.0,
       "end": 1887.0,
-      "kind": "approximate"
+      "kind": "year"
     },
-    "input": "studies/lifetimes/lifespans.json#clement-allis/birth_year"
+    "input": "studies/lifetimes/lifespans.json#delphia-lewis/birth_year"
   },
   {
     "id": "lifespan:john-m-doyle:birth_year",
@@ -8749,20 +10436,22 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1886",
+      "date": "1886",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
+        "S06",
         "S14",
-        "S06"
+        "S68",
+        "S69"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect.",
       "related": []
     },
     "window": {
       "start": 1886.0,
       "end": 1887.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#john-m-doyle/birth_year"
   },
@@ -8855,21 +10544,48 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1885",
+      "date": "1885",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
-        "S17"
+        "S17",
+        "S19"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents.",
       "related": []
     },
     "window": {
       "start": 1885.0,
       "end": 1886.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#herbert-allis/birth_year"
+  },
+  {
+    "id": "timeline:herbert-allis:1",
+    "person": {
+      "id": "herbert-allis",
+      "name": "Herbert Coy Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/herbert-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1885-02-27",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names Oliver J. Allis and Hettie Coy as parents.",
+      "related": []
+    },
+    "window": {
+      "start": 1885.1561643835616,
+      "end": 1885.1561643835616,
+      "kind": "exact"
+    },
+    "input": "timelines.json#herbert-allis/1"
   },
   {
     "id": "timeline:j-arthur-elson:0",
@@ -9023,9 +10739,11 @@
       "status": "register",
       "sources": [
         "S18",
-        "S43"
+        "S40",
+        "S43",
+        "S97"
       ],
-      "basis": "The 1912 newspaper names Clark Allis of Medina; the identity match remains qualified in the timeline.",
+      "basis": "Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
       "related": []
     },
     "window": {
@@ -9078,9 +10796,10 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S18"
+        "S18",
+        "S98"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect.",
       "related": []
     },
     "window": {
@@ -9176,6 +10895,87 @@
     "input": "timelines.json#james-allis/1"
   },
   {
+    "id": "lifespan:jeanette-aber:observed:1875",
+    "person": {
+      "id": "jeanette-aber",
+      "name": "Jeanette Aber",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1875",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S64",
+        "S65",
+        "S72"
+      ],
+      "basis": "Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date.",
+      "related": []
+    },
+    "window": {
+      "start": 1875.0,
+      "end": 1876.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#jeanette-aber/observed_years"
+  },
+  {
+    "id": "lifespan:louis-lorenzo-barry:observed:1875",
+    "person": {
+      "id": "louis-lorenzo-barry",
+      "name": "Louis Lorenzo Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber/louis-lorenzo-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1875",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S64",
+        "S72"
+      ],
+      "basis": "Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains.",
+      "related": []
+    },
+    "window": {
+      "start": 1875.0,
+      "end": 1876.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#louis-lorenzo-barry/observed_years"
+  },
+  {
+    "id": "lifespan:melvin-barry:observed:1875",
+    "person": {
+      "id": "melvin-barry",
+      "name": "Melvin F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber/melvin-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1875",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S72"
+      ],
+      "basis": "Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions.",
+      "related": []
+    },
+    "window": {
+      "start": 1875.0,
+      "end": 1876.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#melvin-barry/observed_years"
+  },
+  {
     "id": "lifespan:oliver-allis:observed:1875",
     "person": {
       "id": "oliver-allis",
@@ -9189,10 +10989,11 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
+        "S17",
         "S18",
-        "S17"
+        "S19"
       ],
-      "basis": "",
+      "basis": "Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856.",
       "related": []
     },
     "window": {
@@ -9300,9 +11101,10 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S18"
+        "S18",
+        "S19"
       ],
-      "basis": "",
+      "basis": "Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830.",
       "related": []
     },
     "window": {
@@ -9355,9 +11157,10 @@
       "event": "Dated observation in the lifespan register.",
       "status": "register",
       "sources": [
-        "S18"
+        "S18",
+        "S19"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951.",
       "related": []
     },
     "window": {
@@ -9478,6 +11281,62 @@
     "input": "studies/lifetimes/lifespans.json#lillian-plummer/birth_year"
   },
   {
+    "id": "lifespan:louis-lorenzo-barry:birth_year_range",
+    "person": {
+      "id": "louis-lorenzo-barry",
+      "name": "Louis Lorenzo Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber/louis-lorenzo-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1873-1874",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S64",
+        "S72"
+      ],
+      "basis": "Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains.",
+      "related": []
+    },
+    "window": {
+      "start": 1873.0,
+      "end": 1875.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#louis-lorenzo-barry/birth_year_range"
+  },
+  {
+    "id": "lifespan:arthur-barry:birth_year_range",
+    "person": {
+      "id": "arthur-barry",
+      "name": "James Arthur Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-plummer",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1871-1874",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S63",
+        "S64",
+        "S70",
+        "S72"
+      ],
+      "basis": "Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement.",
+      "related": []
+    },
+    "window": {
+      "start": 1871.0,
+      "end": 1875.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#arthur-barry/birth_year_range"
+  },
+  {
     "id": "timeline:thomas-allis:11",
     "person": {
       "id": "thomas-allis",
@@ -9585,6 +11444,32 @@
     "input": "studies/lifetimes/lifespans.json#edward-barry-infant/birth_year"
   },
   {
+    "id": "lifespan:melvin-barry:birth_year_range",
+    "person": {
+      "id": "melvin-barry",
+      "name": "Melvin F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber/melvin-barry",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1867-1868",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S72"
+      ],
+      "basis": "Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions.",
+      "related": []
+    },
+    "window": {
+      "start": 1867.0,
+      "end": 1869.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#melvin-barry/birth_year_range"
+  },
+  {
     "id": "lifespan:robert-fackler:birth_year",
     "person": {
       "id": "robert-fackler",
@@ -9611,7 +11496,7 @@
     "input": "studies/lifetimes/lifespans.json#robert-fackler/birth_year"
   },
   {
-    "id": "lifespan:clark-allis:birth_year",
+    "id": "lifespan:clark-allis:birth_year_range",
     "person": {
       "id": "clark-allis",
       "name": "Clark Allis",
@@ -9620,22 +11505,76 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1866",
-      "event": "Birth year in the lifespan register.",
+      "date": "1865-1866",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
         "S18",
-        "S43"
+        "S40",
+        "S43",
+        "S97"
       ],
-      "basis": "The 1912 newspaper names Clark Allis of Medina; the identity match remains qualified in the timeline.",
+      "basis": "Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
       "related": []
     },
     "window": {
-      "start": 1866.0,
+      "start": 1865.0,
       "end": 1867.0,
-      "kind": "approximate"
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#clark-allis/birth_year"
+    "input": "studies/lifetimes/lifespans.json#clark-allis/birth_year_range"
+  },
+  {
+    "id": "timeline:clark-allis:2",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1865-08-15",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Cemetery and secondary biography identify the same two spouses; census-age estimate differs by a year.",
+      "related": []
+    },
+    "window": {
+      "start": 1865.6191780821919,
+      "end": 1865.6191780821919,
+      "kind": "exact"
+    },
+    "input": "timelines.json#clark-allis/2"
+  },
+  {
+    "id": "timeline:wesley-barry:4",
+    "person": {
+      "id": "wesley-barry",
+      "name": "Wesley F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1865-07-03",
+      "event": "Discharged from military service.",
+      "status": "recorded",
+      "sources": [
+        "S89"
+      ],
+      "basis": "Date from the printed 1867 report; original discharge record remains to obtain.",
+      "related": []
+    },
+    "window": {
+      "start": 1865.5013698630137,
+      "end": 1865.5013698630137,
+      "kind": "exact"
+    },
+    "input": "timelines.json#wesley-barry/4"
   },
   {
     "id": "lifespan:daniel-ganson-aber:observed:1865",
@@ -9654,7 +11593,7 @@
         "S80",
         "S81"
       ],
-      "basis": "",
+      "basis": "Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional.",
       "related": []
     },
     "window": {
@@ -9707,7 +11646,7 @@
         "S80",
         "S81"
       ],
-      "basis": "",
+      "basis": "Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional.",
       "related": []
     },
     "window": {
@@ -9824,6 +11763,90 @@
     "input": "timelines.json#george-n-aber/3"
   },
   {
+    "id": "timeline:walter-lewis:3",
+    "person": {
+      "id": "walter-lewis",
+      "name": "Walter M. Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-hile",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1865-05-30",
+      "event": "Mustered out of military service.",
+      "status": "recorded",
+      "sources": [
+        "S90",
+        "S92"
+      ],
+      "basis": "The official report and regimental roster agree on the date.",
+      "related": []
+    },
+    "window": {
+      "start": 1865.4082191780822,
+      "end": 1865.4082191780822,
+      "kind": "exact"
+    },
+    "input": "timelines.json#walter-lewis/3"
+  },
+  {
+    "id": "lifespan:leonard:birth_year_range",
+    "person": {
+      "id": "leonard",
+      "name": "Leonard Fackler",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1864-1865",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S30",
+        "S32",
+        "S47",
+        "S49",
+        "S52"
+      ],
+      "basis": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
+      "related": []
+    },
+    "window": {
+      "start": 1864.0,
+      "end": 1866.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#leonard/birth_year_range"
+  },
+  {
+    "id": "timeline:walter-lewis:1",
+    "person": {
+      "id": "walter-lewis",
+      "name": "Walter M. Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-hile",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1864-09-16",
+      "event": "Enlisted and mustered at Rochester as a private in Battery K, 1st New York Artillery.",
+      "status": "recorded",
+      "sources": [
+        "S90",
+        "S92"
+      ],
+      "basis": "The regimental roster gives initial Battery K; the earlier report summarizes Battery H. Published birth/age claims disagree.",
+      "related": []
+    },
+    "window": {
+      "start": 1864.707650273224,
+      "end": 1864.707650273224,
+      "kind": "exact"
+    },
+    "input": "timelines.json#walter-lewis/1"
+  },
+  {
     "id": "timeline:daniel-ganson-aber:1",
     "person": {
       "id": "daniel-ganson-aber",
@@ -9894,7 +11917,7 @@
         "S80",
         "S81"
       ],
-      "basis": "",
+      "basis": "Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional.",
       "related": []
     },
     "window": {
@@ -9947,7 +11970,7 @@
         "S80",
         "S81"
       ],
-      "basis": "",
+      "basis": "Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional.",
       "related": []
     },
     "window": {
@@ -9982,6 +12005,32 @@
       "kind": "exact"
     },
     "input": "timelines.json#george-n-aber/2"
+  },
+  {
+    "id": "timeline:wesley-barry:2",
+    "person": {
+      "id": "wesley-barry",
+      "name": "Wesley F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1864-05-19",
+      "event": "The official report records participation at Pine Forest.",
+      "status": "recorded",
+      "sources": [
+        "S89"
+      ],
+      "basis": "Printed 1867 report; no additional battle narrative inferred.",
+      "related": []
+    },
+    "window": {
+      "start": 1864.379781420765,
+      "end": 1864.379781420765,
+      "kind": "exact"
+    },
+    "input": "timelines.json#wesley-barry/2"
   },
   {
     "id": "lifespan:lorenzo-aber:death_year",
@@ -10036,6 +12085,33 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#thomas-allis/observed_years"
+  },
+  {
+    "id": "timeline:wesley-barry:1",
+    "person": {
+      "id": "wesley-barry",
+      "name": "Wesley F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1863-03-02",
+      "event": "Enlisted as a private in Company A, 8th New York Artillery; previously a farmer.",
+      "status": "recorded",
+      "sources": [
+        "S89",
+        "S91"
+      ],
+      "basis": "S89 says Medina; S91 says Yates. S91 prints age 3 and muster-in March 24, 1864, retained as printed anomalies.",
+      "related": []
+    },
+    "window": {
+      "start": 1863.164383561644,
+      "end": 1863.164383561644,
+      "kind": "exact"
+    },
+    "input": "timelines.json#wesley-barry/1"
   },
   {
     "id": "timeline:thomas-allis:6",
@@ -10116,6 +12192,60 @@
     "input": "studies/lifetimes/lifespans.json#george-n-aber/observed_years"
   },
   {
+    "id": "lifespan:elizabeth-dayworker:birth_year_range",
+    "person": {
+      "id": "elizabeth-dayworker",
+      "name": "Elizabeth Dayworker",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1861-1862",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S33",
+        "S49",
+        "S52"
+      ],
+      "basis": "Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928.",
+      "related": []
+    },
+    "window": {
+      "start": 1861.0,
+      "end": 1863.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#elizabeth-dayworker/birth_year_range"
+  },
+  {
+    "id": "timeline:seth-allis:1",
+    "person": {
+      "id": "seth-allis",
+      "name": "Seth A. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/seth-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1861-09-18",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names James C. Allis and Sarah Wheeler as parents.",
+      "related": []
+    },
+    "window": {
+      "start": 1861.7123287671234,
+      "end": 1861.7123287671234,
+      "kind": "exact"
+    },
+    "input": "timelines.json#seth-allis/1"
+  },
+  {
     "id": "lifespan:seth-allis:birth_year",
     "person": {
       "id": "seth-allis",
@@ -10125,21 +12255,51 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1861",
+      "date": "1861",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
-        "S18"
+        "S18",
+        "S19"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951.",
       "related": []
     },
     "window": {
       "start": 1861.0,
       "end": 1862.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#seth-allis/birth_year"
+  },
+  {
+    "id": "lifespan:jonathan-jr:birth_year_range",
+    "person": {
+      "id": "jonathan-jr",
+      "name": "John Philip Fackler Jr.",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1858-1862",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S32",
+        "S48",
+        "S50",
+        "S52"
+      ],
+      "basis": "Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year.",
+      "related": []
+    },
+    "window": {
+      "start": 1858.0,
+      "end": 1863.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#jonathan-jr/birth_year_range"
   },
   {
     "id": "timeline:thomas-allis:5",
@@ -10203,21 +12363,48 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1858",
+      "date": "1858",
       "event": "Birth year in the lifespan register.",
-      "status": "approximate",
+      "status": "register",
       "sources": [
-        "S18"
+        "S18",
+        "S98"
       ],
-      "basis": "Birth year estimated from reported age.",
+      "basis": "Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect.",
       "related": []
     },
     "window": {
       "start": 1858.0,
       "end": 1859.0,
-      "kind": "approximate"
+      "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#ej-allis/birth_year"
+  },
+  {
+    "id": "timeline:ej-allis:1",
+    "person": {
+      "id": "ej-allis",
+      "name": "E. J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1858-06-03",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S98"
+      ],
+      "basis": "Jay E. cemetery entry names James C. and Sarah Wheeler, supporting the E. J. census identity; original records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1858.4191780821918,
+      "end": 1858.4191780821918,
+      "kind": "exact"
+    },
+    "input": "timelines.json#ej-allis/1"
   },
   {
     "id": "lifespan:walter-aber-infant:death_year",
@@ -10273,33 +12460,6 @@
     "input": "studies/lifetimes/lifespans.json#hettie-coy/birth_year"
   },
   {
-    "id": "lifespan:oliver-allis:birth_year",
-    "person": {
-      "id": "oliver-allis",
-      "name": "Oliver J. Allis",
-      "branch": "maternal-misso-paolini",
-      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy",
-      "status": "documented"
-    },
-    "record": {
-      "date": "c. 1856",
-      "event": "Birth year in the lifespan register.",
-      "status": "approximate",
-      "sources": [
-        "S18",
-        "S17"
-      ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
-      "related": []
-    },
-    "window": {
-      "start": 1856.0,
-      "end": 1857.0,
-      "kind": "approximate"
-    },
-    "input": "studies/lifetimes/lifespans.json#oliver-allis/birth_year"
-  },
-  {
     "id": "lifespan:walter-aber-infant:birth_year",
     "person": {
       "id": "walter-aber-infant",
@@ -10324,6 +12484,60 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#walter-aber-infant/birth_year"
+  },
+  {
+    "id": "lifespan:oliver-allis:birth_year_range",
+    "person": {
+      "id": "oliver-allis",
+      "name": "Oliver J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1855-1856",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "basis": "Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856.",
+      "related": []
+    },
+    "window": {
+      "start": 1855.0,
+      "end": 1857.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#oliver-allis/birth_year_range"
+  },
+  {
+    "id": "timeline:oliver-allis:2",
+    "person": {
+      "id": "oliver-allis",
+      "name": "Oliver J. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1855-10",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names spouse Hettie Coy; census-derived birth estimate is retained.",
+      "related": []
+    },
+    "window": {
+      "start": 1855.7479452054795,
+      "end": 1855.8328767123287,
+      "kind": "month"
+    },
+    "input": "timelines.json#oliver-allis/2"
   },
   {
     "id": "lifespan:lizzie-fackler:birth_year",
@@ -10402,6 +12616,35 @@
       "kind": "exact"
     },
     "input": "research/travel.json#fackler-1854-manifest"
+  },
+  {
+    "id": "lifespan:hannah-talbot:birth_year",
+    "person": {
+      "id": "hannah-talbot",
+      "name": "Elisabeth Hannah Talbot *",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/blissett-talbot",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1853",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "basis": "Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1853.0,
+      "end": 1854.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#hannah-talbot/birth_year"
   },
   {
     "id": "travel:spies-1900-reported-1853",
@@ -10513,7 +12756,7 @@
     "input": "studies/lifetimes/lifespans.json#ann-hile/birth_year"
   },
   {
-    "id": "lifespan:walter-lewis:birth_year",
+    "id": "lifespan:walter-lewis:birth_year_range",
     "person": {
       "id": "walter-lewis",
       "name": "Walter M. Lewis",
@@ -10522,24 +12765,110 @@
       "status": "transcription-supported"
     },
     "record": {
-      "date": "1846",
-      "event": "Birth year in the lifespan register.",
-      "status": "register",
+      "date": "1845-1847",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
       "sources": [
         "S66",
+        "S67",
         "S71",
         "S77",
-        "S67"
+        "S90",
+        "S92"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery/obituary give April 1846, S90 April 21, 1847, and S92 age 18 in September 1864 implies 1845-1846. Death January 8, 1927. No preferred birth year selected.",
       "related": []
     },
     "window": {
-      "start": 1846.0,
+      "start": 1845.0,
+      "end": 1848.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#walter-lewis/birth_year_range"
+  },
+  {
+    "id": "lifespan:wesley-alpheus-aber:birth_year_range",
+    "person": {
+      "id": "wesley-alpheus-aber",
+      "name": "Wesley Alpheus Aber *",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/aber-household/wesley-alpheus-aber",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1845-1846",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S80",
+        "S81"
+      ],
+      "basis": "Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1845.0,
       "end": 1847.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#wesley-alpheus-aber/birth_year_range"
+  },
+  {
+    "id": "lifespan:charles-blissett:birth_year",
+    "person": {
+      "id": "charles-blissett",
+      "name": "Charles C. Blissett *",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/blissett-talbot",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1845",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "basis": "Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1845.0,
+      "end": 1846.0,
       "kind": "year"
     },
-    "input": "studies/lifetimes/lifespans.json#walter-lewis/birth_year"
+    "input": "studies/lifetimes/lifespans.json#charles-blissett/birth_year"
+  },
+  {
+    "id": "lifespan:jeanette-aber:birth_year_range",
+    "person": {
+      "id": "jeanette-aber",
+      "name": "Jeanette Aber",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1844-1845",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S64",
+        "S65",
+        "S72"
+      ],
+      "basis": "Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date.",
+      "related": []
+    },
+    "window": {
+      "start": 1844.0,
+      "end": 1846.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#jeanette-aber/birth_year_range"
   },
   {
     "id": "timeline:george-n-aber:0",
@@ -10568,6 +12897,33 @@
       "kind": "exact"
     },
     "input": "timelines.json#george-n-aber/0"
+  },
+  {
+    "id": "lifespan:daniel-ganson-aber:birth_year_range",
+    "person": {
+      "id": "daniel-ganson-aber",
+      "name": "Daniel Ganson Aber *",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/aber-household/daniel-ganson-aber",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1840-1844",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S80",
+        "S81"
+      ],
+      "basis": "Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1840.0,
+      "end": 1845.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#daniel-ganson-aber/birth_year_range"
   },
   {
     "id": "lifespan:george-n-aber:birth_year",
@@ -10666,9 +13022,11 @@
       "sources": [
         "S64",
         "S65",
-        "S72"
+        "S72",
+        "S89",
+        "S91"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Birth year 1839 agrees, but S89 gives January 24 and cemetery gives June. Death May 31, 1920. Official military dates and printed anomalies remain qualified in the timeline.",
       "related": []
     },
     "window": {
@@ -10733,7 +13091,7 @@
     "input": "studies/lifetimes/lifespans.json#jonathan-sr/birth_year"
   },
   {
-    "id": "lifespan:sarah-wheeler:birth_year",
+    "id": "lifespan:sarah-wheeler:birth_year_range",
     "person": {
       "id": "sarah-wheeler",
       "name": "Sarah E. Wheeler",
@@ -10742,21 +13100,48 @@
       "status": "documented"
     },
     "record": {
-      "date": "c. 1830",
-      "event": "Birth year in the lifespan register.",
+      "date": "1829-1830",
+      "event": "Birth year range in the lifespan register.",
       "status": "approximate",
       "sources": [
-        "S18"
+        "S18",
+        "S19"
       ],
-      "basis": "Year-level summary; see the cited record for its precision and identity assessment.",
+      "basis": "Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830.",
       "related": []
     },
     "window": {
-      "start": 1830.0,
+      "start": 1829.0,
       "end": 1831.0,
-      "kind": "approximate"
+      "kind": "range"
     },
-    "input": "studies/lifetimes/lifespans.json#sarah-wheeler/birth_year"
+    "input": "studies/lifetimes/lifespans.json#sarah-wheeler/birth_year_range"
+  },
+  {
+    "id": "timeline:sarah-wheeler:1",
+    "person": {
+      "id": "sarah-wheeler",
+      "name": "Sarah E. Wheeler",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1829-03-20",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery identifies wife of James C.; census-age estimate retains lower precision.",
+      "related": []
+    },
+    "window": {
+      "start": 1829.213698630137,
+      "end": 1829.213698630137,
+      "kind": "exact"
+    },
+    "input": "timelines.json#sarah-wheeler/1"
   },
   {
     "id": "timeline:thomas-allis:4",
@@ -10785,6 +13170,34 @@
       "kind": "exact"
     },
     "input": "timelines.json#thomas-allis/4"
+  },
+  {
+    "id": "lifespan:elizabeth-older:birth_year_range",
+    "person": {
+      "id": "elizabeth-older",
+      "name": "Elizabeth Spies",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1825-1826",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S47",
+        "S49",
+        "S52"
+      ],
+      "basis": "Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914.",
+      "related": []
+    },
+    "window": {
+      "start": 1825.0,
+      "end": 1827.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#elizabeth-older/birth_year_range"
   },
   {
     "id": "timeline:james-allis:0",
@@ -11036,6 +13449,33 @@
     "input": "studies/lifetimes/lifespans.json#martha-bullock/birth_year"
   },
   {
+    "id": "lifespan:elijah-allis:death_year",
+    "person": {
+      "id": "elijah-allis",
+      "name": "Elijah Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1805",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S27"
+      ],
+      "basis": "Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father.",
+      "related": []
+    },
+    "window": {
+      "start": 1805.0,
+      "end": 1806.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#elijah-allis/death_year"
+  },
+  {
     "id": "timeline:elijah-allis:1",
     "person": {
       "id": "elijah-allis",
@@ -11252,6 +13692,33 @@
       "kind": "exact"
     },
     "input": "timelines.json#elijah-allis/0"
+  },
+  {
+    "id": "lifespan:elijah-allis:birth_year",
+    "person": {
+      "id": "elijah-allis",
+      "name": "Elijah Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1773",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S27"
+      ],
+      "basis": "Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father.",
+      "related": []
+    },
+    "window": {
+      "start": 1773.0,
+      "end": 1774.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#elijah-allis/birth_year"
   },
   {
     "id": "timeline:abijah-lewis:0",
@@ -12593,6 +15060,58 @@
       "kind": "undated"
     },
     "input": "timelines.json#dudley-panek/0"
+  },
+  {
+    "id": "timeline:earl-james-doyle:5",
+    "person": {
+      "id": "earl-james-doyle",
+      "name": "Earl James Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Buried at Mount Albion Cemetery.",
+      "status": "inferred",
+      "sources": [
+        "S07"
+      ],
+      "basis": "VA-derived burial listing; burial date not supplied.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#earl-james-doyle/5"
+  },
+  {
+    "id": "timeline:earl-james-doyle:6",
+    "person": {
+      "id": "earl-james-doyle",
+      "name": "Earl James Doyle",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle",
+      "status": "documented"
+    },
+    "record": {
+      "date": "World War II, dates unverified",
+      "event": "Family recalls Earl guarding German prisoners of war in or around New York City.",
+      "status": "inferred",
+      "sources": [
+        "S93"
+      ],
+      "basis": "Family recollection relayed December 5, 2026. Location, camp, unit and assignment dates remain unconfirmed.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#earl-james-doyle/6"
   },
   {
     "id": "timeline:edward-barry-infant:0",
@@ -16867,6 +19386,32 @@
     "input": "timelines.json#walter-lewis/0"
   },
   {
+    "id": "timeline:walter-lewis:2",
+    "person": {
+      "id": "walter-lewis",
+      "name": "Walter M. Lewis",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/lewis-hile",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "Between 1864-09-16 and 1865-05-30",
+      "event": "Transferred from Battery K to Battery H, 1st New York Artillery.",
+      "status": "inferred",
+      "sources": [
+        "S92"
+      ],
+      "basis": "Roster states the transfer but supplies no date; interval reflects service bounds only.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#walter-lewis/2"
+  },
+  {
     "id": "timeline:wesley-barry:0",
     "person": {
       "id": "wesley-barry",
@@ -16893,6 +19438,33 @@
       "kind": "undated"
     },
     "input": "timelines.json#wesley-barry/0"
+  },
+  {
+    "id": "timeline:wesley-barry:3",
+    "person": {
+      "id": "wesley-barry",
+      "name": "Wesley F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1865-06-05 to 1865-06-07",
+      "event": "Transferred to Company K, 10th Infantry.",
+      "status": "inferred",
+      "sources": [
+        "S89",
+        "S91"
+      ],
+      "basis": "S91 gives June 5; S89 gives June 7. The range preserves disagreement rather than a two-day transfer duration.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#wesley-barry/3"
   },
   {
     "id": "timeline:william-cook:0",

@@ -12,27 +12,27 @@ Jay’s [2004 death notice](https://westsidenewsny.com/pastarchives/OldSite/west
 
 ### Frances Ellen Pratt
 
-Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767) [S68](https://orleans.nygenweb.net/census/al1930d.htm) [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm)
+Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Lifetime review: Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767) [S68](https://orleans.nygenweb.net/census/al1930d.htm) [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt.
 
-Breadcrumb endpoint: Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Next: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt.
+Breadcrumb endpoint: Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Lifetime review: Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity. Next: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt.
 
 Research remains open; this is not an exhausted trail.
 
 ### John Martin Doyle
 
-Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767)
+Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. Lifetime review: Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect. [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg) [S14](https://catalog.archives.gov/id/133758767) [S68](https://orleans.nygenweb.net/census/al1930d.htm) [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved.
+Breadcrumb endpoint: Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. Lifetime review: Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -50,6 +50,7 @@ Research remains open; this is not an exhausted trail.
 | c. 1886 \* | Born in New York. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg), [S14](https://catalog.archives.gov/id/133758767); Derived from recorded census ages. |
 | 1940 | Age 54, lived with spouse and children at 147 McKinstry Street, Albion. | [S14](https://catalog.archives.gov/id/133758767); [Earl James Doyle](1926-earl-james-doyle/README.md) |
 | 1950 | Recorded in the Albion household with spouse and five sons. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg); [Jay B. Doyle](jay-doyle/README.md) |
+| 1968-04-14 \* | Death reported in the cited record. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm); Cemetery compilation matches spouse Frances Ellen Pratt; original death record remains to inspect. |
 
 ### Frances Ellen Pratt
 
@@ -59,7 +60,7 @@ Research remains open; this is not an exhausted trail.
 | 1940 | Age 46, lived with spouse and children at 147 McKinstry Street, Albion. | [S14](https://catalog.archives.gov/id/133758767); [Earl James Doyle](1926-earl-james-doyle/README.md) |
 | 1950 | Recorded in the Albion household with spouse and five sons. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg); [Jay B. Doyle](jay-doyle/README.md) |
 | 1950 | Census supplement gives father’s birthplace as England, mother’s as U.S. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg); This is a birthplace report; the father’s name and town are unknown. |
-| See cited records \* | Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg), [S14](https://catalog.archives.gov/id/133758767), [S68](https://orleans.nygenweb.net/census/al1930d.htm), [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
+| See cited records \* | Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. | [S06](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0011.jpg/full/2500,/0/default.jpg), [S14](https://catalog.archives.gov/id/133758767), [S68](https://orleans.nygenweb.net/census/al1930d.htm), [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

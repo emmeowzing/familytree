@@ -8,14 +8,14 @@ Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later 
 
 ### Lola Barry
 
-Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
+Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Lifetime review: Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned. [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge.
 
-Breadcrumb endpoint: Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Next: Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge.
+Breadcrumb endpoint: Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Lifetime review: Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned. Next: Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge.
 
 Research remains open; this is not an exhausted trail.
 

@@ -1,0 +1,7 @@
+{
+  "id": "family.divorces",
+  "topic": "family",
+  "prompt": "Are divorces, separations or remarriages documented?",
+  "criteria": "Cite dated records; keep historical marriage and parent links rather than deleting them.",
+  "scope": "historical"
+}

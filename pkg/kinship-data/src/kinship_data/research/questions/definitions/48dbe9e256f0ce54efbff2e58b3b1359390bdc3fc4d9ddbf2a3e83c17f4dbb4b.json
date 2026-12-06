@@ -1,0 +1,7 @@
+{
+  "id": "life.organizations",
+  "topic": "life",
+  "prompt": "What organizations, churches, unions or associations did this person belong to?",
+  "criteria": "Retain dated membership or office evidence, distinguishing association from assumption.",
+  "scope": "historical"
+}

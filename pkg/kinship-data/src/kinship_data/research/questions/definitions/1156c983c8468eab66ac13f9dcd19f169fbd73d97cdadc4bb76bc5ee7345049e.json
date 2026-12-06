@@ -1,0 +1,7 @@
+{
+  "id": "property.maps",
+  "topic": "property",
+  "prompt": "Which historical maps, parcels or tax records identify this person's property?",
+  "criteria": "Link dated parcels to independently matched people; shared property does not establish kinship.",
+  "scope": "historical"
+}

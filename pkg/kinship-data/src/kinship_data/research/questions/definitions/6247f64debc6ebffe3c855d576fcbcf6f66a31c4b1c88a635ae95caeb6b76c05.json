@@ -1,0 +1,7 @@
+{
+  "id": "identity.scope",
+  "topic": "identity",
+  "prompt": "What research is permitted for this person under the current scope?",
+  "criteria": "State the recorded privacy or identity restriction and its reason; name-only records stay restricted.",
+  "scope": "identity"
+}

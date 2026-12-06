@@ -1,0 +1,7 @@
+{
+  "id": "life.writings",
+  "topic": "life",
+  "prompt": "Are letters, memoirs, diaries or other first-person accounts available?",
+  "criteria": "Retain author, date and provenance; distinguish the person's account from later compilations.",
+  "scope": "historical"
+}

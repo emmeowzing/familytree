@@ -8,14 +8,14 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1875a.htm) (S18
 
 ### Seth A. Allis
 
-1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
+1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951. [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Read Brockport Republic October 21, 1886, p. 2 col. 4 and Clarendon directory 1903, printed p. 138.
 
-Breadcrumb endpoint: 1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951. Next: Read Brockport Republic October 21, 1886, p. 2 col. 4 and Clarendon directory 1903, printed p. 138.
 
 Research remains open; this is not an exhausted trail.
 
@@ -31,6 +31,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1875 | Recorded as a child in the linked Allis household. | [S18](https://orleans.nygenweb.net/census/cl1875a.htm); Published census transcription; no exact dates inferred.; [James C. Allis](../README.md), [Sarah E. Wheeler](../README.md) |
+| 1861-09-18 \* | Birth reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery compilation names James C. Allis and Sarah Wheeler as parents. |
+| 1951-11-03 \* | Death reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery compilation names James C. Allis and Sarah Wheeler as parents. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

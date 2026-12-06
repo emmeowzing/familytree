@@ -1,0 +1,7 @@
+{
+  "id": "family.older-generations",
+  "topic": "family",
+  "prompt": "Which earlier generations are established and where does the ancestral trail stop?",
+  "criteria": "Name the last supported link and next original record; provisional ancestors remain qualified.",
+  "scope": "identity"
+}

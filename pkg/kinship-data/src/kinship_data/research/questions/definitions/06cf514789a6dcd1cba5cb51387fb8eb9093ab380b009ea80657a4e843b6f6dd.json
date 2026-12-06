@@ -1,0 +1,7 @@
+{
+  "id": "residence.addresses",
+  "topic": "residence",
+  "prompt": "Which dated historical residences are supported?",
+  "criteria": "Retain dates and place precision; exclude current contact details and private living-person addresses.",
+  "scope": "historical"
+}

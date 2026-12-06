@@ -188,6 +188,8 @@ class Lifespan:
         estimated_birth (bool): Whether the birth endpoint is estimated.
         estimated_death (bool): Whether the death endpoint is estimated.
         note (str): Existing qualifications.
+        birth_year_range (tuple[int, int] | None): Inclusive envelope of supported birth years, with its basis in note.
+        death_year_range (tuple[int, int] | None): Inclusive envelope of supported death years, with its basis in note.
     """
 
     sources: list[str]
@@ -197,6 +199,22 @@ class Lifespan:
     estimated_birth: bool = False
     estimated_death: bool = False
     note: str = ""
+    birth_year_range: tuple[int, int] | None = None
+    death_year_range: tuple[int, int] | None = None
+
+    def endpoint(self, event: Literal["birth", "death"]) -> tuple[int, int] | None:
+        """
+        Return the retained endpoint without selecting a preferred conflicting year.
+
+        Args:
+            event (Literal["birth", "death"]): Endpoint to read.
+
+        Returns:
+            tuple[int, int] | None: Inclusive year envelope, or None for an unknown endpoint.
+        """
+        year = self.birth_year if event == "birth" else self.death_year
+        interval = self.birth_year_range if event == "birth" else self.death_year_range
+        return interval if interval is not None else ((year, year) if year is not None else None)
 
     def bounds(self, sources: set[str]) -> tuple[int, int] | None:
         """
@@ -213,15 +231,24 @@ class Lifespan:
             ValueError: Dates are reversed, outside the supported calendar, lack
                 citations, or include observations outside recorded endpoints.
         """
-        values = self.observed_years + [year for year in (self.birth_year, self.death_year) if year is not None]
+        # An interval is an explicit envelope, not a second competing canonical value.
+        for year, interval in ((self.birth_year, self.birth_year_range), (self.death_year, self.death_year_range)):
+            if interval is not None:
+                if (
+                    len(interval) != 2
+                    or any(type(value) is not int for value in interval)
+                    or year is not None
+                    or interval[0] >= interval[1]
+                    or not self.note.strip()
+                ):
+                    raise ValueError("Lifespan ranges require increasing bounds, a basis, and no single-year endpoint")
+        birth, death = self.endpoint("birth"), self.endpoint("death")
+        values = self.observed_years + [year for interval in (birth, death) if interval is not None for year in interval]
         if any(type(year) is not int or not 1400 <= year <= 2100 for year in values):
             raise ValueError("Lifespan years must be integers between 1400 and 2100")
-        if self.birth_year is not None and self.death_year is not None and self.birth_year > self.death_year:
+        if birth is not None and death is not None and birth[0] > death[1]:
             raise ValueError("Lifespan death precedes birth")
-        if any(
-            (self.birth_year is not None and year < self.birth_year) or (self.death_year is not None and year > self.death_year)
-            for year in self.observed_years
-        ):
+        if any((birth is not None and year < birth[0]) or (death is not None and year > death[1]) for year in self.observed_years):
             raise ValueError("Lifespan observation falls outside recorded endpoints")
         if not set(self.sources) <= sources or (values and not self.sources):
             raise ValueError("Dated lifespan records require registered sources")

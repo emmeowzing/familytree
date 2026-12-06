@@ -21,15 +21,15 @@ Research remains open; this is not an exhausted trail.
 
 ### Walter M. Lewis
 
-Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm) [S71](https://orleans.nygenweb.net/census/ya1915l.htm) [S77](https://orleans.nygenweb.net/census/ya1900l.htm) [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS)
+Walter M. Lewis, farmer and Civil War veteran, served as a private in the 1st New York Artillery, Battery K then H, September 16, 1864 to May 30, 1865. Official reports, obituary and cemetery disagree on birth year within 1845-1847. The official report names Isaiah and Catherine Bartley as parents; the cemetery spells his father Ishiah. Death reported January 8, 1927. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm) [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS) [S71](https://orleans.nygenweb.net/census/ya1915l.htm) [S77](https://orleans.nygenweb.net/census/ya1900l.htm) [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137) [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249)
 
 Own obituary: **matched**.
 
 - [Walter M. Lewis, 1927, transcribed notice](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS): Age, date and Lynhaven burial match the cemetery; the notice itself does not name his children.
 
-Next records: Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine.
+Next records: Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement. Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine.
 
-Breadcrumb endpoint: Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence. Next: Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine.
+Breadcrumb endpoint: Walter M. Lewis, farmer and Civil War veteran, served as a private in the 1st New York Artillery, Battery K then H, September 16, 1864 to May 30, 1865. Official reports, obituary and cemetery disagree on birth year within 1845-1847. The official report names Isaiah and Catherine Bartley as parents; the cemetery spells his father Ishiah. Death reported January 8, 1927. Next: Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement. Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine.
 
 Research remains open; this is not an exhausted trail.
 
@@ -45,6 +45,9 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | See cited records \* | Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence. | [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm), [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS), [S71](https://orleans.nygenweb.net/census/ya1915l.htm), [S77](https://orleans.nygenweb.net/census/ya1900l.htm); Census, cemetery or newspaper transcription; uncertainties retained in the event. |
+| 1864-09-16 | Enlisted and mustered at Rochester as a private in Battery K, 1st New York Artillery. | [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249); The regimental roster gives initial Battery K; the earlier report summarizes Battery H. Published birth/age claims disagree. |
+| Between 1864-09-16 and 1865-05-30 \* | Transferred from Battery K to Battery H, 1st New York Artillery. | [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249); Roster states the transfer but supplies no date; interval reflects service bounds only. |
+| 1865-05-30 | Mustered out of military service. | [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249); The official report and regimental roster agree on the date. |
 
 ### Ann Elizabeth Hile
 

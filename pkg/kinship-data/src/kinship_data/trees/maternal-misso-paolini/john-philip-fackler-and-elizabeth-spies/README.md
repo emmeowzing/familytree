@@ -8,14 +8,14 @@ Bavaria to New York; municipality unknown. Relationships here are transcription-
 
 ### Elizabeth Spies
 
-Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914. [S47](https://orleans.nygenweb.net/census/al1892f.htm) [S49](https://orleans.nygenweb.net/census/al1900f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914. Lifetime review: Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914. [S47](https://orleans.nygenweb.net/census/al1892f.htm) [S49](https://orleans.nygenweb.net/census/al1900f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Obtain the 1914 obituary, marriage or church record identifying her parents and municipality.
 
-Breadcrumb endpoint: Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914.
+Breadcrumb endpoint: Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914. Lifetime review: Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914. Next: Obtain the 1914 obituary, marriage or church record identifying her parents and municipality.
 
 Research remains open; this is not an exhausted trail.
 

@@ -1,0 +1,7 @@
+{
+  "id": "military.rank",
+  "topic": "military",
+  "prompt": "What ranks or service occupations are documented?",
+  "criteria": "Retain the rank, date and source; do not infer duties from rank alone.",
+  "scope": "historical"
+}

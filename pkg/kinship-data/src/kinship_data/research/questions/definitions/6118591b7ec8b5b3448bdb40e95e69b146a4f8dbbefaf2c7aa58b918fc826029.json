@@ -1,0 +1,7 @@
+{
+  "id": "family.father",
+  "topic": "family",
+  "prompt": "Who was this person's father and what establishes the relationship?",
+  "criteria": "Cite explicit relationship evidence; distinguish biological, adoptive, step and unknown parentage.",
+  "scope": "identity"
+}

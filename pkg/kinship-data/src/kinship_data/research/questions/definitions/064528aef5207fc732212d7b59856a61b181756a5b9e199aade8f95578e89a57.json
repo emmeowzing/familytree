@@ -1,0 +1,7 @@
+{
+  "id": "family.spouse-families",
+  "topic": "family",
+  "prompt": "What spouse-family connections should be followed under the research scope?",
+  "criteria": "Apply the later-life-spouse exception; retain spouses but do not expand their separate families without independent blood evidence.",
+  "scope": "identity"
+}

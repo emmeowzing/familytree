@@ -39,7 +39,33 @@ For an unresolved person grouped beneath a research household, `directory_parent
 declares only the folder owner. It never supplies a genealogical parent; keep
 `parent` empty until the evidence supports that link.
 
+Inspect missing endpoints with `kinship --root . lifetimes audit --gaps`.
+Record reviewed dates through `lifetimes record` with the inspected digest;
+retain conflicting years as explicit ranges with sources and a note. Do not
+exclude an identified candidate's documented lifespan merely because the family
+link is provisional. Respect the existing name-only scope for current relatives.
+The [military review](pkg/kinship-data/src/kinship_data/research/military-review.md)
+covers every recorded ancestor identity and retains unresolved unit searches.
+
 # Open research questions
+
+The common [questionnaire](docs/questions.md) tracks 65 questions for every
+independent person, including disconnected candidates. Use
+`kinship-questions --root . next` or `show` to read a current task and its retained
+context, then insert reviewed findings with `record` or the blocking `run`
+command. Add newly requested questions through `catalog put` so they apply to
+every person. Run `sync` after graph changes; never narrow the completion gate
+to a selected branch or a few ancestors.
+
+Before declaring a whole-family research request complete, run
+`kinship-questions --root . check`. Missing, partial, blocked and stale responses
+fail that gate. A documented dead end is accepted only with actual checked
+evidence, coverage, rationale and a concrete next step, following the December 5,
+2026 policy decision. Keep these separate from factual answers. Existing
+name-and-relationship limits still apply to living or potentially living people.
+Save incomplete progress freely; `validate` checks integrity without claiming
+research completion. The command is an explicit workflow gate, not a native
+assistant enforcement hook.
 
 Evidence below is not encoded as a relationship or as a fact on a person’s page until its status changes.
 

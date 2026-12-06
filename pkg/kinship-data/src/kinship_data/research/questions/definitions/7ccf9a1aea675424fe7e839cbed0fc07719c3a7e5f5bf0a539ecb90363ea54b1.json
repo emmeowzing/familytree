@@ -1,0 +1,7 @@
+{
+  "id": "vital.death-date",
+  "topic": "vital",
+  "prompt": "When did this person die?",
+  "criteria": "Distinguish exact death date, approximate year, index and unsupported living/deceased assumptions.",
+  "scope": "historical"
+}

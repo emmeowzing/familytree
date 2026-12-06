@@ -1,0 +1,7 @@
+{
+  "id": "work.occupations",
+  "topic": "work",
+  "prompt": "What occupations and jobs did this person hold, and when?",
+  "criteria": "Cite dated records; distinguish work, unemployment, inability to work and unsupported stories.",
+  "scope": "historical"
+}

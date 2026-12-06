@@ -8,14 +8,14 @@ The soldier is documented in two official publications. His identification as Je
 
 ### Wesley Alpheus Aber *
 
-S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3)
+S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. Lifetime review: Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional. [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3)
 
 Own obituary: **not-located**.
 
 
 Next records: Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry.
 
-Breadcrumb endpoint: Cigar-making occupation and service recorded; family bridge remains provisional. Next: childhood and postwar households.
+Breadcrumb endpoint: S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. Lifetime review: Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional. Next: Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry.
 
 Research remains open; this is not an exhausted trail.
 

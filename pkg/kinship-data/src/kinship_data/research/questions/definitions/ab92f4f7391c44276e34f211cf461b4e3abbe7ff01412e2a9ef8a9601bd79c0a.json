@@ -1,0 +1,7 @@
+{
+  "id": "military.service",
+  "topic": "military",
+  "prompt": "Did this person serve in a military organization?",
+  "criteria": "Require matched service evidence; draft registration, a soldier's parent and dependent status are not service.",
+  "scope": "historical"
+}

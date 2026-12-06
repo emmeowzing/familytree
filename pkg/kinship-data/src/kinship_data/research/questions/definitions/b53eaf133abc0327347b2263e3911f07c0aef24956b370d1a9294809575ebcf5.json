@@ -1,0 +1,7 @@
+{
+  "id": "migration.languages",
+  "topic": "migration",
+  "prompt": "What languages, citizenship and historically recorded nationality are supported?",
+  "criteria": "Preserve source wording and time; do not infer ethnicity or ancestry from a name.",
+  "scope": "historical"
+}

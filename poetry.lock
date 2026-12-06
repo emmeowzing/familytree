@@ -708,6 +708,25 @@ type = "directory"
 url = "pkg/kinship-data"
 
 [[package]]
+name = "kinship-questions"
+version = "0.1.0"
+description = "Resume evidence-backed questions across every person in a Kinship archive"
+optional = false
+python-versions = ">=3.13,<3.14"
+groups = ["main"]
+files = []
+develop = true
+
+[package.dependencies]
+attrs = "26.1.0"
+cattrs = "26.2.1"
+kinship = "0.1.0"
+
+[package.source]
+type = "directory"
+url = "pkg/kinship-questions"
+
+[[package]]
 name = "kiwisolver"
 version = "1.5.1"
 description = "A fast implementation of the Cassowary constraint solver"
@@ -2079,4 +2098,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "5653fccab8562dce075c2bfe30309a8b494c6c36a7d2fdcaf60fae4b2dfbf4eb"
+content-hash = "83e31c804e446470908aa5eaf2c20f9e926338e604df8e9e933346bfe04d17bb"

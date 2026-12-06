@@ -4077,6 +4077,22 @@
       ],
       "input": "research/travel.json#john-misso",
       "note": "Index says Genoa while the original says Naples. Retained as a conflicting candidate observation, not an additional voyage."
+    },
+    {
+      "id": "walter-lewis-rochester-enlistment-239",
+      "person_id": "walter-lewis",
+      "place_id": "rochester",
+      "date": "1864-09-16",
+      "role": "presence",
+      "kind": "enlistment",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": [
+        "S90",
+        "S92"
+      ],
+      "input": "timelines.json#walter-lewis",
+      "note": "Both official publications place enlistment at Rochester; the roster identifies initial Battery K and later Battery H."
     }
   ],
   "journeys": [

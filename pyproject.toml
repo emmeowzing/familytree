@@ -15,6 +15,7 @@ graphviz = "0.21"
 cartopy = "0.26.0"
 kinship = { path = "pkg/kinship", develop = true }
 kinship-data = { path = "pkg/kinship-data", develop = true }
+kinship-questions = { path = "pkg/kinship-questions", develop = true }
 
 [tool.poetry.group.dev.dependencies]
 pytest = "9.2.0"
@@ -36,14 +37,14 @@ select = ["E4", "E7", "E9", "F", "I", "UP"]
 [tool.mypy]
 python_version = "3.13"
 strict = true
-files = ["pkg/kinship/src/kinship", "pkg/kinship-data/src/kinship_data/__init__.py", "tests"]
+files = ["pkg/kinship/src/kinship", "pkg/kinship-questions/src/kinship_questions", "pkg/kinship-data/src/kinship_data/__init__.py", "tests"]
 exclude = ["pkg/kinship/src/kinship/tools/"]
 
 [tool.pydocstyle]
 convention = "google"
 add-select = ["D213"]
 add-ignore = ["D200", "D202", "D212"]
-match-dir = "(kinship|kinship_data)"
+match-dir = "(kinship|kinship_data|kinship_questions)"
 
 [tool.pydoclint]
 style = "google"

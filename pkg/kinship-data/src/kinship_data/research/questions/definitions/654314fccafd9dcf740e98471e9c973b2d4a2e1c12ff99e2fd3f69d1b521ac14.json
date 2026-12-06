@@ -1,0 +1,7 @@
+{
+  "id": "life.stories",
+  "topic": "life",
+  "prompt": "Which family stories or unusual claims have corroborating evidence?",
+  "criteria": "Assess specific existing claims without inventing allegations; reject namesake and surname-only associations.",
+  "scope": "historical"
+}

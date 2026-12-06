@@ -1,0 +1,7 @@
+{
+  "id": "family.associates",
+  "topic": "family",
+  "prompt": "Which neighbors, lodgers, witnesses or business associates supply justified leads?",
+  "criteria": "Keep association separate from kinship, with a source and reason for following each lead.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "property.land",
+  "topic": "property",
+  "prompt": "What property ownership, land contracts or deeds are documented?",
+  "criteria": "Cite original deeds where available; distinguish ownership from tenancy, residence and an index locator.",
+  "scope": "historical"
+}

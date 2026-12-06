@@ -8,14 +8,14 @@ The [census transcription](https://orleans.nygenweb.net/census/ba1930a.htm) (S16
 
 ### Erma Allis
 
-1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery. [S11](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2001/1029/deaths.html) [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) [S95](https://orleans.nygenweb.net/cemeteries/batee.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Check the candidate 1921-2005 Bates Road Cemetery record against parents and an original Albion obituary.
 
-Breadcrumb endpoint: 1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery. Next: Check the candidate 1921-2005 Bates Road Cemetery record against parents and an original Albion obituary.
 
 Research remains open; this is not an exhausted trail.
 
@@ -31,6 +31,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1930 | Recorded as a child in the linked Allis household. | [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up); Original on NARA microfilm, corroborating the transcription; no exact dates inferred.; [Clement Coy Allis](../README.md), [Ida Pearl Mead](../README.md) |
+| 1921-11-08 \* | Birth reported in the cited record. | [S95](https://orleans.nygenweb.net/cemeteries/batee.htm); Cemetery compilation names Clement and Ida Mead as parents; original vital records remain to inspect. |
+| 2005-04-12 \* | Death reported in the cited record. | [S95](https://orleans.nygenweb.net/cemeteries/batee.htm); Cemetery compilation names Clement and Ida Mead as parents; original vital records remain to inspect. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

@@ -1,0 +1,7 @@
+{
+  "id": "migration.naturalization",
+  "topic": "migration",
+  "prompt": "When and where did citizenship or naturalization occur?",
+  "criteria": "Separate declarations, petitions, oaths, derivative citizenship and later census reports.",
+  "scope": "historical"
+}

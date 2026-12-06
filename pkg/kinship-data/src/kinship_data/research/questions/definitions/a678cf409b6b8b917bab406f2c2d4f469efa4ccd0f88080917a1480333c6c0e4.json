@@ -1,0 +1,7 @@
+{
+  "id": "vital.obituary",
+  "topic": "vital",
+  "prompt": "Is there a matched obituary or personal death notice?",
+  "criteria": "Require this person's own notice, identity matching and readable body; mentions in another notice remain separate.",
+  "scope": "historical"
+}

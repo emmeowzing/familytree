@@ -8,14 +8,14 @@ Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shar
 
 ### David G. Pratt
 
-Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. [S68](https://orleans.nygenweb.net/census/al1930d.htm)
+Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Lifetime review: Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved. [S68](https://orleans.nygenweb.net/census/al1930d.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County.
 
-Breadcrumb endpoint: Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Next: Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County.
+Breadcrumb endpoint: Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Lifetime review: Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved. Next: Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County.
 
 Research remains open; this is not an exhausted trail.
 

@@ -8,11 +8,13 @@ work. It does not certify complete research, full standards compliance or hosted
 - The active research inventory contains 265 independent identities. The five
   excluded later-remarriage-only stepfamily records remain in repository history;
   the spouse and unallocated grandchildren retain their stated scope.
-- Seventeen subjects have matched personal obituary/death-notice citations.
+- Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- Eighty-seven tests pass, covering existing research boundaries plus generation
+- One hundred twenty tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
+  New checks cover conflicting lifetime ranges, reviewed concurrent updates and
+  the questionnaire's evidence, history, scope and completion contracts.
 - Thirteen generated JSON schemas validate 265 identities, 234 relationship
   claims, 23 household connectors and 69 lineage links. Seven legacy claims lack
   citation IDs; this remains explicit. The complete directed GraphML retains
@@ -22,19 +24,30 @@ work. It does not certify complete research, full standards compliance or hosted
   original Matplotlib evidence palette and person cards, with 240-dpi PNG and SVG.
 - Households, relationships and lifetimes each render on one complete plot.
   The relationship figure has 297 relationship or unlinked-person rows.
-- The world map covers 38 places, 242 observations and 13 explicit movements for
+- Forty-two lifetime records were reviewed and updated. The lifetime view now
+  retains 74 people with both endpoints, 33 with partial dates, 27 undated and
+  131 within the approved name-only scope. Conflicting years remain ranges.
+- All 54 ancestor identities have a military-review disposition. Fifty named
+  historical identities received bounded searches; official Barry and Lewis
+  service records, Earl's burial listing and Roger's obituary remain distinct
+  evidence classes. Earl's unit and POW-duty recollection remain unresolved.
+- The questionnaire retains 65 common questions for all 265 identities and
+  append-only progress. Integrity validation passes; the separate full research
+  completion gate remains incomplete, including responses reopened by changed
+  person-context fingerprints. No historical answer is inferred from that gate.
+- The world map covers 38 places, 243 observations and 13 explicit movements for
   93 historical identities. Coverage receipts classify every active person.
   Physical presence, property, document origin and candidate identity remain
   distinct. The press/property figure contains 23 retained dated records.
-- The merged event history retains 624 observations: 410 dated and 214 unplaced.
-  These are source observations, not unique life events. Every study regenerated.
+- The merged event history retains 717 observations: 499 dated and 218 unplaced.
+  These are source observations, not unique life events. Affected studies were regenerated.
 - Node bounds, top-down generation order, text fit, plot-specific label collision,
   source checksums, local links and complete inventory checks passed. No new
   visual inspection or hosted CI pass is claimed.
 - Core modules pass strict mypy and documentation checks. All Python files pass
-  the configured Ruff lint and format checks. The eleven repository hooks are
+  the configured Ruff lint and format checks. The twelve repository hooks are
   run against the final candidate before publication.
-- Both local distributions build as wheels and source archives. New schemas and
+- All three local distributions build as wheels and source archives. New schemas and
   pinned geographic assets are included; tests and caches are excluded.
 
 ## Remaining work
@@ -50,8 +63,8 @@ work. It does not certify complete research, full standards compliance or hosted
 | Medium | Test coverage is not measured or published. | Add a source-scoped coverage producer before displaying a coverage badge. |
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
-Both local distributions were rebuilt as wheels and source archives. The installed
-wheels validate all 265 identities, 234 relationship claims and thirteen schemas
+All three local distributions were rebuilt as wheels and source archives. The installed
+wheels validate all 265 identities, 234 relationship claims and thirteen archive schemas
 outside the checkout, using the locked development environment's dependencies.
 Contents checks exclude tests and caches. Builds ran from each package directory;
 the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no

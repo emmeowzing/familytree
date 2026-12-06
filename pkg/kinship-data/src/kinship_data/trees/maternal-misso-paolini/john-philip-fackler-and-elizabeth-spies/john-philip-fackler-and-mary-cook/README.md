@@ -8,14 +8,14 @@ Married 1903; parents of J. Edward. Relationships here are transcription-support
 
 ### John Philip Fackler Jr.
 
-John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. [S32](https://orleans.nygenweb.net/marriages/marrf.htm) [S48](https://orleans.nygenweb.net/census/sh1930f.htm) [S50](https://orleans.nygenweb.net/census/sh1915f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. Lifetime review: Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year. [S32](https://orleans.nygenweb.net/marriages/marrf.htm) [S48](https://orleans.nygenweb.net/census/sh1930f.htm) [S50](https://orleans.nygenweb.net/census/sh1915f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict.
 
-Breadcrumb endpoint: John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents.
+Breadcrumb endpoint: John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. Lifetime review: Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year. Next: Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict.
 
 Research remains open; this is not an exhausted trail.
 

@@ -1,0 +1,7 @@
+{
+  "id": "family.mother",
+  "topic": "family",
+  "prompt": "Who was this person's mother and what establishes the relationship?",
+  "criteria": "Retain supported maiden names and original relationship wording; do not infer parentage from surnames.",
+  "scope": "identity"
+}

@@ -8,7 +8,7 @@ Cemetery identifies John and Frances's twin daughter, born May 1932 and died Dec
 
 ### Jean Catherine Doyle
 
-Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932. [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm)
+Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932. [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm)
 
 Own obituary: **not-searched**.
 
@@ -30,7 +30,7 @@ Research remains open; this is not an exhausted trail.
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| See cited records \* | Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm); Compiled cemetery, newspaper or census transcription; original remains to inspect. |
+| See cited records \* | Cemetery identifies John and Frances's twin daughter, born May 1932 and died December 26, 1932. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm); Compiled cemetery, newspaper or census transcription; original remains to inspect. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

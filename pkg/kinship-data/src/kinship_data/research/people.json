@@ -308,20 +308,23 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953.",
+    "summary": "Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953. Lifetime review: Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration.",
     "sources": [
       "S01",
       "S02",
       "S04",
       "S13",
-      "S53"
+      "S53",
+      "S100"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Search original Popoli civil birth records around December 12, 1900 and compare parents with a U.S. marriage or naturalization record. Popoli is a cemetery-compiler lead, not an established municipality.",
       "Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md.",
       "Search Medina papers May 8-22, 1953, using maiden and married names."
-    ]
+    ],
+    "breadcrumb": "Italian-born, naturalized Medina resident; the 1940 census records housework at home. Died in 1953. Lifetime review: Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration. Next: Search original Popoli civil birth records around December 12, 1900 and compare parents with a U.S. marriage or naturalization record. Popoli is a cemetery-compiler lead, not an established municipality. Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md. Search Medina papers May 8-22, 1953, using maiden and married names."
   },
   {
     "person_id": "arlene-allis",
@@ -354,7 +357,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965.",
+    "summary": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Lifetime review: Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement.",
     "sources": [
       "S63",
       "S64",
@@ -366,7 +369,7 @@
     "next_steps": [
       "Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year."
     ],
-    "breadcrumb": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Next: Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year."
+    "breadcrumb": "Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Lifetime review: Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement. Next: Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year."
   },
   {
     "person_id": "augusta-lindke",
@@ -397,15 +400,25 @@
     "places": [],
     "search_allowed": true,
     "reason": "",
-    "summary": "John Francis Panek's wife and the named mother of their three sons. Their marriage is reported in 1953 and her death in June 2013.",
+    "summary": "Barbara Shuler Panek, December 11, 1935 to June 2, 2013, has a matched personal obituary naming husband John and the same three sons as his notice. It names parents Ernest and Helen (Miles) Shuler. Its 58 years of marriage conflict with John's reported 1953 marriage; the template heading is also erroneous. No date conflict is silently resolved.",
     "sources": [
-      "S88"
+      "S88",
+      "S94"
     ],
-    "obituary_status": "not-located",
-    "obituaries": [],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.mitchellfamilyfuneralhomes.com/obituaries/barbara-panek",
+        "source_id": "S94",
+        "title": "Barbara Panek, 2013 personal obituary",
+        "match": "Husband John and three sons match his obituary; birth, death and age agree in the body despite an erroneous template heading.",
+        "status": "matched"
+      }
+    ],
     "next_steps": [
-      "Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
-    ]
+      "Inspect the original marriage record to resolve 1953 versus the 58-year duration in the 2013 notice; follow the named parents through original records before adding earlier family links."
+    ],
+    "breadcrumb": "Barbara Shuler Panek, December 11, 1935 to June 2, 2013, has a matched personal obituary naming husband John and the same three sons as his notice. It names parents Ernest and Helen (Miles) Shuler. Its 58 years of marriage conflict with John's reported 1953 marriage; the template heading is also erroneous. No date conflict is silently resolved. Next: Inspect the original marriage record to resolve 1953 versus the 58-year duration in the 2013 notice; follow the named parents through original records before adding earlier family links."
   },
   {
     "person_id": "ben-cooper",
@@ -569,7 +582,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona.",
+    "summary": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Lifetime review: Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved.",
     "sources": [
       "S63",
       "S70"
@@ -579,7 +592,7 @@
     "next_steps": [
       "Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian."
     ],
-    "breadcrumb": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Next: Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian."
+    "breadcrumb": "Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix, Arizona. Lifetime review: Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved. Next: Search Arizona death and marriage records with birth about 1907 and parents Arthur and Lillian."
   },
   {
     "person_id": "carl-fackler",
@@ -641,16 +654,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown.",
+    "summary": "Named as Walter M. Lewis's mother in the Lynhaven compilation. The official 1867 military report names Catherine Bartley as his mother. Her own life dates and an original marriage or household bridge remain to establish.",
     "sources": [
-      "S66"
+      "S66",
+      "S90"
     ],
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
       "Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household."
     ],
-    "breadcrumb": "Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. Next: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household."
+    "breadcrumb": "Named as Walter M. Lewis's mother in the Lynhaven compilation. The official 1867 military report names Catherine Bartley as his mother. Her own life dates and an original marriage or household bridge remain to establish. Next: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household."
   },
   {
     "person_id": "cathleen-mastrodicasa",
@@ -701,7 +715,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875.",
+    "summary": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional.",
     "sources": [
       "S73",
       "S74",
@@ -721,7 +735,7 @@
     "next_steps": [
       "Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
     ],
-    "breadcrumb": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
+    "breadcrumb": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
   },
   {
     "person_id": "charles-dayworker",
@@ -816,18 +830,20 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence.",
+    "summary": "A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence. Lifetime review: Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
     "sources": [
       "S18",
       "S40",
       "S43",
-      "S44"
+      "S44",
+      "S97"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records."
-    ]
+    ],
+    "breadcrumb": "A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence. Lifetime review: Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision. Next: Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records."
   },
   {
     "person_id": "clement-allis",
@@ -837,20 +853,22 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958.",
+    "summary": "Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958. Lifetime review: Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
     "sources": [
       "S16",
       "S17",
       "S20",
       "S21",
       "S23",
-      "S25"
+      "S25",
+      "S99"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet."
-    ]
+    ],
+    "breadcrumb": "Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958. Lifetime review: Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved. Next: Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet."
   },
   {
     "person_id": "colleen-lathrop",
@@ -960,7 +978,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved.",
+    "summary": "Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional.",
     "sources": [
       "S80",
       "S81"
@@ -970,7 +988,7 @@
     "next_steps": [
       "Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching."
     ],
-    "breadcrumb": "Enlistment and battery agree; age and end-of-service dates conflict. Next: muster roll and household bridge to Jeanette."
+    "breadcrumb": "Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional. Next: Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching."
   },
   {
     "person_id": "david-g-pratt",
@@ -980,7 +998,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established.",
+    "summary": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Lifetime review: Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved.",
     "sources": [
       "S68"
     ],
@@ -989,7 +1007,7 @@
     "next_steps": [
       "Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County."
     ],
-    "breadcrumb": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Next: Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County."
+    "breadcrumb": "Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shared Pratt surname supports a possible sibling connection to Frances, but no parentage is established. Lifetime review: Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved. Next: Inspect the original schedule and trace David and Frances into earlier households, including outside Orleans County."
   },
   {
     "person_id": "david-laverne-barry",
@@ -1019,7 +1037,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York.",
+    "summary": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. Lifetime review: The 1900 Yates transcription explicitly reports December 1886 birth; later married name and death remain unresolved.",
     "sources": [
       "S77"
     ],
@@ -1028,7 +1046,7 @@
     "next_steps": [
       "Identify the married name from a marriage record or the parents' full obituaries."
     ],
-    "breadcrumb": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. Next: Identify the married name from a marriage record or the parents' full obituaries."
+    "breadcrumb": "Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York. Lifetime review: The 1900 Yates transcription explicitly reports December 1886 birth; later married name and death remain unresolved. Next: Identify the married name from a marriage record or the parents' full obituaries."
   },
   {
     "person_id": "derek-kleinbach",
@@ -1143,17 +1161,21 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "World War II Army veteran, buried at Mount Albion in 1999. A likely 1950 census entry records farm work; the age discrepancy remains qualified.",
+    "summary": "World War II U.S. Army veteran, PFC, in the VA-derived burial listing. His family recalls guarding German prisoners of war in or around New York City; no unit, camp or assignment dates are confirmed. He died November 24, 1999 and was buried at Mount Albion on an unstated date. The likely 1950 farm-helper entry retains its age discrepancy.",
     "sources": [
       "S05",
       "S07",
-      "S14"
+      "S14",
+      "S93",
+      "S101"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Find an original discharge document or securely matched personnel record to identify Earl's unit and assignment. The completed AAD Earl/Earle and New York 1926 searches yielded no secure match; do not assign the Texas Earl or Niagara James E. record without a family bridge.",
       "Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records."
-    ]
+    ],
+    "breadcrumb": "World War II U.S. Army veteran, PFC, in the VA-derived burial listing. His family recalls guarding German prisoners of war in or around New York City; no unit, camp or assignment dates are confirmed. He died November 24, 1999 and was buried at Mount Albion on an unstated date. The likely 1950 farm-helper entry retains its age discrepancy. Next: Find an original discharge document or securely matched personnel record to identify Earl's unit and assignment. The completed AAD Earl/Earle and New York 1926 searches yielded no secure match; do not assign the Texas Earl or Niagara James E. record without a family bridge. Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records."
   },
   {
     "person_id": "edna-allis",
@@ -1165,16 +1187,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926.",
     "sources": [
+      "S11",
       "S16",
-      "S25"
+      "S25",
+      "S96"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record."
-    ]
+    ],
+    "breadcrumb": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926. Next: Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record."
   },
   {
     "person_id": "edward-barry-infant",
@@ -1203,17 +1228,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision.",
     "sources": [
       "S06",
       "S08",
-      "S14"
+      "S14",
+      "S69"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "1940: Age 18, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "edward-fackler-later",
@@ -1242,17 +1269,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved.",
+    "summary": "Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved. Lifetime review: Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect.",
     "sources": [
       "S18",
       "S20",
-      "S41"
+      "S41",
+      "S98"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Read Democrat and Chronicle July 2, 1939 clippings in RVF Bio Men V.5, scrapbook p. 12; match Jay E. to the 1875 initials."
-    ]
+    ],
+    "breadcrumb": "Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved. Lifetime review: Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect. Next: Read Democrat and Chronicle July 2, 1939 clippings in RVF Bio Men V.5, scrapbook p. 12; match Jay E. to the 1875 initials."
   },
   {
     "person_id": "elijah-allis",
@@ -1262,15 +1291,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Provisional father of Thomas. A compiled genealogy describes a farmer who moved from Conway to Gorham and died in 1805; conflicting lineage sources prevent promotion.",
+    "summary": "Provisional father of Thomas. A compiled genealogy describes a farmer who moved from Conway to Gorham and died in 1805; conflicting lineage sources prevent promotion. Lifetime review: Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father.",
     "sources": [
-      "S22"
+      "S22",
+      "S27"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "Provisional father of Thomas. A compiled genealogy describes a farmer who moved from Conway to Gorham and died in 1805; conflicting lineage sources prevent promotion. Lifetime review: Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "elizabeth-allis",
@@ -1303,7 +1334,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Canadian-born wife of Leonard and daughter of Charles Dayworker and Hannah Fisher in marriage/cemetery transcriptions. Her birth year differs between 1861 and the 1900 census's March 1862; death is reported April 12, 1928.",
+    "summary": "Canadian-born wife of Leonard and daughter of Charles Dayworker and Hannah Fisher in marriage/cemetery transcriptions. Her birth year differs between 1861 and the 1900 census's March 1862; death is reported April 12, 1928. Lifetime review: Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928.",
     "sources": [
       "S33",
       "S49",
@@ -1313,7 +1344,8 @@
     "obituaries": [],
     "next_steps": [
       "Identify the family in Canadian census and church records; the Ontario directory namesake remains unmerged."
-    ]
+    ],
+    "breadcrumb": "Canadian-born wife of Leonard and daughter of Charles Dayworker and Hannah Fisher in marriage/cemetery transcriptions. Her birth year differs between 1861 and the 1900 census's March 1862; death is reported April 12, 1928. Lifetime review: Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928. Next: Identify the family in Canadian census and church records; the Ontario directory namesake remains unmerged."
   },
   {
     "person_id": "elizabeth-jayne-klotzbach",
@@ -1342,7 +1374,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914.",
+    "summary": "Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914. Lifetime review: Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914.",
     "sources": [
       "S47",
       "S49",
@@ -1352,7 +1384,8 @@
     "obituaries": [],
     "next_steps": [
       "Obtain the 1914 obituary, marriage or church record identifying her parents and municipality."
-    ]
+    ],
+    "breadcrumb": "Elizabeth Spies is named as the older John Philip's wife in the cemetery compilation. Census transcriptions give Bavaria/Germany. Birth year differs: 1825 in the cemetery, September 1826 in 1900; death is reported November 27, 1914. Lifetime review: Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914. Next: Obtain the 1914 obituary, marriage or church record identifying her parents and municipality."
   },
   {
     "person_id": "ellie-panek",
@@ -1429,16 +1462,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "summary": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery.",
     "sources": [
+      "S11",
       "S16",
-      "S25"
+      "S25",
+      "S95"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Check the candidate 1921-2005 Bates Road Cemetery record against parents and an original Albion obituary."
-    ]
+    ],
+    "breadcrumb": "1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery. Next: Check the candidate 1921-2005 Bates Road Cemetery record against parents and an original Albion obituary."
   },
   {
     "person_id": "ethan-stremich",
@@ -1521,7 +1557,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed.",
+    "summary": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Lifetime review: Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity.",
     "sources": [
       "S06",
       "S14",
@@ -1533,7 +1569,7 @@
     "next_steps": [
       "Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt."
     ],
-    "breadcrumb": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Next: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt."
+    "breadcrumb": "Frances Ellen Pratt, wife of John Martin Doyle. Cemetery reports 1893-1983. The 1930 compiler supplies Pratt and brother-in-law David G. Pratt; Frances's recorded age is inconsistent. Her English-born father remains unnamed. Lifetime review: Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity. Next: Read the January 1983 obituary and John-Frances marriage; inspect earlier households for Frances and David G. Pratt."
   },
   {
     "person_id": "frances-father",
@@ -1782,7 +1818,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional.",
+    "summary": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Lifetime review: Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional.",
     "sources": [
       "S73",
       "S74",
@@ -1802,7 +1838,7 @@
     "next_steps": [
       "Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement."
     ],
-    "breadcrumb": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Next: Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement."
+    "breadcrumb": "English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Lifetime review: Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional. Next: Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement."
   },
   {
     "person_id": "hannah-tilling",
@@ -1929,15 +1965,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "summary": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents.",
     "sources": [
-      "S17"
+      "S17",
+      "S19"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "herbert-fackler",
@@ -2062,7 +2100,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay\u2019s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 26, listed as a child of John and Frances in Albion. 2004: Named in Jay’s death notice as a sibling who predeceased him. Adult work and an individual obituary remain to be established.",
     "sources": [
       "S08",
       "S14"
@@ -2083,15 +2121,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "summary": "1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910.",
     "sources": [
-      "S21"
+      "S21",
+      "S97"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "ishiah-lewis",
@@ -2103,16 +2143,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected.",
+    "summary": "The Lynhaven compilation spells Walter M. Lewis's father Ishiah; the official 1867 military report names Isaiah. Both spellings are retained. His own life dates and an original household record remain to establish.",
     "sources": [
-      "S66"
+      "S66",
+      "S90"
     ],
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
       "Use Walter's original death, pension or childhood census to verify spelling, spouse and locality."
     ],
-    "breadcrumb": "Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. Next: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality."
+    "breadcrumb": "The Lynhaven compilation spells Walter M. Lewis's father Ishiah; the official 1867 military report names Isaiah. Both spellings are retained. His own life dates and an original household record remain to establish. Next: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality."
   },
   {
     "person_id": "ivan-barry",
@@ -2513,7 +2554,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death.",
+    "summary": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Lifetime review: Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date.",
     "sources": [
       "S64",
       "S65",
@@ -2524,7 +2565,7 @@
     "next_steps": [
       "Read the 1895 notice and original burial register; find her childhood household."
     ],
-    "breadcrumb": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Next: Read the 1895 notice and original burial register; find her childhood household."
+    "breadcrumb": "Wife of Wesley and mother of James Arthur in the transcribed 1875 household. Cemetery names Lorenzo C. Aber and Lydia Ann as her parents and reports March 22, 1895 death. Lifetime review: Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date. Next: Read the 1895 notice and original burial register; find her childhood household."
   },
   {
     "person_id": "jeanette-barry",
@@ -2534,7 +2575,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity.",
+    "summary": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Lifetime review: Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead.",
     "sources": [
       "S70"
     ],
@@ -2543,7 +2584,7 @@
     "next_steps": [
       "Seek the Kenneth Neal marriage record with the Barry parents."
     ],
-    "breadcrumb": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Next: Seek the Kenneth Neal marriage record with the Barry parents."
+    "breadcrumb": "Age four, daughter in the 1915 household. Jeanette Neal in later Yates records is a lead, not yet a verified identity. Lifetime review: Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead. Next: Seek the Kenneth Neal marriage record with the Barry parents."
   },
   {
     "person_id": "jeff-rybicki",
@@ -2793,16 +2834,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved.",
+    "summary": "Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. Lifetime review: Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect.",
     "sources": [
       "S06",
-      "S14"
+      "S14",
+      "S68",
+      "S69"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "Head of an Albion household documented in 1940 and 1950. His employment history, parents and death date remain unresolved. Lifetime review: Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "john-misso",
@@ -2814,19 +2858,22 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Italian-born Medina resident; naturalized by 1940. That census records him as unable to work, without identifying a specific cause. Died in 1963.",
+    "summary": "Italian-born Medina resident; naturalized by 1940. That census records him as unable to work, without identifying a specific cause. Died in 1963. Lifetime review: Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim.",
     "sources": [
       "S01",
       "S02",
       "S04",
       "S13",
-      "S15"
+      "S15",
+      "S100"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Test the cemetery's Naples birthplace against the original birth, marriage or naturalization record; distinguish the city from a broader regional description and the unlinked Centola manifest candidate.",
       "Search Medina papers May 17-31, 1963, and naturalization indexes."
-    ]
+    ],
+    "breadcrumb": "Italian-born Medina resident; naturalized by 1940. That census records him as unable to work, without identifying a specific cause. Died in 1963. Lifetime review: Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim. Next: Test the cemetery's Naples birthplace against the original birth, marriage or naturalization record; distinguish the city from a broader regional description and the unlinked Centola manifest candidate. Search Medina papers May 17-31, 1963, and naturalization indexes."
   },
   {
     "person_id": "john-p-1903",
@@ -2843,7 +2890,7 @@
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Match the 1903 directory entry against Jonathan Phillip\u2019s marriage original."
+      "Match the 1903 directory entry against Jonathan Phillip’s marriage original."
     ]
   },
   {
@@ -2858,7 +2905,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents.",
+    "summary": "John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. Lifetime review: Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year.",
     "sources": [
       "S32",
       "S48",
@@ -2869,7 +2916,8 @@
     "obituaries": [],
     "next_steps": [
       "Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict."
-    ]
+    ],
+    "breadcrumb": "John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. Lifetime review: Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year. Next: Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict."
   },
   {
     "person_id": "jonathan-sr",
@@ -2955,7 +3003,7 @@
     "places": [],
     "search_allowed": true,
     "reason": "",
-    "summary": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children.",
+    "summary": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children. Lifetime review: Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date.",
     "sources": [
       "S04"
     ],
@@ -2963,7 +3011,8 @@
     "obituaries": [],
     "next_steps": [
       "Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
-    ]
+    ],
+    "breadcrumb": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children. Lifetime review: Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date. Next: Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
   },
   {
     "person_id": "josephine-panek",
@@ -3242,7 +3291,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Son of John Philip Sr. and Elizabeth; married Elizabeth Dayworker in 1891. Cigar-making appears in 1892, farm labor in 1900 and farming in 1903. The cemetery reports 1865-1941; the 1900 transcription gives February 1864.",
+    "summary": "Son of John Philip Sr. and Elizabeth; married Elizabeth Dayworker in 1891. Cigar-making appears in 1892, farm labor in 1900 and farming in 1903. The cemetery reports 1865-1941; the 1900 transcription gives February 1864. Lifetime review: February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained.",
     "sources": [
       "S30",
       "S32",
@@ -3256,7 +3305,8 @@
     "next_steps": [
       "Read the 1941 Lockport obituary and Royalton census originals; inspect deeds and business notices.",
       "Trace the mortgage sale reported July 4, 1900: Albert Sanderson 60-acre Barre farm, purchasers Leonard and John Fackler; resolve which John and locate the deed."
-    ]
+    ],
+    "breadcrumb": "Son of John Philip Sr. and Elizabeth; married Elizabeth Dayworker in 1891. Cigar-making appears in 1892, farm labor in 1900 and farming in 1903. The cemetery reports 1865-1941; the 1900 transcription gives February 1864. Lifetime review: February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained. Next: Read the 1941 Lockport obituary and Royalton census originals; inspect deeds and business notices. Trace the mortgage sale reported July 4, 1900: Albert Sanderson 60-acre Barre farm, purchasers Leonard and John Fackler; resolve which John and locate the deed."
   },
   {
     "person_id": "lillian-plummer",
@@ -3330,7 +3380,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned.",
+    "summary": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Lifetime review: Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned.",
     "sources": [
       "S70"
     ],
@@ -3339,7 +3389,7 @@
     "next_steps": [
       "Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge."
     ],
-    "breadcrumb": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Next: Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge."
+    "breadcrumb": "Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later married surname is not yet securely assigned. Lifetime review: Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned. Next: Find the marriage and obituary; do not assign one of Ivan's unnamed married sisters without a bridge."
   },
   {
     "person_id": "lorenzo-aber",
@@ -3387,7 +3437,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open.",
+    "summary": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Lifetime review: Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains.",
     "sources": [
       "S64",
       "S72"
@@ -3397,7 +3447,7 @@
     "next_steps": [
       "Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names."
     ],
-    "breadcrumb": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Next: Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names."
+    "breadcrumb": "Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Lifetime review: Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains. Next: Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names."
   },
   {
     "person_id": "lydia-ann-aber",
@@ -3480,7 +3530,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Age six, daughter in Arthur and Lillian's 1915 Yates household.",
+    "summary": "Age six, daughter in Arthur and Lillian's 1915 Yates household. Lifetime review: Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved.",
     "sources": [
       "S70"
     ],
@@ -3489,7 +3539,7 @@
     "next_steps": [
       "Identify a marriage record and adult name before accepting later notices."
     ],
-    "breadcrumb": "Age six, daughter in Arthur and Lillian's 1915 Yates household. Next: Identify a marriage record and adult name before accepting later notices."
+    "breadcrumb": "Age six, daughter in Arthur and Lillian's 1915 Yates household. Lifetime review: Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved. Next: Identify a marriage record and adult name before accepting later notices."
   },
   {
     "person_id": "marguerite",
@@ -3575,7 +3625,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription.",
+    "summary": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Lifetime review: Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved.",
     "sources": [
       "S67",
       "S71"
@@ -3585,7 +3635,7 @@
     "next_steps": [
       "Find the Hutchison marriage and a personal obituary."
     ],
-    "breadcrumb": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Next: Find the Hutchison marriage and a personal obituary."
+    "breadcrumb": "Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transcription. Lifetime review: Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved. Next: Find the Hutchison marriage and a personal obituary."
   },
   {
     "person_id": "marriet-tucker",
@@ -3754,15 +3804,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "summary": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890.",
     "sources": [
-      "S17"
+      "S17",
+      "S19"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "megan-miller",
@@ -3788,7 +3840,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T.",
+    "summary": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Lifetime review: Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions.",
     "sources": [
       "S72"
     ],
@@ -3797,7 +3849,7 @@
     "next_steps": [
       "Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial."
     ],
-    "breadcrumb": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Next: Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial."
+    "breadcrumb": "The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Lifetime review: Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions. Next: Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial."
   },
   {
     "person_id": "michele-panek",
@@ -3933,17 +3985,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed.",
+    "summary": "Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. Lifetime review: Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856.",
     "sources": [
       "S17",
       "S18",
+      "S19",
       "S42"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. Lifetime review: Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "otto",
@@ -4458,15 +4512,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established.",
+    "summary": "Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. Lifetime review: Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830.",
     "sources": [
-      "S18"
+      "S18",
+      "S19"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "Recorded as James's wife in the 1875 Clarendon household. Her own work, later residence and death record remain to be established. Lifetime review: Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "scott-miller",
@@ -4543,15 +4599,17 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.",
+    "summary": "1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951.",
     "sources": [
-      "S18"
+      "S18",
+      "S19"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Read Brockport Republic October 21, 1886, p. 2 col. 4 and Clarendon directory 1903, printed p. 138."
-    ]
+    ],
+    "breadcrumb": "1875: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951. Next: Read Brockport Republic October 21, 1886, p. 2 col. 4 and Clarendon directory 1903, printed p. 138."
   },
   {
     "person_id": "shane-cooper",
@@ -4658,17 +4716,19 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 24, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 24, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916.",
     "sources": [
       "S06",
       "S08",
-      "S14"
+      "S14",
+      "S69"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "1940: Age 24, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   },
   {
     "person_id": "stephanie-doyle",
@@ -4938,12 +4998,14 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence.",
+    "summary": "Walter M. Lewis, farmer and Civil War veteran, served as a private in the 1st New York Artillery, Battery K then H, September 16, 1864 to May 30, 1865. Official reports, obituary and cemetery disagree on birth year within 1845-1847. The official report names Isaiah and Catherine Bartley as parents; the cemetery spells his father Ishiah. Death reported January 8, 1927.",
     "sources": [
       "S66",
+      "S67",
       "S71",
       "S77",
-      "S67"
+      "S90",
+      "S92"
     ],
     "obituary_status": "matched",
     "obituaries": [
@@ -4956,9 +5018,10 @@
       }
     ],
     "next_steps": [
+      "Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement.",
       "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
     ],
-    "breadcrumb": "Walter M. Lewis, 1846-1927, farmer and Civil War veteran in the transcribed notice. Cemetery names parents Ishiah and Catherine; wife Ann Elizabeth Hile and son Abijah are linked by cemetery and census evidence. Next: Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
+    "breadcrumb": "Walter M. Lewis, farmer and Civil War veteran, served as a private in the 1st New York Artillery, Battery K then H, September 16, 1864 to May 30, 1865. Official reports, obituary and cemetery disagree on birth year within 1845-1847. The official report names Isaiah and Catherine Bartley as parents; the cemetery spells his father Ishiah. Death reported January 8, 1927. Next: Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement. Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
   },
   {
     "person_id": "wesley-alpheus-aber",
@@ -4973,7 +5036,7 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry.",
+    "summary": "S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. Lifetime review: Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional.",
     "sources": [
       "S80",
       "S81"
@@ -4983,7 +5046,7 @@
     "next_steps": [
       "Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry."
     ],
-    "breadcrumb": "Cigar-making occupation and service recorded; family bridge remains provisional. Next: childhood and postwar households."
+    "breadcrumb": "S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. Lifetime review: Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional. Next: Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry."
   },
   {
     "person_id": "wesley-barry",
@@ -4996,18 +5059,20 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation.",
+    "summary": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate.",
     "sources": [
       "S64",
       "S65",
-      "S72"
+      "S72",
+      "S89",
+      "S91"
     ],
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
-      "Verify the 1920 obituary, original military service and the parents' family Bible."
+      "Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."
     ],
-    "breadcrumb": "Mechanic in the 1875 household; father of James Arthur. Cemetery names parents James Barry and Martha Bullock, first wife Jeanette and later wife Emily; reports June 1839 to May 31, 1920 and a Civil War designation. Next: Verify the 1920 obituary, original military service and the parents' family Bible."
+    "breadcrumb": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. Next: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."
   },
   {
     "person_id": "william-cook",
@@ -5038,16 +5103,18 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913.",
     "sources": [
       "S06",
       "S08",
-      "S14"
+      "S14",
+      "S69"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ]
+    ],
+    "breadcrumb": "1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
   }
 ]

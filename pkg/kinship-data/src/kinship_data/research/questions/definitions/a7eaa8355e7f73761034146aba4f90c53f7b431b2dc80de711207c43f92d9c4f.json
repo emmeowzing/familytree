@@ -1,0 +1,7 @@
+{
+  "id": "military.postings",
+  "topic": "military",
+  "prompt": "Where was this person posted, trained or deployed, and when?",
+  "criteria": "Use dated assignment, roster, muster or unit evidence linked to this person.",
+  "scope": "historical"
+}

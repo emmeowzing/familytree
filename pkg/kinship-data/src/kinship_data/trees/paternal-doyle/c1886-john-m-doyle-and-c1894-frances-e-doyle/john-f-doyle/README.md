@@ -8,7 +8,7 @@ Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 
 
 ### John F. Doyle
 
-Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted. [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm)
+Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted. [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm)
 
 Own obituary: **not-searched**.
 
@@ -30,7 +30,7 @@ Research remains open; this is not an exhausted trail.
 
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
-| See cited records \* | Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd.htm); Compiled cemetery, newspaper or census transcription; original remains to inspect. |
+| See cited records \* | Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 1928. Printed birth 1817 is incompatible with that relationship and is not accepted. | [S69](https://orleans.nygenweb.net/cemeteries/mtalbd2.htm); Compiled cemetery, newspaper or census transcription; original remains to inspect. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

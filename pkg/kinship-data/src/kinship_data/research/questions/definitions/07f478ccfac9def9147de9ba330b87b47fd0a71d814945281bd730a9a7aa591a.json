@@ -1,0 +1,7 @@
+{
+  "id": "military.enlistment",
+  "topic": "military",
+  "prompt": "When and where did this person enlist, enter or reenter service?",
+  "criteria": "Cite matched enlistment or induction records and preserve gaps or conflicting dates.",
+  "scope": "historical"
+}

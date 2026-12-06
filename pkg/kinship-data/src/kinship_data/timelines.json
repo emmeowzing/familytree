@@ -1,7 +1,7 @@
 {
   "john-misso": [
     {
-      "date": "c. 1886\u20131887",
+      "date": "c. 1886–1887",
       "event": "Born in Italy.",
       "status": "approximate",
       "sources": [
@@ -69,11 +69,20 @@
       "related": [
         "anna"
       ]
+    },
+    {
+      "date": "1887-02-22",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S100"
+      ],
+      "basis": "Cemetery compilation, not an original birth certificate. Its Naples birthplace is an unverified municipality claim."
     }
   ],
   "antina-paolini": [
     {
-      "date": "c. 1900\u20131901",
+      "date": "c. 1900–1901",
       "event": "Born in Italy.",
       "status": "approximate",
       "sources": [
@@ -88,7 +97,7 @@
     },
     {
       "date": "1927",
-      "event": "Daughter Anna born in Medina; her obituary identifies Antina\u2019s maiden name.",
+      "event": "Daughter Anna born in Medina; her obituary identifies Antina’s maiden name.",
       "status": "recorded",
       "sources": [
         "S04"
@@ -104,7 +113,7 @@
       "sources": [
         "S13"
       ],
-      "basis": "The 1940 census reports \u201cSame House.\u201d"
+      "basis": "The 1940 census reports “Same House.”"
     },
     {
       "date": "1940",
@@ -136,6 +145,15 @@
         "S02"
       ],
       "basis": "Name, locality and age match; underlying certificate not obtained."
+    },
+    {
+      "date": "1900-12-12",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S100"
+      ],
+      "basis": "Cemetery compilation, not an original birth certificate. Its Popoli birthplace is an unverified municipality claim."
     }
   ],
   "roger": [
@@ -161,14 +179,14 @@
     },
     {
       "date": "1950",
-      "event": "Age 10 at the family\u2019s South Main Street address.",
+      "event": "Age 10 at the family’s South Main Street address.",
       "status": "recorded",
       "sources": [
         "S01"
       ]
     },
     {
-      "date": "1959\u20131963",
+      "date": "1959–1963",
       "event": "Served in the U.S. Marine Corps.",
       "status": "recorded",
       "sources": [
@@ -189,7 +207,7 @@
     },
     {
       "date": "2018-10-11",
-      "event": "Died at home in Albion; obituary records a burial service at St. Joseph\u2019s Cemetery.",
+      "event": "Died at home in Albion; obituary records a burial service at St. Joseph’s Cemetery.",
       "status": "recorded",
       "sources": [
         "S03"
@@ -452,7 +470,7 @@
     },
     {
       "date": "1950",
-      "event": "Likely listed as a New York\u2013born farm helper in Albion.",
+      "event": "Likely listed as a New York–born farm helper in Albion.",
       "status": "inferred",
       "sources": [
         "S05"
@@ -461,11 +479,12 @@
     },
     {
       "date": "1999-11-24",
-      "event": "Died and was buried at Mount Albion Cemetery.",
+      "event": "Died; the VA-derived burial listing gives November 24, 1999.",
       "status": "recorded",
       "sources": [
         "S07"
-      ]
+      ],
+      "basis": "This is the death date; the listing does not supply a burial date."
     },
     {
       "date": "1940s (World War II)",
@@ -474,6 +493,24 @@
       "sources": [
         "S07"
       ]
+    },
+    {
+      "date": "Date not stated",
+      "event": "Buried at Mount Albion Cemetery.",
+      "status": "inferred",
+      "sources": [
+        "S07"
+      ],
+      "basis": "VA-derived burial listing; burial date not supplied."
+    },
+    {
+      "date": "World War II, dates unverified",
+      "event": "Family recalls Earl guarding German prisoners of war in or around New York City.",
+      "status": "inferred",
+      "sources": [
+        "S93"
+      ],
+      "basis": "Family recollection relayed December 5, 2026. Location, camp, unit and assignment dates remain unconfirmed."
     }
   ],
   "john-m-doyle": [
@@ -510,6 +547,15 @@
         "frances-e-doyle",
         "jay-doyle"
       ]
+    },
+    {
+      "date": "1968-04-14",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery compilation matches spouse Frances Ellen Pratt; original death record remains to inspect."
     }
   ],
   "frances-e-doyle": [
@@ -549,12 +595,12 @@
     },
     {
       "date": "1950",
-      "event": "Census supplement gives father\u2019s birthplace as England, mother\u2019s as U.S.",
+      "event": "Census supplement gives father’s birthplace as England, mother’s as U.S.",
       "status": "recorded",
       "sources": [
         "S06"
       ],
-      "basis": "This is a birthplace report; the father\u2019s name and town are unknown."
+      "basis": "This is a birthplace report; the father’s name and town are unknown."
     },
     {
       "date": "See cited records",
@@ -591,7 +637,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -599,6 +645,15 @@
       "related": [
         "jay-doyle"
       ]
+    },
+    {
+      "date": "1994-07-14",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery names both parents; original death record remains to inspect."
     }
   ],
   "irene-doyle": [
@@ -615,7 +670,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -647,7 +702,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -655,6 +710,15 @@
       "related": [
         "jay-doyle"
       ]
+    },
+    {
+      "date": "1983-12-11",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery names both parents and the nickname Bob."
     }
   ],
   "edward-doyle": [
@@ -679,7 +743,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -687,6 +751,15 @@
       "related": [
         "jay-doyle"
       ]
+    },
+    {
+      "date": "1975-08-04",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S69"
+      ],
+      "basis": "Cemetery compilation names John M. Doyle and Frances E. Pratt as parents."
     }
   ],
   "thomas-doyle": [
@@ -711,7 +784,7 @@
     },
     {
       "date": "2004",
-      "event": "Named in Jay\u2019s death notice as a sibling who predeceased him.",
+      "event": "Named in Jay’s death notice as a sibling who predeceased him.",
       "status": "recorded",
       "sources": [
         "S08"
@@ -749,7 +822,7 @@
   "john-fackler": [
     {
       "date": "1950",
-      "event": "Age 36, New York\u2013born, farming in Albion; listed as J. Edward Fackler.",
+      "event": "Age 36, New York–born, farming in Albion; listed as J. Edward Fackler.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -852,14 +925,14 @@
     },
     {
       "date": "2026-12-05",
-      "event": "The family identified Pearl Allis as the maternal grandmother of the next generation (Phyllis\u2019s mother).",
+      "event": "The family identified Pearl Allis as the maternal grandmother of the next generation (Phyllis’s mother).",
       "status": "family-reported",
       "sources": [
         "S09",
         "S12",
         "S25"
       ],
-      "basis": "Family recollection corroborates the 1950 household and sibling obituaries. The 1930 census separately places Pearle as Ida Pearl Mead\u2019s daughter.",
+      "basis": "Family recollection corroborates the 1950 household and sibling obituaries. The 1930 census separately places Pearle as Ida Pearl Mead’s daughter.",
       "related": [
         "grandmother-link",
         "ida-mead"
@@ -981,7 +1054,7 @@
   "grandmother-link": [
     {
       "date": "1950",
-      "event": "Recorded as Phyllis in her parents\u2019 farm household.",
+      "event": "Recorded as Phyllis in her parents’ farm household.",
       "status": "recorded",
       "sources": [
         "S12"
@@ -993,7 +1066,7 @@
     },
     {
       "date": "2018",
-      "event": "Identified in Roger\u2019s obituary as his wife.",
+      "event": "Identified in Roger’s obituary as his wife.",
       "status": "recorded",
       "sources": [
         "S03"
@@ -1011,7 +1084,7 @@
       "sources": [
         "S03"
       ],
-      "basis": "Roger\u2019s obituary identifies her as Patti Doyle.",
+      "basis": "Roger’s obituary identifies her as Patti Doyle.",
       "related": [
         "roger",
         "grandmother-link"
@@ -1021,10 +1094,10 @@
   "doyle-start": [
     {
       "date": "Undated",
-      "event": "Family confirmation identifies James Earl Doyle as Earl James Doyle\u2019s son.",
+      "event": "Family confirmation identifies James Earl Doyle as Earl James Doyle’s son.",
       "status": "family-reported",
       "sources": [],
-      "basis": "No living person\u2019s date or location retained.",
+      "basis": "No living person’s date or location retained.",
       "related": [
         "earl-james-doyle"
       ]
@@ -1047,7 +1120,7 @@
       "sources": [
         "S27"
       ],
-      "basis": "Thomas\u2019s own 1863 account; no contemporaneous registration located. Distinguish the same-name man associated with Conway."
+      "basis": "Thomas’s own 1863 account; no contemporaneous registration located. Distinguish the same-name man associated with Conway."
     },
     {
       "date": "1805",
@@ -1241,6 +1314,24 @@
         "james-allis",
         "oliver-allis"
       ]
+    },
+    {
+      "date": "1829-03-20",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery identifies wife of James C.; census-age estimate retains lower precision."
+    },
+    {
+      "date": "1907-06-28",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery identifies wife of James C.; census-age estimate retains lower precision."
     }
   ],
   "oliver-allis": [
@@ -1269,12 +1360,30 @@
         "hettie-coy",
         "clement-allis"
       ]
+    },
+    {
+      "date": "1855-10",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names spouse Hettie Coy; census-derived birth estimate is retained."
+    },
+    {
+      "date": "1944-09-12",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names spouse Hettie Coy; census-derived birth estimate is retained."
     }
   ],
   "hettie-coy": [
     {
       "date": "1900",
-      "event": "Age 43, wife in Oliver\u2019s household; June 1856 birth month recorded.",
+      "event": "Age 43, wife in Oliver’s household; June 1856 birth month recorded.",
       "status": "recorded",
       "sources": [
         "S17"
@@ -1454,6 +1563,24 @@
         "james-allis",
         "sarah-wheeler"
       ]
+    },
+    {
+      "date": "1858-06-03",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S98"
+      ],
+      "basis": "Jay E. cemetery entry names James C. and Sarah Wheeler, supporting the E. J. census identity; original records remain to inspect."
+    },
+    {
+      "date": "1948-01-24",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S98"
+      ],
+      "basis": "Jay E. cemetery entry names James C. and Sarah Wheeler, supporting the E. J. census identity; original records remain to inspect."
     }
   ],
   "seth-allis": [
@@ -1469,6 +1596,24 @@
         "james-allis",
         "sarah-wheeler"
       ]
+    },
+    {
+      "date": "1861-09-18",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names James C. Allis and Sarah Wheeler as parents."
+    },
+    {
+      "date": "1951-11-03",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names James C. Allis and Sarah Wheeler as parents."
     }
   ],
   "clark-allis": [
@@ -1494,6 +1639,24 @@
         "S40"
       ],
       "basis": "The newspaper name/place match the fruit grower whose secondary biography names James and Sarah as parents. Direct primary parentage corroboration remains pending."
+    },
+    {
+      "date": "1865-08-15",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Cemetery and secondary biography identify the same two spouses; census-age estimate differs by a year."
+    },
+    {
+      "date": "1935-11-20",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Cemetery and secondary biography identify the same two spouses; census-age estimate differs by a year."
     }
   ],
   "herbert-allis": [
@@ -1509,6 +1672,24 @@
         "oliver-allis",
         "hettie-coy"
       ]
+    },
+    {
+      "date": "1885-02-27",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names Oliver J. Allis and Hettie Coy as parents."
+    },
+    {
+      "date": "1954-07-28",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery compilation names Oliver J. Allis and Hettie Coy as parents."
     }
   ],
   "may-allis": [
@@ -1524,6 +1705,24 @@
         "oliver-allis",
         "hettie-coy"
       ]
+    },
+    {
+      "date": "1889-09",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names both parents; the census-derived birth estimate is retained as a range."
+    },
+    {
+      "date": "1971",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S19"
+      ],
+      "basis": "Cemetery names both parents; the census-derived birth estimate is retained as a range."
     }
   ],
   "morris-allis": [
@@ -1554,6 +1753,24 @@
         "clement-allis",
         "ida-mead"
       ]
+    },
+    {
+      "date": "1909",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Irving R. cemetery entry names both parents; census Irvin age five permits 1909-1910."
+    },
+    {
+      "date": "1984-12-26",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S97"
+      ],
+      "basis": "Irving R. cemetery entry names both parents; census Irvin age five permits 1909-1910."
     }
   ],
   "viola-allis": [
@@ -1617,6 +1834,24 @@
         "clement-allis",
         "ida-mead"
       ]
+    },
+    {
+      "date": "1921-11-08",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S95"
+      ],
+      "basis": "Cemetery compilation names Clement and Ida Mead as parents; original vital records remain to inspect."
+    },
+    {
+      "date": "2005-04-12",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S95"
+      ],
+      "basis": "Cemetery compilation names Clement and Ida Mead as parents; original vital records remain to inspect."
     }
   ],
   "arlene-allis": [
@@ -1649,6 +1884,24 @@
         "clement-allis",
         "ida-mead"
       ]
+    },
+    {
+      "date": "1925-08-20",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S96"
+      ],
+      "basis": "Cemetery compilation names both parents and spouse; census-derived birth year has lower precision."
+    },
+    {
+      "date": "2011-11-05",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S96"
+      ],
+      "basis": "Cemetery compilation names both parents and spouse; census-derived birth year has lower precision."
     }
   ],
   "janet-barry": [
@@ -2255,6 +2508,44 @@
         "S72"
       ],
       "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    },
+    {
+      "date": "1863-03-02",
+      "event": "Enlisted as a private in Company A, 8th New York Artillery; previously a farmer.",
+      "status": "recorded",
+      "sources": [
+        "S89",
+        "S91"
+      ],
+      "basis": "S89 says Medina; S91 says Yates. S91 prints age 3 and muster-in March 24, 1864, retained as printed anomalies."
+    },
+    {
+      "date": "1864-05-19",
+      "event": "The official report records participation at Pine Forest.",
+      "status": "recorded",
+      "sources": [
+        "S89"
+      ],
+      "basis": "Printed 1867 report; no additional battle narrative inferred."
+    },
+    {
+      "date": "1865-06-05 to 1865-06-07",
+      "event": "Transferred to Company K, 10th Infantry.",
+      "status": "inferred",
+      "sources": [
+        "S89",
+        "S91"
+      ],
+      "basis": "S91 gives June 5; S89 gives June 7. The range preserves disagreement rather than a two-day transfer duration."
+    },
+    {
+      "date": "1865-07-03",
+      "event": "Discharged from military service.",
+      "status": "recorded",
+      "sources": [
+        "S89"
+      ],
+      "basis": "Date from the printed 1867 report; original discharge record remains to obtain."
     }
   ],
   "jeanette-aber": [
@@ -2359,6 +2650,35 @@
         "S77"
       ],
       "basis": "Census, cemetery or newspaper transcription; uncertainties retained in the event."
+    },
+    {
+      "date": "1864-09-16",
+      "event": "Enlisted and mustered at Rochester as a private in Battery K, 1st New York Artillery.",
+      "status": "recorded",
+      "sources": [
+        "S90",
+        "S92"
+      ],
+      "basis": "The regimental roster gives initial Battery K; the earlier report summarizes Battery H. Published birth/age claims disagree."
+    },
+    {
+      "date": "Between 1864-09-16 and 1865-05-30",
+      "event": "Transferred from Battery K to Battery H, 1st New York Artillery.",
+      "status": "inferred",
+      "sources": [
+        "S92"
+      ],
+      "basis": "Roster states the transfer but supplies no date; interval reflects service bounds only."
+    },
+    {
+      "date": "1865-05-30",
+      "event": "Mustered out of military service.",
+      "status": "recorded",
+      "sources": [
+        "S90",
+        "S92"
+      ],
+      "basis": "The official report and regimental roster agree on the date."
     }
   ],
   "ann-hile": [
@@ -3726,6 +4046,24 @@
       "sources": [
         "S88"
       ]
+    },
+    {
+      "date": "1935-12-11",
+      "event": "Birth reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S94"
+      ],
+      "basis": "Matched personal obituary body; heading and marriage-duration conflicts retained separately."
+    },
+    {
+      "date": "2013-06-02",
+      "event": "Death reported in the cited record.",
+      "status": "inferred",
+      "sources": [
+        "S94"
+      ],
+      "basis": "Matched personal obituary body; heading and marriage-duration conflicts retained separately."
     }
   ],
   "peter-panek": [

@@ -1,0 +1,7 @@
+{
+  "id": "vital.birth-place",
+  "topic": "vital",
+  "prompt": "Where was this person born, including the original town or parish?",
+  "criteria": "Distinguish birthplace from residence, nationality and embarkation port; retain historical jurisdiction.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "work.company-records",
+  "topic": "work",
+  "prompt": "What company, trade, aviation or professional archives can establish this person's work?",
+  "criteria": "Record matched archival material or bounded searches; an employer collection alone is only a lead.",
+  "scope": "historical"
+}

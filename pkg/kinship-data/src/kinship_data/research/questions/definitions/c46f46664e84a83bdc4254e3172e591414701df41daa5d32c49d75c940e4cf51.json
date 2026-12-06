@@ -1,0 +1,7 @@
+{
+  "id": "identity.match",
+  "topic": "identity",
+  "prompt": "Which identifiers distinguish this person from namesakes and provisional candidates?",
+  "criteria": "Compare dates, places, relatives and record context; retain conflicting or unmerged candidates.",
+  "scope": "identity"
+}

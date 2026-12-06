@@ -1,0 +1,7 @@
+{
+  "id": "migration.departures",
+  "topic": "migration",
+  "prompt": "What departure records and ports are documented?",
+  "criteria": "Retain date, vessel, port and identity evidence; distinguish reported departure from an inspected manifest.",
+  "scope": "historical"
+}

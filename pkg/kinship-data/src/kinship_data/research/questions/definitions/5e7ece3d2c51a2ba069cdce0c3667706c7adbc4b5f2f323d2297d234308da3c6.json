@@ -1,0 +1,7 @@
+{
+  "id": "residence.census",
+  "topic": "residence",
+  "prompt": "Which available census households belong to this person?",
+  "criteria": "Record years, pages and identifying household members; preserve missing years, unreadable pages and search limits.",
+  "scope": "historical"
+}

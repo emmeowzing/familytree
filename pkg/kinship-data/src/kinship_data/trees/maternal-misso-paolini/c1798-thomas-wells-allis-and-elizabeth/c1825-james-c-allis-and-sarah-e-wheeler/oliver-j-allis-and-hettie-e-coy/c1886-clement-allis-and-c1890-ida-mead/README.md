@@ -10,14 +10,14 @@ Source note: cited census and cemetery text is a published transcription unless 
 
 ### Clement Coy Allis
 
-Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S21](https://orleans.nygenweb.net/census/cl1915a.htm) [S23](https://health.data.ny.gov/resource/vafa-pf2s.json?decedent_ln=ALLIS&decedent_fn=CLEMENT) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958. Lifetime review: Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S21](https://orleans.nygenweb.net/census/cl1915a.htm) [S23](https://health.data.ny.gov/resource/vafa-pf2s.json?decedent_ln=ALLIS&decedent_fn=CLEMENT) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) [S99](https://orleans.nygenweb.net/cemeteries/mtalba.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet.
 
-Breadcrumb endpoint: Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958.
+Breadcrumb endpoint: Married Ida Pearl Mead in Clarence in 1906; worked as a farm laborer in Clarendon and Barre. State death index gives March 19, 1958. Lifetime review: Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved. Next: Search Medina Daily Journal March 20, 1958 and nearby issues; verify the original rather than the OCR snippet.
 
 Research remains open; this is not an exhausted trail.
 

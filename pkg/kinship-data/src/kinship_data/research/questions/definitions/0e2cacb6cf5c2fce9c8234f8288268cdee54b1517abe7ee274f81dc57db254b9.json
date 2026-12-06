@@ -1,0 +1,7 @@
+{
+  "id": "work.employers",
+  "topic": "work",
+  "prompt": "Which employers and workplaces are securely identified?",
+  "criteria": "Match the actual person and period; occupation alone does not name an employer.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "migration.arrivals",
+  "topic": "migration",
+  "prompt": "What arrival manifests and ports are documented?",
+  "criteria": "Check original manifests, companions, destinations and identity; arrival year reported later remains qualified.",
+  "scope": "historical"
+}

@@ -8,14 +8,14 @@ The 1875 census transcription calls him Wesley and Janette's seven-year-old son,
 
 ### Melvin F. Barry
 
-The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
+The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Lifetime review: Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions. [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial.
 
-Breadcrumb endpoint: The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Next: Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial.
+Breadcrumb endpoint: The 1875 census transcription calls him Wesley and Janette's seven-year-old son, born in Michigan. The 1892 transcription uses middle initial T. Lifetime review: Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions. Next: Inspect the 1875 and 1892 originals and seek a marriage/death record to resolve the middle initial.
 
 Research remains open; this is not an exhausted trail.
 

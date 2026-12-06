@@ -8,14 +8,14 @@ The [census transcription](https://orleans.nygenweb.net/census/ba1930a.htm) (S16
 
 ### Edna Allis
 
-1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926. [S11](https://westsidenewsny.com/pastarchives/OldSite/westside/news/2001/1029/deaths.html) [S16](https://orleans.nygenweb.net/census/ba1930a.htm) [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) [S96](https://orleans.nygenweb.net/cemeteries/newstjoc.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record.
 
-Breadcrumb endpoint: 1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1930: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926. Next: Check the candidate November 5, 2011 death date from a derivative tree against Albion obituaries and a primary death/burial record.
 
 Research remains open; this is not an exhausted trail.
 
@@ -31,6 +31,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1930 | Recorded as a child in the linked Allis household. | [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up); Original on NARA microfilm, corroborating the transcription; no exact dates inferred.; [Clement Coy Allis](../README.md), [Ida Pearl Mead](../README.md) |
+| 1925-08-20 \* | Birth reported in the cited record. | [S96](https://orleans.nygenweb.net/cemeteries/newstjoc.htm); Cemetery compilation names both parents and spouse; census-derived birth year has lower precision. |
+| 2011-11-05 \* | Death reported in the cited record. | [S96](https://orleans.nygenweb.net/cemeteries/newstjoc.htm); Cemetery compilation names both parents and spouse; census-derived birth year has lower precision. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

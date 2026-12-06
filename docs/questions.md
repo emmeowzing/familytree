@@ -1,0 +1,172 @@
+# Questions for every person
+
+`pkg/kinship-questions` applies one catalog to every independent identity in the
+family graph, including disconnected candidates and people in shared households.
+Its initial catalog has 65 questions covering the research topics already present
+in this archive. The catalog is extensible; it cannot enumerate every conceivable
+historical question. Add a newly requested question once and it becomes an
+obligation for every person.
+
+## Start and resume
+
+From the existing checkout, with Python 3.13 and Poetry:
+
+```sh
+poetry sync
+poetry run kinship-questions --root . sync
+poetry run kinship-questions --root . seed
+poetry run kinship-questions --root . run --actor researcher
+```
+
+Replace `researcher` with the actual acting researcher. `sync` inserts a pending
+record for every missing person/question pair. `seed` imports only the existing
+recorded names, research scope and next-record instructions. It records explicit
+scope limits for prohibited historical research. It does not discover service,
+birth, marriage or other historical facts, and it preserves manual answers.
+
+`run` is a blocking foreground command. It emits a JSON question packet containing
+the person, shared prompt, acceptance criteria, local context, previous response,
+response template and full progress. It then waits for one response object on a
+single line of stdin. Research the question, fill the template, and send that JSON
+line. A successful insertion is durable before the next question is asked.
+
+Partial or blocked responses save findings and move to the next oldest obligation,
+so one unavailable archive does not starve the other people. Those questions
+remain unfinished and return later. Starting `run` again resumes from the journal;
+it does not start a second research history or forget interrupted work.
+
+Exit zero means every active person/question pair has a current accepted
+disposition. EOF exits one while work remains. Ctrl-C exits 130 and preserves all
+committed responses. Invalid state exits two. No timeout, input failure or empty
+selection is treated as successful completion.
+
+## Record findings in batches
+
+These read-only commands make the work accessible to an agent or another tool:
+
+```sh
+poetry run kinship-questions --root . status
+poetry run kinship-questions --root . next
+poetry run kinship-questions --root . list --person earl-james-doyle --limit 100
+poetry run kinship-questions --root . show --person earl-james-doyle --question military.unit
+poetry run kinship-questions --root . evidence --reference S07 --detail 'VA-derived burial listing identifies Army service, but no unit.'
+```
+
+The `response_template` supplies the person ID, question ID, exact input
+digests and `expected_revision`. Complete its `findings`, `status`, `coverage`, `evidence`, `next_step`
+and `rationale` as appropriate. The evidence command returns a source binding
+with its SHA-256 digest. Evidence can name a registered source such as `S07`,
+an archive-relative file such as `research/military-review.md`, or a JSON Pointer
+such as `research/people.json#/0`. Inspect the selected record before citing it.
+
+For batch entry, save an array of completed response objects in the ignored
+`.cache/research/reviewed-answers.json` file, then run:
+
+```sh
+poetry run kinship-questions --root . record --actor researcher --input .cache/research/reviewed-answers.json
+```
+
+Every row is validated before the batch commits. Identical retries add no duplicate
+revision. A correction appends a revision and preserves the previous finding.
+If another researcher committed an answer after the template was read, the write
+is rejected until that newer response has been reviewed. Independent pairs can
+still be updated concurrently.
+Use `history --person PERSON_ID --question QUESTION_ID --limit 25` to retrieve it.
+There is no command that blindly marks every pending question complete.
+
+Answers are question-specific research records. Accepted genealogical changes
+still use the existing [reviewed event workflow](research.md#update-reviewed-timelines)
+and relationship contracts; a question response never invents a parent link or
+silently rewrites a timeline. Register new evidence and insert reviewed source
+data first, then read a fresh question template before recording its answer.
+
+## Completion policy
+
+| Status | Satisfies the gate? | Required record |
+| --- | --- | --- |
+| `pending` | No | Explicit next work; no claim of investigation. |
+| `partial` | No | Findings and a concrete next step. |
+| `blocked` | No | The observed blocker and a concrete next step. |
+| `answered` | Yes | Question-specific findings, reviewed evidence and actual coverage. |
+| `dead-end` | Yes | Actual checked evidence or access failure, search limits, rationale and concrete next step. |
+| `not-applicable` | Yes | Evidence establishing nonapplicability, coverage and rationale. |
+| `scope-limited` | Yes | Existing prohibition on historical research, its exact reason and the retained scope evidence. |
+
+Documented dead ends are allowed by the December 5, 2026 completion-policy decision.
+They are reported separately from answers. A bounded search without a match does
+not prove non-service, childlessness, lack of migration or any other negative fact.
+A review of local records is labeled local coverage, never a completed external
+archive search. Access failures must identify the interaction surface; native
+browser success can supersede a web-reader failure without changing an earlier
+receipt.
+
+All questions remain present for restricted people. Historical questions receive
+an explicit scope disposition only when `search_allowed` is false; identity and
+relationship questions remain within the approved name-and-relationship scope.
+Unknown parentage and prohibited living-person research are different limits.
+
+The gate validates evidence references, fingerprints, required outcome fields and
+complete matrix coverage. The researcher assesses whether the cited evidence
+actually supports the specific criteria. Passing this structural gate is not
+independent proof of historical truth or of an exhaustive archival search.
+
+To prevent a subsequent shell action until the work is complete:
+
+```sh
+poetry run kinship-questions --root . check && poetry run kinship --root . render
+```
+
+`check` always examines the full current graph and catalog, even if earlier
+`list` or `show` commands used filters. The tool governs its own successful exit
+and commands chained to it. It is not a native assistant hook and cannot prevent
+an unrelated command or a person from bypassing it.
+
+## Questions, freshness and storage
+
+```sh
+poetry run kinship-questions --root . catalog list
+poetry run kinship-questions --root . catalog put --input .cache/research/new-questions.json
+poetry run kinship-questions --root . validate
+```
+
+The catalog input is an array of `Question` records with `id`, `topic`, `prompt`,
+`criteria` and `scope` (`identity` or `historical`). `catalog put` adds or revises
+questions, discovers all newly required pairs and preserves earlier questions.
+Removing a previously asked ID is rejected. Question changes preserve prior
+responses without losing the old prompts and criteria: content-addressed copies
+are retained under `research/questions/definitions/` and are readable through
+`catalog history --question QUESTION_ID`. Question changes invalidate prior
+responses to that question; changed person context reopens that person's work.
+Changes to the cited retained evidence also reopen its responses. Source-ID
+fingerprints bind source-register rows, not the live contents of remote websites.
+JSON Pointers bind the selected retained record; a whole-file reference binds all
+its bytes. Existing sources are never fetched by inspection or validation.
+
+The data package owns `research/questions/catalog.json` and the append-only
+revision history in `research/questions/progress.jsonl`. Writes use an advisory
+POSIX lock, a synced temporary file and atomic replacement. A failed write leaves
+the previous complete journal available; a corrupt journal is an explicit error,
+never silently truncated. The lock lives in ignored `.cache/questions/` and is
+released by the operating system when a process exits. This supports local macOS
+and Linux filesystems, not distributed writers on an arbitrary network mount.
+An abrupt process kill can leave an ignored `.questions-*` temporary file; the
+committed journal remains the recovery authority.
+
+Commit reviewed catalog and progress changes with the archive's ordinary reviewed
+publication workflow. No credentials, raw article bodies or current private contact
+details belong in answers. Pending research can be committed: pre-commit runs
+`validate` to check data integrity, while `check` is the separate research
+completion gate.
+
+Model-derived JSON schemas are shipped in the code package's `schemas/` directory.
+For example:
+
+```sh
+poetry run kinship-questions schema --kind responses
+poetry run kinship-questions schema --kind responses --output pkg/kinship-questions/src/kinship_questions/schemas/responses.schema.json --check
+```
+
+INFO audit logs go to stderr; JSON output stays on stdout. Add top-level `--debug`
+for diagnostic logging. The foreground runner makes no paid calls, contacts no
+archives and launches no background researcher. External research uses the
+existing approved tools and is inserted through the reviewed response contract.

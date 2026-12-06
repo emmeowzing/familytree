@@ -1,0 +1,7 @@
+{
+  "id": "residence.moves",
+  "topic": "residence",
+  "prompt": "What moves between towns, regions or countries are documented?",
+  "criteria": "Distinguish a move from a visit, birthplace or unverified family recollection.",
+  "scope": "historical"
+}

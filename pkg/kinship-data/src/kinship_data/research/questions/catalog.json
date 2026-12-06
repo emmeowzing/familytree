@@ -1,0 +1,457 @@
+[
+  {
+    "id": "identity.names",
+    "topic": "identity",
+    "prompt": "What names, aliases, maiden names and spellings are supported for this person?",
+    "criteria": "Retain the recorded name, reviewed variants, their sources and unresolved identity qualifications.",
+    "scope": "identity"
+  },
+  {
+    "id": "identity.match",
+    "topic": "identity",
+    "prompt": "Which identifiers distinguish this person from namesakes and provisional candidates?",
+    "criteria": "Compare dates, places, relatives and record context; retain conflicting or unmerged candidates.",
+    "scope": "identity"
+  },
+  {
+    "id": "identity.scope",
+    "topic": "identity",
+    "prompt": "What research is permitted for this person under the current scope?",
+    "criteria": "State the recorded privacy or identity restriction and its reason; name-only records stay restricted.",
+    "scope": "identity"
+  },
+  {
+    "id": "vital.birth-date",
+    "topic": "vital",
+    "prompt": "When was this person born?",
+    "criteria": "Retain source dates, precision and conflicts; estimates remain estimates.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.birth-place",
+    "topic": "vital",
+    "prompt": "Where was this person born, including the original town or parish?",
+    "criteria": "Distinguish birthplace from residence, nationality and embarkation port; retain historical jurisdiction.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.baptism",
+    "topic": "vital",
+    "prompt": "Is there a baptism or other contemporaneous birth record?",
+    "criteria": "Identify the original register, date, parents and identity match, or document bounded attempts.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.death-date",
+    "topic": "vital",
+    "prompt": "When did this person die?",
+    "criteria": "Distinguish exact death date, approximate year, index and unsupported living/deceased assumptions.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.death-place",
+    "topic": "vital",
+    "prompt": "Where did this person die?",
+    "criteria": "Distinguish death location from last residence, funeral place and burial.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.death-record",
+    "topic": "vital",
+    "prompt": "What original death record and documented cause are available?",
+    "criteria": "Cite the matched record; preserve index-only limits and do not infer diagnoses.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.burial",
+    "topic": "vital",
+    "prompt": "Where and when was this person buried or memorialized?",
+    "criteria": "Cite burial register, grave or memorial evidence and distinguish interment from commemoration.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.obituary",
+    "topic": "vital",
+    "prompt": "Is there a matched obituary or personal death notice?",
+    "criteria": "Require this person's own notice, identity matching and readable body; mentions in another notice remain separate.",
+    "scope": "historical"
+  },
+  {
+    "id": "vital.funeral",
+    "topic": "vital",
+    "prompt": "What funeral, survivors or memorial details are documented?",
+    "criteria": "Retain dated, sourced details and uncertainties about survivors' relationships.",
+    "scope": "historical"
+  },
+  {
+    "id": "family.father",
+    "topic": "family",
+    "prompt": "Who was this person's father and what establishes the relationship?",
+    "criteria": "Cite explicit relationship evidence; distinguish biological, adoptive, step and unknown parentage.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.mother",
+    "topic": "family",
+    "prompt": "Who was this person's mother and what establishes the relationship?",
+    "criteria": "Retain supported maiden names and original relationship wording; do not infer parentage from surnames.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.older-generations",
+    "topic": "family",
+    "prompt": "Which earlier generations are established and where does the ancestral trail stop?",
+    "criteria": "Name the last supported link and next original record; provisional ancestors remain qualified.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.siblings",
+    "topic": "family",
+    "prompt": "Who were this person's siblings, including half or step relationships?",
+    "criteria": "Retain exact supported relationship kinds and sources; an incomplete list is not exhaustive.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.partners",
+    "topic": "family",
+    "prompt": "Who were this person's spouses or partners?",
+    "criteria": "Keep each person separate, distinguish marriage from companionship, and retain sources and uncertainty.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.marriages",
+    "topic": "family",
+    "prompt": "When and where did each marriage occur and what original record exists?",
+    "criteria": "Distinguish marriage, license and announcement; preserve each union and its evidence.",
+    "scope": "historical"
+  },
+  {
+    "id": "family.divorces",
+    "topic": "family",
+    "prompt": "Are divorces, separations or remarriages documented?",
+    "criteria": "Cite dated records; keep historical marriage and parent links rather than deleting them.",
+    "scope": "historical"
+  },
+  {
+    "id": "family.children",
+    "topic": "family",
+    "prompt": "Who were this person's children and how is each parent-child link supported?",
+    "criteria": "Retain original wording and biological/adoptive/step uncertainty; do not allocate unnamed grandchildren by surname.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.descendants",
+    "topic": "family",
+    "prompt": "Which descendants and missing intermediate parent-child links are documented?",
+    "criteria": "Record supported descendants and specific missing links within the approved living-person scope.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.spouse-families",
+    "topic": "family",
+    "prompt": "What spouse-family connections should be followed under the research scope?",
+    "criteria": "Apply the later-life-spouse exception; retain spouses but do not expand their separate families without independent blood evidence.",
+    "scope": "identity"
+  },
+  {
+    "id": "family.associates",
+    "topic": "family",
+    "prompt": "Which neighbors, lodgers, witnesses or business associates supply justified leads?",
+    "criteria": "Keep association separate from kinship, with a source and reason for following each lead.",
+    "scope": "historical"
+  },
+  {
+    "id": "residence.census",
+    "topic": "residence",
+    "prompt": "Which available census households belong to this person?",
+    "criteria": "Record years, pages and identifying household members; preserve missing years, unreadable pages and search limits.",
+    "scope": "historical"
+  },
+  {
+    "id": "residence.addresses",
+    "topic": "residence",
+    "prompt": "Which dated historical residences are supported?",
+    "criteria": "Retain dates and place precision; exclude current contact details and private living-person addresses.",
+    "scope": "historical"
+  },
+  {
+    "id": "residence.directories",
+    "topic": "residence",
+    "prompt": "Which city, business or local directory entries match?",
+    "criteria": "Match relatives, occupation and place; a name-only directory hit is a candidate.",
+    "scope": "historical"
+  },
+  {
+    "id": "residence.moves",
+    "topic": "residence",
+    "prompt": "What moves between towns, regions or countries are documented?",
+    "criteria": "Distinguish a move from a visit, birthplace or unverified family recollection.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.origin",
+    "topic": "migration",
+    "prompt": "What original municipality, parish and country preceded migration?",
+    "criteria": "Use linked original evidence; surnames and nationality alone do not establish origin.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.departures",
+    "topic": "migration",
+    "prompt": "What departure records and ports are documented?",
+    "criteria": "Retain date, vessel, port and identity evidence; distinguish reported departure from an inspected manifest.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.arrivals",
+    "topic": "migration",
+    "prompt": "What arrival manifests and ports are documented?",
+    "criteria": "Check original manifests, companions, destinations and identity; arrival year reported later remains qualified.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.returns",
+    "topic": "migration",
+    "prompt": "Are return journeys, visits or repeated migrations documented?",
+    "criteria": "Check inbound and outbound travel, with actual search bounds and no inferred one-way history.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.borders",
+    "topic": "migration",
+    "prompt": "Are Canadian routes, land-border crossings or other indirect routes documented?",
+    "criteria": "Retain route-specific records and bounded negative or inaccessible searches.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.naturalization",
+    "topic": "migration",
+    "prompt": "When and where did citizenship or naturalization occur?",
+    "criteria": "Separate declarations, petitions, oaths, derivative citizenship and later census reports.",
+    "scope": "historical"
+  },
+  {
+    "id": "migration.languages",
+    "topic": "migration",
+    "prompt": "What languages, citizenship and historically recorded nationality are supported?",
+    "criteria": "Preserve source wording and time; do not infer ethnicity or ancestry from a name.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.education",
+    "topic": "work",
+    "prompt": "What schooling, training, qualifications or apprenticeships are documented?",
+    "criteria": "Retain institution, dates and sources; absence of a record is not absence of education.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.occupations",
+    "topic": "work",
+    "prompt": "What occupations and jobs did this person hold, and when?",
+    "criteria": "Cite dated records; distinguish work, unemployment, inability to work and unsupported stories.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.employers",
+    "topic": "work",
+    "prompt": "Which employers and workplaces are securely identified?",
+    "criteria": "Match the actual person and period; occupation alone does not name an employer.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.ownership",
+    "topic": "work",
+    "prompt": "Did this person own or operate a business?",
+    "criteria": "Separate employee, manager, proprietor and shareholder; require evidence of ownership or role.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.company-records",
+    "topic": "work",
+    "prompt": "What company, trade, aviation or professional archives can establish this person's work?",
+    "criteria": "Record matched archival material or bounded searches; an employer collection alone is only a lead.",
+    "scope": "historical"
+  },
+  {
+    "id": "property.land",
+    "topic": "property",
+    "prompt": "What property ownership, land contracts or deeds are documented?",
+    "criteria": "Cite original deeds where available; distinguish ownership from tenancy, residence and an index locator.",
+    "scope": "historical"
+  },
+  {
+    "id": "property.maps",
+    "topic": "property",
+    "prompt": "Which historical maps, parcels or tax records identify this person's property?",
+    "criteria": "Link dated parcels to independently matched people; shared property does not establish kinship.",
+    "scope": "historical"
+  },
+  {
+    "id": "property.probate",
+    "topic": "property",
+    "prompt": "What wills, probate files, estates or inheritance records exist?",
+    "criteria": "Retain original file locators, named relatives and status; an index or finding aid is not the full file.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.service",
+    "topic": "military",
+    "prompt": "Did this person serve in a military organization?",
+    "criteria": "Require matched service evidence; draft registration, a soldier's parent and dependent status are not service.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.draft",
+    "topic": "military",
+    "prompt": "What draft, conscription or registration records match?",
+    "criteria": "Retain dates, jurisdiction and identity match; explicitly separate registration from actual service.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.branch",
+    "topic": "military",
+    "prompt": "Which country, military branch or service component is documented?",
+    "criteria": "Use matched records and dates; distinguish later recollection and enlistment classification.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.rank",
+    "topic": "military",
+    "prompt": "What ranks or service occupations are documented?",
+    "criteria": "Retain the rank, date and source; do not infer duties from rank alone.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.unit",
+    "topic": "military",
+    "prompt": "Which units, companies, regiments or formations did this person join?",
+    "criteria": "Require the person's dated assignment evidence, distinguishing similarly named units and training stations.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.enlistment",
+    "topic": "military",
+    "prompt": "When and where did this person enlist, enter or reenter service?",
+    "criteria": "Cite matched enlistment or induction records and preserve gaps or conflicting dates.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.discharge",
+    "topic": "military",
+    "prompt": "When and how did this person's service end?",
+    "criteria": "Cite discharge, muster-out, retirement or death-in-service evidence; do not infer full duration.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.postings",
+    "topic": "military",
+    "prompt": "Where was this person posted, trained or deployed, and when?",
+    "criteria": "Use dated assignment, roster, muster or unit evidence linked to this person.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.wartime-duties",
+    "topic": "military",
+    "prompt": "What wartime duties, campaigns or POW-guard work are documented?",
+    "criteria": "Keep family reports separate until matched records establish duties, station and dates.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.wounds",
+    "topic": "military",
+    "prompt": "Are wounds, wartime illness, gas exposure or service-related disability documented?",
+    "criteria": "Require linked medical, pension or service evidence; inability to work alone establishes no cause.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.awards",
+    "topic": "military",
+    "prompt": "What decorations, citations or military honors are documented?",
+    "criteria": "Separate awarded decorations from burial or funeral honors and retain the supporting record.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.pensions",
+    "topic": "military",
+    "prompt": "What veteran, pension, benefit or dependent files are available?",
+    "criteria": "Distinguish veteran from dependent; retain claim numbers, identity evidence and missing original files.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.unit-records",
+    "topic": "military",
+    "prompt": "Which unit records could confirm this person's service details?",
+    "criteria": "Identify the matched unit first; record reviewed rosters, morning reports or diaries and their bounds.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.community",
+    "topic": "life",
+    "prompt": "What civic, religious, charitable or community contributions are documented?",
+    "criteria": "Cite actual roles and activities without assigning beliefs from family or geography.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.organizations",
+    "topic": "life",
+    "prompt": "What organizations, churches, unions or associations did this person belong to?",
+    "criteria": "Retain dated membership or office evidence, distinguishing association from assumption.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.public-office",
+    "topic": "life",
+    "prompt": "Did this person hold public office or make a documented public contribution?",
+    "criteria": "Distinguish civil office from military service; cite the specific role and period.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.newspapers",
+    "topic": "life",
+    "prompt": "What contemporaneous newspaper reports concern this person?",
+    "criteria": "Read relevant pages, match identity, retain dates and distinguish OCR/index leads from inspected text.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.portraits",
+    "topic": "life",
+    "prompt": "Are correctly identified portraits, photographs or personal artifacts available?",
+    "criteria": "Preserve provenance, identification uncertainty and redistribution limits.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.writings",
+    "topic": "life",
+    "prompt": "Are letters, memoirs, diaries or other first-person accounts available?",
+    "criteria": "Retain author, date and provenance; distinguish the person's account from later compilations.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.stories",
+    "topic": "life",
+    "prompt": "Which family stories or unusual claims have corroborating evidence?",
+    "criteria": "Assess specific existing claims without inventing allegations; reject namesake and surname-only associations.",
+    "scope": "historical"
+  },
+  {
+    "id": "evidence.conflicts",
+    "topic": "evidence",
+    "prompt": "What conflicting names, dates, places or relationships remain unresolved?",
+    "criteria": "Record competing sources and the next discriminating record; do not silently choose convenient values.",
+    "scope": "identity"
+  },
+  {
+    "id": "evidence.originals",
+    "topic": "evidence",
+    "prompt": "Which retained claims still need inspection of their original record?",
+    "criteria": "Distinguish originals, transcriptions, indexes, member trees and family reports.",
+    "scope": "identity"
+  },
+  {
+    "id": "evidence.next-record",
+    "topic": "evidence",
+    "prompt": "What is the next concrete record needed to extend this person's history?",
+    "criteria": "Name the archive, record type and identifying evidence needed; retain blocked routes and alternatives.",
+    "scope": "identity"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "id": "family.children",
+  "topic": "family",
+  "prompt": "Who were this person's children and how is each parent-child link supported?",
+  "criteria": "Retain original wording and biological/adoptive/step uncertainty; do not allocate unnamed grandchildren by surname.",
+  "scope": "identity"
+}

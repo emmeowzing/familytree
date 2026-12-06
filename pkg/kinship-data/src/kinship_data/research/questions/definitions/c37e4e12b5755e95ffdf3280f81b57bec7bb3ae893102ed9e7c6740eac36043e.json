@@ -1,0 +1,7 @@
+{
+  "id": "residence.directories",
+  "topic": "residence",
+  "prompt": "Which city, business or local directory entries match?",
+  "criteria": "Match relatives, occupation and place; a name-only directory hit is a candidate.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "family.descendants",
+  "topic": "family",
+  "prompt": "Which descendants and missing intermediate parent-child links are documented?",
+  "criteria": "Record supported descendants and specific missing links within the approved living-person scope.",
+  "scope": "identity"
+}

@@ -102,7 +102,9 @@ def test_every_input_and_person_survives() -> None:
     assert sum(entry.id.startswith("timeline:") for entry in events) == sum(len(series) for series in timelines.values())
     spans = json.loads((root / "studies/lifetimes/lifespans.json").read_text())
     expected = sum(
-        sum(row.get(key) is not None for key in ("birth_year", "death_year")) + len(row.get("observed_years", [])) for row in spans.values()
+        sum(row.get(key) is not None for key in ("birth_year", "death_year", "birth_year_range", "death_year_range"))
+        + len(row.get("observed_years", []))
+        for row in spans.values()
     )
     assert sum(entry.id.startswith("lifespan:") for entry in events) == expected
     assert sum(entry.id.startswith("travel:") for entry in events) == len(json.loads((root / "research/travel.json").read_text()))

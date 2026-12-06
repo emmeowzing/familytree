@@ -8,14 +8,14 @@ Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 ho
 
 ### Louis Lorenzo Barry
 
-Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
+Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Lifetime review: Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names.
 
-Breadcrumb endpoint: Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Next: Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names.
+Breadcrumb endpoint: Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 household has Louis J., ten months, so the date/initial conflict remains open. Lifetime review: Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains. Next: Distinguish this man from Lewis N. Barry, husband of Blanche Lacey; do not merge the two from similar names.
 
 Research remains open; this is not an exhausted trail.
 

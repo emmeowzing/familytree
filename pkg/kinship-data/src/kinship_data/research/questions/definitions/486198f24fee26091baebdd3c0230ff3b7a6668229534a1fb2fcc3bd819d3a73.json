@@ -1,0 +1,7 @@
+{
+  "id": "military.discharge",
+  "topic": "military",
+  "prompt": "When and how did this person's service end?",
+  "criteria": "Cite discharge, muster-out, retirement or death-in-service evidence; do not infer full duration.",
+  "scope": "historical"
+}

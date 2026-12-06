@@ -3,7 +3,8 @@
     "sources": [
       "S13",
       "S01",
-      "S02"
+      "S02",
+      "S100"
     ],
     "birth_year": 1887,
     "death_year": 1963,
@@ -11,13 +12,15 @@
       1940,
       1950
     ],
-    "estimated_birth": true
+    "estimated_birth": false,
+    "note": "Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim."
   },
   "antina-paolini": {
     "sources": [
       "S13",
       "S01",
-      "S02"
+      "S02",
+      "S100"
     ],
     "birth_year": 1900,
     "death_year": 1953,
@@ -25,7 +28,8 @@
       1940,
       1950
     ],
-    "estimated_birth": true
+    "estimated_birth": false,
+    "note": "Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration."
   },
   "roger": {
     "sources": [
@@ -142,15 +146,19 @@
   },
   "john-m-doyle": {
     "sources": [
+      "S06",
       "S14",
-      "S06"
+      "S68",
+      "S69"
     ],
     "birth_year": 1886,
     "observed_years": [
       1940,
       1950
     ],
-    "estimated_birth": true
+    "estimated_birth": false,
+    "death_year": 1968,
+    "note": "Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect."
   },
   "frances-e-doyle": {
     "sources": [
@@ -159,27 +167,38 @@
       "S68",
       "S69"
     ],
-    "birth_year": 1893,
+    "birth_year": null,
     "observed_years": [
       1940,
       1950
     ],
-    "estimated_birth": true,
-    "death_year": 1983
+    "estimated_birth": false,
+    "death_year": 1983,
+    "birth_year_range": [
+      1893,
+      1894
+    ],
+    "note": "Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity."
   },
   "william-doyle": {
     "sources": [
-      "S14",
       "S06",
-      "S08"
+      "S08",
+      "S14",
+      "S69"
     ],
-    "birth_year": 1913,
+    "birth_year": null,
     "observed_years": [
       1940,
       1950
     ],
-    "estimated_birth": true,
-    "note": "Reported to have died before Jay in 2004; death year unknown."
+    "estimated_birth": false,
+    "note": "Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913.",
+    "birth_year_range": [
+      1912,
+      1913
+    ],
+    "death_year": 1994
   },
   "irene-doyle": {
     "sources": [
@@ -195,31 +214,43 @@
   },
   "stanley-doyle": {
     "sources": [
-      "S14",
       "S06",
-      "S08"
+      "S08",
+      "S14",
+      "S69"
     ],
-    "birth_year": 1916,
+    "birth_year": null,
     "observed_years": [
       1940,
       1950
     ],
-    "estimated_birth": true,
-    "note": "Reported to have died before Jay in 2004; death year unknown."
+    "estimated_birth": false,
+    "note": "Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916.",
+    "birth_year_range": [
+      1915,
+      1916
+    ],
+    "death_year": 1983
   },
   "edward-doyle": {
     "sources": [
-      "S14",
       "S06",
-      "S08"
+      "S08",
+      "S14",
+      "S69"
     ],
-    "birth_year": 1922,
+    "birth_year": null,
     "observed_years": [
       1940,
       1950
     ],
-    "estimated_birth": true,
-    "note": "Reported to have died before Jay in 2004; death year unknown."
+    "estimated_birth": false,
+    "note": "Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision.",
+    "birth_year_range": [
+      1921,
+      1922
+    ],
+    "death_year": 1975
   },
   "thomas-doyle": {
     "sources": [
@@ -393,25 +424,39 @@
   },
   "sarah-wheeler": {
     "sources": [
-      "S18"
+      "S18",
+      "S19"
     ],
-    "birth_year": 1830,
+    "birth_year": null,
     "observed_years": [
       1875
     ],
-    "estimated_birth": true
+    "estimated_birth": false,
+    "birth_year_range": [
+      1829,
+      1830
+    ],
+    "death_year": 1907,
+    "note": "Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830."
   },
   "oliver-allis": {
     "sources": [
+      "S17",
       "S18",
-      "S17"
+      "S19"
     ],
-    "birth_year": 1856,
+    "birth_year": null,
     "observed_years": [
       1875,
       1900
     ],
-    "estimated_birth": true
+    "estimated_birth": false,
+    "birth_year_range": [
+      1855,
+      1856
+    ],
+    "death_year": 1944,
+    "note": "Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856."
   },
   "hettie-coy": {
     "sources": [
@@ -426,13 +471,14 @@
   },
   "clement-allis": {
     "sources": [
+      "S16",
       "S17",
-      "S20",
       "S21",
+      "S23",
       "S25",
-      "S23"
+      "S99"
     ],
-    "birth_year": 1886,
+    "birth_year": null,
     "death_year": 1958,
     "observed_years": [
       1900,
@@ -440,8 +486,12 @@
       1915,
       1930
     ],
-    "estimated_birth": true,
-    "note": "The 1958 index age implies a somewhat later birth year."
+    "estimated_birth": false,
+    "note": "Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved.",
+    "birth_year_range": [
+      1886,
+      1887
+    ]
   },
   "ida-mead": {
     "sources": [
@@ -464,8 +514,13 @@
     "note": "Reported father; no dates or identity established."
   },
   "elijah-allis": {
-    "sources": [],
-    "note": "Provisional parent candidate; not given a lifespan bar."
+    "sources": [
+      "S22",
+      "S27"
+    ],
+    "note": "Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father.",
+    "birth_year": 1773,
+    "death_year": 1805
   },
   "lydia-warren": {
     "sources": [],
@@ -484,60 +539,77 @@
   },
   "ej-allis": {
     "sources": [
-      "S18"
+      "S18",
+      "S98"
     ],
     "birth_year": 1858,
     "observed_years": [
       1875
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect.",
+    "death_year": 1948
   },
   "seth-allis": {
     "sources": [
-      "S18"
+      "S18",
+      "S19"
     ],
     "birth_year": 1861,
     "observed_years": [
       1875
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951.",
+    "death_year": 1951
   },
   "clark-allis": {
     "sources": [
       "S18",
-      "S43"
+      "S40",
+      "S43",
+      "S97"
     ],
-    "birth_year": 1866,
+    "birth_year_range": [
+      1865,
+      1866
+    ],
+    "death_year": 1935,
     "observed_years": [
       1875,
       1912
     ],
-    "estimated_birth": true,
-    "note": "The 1912 newspaper names Clark Allis of Medina; the identity match remains qualified in the timeline."
+    "note": "Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision."
   },
   "herbert-allis": {
     "sources": [
-      "S17"
+      "S17",
+      "S19"
     ],
     "birth_year": 1885,
     "observed_years": [
       1900
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents.",
+    "death_year": 1954
   },
   "may-allis": {
     "sources": [
-      "S17"
+      "S17",
+      "S19"
     ],
-    "birth_year": 1890,
+    "birth_year": null,
     "observed_years": [
       1900
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890.",
+    "birth_year_range": [
+      1889,
+      1890
+    ],
+    "death_year": 1971
   },
   "morris-allis": {
     "sources": [
@@ -552,14 +624,20 @@
   },
   "irvin-allis": {
     "sources": [
-      "S21"
+      "S21",
+      "S97"
     ],
-    "birth_year": 1910,
+    "birth_year": null,
     "observed_years": [
       1915
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910.",
+    "birth_year_range": [
+      1909,
+      1910
+    ],
+    "death_year": 1984
   },
   "viola-allis": {
     "sources": [
@@ -596,14 +674,19 @@
   },
   "erma-allis": {
     "sources": [
-      "S25"
+      "S16",
+      "S25",
+      "S11",
+      "S95"
     ],
     "birth_year": 1921,
     "observed_years": [
-      1930
+      1930,
+      2001
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery.",
+    "death_year": 2005
   },
   "arlene-allis": {
     "sources": [
@@ -618,14 +701,23 @@
   },
   "edna-allis": {
     "sources": [
-      "S25"
+      "S16",
+      "S25",
+      "S11",
+      "S96"
     ],
-    "birth_year": 1926,
+    "birth_year": null,
     "observed_years": [
-      1930
+      1930,
+      2001
     ],
-    "estimated_birth": true,
-    "note": "Birth year estimated from reported age."
+    "estimated_birth": false,
+    "note": "Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926.",
+    "birth_year_range": [
+      1925,
+      1926
+    ],
+    "death_year": 2011
   },
   "janet-barry": {
     "birth_year": 1935,
@@ -680,7 +772,12 @@
       1892,
       1900
     ],
-    "death_year": 1914
+    "death_year": 1914,
+    "birth_year_range": [
+      1825,
+      1826
+    ],
+    "note": "Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914."
   },
   "jonathan-jr": {
     "sources": [
@@ -694,7 +791,12 @@
       1915,
       1930
     ],
-    "death_year": 1944
+    "death_year": 1944,
+    "birth_year_range": [
+      1858,
+      1862
+    ],
+    "note": "Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year."
   },
   "mary-cook": {
     "sources": [
@@ -723,7 +825,12 @@
       1903,
       1940
     ],
-    "death_year": 1941
+    "death_year": 1941,
+    "birth_year_range": [
+      1864,
+      1865
+    ],
+    "note": "February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained."
   },
   "elizabeth-dayworker": {
     "sources": [
@@ -735,7 +842,12 @@
       1891,
       1900
     ],
-    "death_year": 1928
+    "death_year": 1928,
+    "birth_year_range": [
+      1861,
+      1862
+    ],
+    "note": "Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928."
   },
   "dorothy": {
     "sources": [
@@ -879,39 +991,84 @@
     "sources": [
       "S70"
     ],
-    "observed_years": []
+    "observed_years": [
+      1915
+    ],
+    "birth_year_range": [
+      1894,
+      1895
+    ],
+    "note": "Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned."
   },
   "byron-barry": {
     "sources": [
       "S63",
       "S70"
     ],
-    "observed_years": []
+    "observed_years": [
+      1915,
+      1950
+    ],
+    "birth_year_range": [
+      1906,
+      1907
+    ],
+    "note": "Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved."
   },
   "margie-barry": {
     "sources": [
       "S70"
     ],
-    "observed_years": []
+    "observed_years": [
+      1915
+    ],
+    "birth_year_range": [
+      1908,
+      1909
+    ],
+    "note": "Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved."
   },
   "jeanette-barry": {
     "sources": [
       "S70"
     ],
-    "observed_years": []
+    "observed_years": [
+      1915
+    ],
+    "birth_year_range": [
+      1910,
+      1911
+    ],
+    "note": "Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead."
   },
   "melvin-barry": {
     "sources": [
       "S72"
     ],
-    "observed_years": []
+    "observed_years": [
+      1875,
+      1892
+    ],
+    "birth_year_range": [
+      1867,
+      1868
+    ],
+    "note": "Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions."
   },
   "louis-lorenzo-barry": {
     "sources": [
       "S64",
       "S72"
     ],
-    "observed_years": []
+    "observed_years": [
+      1875
+    ],
+    "birth_year_range": [
+      1873,
+      1874
+    ],
+    "death_year": 1947,
+    "note": "Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains."
   },
   "edward-barry-infant": {
     "sources": [
@@ -934,7 +1091,15 @@
       "S67",
       "S71"
     ],
-    "observed_years": []
+    "observed_years": [
+      1915,
+      1942
+    ],
+    "birth_year_range": [
+      1909,
+      1910
+    ],
+    "note": "Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved."
   },
   "laverne-lewis": {
     "sources": [
@@ -959,7 +1124,11 @@
     "sources": [
       "S77"
     ],
-    "observed_years": []
+    "observed_years": [
+      1900
+    ],
+    "birth_year": 1886,
+    "note": "The 1900 Yates transcription explicitly reports December 1886 birth; later married name and death remain unresolved."
   },
   "jean-catherine-doyle": {
     "sources": [
@@ -988,7 +1157,14 @@
     "sources": [
       "S68"
     ],
-    "observed_years": []
+    "observed_years": [
+      1930
+    ],
+    "birth_year_range": [
+      1899,
+      1900
+    ],
+    "note": "Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved."
   },
   "arthur-barry": {
     "sources": [
@@ -998,7 +1174,13 @@
       "S72"
     ],
     "observed_years": [],
-    "death_year": 1965
+    "death_year": 1965,
+    "birth_year": null,
+    "birth_year_range": [
+      1871,
+      1874
+    ],
+    "note": "Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement."
   },
   "lillian-plummer": {
     "sources": [
@@ -1014,11 +1196,14 @@
     "sources": [
       "S64",
       "S65",
-      "S72"
+      "S72",
+      "S89",
+      "S91"
     ],
     "observed_years": [],
     "birth_year": 1839,
-    "death_year": 1920
+    "death_year": 1920,
+    "note": "Birth year 1839 agrees, but S89 gives January 24 and cemetery gives June. Death May 31, 1920. Official military dates and printed anomalies remain qualified in the timeline."
   },
   "jeanette-aber": {
     "sources": [
@@ -1026,8 +1211,15 @@
       "S65",
       "S72"
     ],
-    "observed_years": [],
-    "death_year": 1895
+    "observed_years": [
+      1875
+    ],
+    "death_year": 1895,
+    "birth_year_range": [
+      1844,
+      1845
+    ],
+    "note": "Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date."
   },
   "james-barry-1799": {
     "sources": [
@@ -1089,13 +1281,20 @@
   "walter-lewis": {
     "sources": [
       "S66",
+      "S67",
       "S71",
       "S77",
-      "S67"
+      "S90",
+      "S92"
     ],
     "observed_years": [],
-    "birth_year": 1846,
-    "death_year": 1927
+    "birth_year": null,
+    "death_year": 1927,
+    "birth_year_range": [
+      1845,
+      1847
+    ],
+    "note": "Cemetery/obituary give April 1846, S90 April 21, 1847, and S92 age 18 in September 1864 implies 1845-1846. Death January 8, 1927. No preferred birth year selected."
   },
   "ann-hile": {
     "sources": [
@@ -1138,7 +1337,10 @@
       "S75",
       "S76"
     ],
-    "observed_years": []
+    "observed_years": [],
+    "birth_year": 1845,
+    "death_year": 1913,
+    "note": "Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional."
   },
   "hannah-talbot": {
     "sources": [
@@ -1147,7 +1349,10 @@
       "S75",
       "S76"
     ],
-    "observed_years": []
+    "observed_years": [],
+    "birth_year": 1853,
+    "death_year": 1916,
+    "note": "Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional."
   },
   "francis-blissett": {
     "sources": [
@@ -1183,7 +1388,12 @@
     "observed_years": [
       1864,
       1865
-    ]
+    ],
+    "birth_year_range": [
+      1840,
+      1844
+    ],
+    "note": "Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional."
   },
   "wesley-alpheus-aber": {
     "sources": [
@@ -1193,7 +1403,12 @@
     "observed_years": [
       1864,
       1865
-    ]
+    ],
+    "birth_year_range": [
+      1845,
+      1846
+    ],
+    "note": "Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional."
   },
   "patience-irons": {
     "sources": [
@@ -1581,7 +1796,11 @@
   "joseph-piazza-sr": {
     "sources": [
       "S04"
-    ]
+    ],
+    "observed_years": [
+      1946
+    ],
+    "note": "Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date."
   },
   "sandra-messina": {
     "sources": [
@@ -1764,8 +1983,12 @@
   },
   "barbara-shuler": {
     "sources": [
-      "S88"
-    ]
+      "S88",
+      "S94"
+    ],
+    "birth_year": 1935,
+    "death_year": 2013,
+    "note": "Own obituary body gives December 11, 1935 and June 2, 2013; its 1969 template heading is inconsistent with both the body and age 77."
   },
   "peter-panek": {
     "sources": [

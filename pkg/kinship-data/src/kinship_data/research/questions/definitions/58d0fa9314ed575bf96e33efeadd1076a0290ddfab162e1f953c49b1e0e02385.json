@@ -1,0 +1,7 @@
+{
+  "id": "life.community",
+  "topic": "life",
+  "prompt": "What civic, religious, charitable or community contributions are documented?",
+  "criteria": "Cite actual roles and activities without assigning beliefs from family or geography.",
+  "scope": "historical"
+}

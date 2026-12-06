@@ -1,0 +1,7 @@
+{
+  "id": "vital.burial",
+  "topic": "vital",
+  "prompt": "Where and when was this person buried or memorialized?",
+  "criteria": "Cite burial register, grave or memorial evidence and distinguish interment from commemoration.",
+  "scope": "historical"
+}

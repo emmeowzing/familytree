@@ -192,27 +192,30 @@ def load_history(root: Path) -> list[HistoryEvent]:
     # Keep register observations distinct from detailed events. A common year
     # cannot establish that two independent records describe the same occurrence.
     for person_id, span in lifespans.items():
-        for key, year, estimated in (
-            ("birth_year", span.birth_year, span.estimated_birth),
-            ("death_year", span.death_year, span.estimated_death),
+        for key, interval, estimated in (
+            ("birth_year", span.endpoint("birth"), span.estimated_birth),
+            ("death_year", span.endpoint("death"), span.estimated_death),
         ):
-            if year is None:
+            if interval is None:
                 continue
             label = "Birth" if key == "birth_year" else "Death"
+            ranged = interval[0] != interval[1]
+            year_label = f"{interval[0]}-{interval[1]}" if ranged else str(interval[0])
+            key = f"{key}_range" if ranged else key
             record = LifeEvent(
-                f"{'c. ' if estimated else ''}{year}",
-                f"{label} year in the lifespan register.",
-                "approximate" if estimated else "register",
+                f"{'c. ' if estimated else ''}{year_label}",
+                f"{label} {'year range' if ranged else 'year'} in the lifespan register.",
+                "approximate" if estimated or ranged else "register",
                 span.sources,
                 span.note or "Year-level summary; see the cited record for its precision and identity assessment.",
             )
             append(person_id, f"lifespan:{person_id}:{key}", f"studies/lifetimes/lifespans.json#{person_id}/{key}", record)
-        for year in span.observed_years:
+        for observed_year in span.observed_years:
             append(
                 person_id,
-                f"lifespan:{person_id}:observed:{year}",
+                f"lifespan:{person_id}:observed:{observed_year}",
                 f"studies/lifetimes/lifespans.json#{person_id}/observed_years",
-                LifeEvent(str(year), "Dated observation in the lifespan register.", "register", span.sources, span.note),
+                LifeEvent(str(observed_year), "Dated observation in the lifespan register.", "register", span.sources, span.note),
             )
 
     for travel in load_records(root):

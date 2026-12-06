@@ -7,12 +7,286 @@ Which recorded lives and dated observations overlap in time?
 All 265 independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.
 
 - **Filled box:** birth to death where both years are supported. Hatching flags an approximate endpoint.
+- **Hatched end cap:** the inclusive range of supported years for that endpoint. Conflicting records are not silently reconciled.
 - **Dashed box:** only the record-supported portion of a life. An uncertain endpoint is not a birth or death year.
 - **Open circle:** one recorded year, including birth and death within the same calendar year.
-- **No dates recorded:** the identity is retained without an invented lifespan.
+- **No supported dates yet:** the identity remains visible while endpoint research is incomplete.
+- **Name-only scope:** dates have not been researched under the approved privacy boundary.
 
 Census-derived years are estimates. No box extends to the present by default, and being named as having predeceased someone does not establish a death year. Family-approved names do not authorize unpublished birth dates.
 
 Regenerate from the data package: `poetry run kinship-study lifetimes`.
 
-[The coverage manifest](coverage.json) preserves every person ID and the common calendar bounds.
+Coverage: **74 with both endpoints**, **33 partial**, **27 undated** and **131 name-only**. Both endpoints can still be approximate, conflicting, or attached to a provisional family link.
+
+Inspect or record reviewed dates with `poetry run kinship --root . lifetimes audit --gaps` and `lifetimes record`; see [the research workflow](../../docs/research.md#lifetime-coverage). [The coverage manifest](coverage.json) retains every person ID, source, qualification and next record.
+
+## Every person's retained dates
+
+| Person | Birth year | Death year | Coverage | Sources and qualifications |
+| --- | --- | --- | --- | --- |
+| Abijah M. Lewis | 1870 | 1947 | both-endpoints | S64, S66, S67, S71 |
+| Alan Miller | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Alan Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Albert Allis | 1910 | Unknown | partial | S25. Birth year estimated from reported age |
+| Albert Panek (John's brother) | Unknown | Unknown | undated | S88 |
+| Albert Panek (John's father) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Alice Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Amanda (Cooper family) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Amelia Ruth Misso | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Andrew Fackler | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Andrew Jr. (James Fackler's grandson) | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Ann Elizabeth Hile | 1846 | 1908 | both-endpoints | S66, S71, S77 |
+| Anna Bernice Misso Piazza | 1927 | 2020 | both-endpoints | S04, S13 |
+| Anna Panek (John's sister) | Unknown | Unknown | undated | S88 |
+| Anna Polak | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Anna (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Antina Paolini | 1900 | 1953 | both-endpoints | S13, S01, S02, S100. Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration |
+| Arlene Allis | 1923 | Unknown | partial | S25. Birth year estimated from reported age |
+| James Arthur Barry | 1871-1874 | 1965 | both-endpoints | S63, S64, S70, S72. Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement |
+| Augusta Lindke | Unknown | Unknown | undated | S50, S51, S52 |
+| Barbara Ann Shuler | 1935 | 2013 | both-endpoints | S88, S94. Own obituary body gives December 11, 1935 and June 2, 2013; its 1969 template heading is inconsistent with both the body and age 77 |
+| Ben Cooper | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Bernard (Allen family) | Unknown | Unknown | undated | S88 |
+| Bethany Bentivegna | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Bethany Ricci | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Beverly (Fackler family) | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Bonnie Fackler Stremich | 1950 | 2026 | both-endpoints | S09, S11 |
+| Bradley Klotzbach | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Brandon (Ricci family) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Breianna Fatta | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Byron A. Barry | 1906-1907 | Unknown | partial | S63, S70. Age eight in 1915 implies 1906-1907; named alive in Ivan's 1950 notice. Death remains unresolved |
+| Carl Fackler | 1892 | 1894 | both-endpoints | S52 |
+| Carla (Miller family) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Carson James Gardner | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Catherine Lewis | Unknown | Unknown | undated | S66 |
+| Cathleen Mastrodicasa | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Celeste M. Misso Rossi | 1923 | Unknown | partial | S13, S01 |
+| Charles C. Blissett * | 1845 | 1913 | both-endpoints | S73, S74, S75, S76. Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional |
+| Charles Dayworker | Unknown | Unknown | undated | S33, S52 |
+| Charlie (Bonnie's grandchild) | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Christine (Miller family) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Christopher Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Christy (Misso family) | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Clark Allis | 1865-1866 | 1935 | both-endpoints | S18, S40, S43, S97. Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision |
+| Clement Coy Allis | 1886-1887 | 1958 | both-endpoints | S16, S17, S21, S23, S25, S99. Census estimates include 1886; cemetery gives 1887. State death index gives March 19, 1958, age 70; full birth date remains unresolved |
+| Colleen Lathrop | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Collin (James Fackler's grandson) | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Colson (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Cora (Bonnie's grandchild) | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Cory Will | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Courtney Kleinbach | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Daniel Ganson Aber * | 1840-1844 | Unknown | partial | S80, S81. Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional |
+| David G. Pratt | 1899-1900 | Unknown | partial | S68. Age 30 in the 1930 census transcription implies 1899-1900. His exact relationship to Frances remains unresolved |
+| David Laverne Barry | 1913 | 1938 | both-endpoints | S64, S70 |
+| Delphia Lewis | 1886 | Unknown | partial | S77. The 1900 Yates transcription explicitly reports December 1886 birth; later married name and death remain unresolved |
+| Derek (Kleinbach family) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Diane (Fackler family) | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Dorothy Elizabeth Fackler | 1904 | 1927 | both-endpoints | S36, S50, S52 |
+| Dorothy Allen | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| James Earl Doyle | Unknown | Unknown | scope-limited | No lifespan dates plotted |
+| Dudley Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Earl James Doyle | 1926 | 1999 | both-endpoints | S07, S14 |
+| Edna Allis | 1925-1926 | 2011 | both-endpoints | S16, S25, S11, S96. Cemetery gives August 20, 1925 to November 5, 2011 and explicitly names Clement and Ida. The 1930 age estimate was 1926 |
+| Edward Barry | 1870 | 1871 | both-endpoints | S65 |
+| Edward A. Doyle | 1921-1922 | 1975 | both-endpoints | S06, S08, S14, S69. Cemetery names both parents, gives 1921 birth and August 4, 1975 death. Age 18 in 1940 permits 1921-1922; range retains age precision |
+| Edward Fackler | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| E. J. Allis | 1858 | 1948 | both-endpoints | S18, S98. Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect |
+| Elijah Allis | 1773 | 1805 | both-endpoints | S22, S27. Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father |
+| Elizabeth Allis | 1805 | 1888 | both-endpoints | S22, S27. The endpoints are from the compiled genealogy |
+| Elizabeth Dayworker | 1861-1862 | 1928 | both-endpoints | S33, S49, S52. Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928 |
+| Elizabeth Jayne Klotzbach | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Elizabeth Spies | 1825-1826 | 1914 | both-endpoints | S47, S49, S52. Cemetery gives 1825; 1900 census transcription gives September 1826. Death reported November 27, 1914 |
+| Ellie Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Emily (Cooper family) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Emma (Bonnie's grandchild) | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Erica Gardner | Unknown | Unknown | scope-limited | S03, S86. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Erma Allis | 1921 | 2005 | both-endpoints | S16, S25, S11, S95. Cemetery names both parents and gives November 8, 1921 to April 12, 2005; Pearl's own notice identifies her sister as Erma Emery |
+| Ethan Stremich | Unknown | Unknown | undated | S09 |
+| Eulalie Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Florence Rodon | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Floyd W. Barry | 1901 | 1968 | both-endpoints | S63, S65, S70 |
+| Frances Ellen Pratt | 1893-1894 | 1983 | both-endpoints | S06, S14, S68, S69. Cemetery gives 1893; 1940 age 46 permits 1893-1894. The inconsistent 1930 age 30 is retained in the profile, not accepted as a replacement identity |
+| Unnamed English-born father | Unknown | Unknown | scope-limited | Reported father; no dates or identity established |
+| Francis Blissett * | Unknown | Unknown | undated | S75, S76 |
+| Frank Panek | Unknown | Unknown | undated | S88 |
+| Gary Will | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| George N. Aber * | 1842 | Unknown | partial | S80 |
+| Gina Yaskivich | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Gordon Allis | 1911 | Unknown | partial | S25. Birth year estimated from reported age |
+| Grace (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Grady Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Phyllis Fackler Misso | Unknown | Unknown | scope-limited | S12, S03. Dates of public records only; no birth or death year plotted |
+| Guinevere (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Hannah Fisher | Unknown | Unknown | undated | S33, S52 |
+| Hannah (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Elisabeth Hannah Talbot * | 1853 | 1916 | both-endpoints | S73, S74, S75, S76. Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional |
+| Hannah Anne Tilling * | Unknown | Unknown | undated | S75, S76 |
+| Harriet Emma Blissett | 1876 | 1942 | both-endpoints | S64, S66, S67, S71, S73 |
+| Helen Fackler | 1894 | 1895 | both-endpoints | S52 |
+| Helen M. Fackler | 1910 | 1934 | both-endpoints | S48, S50, S52 |
+| Henry (Bonnie's grandchild) | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Herbert Coy Allis | 1885 | 1954 | both-endpoints | S17, S19. Cemetery gives February 27, 1885 to July 28, 1954 and explicitly names Oliver J. Allis and Hettie Coy as parents |
+| Herbert L. Fackler | 1896 | Unknown | partial | S49 |
+| Hettie E. Coy | 1856 | 1924 | both-endpoints | S17, S19 |
+| Hezekiah Bullock | Unknown | Unknown | undated | S65 |
+| Ida Pearl Mead | 1890 | 1954 | both-endpoints | S20, S21, S25, S26 |
+| Irene Misso | 1925 | Unknown | partial | S13 |
+| Irene Doyle Brown | 1914 | Unknown | partial | S14, S08. Reported to have died before Jay in 2004; death year unknown |
+| Irvin Allis | 1909-1910 | 1984 | both-endpoints | S21, S97. Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910 |
+| Ishiah Lewis | Unknown | Unknown | undated | S66 |
+| Ivan Hugh Barry | 1899 | 1950 | both-endpoints | S38, S63, S64, S79 |
+| J. Arthur Elson | 1882 | Unknown | partial | S49. Census-transcribed year; household nephew with unresolved parentage. Separate research identity |
+| Jack (Coffey family) | Unknown | Unknown | undated | S88 |
+| Jack (Maines family) | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jackson (Bonnie's grandchild) | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jackson Lathrop | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jaiden (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| James C. Allis | 1825 | 1888 | both-endpoints | S19, S18 |
+| James Barry | 1799 | 1889 | both-endpoints | S63, S65 |
+| James L. Fackler | 1953 | 2020 | both-endpoints | S10, S11 |
+| James Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| James Talbot * | Unknown | Unknown | undated | S75, S76 |
+| James Wooldridge (Janet's grandchild) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| James Wooldridge (Janet's husband) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Janet Barry Doyle Wooldridge | 1935 | 2021 | both-endpoints | S38 |
+| Jason (Lathrop family) | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jason Stremich | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jay B. Doyle | 1934 | 2004 | both-endpoints | S06, S08 |
+| Jean Catherine Doyle | 1932 | 1932 | both-endpoints | S69 |
+| Jeanette Aber | 1844-1845 | 1895 | both-endpoints | S64, S65, S72. Age 30 in the 1875 household implies 1844-1845. Cemetery gives March 22, 1895 death but no birth date |
+| Jeanette S. Barry | 1910-1911 | Unknown | partial | S70. Age four in the 1915 Yates transcription implies 1910-1911; later identity as Jeanette Neal is still a lead |
+| Jeff (Rybicki family) | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jennifer Ratajczak | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jennifer Rose | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jerry Vernon Doyle | 1932 | 1932 | both-endpoints | S69 |
+| Jesse Miller | Unknown | Unknown | undated | S87 |
+| Jessica (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Jillian Doyle | Unknown | Unknown | scope-limited | S86, S03, S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| John Fackler (1903 directory) | Unknown | Unknown | partial | S30. Independent directory identity; not merged with John Philip Sr |
+| John Doyle | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| John F. Doyle | Unknown | 1928 | partial | S69 |
+| John Edward Fackler | 1914 | 1977 | both-endpoints | S12, S10, S52. Reported to have died before James in 2020; death year unknown |
+| John Francis Panek | 1934 | 2015 | both-endpoints | S88 |
+| John Misso Jr. | 1932 | Unknown | partial | S13, S01 |
+| John Martin Doyle | 1886 | 1968 | both-endpoints | S06, S14, S68, S69. Cemetery identifies Frances Ellen Pratt as spouse and reports 1886 to April 14, 1968; original vital records remain to inspect |
+| John Misso | 1887 | 1963 | both-endpoints | S13, S01, S02, S100. Cemetery reports February 22, 1887 to May 17, 1963; death agrees with the state index. Reported Naples birthplace is a separate unverified municipality claim |
+| John P. Fackler (1903 directory) | Unknown | Unknown | partial | S30. Independent directory identity; not merged with John Philip Jr |
+| John Philip Fackler Jr. | 1858-1862 | 1944 | both-endpoints | S32, S48, S50, S52. Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year |
+| John Philip Fackler Sr. | 1830 | 1910 | both-endpoints | S47, S49, S52 |
+| Joseph (Anna's grandson) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Joseph Raver Hile | Unknown | Unknown | undated | S66 |
+| Joseph Piazza Jr. | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Joseph Piazza | Unknown | Unknown | partial | S04. Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date |
+| Josephine Panek | Unknown | Unknown | undated | S88 |
+| Josh Misso | Unknown | Unknown | scope-limited | S03, S86. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Judy Maines | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Julia Gabriel | Unknown | Unknown | undated | S88 |
+| Juliana (Anna's great-grandchild) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kaitlyn Panek | Unknown | Unknown | scope-limited | S03, S87, S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Karalyn Klotzbach | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kathryn Klotzbach | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kathy Gabby | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kayla (Janet's grandchild) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kerry (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kevin Miller | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kim (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Kristin Will | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Laverne A. Lewis | 1912 | 1984 | both-endpoints | S66, S67, S71 |
+| Lena (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Leonard Fackler | 1864-1865 | 1941 | both-endpoints | S30, S32, S47, S49, S52. February 1864 in the 1900 transcription conflicts with cemetery 1865. Death year 1941 is retained |
+| Lillian F. Plummer | 1874 | 1942 | both-endpoints | S63, S64, S70 |
+| Lindsey Doyle | Unknown | Unknown | scope-limited | S86, S03, S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Lizzie Fackler | 1855 | 1886 | both-endpoints | S52 |
+| Lola Barry | 1894-1895 | Unknown | partial | S70. Age 20 in the 1915 Yates transcription implies 1894-1895; no later married identity is assigned |
+| Lorenzo C. Aber | 1822 | 1863 | both-endpoints | S65, S78 |
+| Lorijean (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Louis Lorenzo Barry | 1873-1874 | 1947 | both-endpoints | S64, S72. Cemetery gives July 24, 1873 and July 27, 1947; the ten-month-old Louis J. in the 1875 family implies 1874. Both parents match; date and initial conflict remains |
+| Lydia Ann Aber | Unknown | Unknown | undated | S65, S78 |
+| Lydia (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Lydia Warren | Unknown | Unknown | undated | Provisional parent candidate; not given a lifespan bar |
+| Madelyn (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Margie Barry | 1908-1909 | Unknown | partial | S70. Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved |
+| Marguerite Fackler Churchill | 1939 | Unknown | partial | S12, S11, S09. Reported to have died before Bonnie in 2026; death year unknown |
+| Mariea Fackler Draper | 1941 | Unknown | partial | S12, S11, S10. Reported to have died before James in 2020; death year unknown |
+| Marilyn (Fackler family) | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Marina (Anna's grandchild) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Marjorie Lewis | 1909-1910 | Unknown | partial | S67, S71. Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved |
+| Marriet Tucker | Unknown | Unknown | undated | S66 |
+| Martha Bullock | 1806 | 1896 | both-endpoints | S63, S65 |
+| Mary (Barry family) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Mary A. Cook | 1878 | 1923 | both-endpoints | S50, S51, S52 |
+| Mary Sumeriski | Unknown | Unknown | undated | S88 |
+| Patricia Ann Doyle | Unknown | Unknown | scope-limited | S03. Dated obituary mention only; no birth or death year plotted |
+| Matt (Gardner family) | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Matthew Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| May Coy Allis | 1889-1890 | 1971 | both-endpoints | S17, S19. Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890 |
+| Megan (Miller family) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Melvin F. Barry | 1867-1868 | Unknown | partial | S72. Age seven in 1875 implies 1867-1868. Middle initial differs between the 1875 and 1892 transcriptions |
+| Michele (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Mildred Misso Princiavelli | 1928 | Unknown | partial | S13, S01 |
+| Mildred Robertson | Unknown | Unknown | undated | S87 |
+| Morris Allis | 1908 | Unknown | partial | S21. Birth year estimated from reported age |
+| Nellie Panek | Unknown | Unknown | undated | S88 |
+| Nelson C. Misso | 1935 | Unknown | partial | S13, S01 |
+| Norman Misso | 1931 | Unknown | partial | S13 |
+| Oliver J. Allis | 1855-1856 | 1944 | both-endpoints | S17, S18, S19. Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856 |
+| Otto Misso | 1923 | 1974 | both-endpoints | S24, S13, S45 |
+| Patience Irons * | Unknown | Unknown | undated | S83, S85 |
+| Paula Miller | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Pauline Lillian Lewis | 1907 | 1963 | both-endpoints | S38, S63, S64, S67, S71 |
+| Pearl Allis | 1919 | 2001 | both-endpoints | S11, S25, S12 |
+| Peter Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Philip Panek | Unknown | Unknown | scope-limited | S03, S87, S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Preston Alan Panek | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Preston (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Raymond (Ratajczak family) | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Rebecca Grillo | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Richard S. Miller | 1952 | 2025 | both-endpoints | S87 |
+| Richard (Rodon family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Robert P. Fackler | 1867 | 1895 | both-endpoints | S52 |
+| Roger L. Misso | 1940 | 2018 | both-endpoints | S03, S01 |
+| Roger Fackler | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Roger Misso II | Unknown | Unknown | scope-limited | S03, S86. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Roger Misso III | Unknown | Unknown | scope-limited | S03, S86. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Ronnie Barry | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Ruth Allis | 1853 | Unknown | partial | S18. Birth year estimated from reported age |
+| Ruth W. Fackler | 1906 | 1922 | both-endpoints | S50, S52 |
+| Ryan (Klotzbach family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sabrina Goodyear | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sadie (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sandra Messina | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sandra (Misso family) | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sarah E. Wheeler | 1829-1830 | 1907 | both-endpoints | S18, S19. Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830 |
+| Scott Miller | Unknown | Unknown | scope-limited | S03, S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Scott Stremich | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sean Maher | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Serena Doyle | Unknown | Unknown | scope-limited | S86, S03, S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Seth A. Allis | 1861 | 1951 | both-endpoints | S18, S19. Cemetery names James C. Allis and Sarah Wheeler and gives September 18, 1861 to November 3, 1951 |
+| Shane Cooper | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Shane (Janet's grandchild) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sharon Miller | Unknown | Unknown | scope-limited | S03, S86. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Shaun Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sophia (Anna's great-grandchild) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Spence (Stremich family) | Unknown | Unknown | scope-limited | S11. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Stanley H. Doyle | 1915-1916 | 1983 | both-endpoints | S06, S08, S14, S69. Stanley Herbert, called Bob, cemetery names both parents and gives 1915 to December 11, 1983. Age 24 in 1940 permits 1915-1916 |
+| Stephanie (Doyle family) | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Stephen (Anna's grandson) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Stephen Piazza | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Steven Miller | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Susan Coffey | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Susie (Miller family) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sylvester S. Lewis | 1880 | 1956 | both-endpoints | S66, S77 |
+| Thomas W. Allis | 1798 | 1875 | both-endpoints | S27, S22. Sources disagree on day in November, not the year |
+| Thomas Doyle | 1929 | Unknown | partial | S14, S06, S08. Reported to have died before Jay in 2004; death year unknown |
+| Tim Fackler | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Todd Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Emma Doyle | Unknown | Unknown | scope-limited | No lifespan dates plotted |
+| Valerie (Anna's grandchild) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Viola Allis | 1913 | Unknown | partial | S21. Birth year estimated from reported age |
+| Walter Aber | 1856 | 1857 | both-endpoints | S78 |
+| Walter M. Lewis | 1845-1847 | 1927 | both-endpoints | S66, S67, S71, S77, S90, S92. Cemetery/obituary give April 1846, S90 April 21, 1847, and S92 age 18 in September 1864 implies 1845-1846. Death January 8, 1927. No preferred birth year selected |
+| Wesley Alpheus Aber * | 1845-1846 | Unknown | partial | S80, S81. Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional |
+| Wesley F. Barry | 1839 | 1920 | both-endpoints | S64, S65, S72, S89, S91. Birth year 1839 agrees, but S89 gives January 24 and cemetery gives June. Death May 31, 1920. Official military dates and printed anomalies remain qualified in the timeline |
+| William Cook | Unknown | Unknown | undated | S51, S52 |
+| William M. Doyle | 1912-1913 | 1994 | both-endpoints | S06, S08, S14, S69. Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913 |

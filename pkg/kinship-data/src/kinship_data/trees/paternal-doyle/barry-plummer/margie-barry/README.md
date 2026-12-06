@@ -8,14 +8,14 @@ Age six, daughter in Arthur and Lillian's 1915 Yates household.
 
 ### Margie Barry
 
-Age six, daughter in Arthur and Lillian's 1915 Yates household. [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
+Age six, daughter in Arthur and Lillian's 1915 Yates household. Lifetime review: Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved. [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Identify a marriage record and adult name before accepting later notices.
 
-Breadcrumb endpoint: Age six, daughter in Arthur and Lillian's 1915 Yates household. Next: Identify a marriage record and adult name before accepting later notices.
+Breadcrumb endpoint: Age six, daughter in Arthur and Lillian's 1915 Yates household. Lifetime review: Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved. Next: Identify a marriage record and adult name before accepting later notices.
 
 Research remains open; this is not an exhausted trail.
 

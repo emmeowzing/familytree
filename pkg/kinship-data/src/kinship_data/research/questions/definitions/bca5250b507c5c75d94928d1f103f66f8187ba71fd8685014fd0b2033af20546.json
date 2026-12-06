@@ -1,0 +1,7 @@
+{
+  "id": "military.draft",
+  "topic": "military",
+  "prompt": "What draft, conscription or registration records match?",
+  "criteria": "Retain dates, jurisdiction and identity match; explicitly separate registration from actual service.",
+  "scope": "historical"
+}

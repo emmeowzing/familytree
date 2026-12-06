@@ -1,0 +1,7 @@
+{
+  "id": "migration.origin",
+  "topic": "migration",
+  "prompt": "What original municipality, parish and country preceded migration?",
+  "criteria": "Use linked original evidence; surnames and nationality alone do not establish origin.",
+  "scope": "historical"
+}

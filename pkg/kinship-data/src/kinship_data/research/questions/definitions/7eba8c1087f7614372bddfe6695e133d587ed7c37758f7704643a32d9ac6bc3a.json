@@ -1,0 +1,7 @@
+{
+  "id": "work.education",
+  "topic": "work",
+  "prompt": "What schooling, training, qualifications or apprenticeships are documented?",
+  "criteria": "Retain institution, dates and sources; absence of a record is not absence of education.",
+  "scope": "historical"
+}

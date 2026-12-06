@@ -1,0 +1,7 @@
+{
+  "id": "military.unit",
+  "topic": "military",
+  "prompt": "Which units, companies, regiments or formations did this person join?",
+  "criteria": "Require the person's dated assignment evidence, distinguishing similarly named units and training stations.",
+  "scope": "historical"
+}

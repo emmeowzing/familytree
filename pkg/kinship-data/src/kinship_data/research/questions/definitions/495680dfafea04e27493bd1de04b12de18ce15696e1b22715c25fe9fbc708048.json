@@ -1,0 +1,7 @@
+{
+  "id": "migration.borders",
+  "topic": "migration",
+  "prompt": "Are Canadian routes, land-border crossings or other indirect routes documented?",
+  "criteria": "Retain route-specific records and bounded negative or inaccessible searches.",
+  "scope": "historical"
+}

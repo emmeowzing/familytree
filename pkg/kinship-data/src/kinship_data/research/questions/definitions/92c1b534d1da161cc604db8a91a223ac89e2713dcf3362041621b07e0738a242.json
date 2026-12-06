@@ -1,0 +1,7 @@
+{
+  "id": "military.unit-records",
+  "topic": "military",
+  "prompt": "Which unit records could confirm this person's service details?",
+  "criteria": "Identify the matched unit first; record reviewed rosters, morning reports or diaries and their bounds.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "identity.names",
+  "topic": "identity",
+  "prompt": "What names, aliases, maiden names and spellings are supported for this person?",
+  "criteria": "Retain the recorded name, reviewed variants, their sources and unresolved identity qualifications.",
+  "scope": "identity"
+}

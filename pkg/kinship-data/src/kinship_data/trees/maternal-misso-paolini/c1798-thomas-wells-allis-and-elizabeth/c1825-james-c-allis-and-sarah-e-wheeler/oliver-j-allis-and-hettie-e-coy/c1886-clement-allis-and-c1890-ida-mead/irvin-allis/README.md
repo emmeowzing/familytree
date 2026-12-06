@@ -8,14 +8,14 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1915a.htm) (S21
 
 ### Irvin Allis
 
-1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S21](https://orleans.nygenweb.net/census/cl1915a.htm)
+1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910. [S21](https://orleans.nygenweb.net/census/cl1915a.htm) [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: 1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1915: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Irving R. cemetery entry gives 1909 to December 26, 1984 and both parents Clement and Ida; census Irvin age five in 1915 permits 1909-1910. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -31,6 +31,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1915 | Recorded as a child in the linked Allis household. | [S21](https://orleans.nygenweb.net/census/cl1915a.htm); Published census transcription; no exact dates inferred.; [Clement Coy Allis](../README.md), [Ida Pearl Mead](../README.md) |
+| 1909 \* | Birth reported in the cited record. | [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm); Irving R. cemetery entry names both parents; census Irvin age five permits 1909-1910. |
+| 1984-12-26 \* | Death reported in the cited record. | [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm); Irving R. cemetery entry names both parents; census Irvin age five permits 1909-1910. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

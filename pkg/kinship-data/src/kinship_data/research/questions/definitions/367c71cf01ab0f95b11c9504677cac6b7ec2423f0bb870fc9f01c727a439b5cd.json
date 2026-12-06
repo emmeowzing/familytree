@@ -1,0 +1,7 @@
+{
+  "id": "family.siblings",
+  "topic": "family",
+  "prompt": "Who were this person's siblings, including half or step relationships?",
+  "criteria": "Retain exact supported relationship kinds and sources; an incomplete list is not exhaustive.",
+  "scope": "identity"
+}

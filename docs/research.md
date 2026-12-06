@@ -8,7 +8,12 @@ reviewed records, person pages, retained sources and study inputs beneath
 `src/kinship_data`. Paths inside those records remain relative to that data root.
 Generated diagrams and study reports live in the repository's `studies/` directory.
 
-From this checkout, run `poetry sync` with Python 3.13. The lockfile installs both
+The sibling `pkg/kinship-questions` distribution owns the
+[resumable common questionnaire](questions.md). Its catalog and progress journal
+live with the data package. `kinship-questions --root . check` is the full-graph
+research completion gate; `validate` checks stored integrity while work remains.
+
+From this checkout, run `poetry sync` with Python 3.13. The lockfile installs all three
 local packages. `poetry run kinship inventory` can read bundled records from any
 working directory. Writes require an explicit `--root .` pointing at this checkout;
 an installed data package is a reading snapshot. `kinship-study` locates the source
@@ -18,11 +23,12 @@ option for diagnostic logs, for example `poetry run kinship-study --debug travel
 Build each distribution without publishing it:
 
 ```sh
-poetry build --directory pkg/kinship --output ../../.cache/packages
-poetry build --directory pkg/kinship-data --output ../../.cache/packages
+(cd pkg/kinship && poetry build --output ../../.cache/packages)
+(cd pkg/kinship-data && poetry build --output ../../.cache/packages)
+(cd pkg/kinship-questions && poetry build --output ../../.cache/packages)
 ```
 
-Activate the Python 3.13 project environment before building. Both commands create
+Activate the Python 3.13 project environment before building. Each command creates
 a wheel and a source archive. Neither command uploads a package to a registry.
 
 Install the pinned Python 3.13 environment with `poetry install --sync`. Run the
@@ -186,6 +192,48 @@ obituary; `not-searched` means no search has yet been made; `restricted` records
 the identity/privacy limit. A mention in a relative's obituary is not the
 subject's own obituary. Read the article body: several funeral-home template
 headings incorrectly show December 31, 1969.
+
+## Lifetime coverage
+
+The lifetime register is independent of the family-link confidence. A documented
+candidate's life can be shown without establishing that the candidate is an
+ancestor. Every identity remains in the chart, including unknown dates and
+name-only research restrictions.
+
+```sh
+poetry run kinship --root . lifetimes audit --gaps
+poetry run kinship --root . lifetimes audit --person walter-lewis
+```
+
+The JSON result includes archive-wide counts, selected people, retained citations,
+qualifications, next records and the current register's SHA-256 digest. The
+read-only command never searches an archive or changes research state.
+
+Prepare a JSON map keyed by person ID, with complete replacement lifespan entries.
+Use `birth_year` and `death_year` for supported years. Use `birth_year_range` or
+`death_year_range` for an inclusive pair of differing years, and explain its
+evidence in `note`. A range cannot coexist with a single value for that endpoint.
+Keep census estimates, source disagreements and provisional family links explicit.
+`observed_years` are dated observations, not invented birth or death dates.
+
+```sh
+poetry run kinship --root . lifetimes record --input .cache/research/reviewed-lifetimes.json
+poetry run kinship --root . lifetimes record --input .cache/research/reviewed-lifetimes.json --expected-digest REVIEWED_SHA256 --apply
+poetry run kinship-study lifetimes
+poetry run kinship-study history
+```
+
+Replace `REVIEWED_SHA256` with the digest from the audit used to prepare the batch.
+The first command previews validation. The apply step rejects unknown identities,
+unregistered citations, invalid chronology, new dates outside a person's permitted
+scope, and a changed register. It uses a local advisory lock and atomic replacement.
+Source registrations, person summaries and reviewed timeline observations are
+maintained alongside the lifetime input. Changing them also reopens affected
+questionnaire responses until reviewed against the new evidence.
+
+The [lifetime study](../studies/lifetimes/README.md) lists every person's date
+coverage. Its hatched end caps show conflicting or bounded years; unknown dates
+are never extended to the present.
 
 ## Check and regenerate
 

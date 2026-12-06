@@ -24,14 +24,14 @@ Research remains open; this is not an exhausted trail.
 
 ### Oliver J. Allis
 
-Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S42](https://upload.wikimedia.org/wikipedia/commons/a/a8/History_of_Clarendon_from_1810_to_1888%3B_%28IA_historyofclarend00copel%29.pdf#page=141)
+Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. Lifetime review: Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856. [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm) [S42](https://upload.wikimedia.org/wikipedia/commons/a/a8/History_of_Clarendon_from_1810_to_1888%3B_%28IA_historyofclarend00copel%29.pdf#page=141)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed.
+Breadcrumb endpoint: Clarendon farmer in 1900. A local history names an Oliver Allis on the former Samuel Coy property; identity corroboration is still needed. Lifetime review: Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -48,6 +48,8 @@ Research remains open; this is not an exhausted trail.
 | --- | --- | --- |
 | 1875 | Age 19, son in the James and Sarah household. | [S18](https://orleans.nygenweb.net/census/cl1875a.htm); Published census transcription.; [James C. Allis](../README.md), [Sarah E. Wheeler](../README.md) |
 | 1900 | Age 44, farmer, recorded with Hettie and children. | [S17](https://orleans.nygenweb.net/census/cl1900a.htm); Published census transcription.; [Clement Coy Allis](c1886-clement-allis-and-c1890-ida-mead/README.md) |
+| 1855-10 \* | Birth reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery names spouse Hettie Coy; census-derived birth estimate is retained. |
+| 1944-09-12 \* | Death reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery names spouse Hettie Coy; census-derived birth estimate is retained. |
 
 ### Hettie E. Coy
 

@@ -1,0 +1,7 @@
+{
+  "id": "work.ownership",
+  "topic": "work",
+  "prompt": "Did this person own or operate a business?",
+  "criteria": "Separate employee, manager, proprietor and shareholder; require evidence of ownership or role.",
+  "scope": "historical"
+}

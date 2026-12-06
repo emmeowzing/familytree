@@ -1,0 +1,7 @@
+{
+  "id": "military.branch",
+  "topic": "military",
+  "prompt": "Which country, military branch or service component is documented?",
+  "criteria": "Use matched records and dates; distinguish later recollection and enlistment classification.",
+  "scope": "historical"
+}

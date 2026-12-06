@@ -1,0 +1,471 @@
+"""
+Verify full-graph coverage, durable interruption recovery and strict completion.
+"""
+
+from __future__ import annotations
+
+import io
+import json
+import signal
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from importlib.resources import files
+from pathlib import Path
+from threading import Barrier
+
+import pytest
+from attrs import evolve
+from kinship.models import Person, Relationship
+from kinship.research import write_json
+from kinship.schema import Codec, schema_for
+from kinship.serialization import CONVERTER
+from kinship.topology import RelationshipClaim, Topology
+from kinship_questions.cli import main
+from kinship_questions.context import digest, evidence_digest, traversal
+from kinship_questions.engine import load_state, put_questions, record_responses, seed_retained, synchronize
+from kinship_questions.exceptions import QuestionError
+from kinship_questions.models import Evidence, Question, Record, Response
+from kinship_questions.storage import atomic_write, read_journal
+
+QUESTIONS = (
+    Question("identity.test", "identity", "Which identity is recorded?", "Cite the reviewed identity.", "identity"),
+    Question("history.test", "history", "What historical fact is established?", "Cite the actual record or bounded dead end."),
+)
+
+
+@pytest.fixture
+def questionnaire(archive: Path) -> Path:
+    """
+    Initialize two common obligations for each of three synthetic people.
+
+    Args:
+        archive (Path): Existing synthetic archive fixture.
+
+    Returns:
+        Path: Editable questionnaire with six pending pairs.
+    """
+    write_json(archive / "research/questions/catalog.json", CONVERTER.unstructure(QUESTIONS))
+    synchronize(archive)
+    return archive
+
+
+def answer(root: Path, person: str = "child", question: str = "identity.test") -> Response:
+    """
+    Prepare a current synthetic answer using an independently retained source.
+
+    Args:
+        root (Path): Synthetic questionnaire.
+        person (str): Existing identity.
+        question (str): Existing question.
+
+    Returns:
+        Response: Valid answer with exact current fingerprints.
+    """
+    state = load_state(root)
+    definition = next(item for item in state.questions if item.id == question)
+    return Response(
+        person,
+        question,
+        state.context.people[person].digest,
+        digest(CONVERTER.unstructure(definition)),
+        "answered",
+        "The example record supports this synthetic finding.",
+        (Evidence("S01", "Reviewed the matching example record.", evidence_digest(root, "S01")),),
+        "Reviewed the single synthetic source; no wider archive search is claimed.",
+        expected_revision=state.latest[(person, question)].sequence,
+    )
+
+
+def test_all_components_cycles_and_shared_households(questionnaire: Path) -> None:
+    """
+    Visit cycles, isolates and independent household members exactly once.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts exact traversal and the full product rather than a component subset.
+    """
+    people = tuple(Person(key, key, "example", "", "documented") for key in ("c", "a", "z", "b"))
+    claims = tuple(
+        RelationshipClaim(Relationship(a, b, "sibling", "documented"), "family.json") for a, b in (("a", "b"), ("b", "c"), ("c", "a"))
+    )
+    graph = Topology(people, (), (), claims)
+    assert traversal(graph) == ("a", "b", "c", "z")
+    state = load_state(questionnaire)
+    assert set(state.pairs()) == {(person, question.id) for person in ("child", "parent-a", "parent-b") for question in QUESTIONS}
+    assert state.progress().total == state.progress().remaining == 6
+
+
+def test_sync_resume_and_readonly_views_are_idempotent(questionnaire: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """
+    Preserve committed work and timestamps across resumption and inspections.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+        capsys (pytest.CaptureFixture[str]): Captured structured output.
+
+    Returns:
+        None: Asserts unchanged journal bytes and a still-failing complete-graph gate.
+    """
+    response = answer(questionnaire)
+    assert record_responses(questionnaire, (response,), "example-researcher") == 1
+    before = (questionnaire / "research/questions/progress.jsonl").read_bytes()
+    assert record_responses(questionnaire, (response,), "example-researcher") == 0
+    assert synchronize(questionnaire).resolved == 1
+    assert main(["--root", str(questionnaire), "status"]) == 0
+    assert main(["--root", str(questionnaire), "list", "--person", "child", "--status", "answered"]) == 0
+    assert main(["--root", str(questionnaire), "check"]) == 1
+    report = json.loads(capsys.readouterr().out.splitlines()[-1])
+    assert report["total"] == 6 and report["remaining"] == 5
+    assert (questionnaire / "research/questions/progress.jsonl").read_bytes() == before
+
+
+@pytest.mark.parametrize("status", ["partial", "blocked", "dead-end", "not-applicable"])
+def test_outcomes_and_dead_end_policy(questionnaire: Path, status: str) -> None:
+    """
+    Resolve only the user-approved, fully documented dispositions.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+        status (str): Outcome under test.
+
+    Returns:
+        None: Asserts unfinished versus resolved counts and required supporting fields.
+    """
+    payload = CONVERTER.unstructure(answer(questionnaire))
+    payload.update(
+        status=status, next_step="Inspect the original county register.", rationale="The bounded synthetic index has no further entry."
+    )
+    response = Codec(Response).decode(payload)
+    record_responses(questionnaire, (response,), "example-researcher")
+    assert load_state(questionnaire).progress().resolved == int(status in {"dead-end", "not-applicable"})
+    if status == "dead-end":
+        for invalid in (
+            evolve(response, evidence=()),
+            evolve(response, coverage=""),
+            evolve(response, rationale=""),
+            evolve(response, next_step=""),
+        ):
+            with pytest.raises(QuestionError):
+                record_responses(questionnaire, (invalid,), "example-researcher")
+
+
+def test_batch_failure_has_no_partial_commit(questionnaire: Path) -> None:
+    """
+    Reject a whole batch before committing any otherwise valid preceding row.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts atomic validation and no fabricated completion from empty evidence.
+    """
+    valid = answer(questionnaire)
+    invalid = evolve(answer(questionnaire, "parent-a"), evidence=())
+    before = read_journal(questionnaire)
+    with pytest.raises(QuestionError, match="reviewed evidence"):
+        record_responses(questionnaire, (valid, invalid), "example-researcher")
+    assert read_journal(questionnaire) == before
+    with pytest.raises(QuestionError, match="duplicate"):
+        record_responses(questionnaire, (valid, valid), "example-researcher")
+    assert read_journal(questionnaire) == before
+
+
+def test_question_and_evidence_changes_reopen_work(questionnaire: Path) -> None:
+    """
+    Reject stale replies and reopen only obligations bound to changed inputs.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts source and question invalidation with preserved previous findings.
+    """
+    response = answer(questionnaire)
+    record_responses(questionnaire, (response,), "example-researcher")
+    source = questionnaire / "sources/README.md"
+    source.write_text(source.read_text().replace("Example record", "Corrected example record"))
+    assert load_state(questionnaire).progress().stale == 1
+    with pytest.raises(QuestionError, match="evidence changed"):
+        record_responses(questionnaire, (response,), "example-researcher")
+    record_responses(questionnaire, (answer(questionnaire),), "example-researcher")
+    put_questions(questionnaire, (evolve(QUESTIONS[0], criteria="Read both original witnesses."),))
+    assert load_state(questionnaire).progress().stale == 3
+    assert read_journal(questionnaire)[6].response == response
+    old_definition = questionnaire / "research/questions/definitions" / f"{response.question_digest}.json"
+    assert Codec(Question).read(old_definition) == QUESTIONS[0]
+    with pytest.raises(QuestionError, match="Stale response"):
+        record_responses(questionnaire, (response,), "example-researcher")
+
+
+def test_graph_growth_and_catalog_additions_cannot_escape_gate(questionnaire: Path) -> None:
+    """
+    Include new disconnected people and newly asked questions automatically.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts missing coverage, stable old answers and new Cartesian obligations.
+    """
+    state = load_state(questionnaire)
+    record_responses(questionnaire, tuple(answer(questionnaire, *key) for key in state.pairs()), "example-researcher")
+    assert load_state(questionnaire).progress().complete
+    extra_path = questionnaire / "studies/network-overrides.json"
+    extra = json.loads(extra_path.read_text())
+    extra["candidate_nodes"] = [{"id": "isolated", "label": "Isolated Example", "branch": "example", "folder": "", "status": "unresolved"}]
+    write_json(extra_path, extra)
+    profiles_path = questionnaire / "research/people.json"
+    write_json(profiles_path, [*json.loads(profiles_path.read_text()), {"person_id": "isolated"}])
+    assert load_state(questionnaire).progress().by_status["missing"] == 2
+    assert synchronize(questionnaire).remaining == 2
+    put_questions(questionnaire, (Question("new.test", "new", "New question?", "New evidence."),))
+    assert load_state(questionnaire).progress().total == 12
+    assert load_state(questionnaire).progress().remaining == 6
+
+
+def test_scope_limits_are_enforced(questionnaire: Path) -> None:
+    """
+    Keep prohibited historical research distinct from recorded identity work.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts exact scope reason and no invented unrestricted disposition.
+    """
+    path = questionnaire / "research/people.json"
+    rows = json.loads(path.read_text())
+    child = next(row for row in rows if row["person_id"] == "child")
+    child.update(search_allowed=False, reason="Approved name and relationships only.", obituary_status="restricted")
+    write_json(path, rows)
+    response = answer(questionnaire, question="history.test")
+    with pytest.raises(QuestionError, match="outside"):
+        record_responses(questionnaire, (response,), "example-researcher")
+    limited = evolve(response, status="scope-limited", rationale=child["reason"])
+    assert record_responses(questionnaire, (limited,), "example-researcher") == 1
+    with pytest.raises(QuestionError, match="exact existing"):
+        record_responses(questionnaire, (evolve(limited, rationale="Convenient skip"),), "example-researcher")
+    with pytest.raises(QuestionError, match="exact existing"):
+        record_responses(
+            questionnaire,
+            (evolve(limited, person_id="parent-a", context_digest=load_state(questionnaire).context.people["parent-a"].digest),),
+            "example-researcher",
+        )
+
+
+def test_evidence_paths_selectors_and_journal_corruption(questionnaire: Path, tmp_path: Path) -> None:
+    """
+    Reject escaping, circular, unresolved and torn evidence/state references.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+        tmp_path (Path): Isolated temporary owner.
+
+    Returns:
+        None: Asserts explicit diagnostics instead of silent repair or stale acceptance.
+    """
+    assert evidence_digest(questionnaire, "research/people.json#/0") == digest(
+        json.loads((questionnaire / "research/people.json").read_text())[0]
+    )
+    for reference in (
+        "../outside.json",
+        "research/questions/progress.jsonl",
+        "research/people.json#/999",
+        "research/people.json#bad",
+        "S999",
+    ):
+        with pytest.raises(QuestionError):
+            evidence_digest(questionnaire, reference)
+    outside = tmp_path.parent / "outside-evidence.json"
+    outside.write_text("{}")
+    (questionnaire / "escape.json").symlink_to(outside)
+    with pytest.raises(QuestionError):
+        evidence_digest(questionnaire, "escape.json")
+    journal = questionnaire / "research/questions/progress.jsonl"
+    journal.write_text(journal.read_text() + '{"incomplete":')
+    corrupted = journal.read_bytes()
+    with pytest.raises(QuestionError, match="Invalid progress journal"):
+        load_state(questionnaire)
+    assert journal.read_bytes() == corrupted
+
+
+def test_atomic_replacement_failure_retains_original(questionnaire: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """
+    Preserve the last complete recovery journal when replacement fails.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+        monkeypatch (pytest.MonkeyPatch): Restored failure injection.
+
+    Returns:
+        None: Asserts old bytes survive and temporary output is cleaned up.
+    """
+    journal = questionnaire / "research/questions/progress.jsonl"
+    before = journal.read_bytes()
+
+    def fail_replace(self: Path, target: Path) -> Path:
+        """
+        Simulate a filesystem failure at the atomic boundary.
+
+        Args:
+            self (Path): Candidate file.
+            target (Path): Intended destination.
+
+        Returns:
+            Path: Never returns successfully.
+
+        Raises:
+            OSError: Always, to model an interrupted replacement.
+        """
+        raise OSError("synthetic replace failure")
+
+    monkeypatch.setattr(Path, "replace", fail_replace)
+    with pytest.raises(OSError, match="synthetic"):
+        atomic_write(journal, "replacement")
+    assert journal.read_bytes() == before
+    assert not list(journal.parent.glob(".questions-*"))
+
+
+def test_concurrent_writers_preserve_both_answers(questionnaire: Path) -> None:
+    """
+    Serialize simultaneous researchers without losing committed revisions.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts two independent commits and contiguous journal revisions.
+    """
+    responses = (answer(questionnaire), answer(questionnaire, "parent-a"))
+    barrier = Barrier(2)
+
+    def save(response: Response) -> int:
+        """
+        Start a competing write at a deterministic synchronization point.
+
+        Args:
+            response (Response): Current answer for an independent pair.
+
+        Returns:
+            int: Number of inserted revisions.
+        """
+        barrier.wait(timeout=5)
+        return record_responses(questionnaire, (response,), "example-researcher")
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        assert list(pool.map(save, responses)) == [1, 1]
+    assert load_state(questionnaire).progress().resolved == 2
+    assert [row.sequence for row in read_journal(questionnaire)] == list(range(1, 9))
+
+
+def test_competing_answers_require_review_of_latest_revision(questionnaire: Path) -> None:
+    """
+    Prevent a stale researcher from replacing a newer answer for the same pair.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts optimistic conflict rejection, exact retries and explicit revision.
+    """
+    first = answer(questionnaire)
+    second = evolve(first, findings="A separately reviewed correction.")
+    record_responses(questionnaire, (first,), "first-researcher")
+    assert record_responses(questionnaire, (first,), "first-researcher") == 0
+    with pytest.raises(QuestionError, match="Another response"):
+        record_responses(questionnaire, (second,), "second-researcher")
+    latest = load_state(questionnaire).latest[(first.person_id, first.question_id)]
+    record_responses(questionnaire, (evolve(second, expected_revision=latest.sequence),), "second-researcher")
+    assert read_journal(questionnaire)[-2].response == first
+
+
+def test_blocking_process_interrupt_and_resume(questionnaire: Path) -> None:
+    """
+    Exercise a real foreground process that waits, commits, interrupts and resumes.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts no early success, durable first response and success only after all six.
+    """
+    command = [sys.executable, "-m", "kinship_questions.cli", "--root", str(questionnaire), "run", "--actor", "example-researcher"]
+    with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True) as process:
+        assert process.stdin is not None and process.stdout is not None
+        packet = json.loads(process.stdout.readline())
+        assert packet["type"] == "question" and process.poll() is None
+        template = packet["response_template"]
+        response = answer(questionnaire, template["person_id"], template["question_id"])
+        process.stdin.write(json.dumps(CONVERTER.unstructure(response)) + "\n")
+        process.stdin.flush()
+        assert json.loads(process.stdout.readline())["type"] == "question"
+        process.send_signal(signal.SIGINT)
+        assert process.wait(timeout=10) == 130
+    assert load_state(questionnaire).progress().resolved == 1
+    remaining = load_state(questionnaire).unresolved()
+    payload = "".join(json.dumps(CONVERTER.unstructure(answer(questionnaire, *key))) + "\n" for key in remaining)
+    result = subprocess.run(command, input=payload, text=True, capture_output=True, check=False, timeout=20)
+    assert result.returncode == 0
+    assert json.loads(result.stdout.splitlines()[-1])["type"] == "complete"
+    assert load_state(questionnaire).progress().resolved == 6
+
+
+def test_eof_invalid_input_and_write_ownership(questionnaire: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """
+    Fail incomplete input and protect bundled data from implicit writes.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+        monkeypatch (pytest.MonkeyPatch): Restored input stream.
+
+    Returns:
+        None: Asserts invalid input and EOF never satisfy completion.
+    """
+    monkeypatch.setattr(sys, "stdin", io.StringIO('{"unknown": true}\n'))
+    assert main(["--root", str(questionnaire), "run", "--actor", "example-researcher"]) == 1
+    assert load_state(questionnaire).progress().resolved == 0
+    assert main(["sync"]) == 2
+    with pytest.raises(SystemExit) as omitted:
+        main(["catalog"])
+    assert omitted.value.code == 2
+
+
+def test_seed_imports_supported_fields_without_filling_history(archive: Path) -> None:
+    """
+    Import only declared deterministic facts and leave historical research open.
+
+    Args:
+        archive (Path): Synthetic archive without questionnaire state.
+
+    Returns:
+        None: Asserts identical retries and no auto-invented service or vital evidence.
+    """
+    assert seed_retained(archive) == 6
+    state = load_state(archive)
+    assert len(state.questions) == 65
+    assert state.latest[("child", "identity.names")].response.status == "answered"
+    assert state.latest[("child", "military.service")].response.status == "pending"
+    assert state.progress().remaining == 189
+    assert seed_retained(archive) == 0
+
+
+def test_catalog_removal_is_rejected_and_schemas_are_current(questionnaire: Path) -> None:
+    """
+    Preserve all asked obligations and exact model-derived schema artifacts.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Asserts no silent obligation deletion and schema freshness.
+    """
+    write_json(questionnaire / "research/questions/catalog.json", CONVERTER.unstructure(QUESTIONS[:1]))
+    with pytest.raises(QuestionError, match="cannot be silently removed"):
+        load_state(questionnaire)
+    for name, annotation in (("catalog", tuple[Question, ...]), ("responses", tuple[Response, ...]), ("record", Record)):
+        expected = schema_for(annotation)
+        retained = json.loads(files("kinship_questions").joinpath(f"schemas/{name}.schema.json").read_text())
+        assert retained == expected

@@ -8,27 +8,27 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 ### Catherine Lewis
 
-Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm)
+Named as Walter M. Lewis's mother in the Lynhaven compilation. The official 1867 military report names Catherine Bartley as his mother. Her own life dates and an original marriage or household bridge remain to establish. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm) [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137)
 
 Own obituary: **not-searched**.
 
 
 Next records: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household.
 
-Breadcrumb endpoint: Named as Walter M. Lewis's mother in the Lynhaven compilation. Maiden name and dates are unknown. Next: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household.
+Breadcrumb endpoint: Named as Walter M. Lewis's mother in the Lynhaven compilation. The official 1867 military report names Catherine Bartley as his mother. Her own life dates and an original marriage or household bridge remain to establish. Next: Find Walter's birth/death or his parents' marriage; do not choose a same-name Catherine from another household.
 
 Research remains open; this is not an exhausted trail.
 
 ### Ishiah Lewis
 
-Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm)
+The Lynhaven compilation spells Walter M. Lewis's father Ishiah; the official 1867 military report names Isaiah. Both spellings are retained. His own life dates and an original household record remain to establish. [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm) [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137)
 
 Own obituary: **not-searched**.
 
 
 Next records: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality.
 
-Breadcrumb endpoint: Named as Walter M. Lewis's father in the Lynhaven compilation. Ishiah is the spelling actually supplied; an Isaiah namesake has not been selected. Next: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality.
+Breadcrumb endpoint: The Lynhaven compilation spells Walter M. Lewis's father Ishiah; the official 1867 military report names Isaiah. Both spellings are retained. His own life dates and an original household record remain to establish. Next: Use Walter's original death, pension or childhood census to verify spelling, spouse and locality.
 
 Research remains open; this is not an exhausted trail.
 

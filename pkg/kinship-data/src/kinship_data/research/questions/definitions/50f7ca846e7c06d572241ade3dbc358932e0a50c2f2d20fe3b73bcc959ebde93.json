@@ -1,0 +1,7 @@
+{
+  "id": "vital.death-record",
+  "topic": "vital",
+  "prompt": "What original death record and documented cause are available?",
+  "criteria": "Cite the matched record; preserve index-only limits and do not infer diagnoses.",
+  "scope": "historical"
+}

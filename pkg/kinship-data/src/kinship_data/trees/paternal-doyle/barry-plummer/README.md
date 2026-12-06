@@ -8,14 +8,14 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 ### James Arthur Barry
 
-Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S70](https://orleans.nygenweb.net/census/ya1915b.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
+Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Lifetime review: Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement. [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S70](https://orleans.nygenweb.net/census/ya1915b.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
 
 Own obituary: **not-searched**.
 
 
 Next records: Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year.
 
-Breadcrumb endpoint: Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Next: Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year.
+Breadcrumb endpoint: Carpenter, called Arthur James/Arthur J. in censuses and James Arthur in the cemetery. Parents Wesley Barry and Jeanette Aber are supported by the 1875 household and cemetery. Birth varies from 1871 to 1874; cemetery death is February 21, 1965. Lifetime review: Cemetery gives May 7, 1871; census-derived years vary through 1874. Name order also varies. Envelope retains the disagreement. Next: Obtain the 1965 obituary and original 1875/1900/1930 schedules to resolve name order and birth year.
 
 Research remains open; this is not an exhausted trail.
 

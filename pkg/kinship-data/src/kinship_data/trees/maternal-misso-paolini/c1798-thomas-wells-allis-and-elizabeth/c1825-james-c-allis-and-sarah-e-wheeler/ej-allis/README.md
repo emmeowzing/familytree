@@ -8,14 +8,14 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1875a.htm) (S18
 
 ### E. J. Allis
 
-Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved. [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S41](https://roccitylibrary.org/wp-content/uploads/mens_names_index.pdf#page=10)
+Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved. Lifetime review: Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect. [S18](https://orleans.nygenweb.net/census/cl1875a.htm) [S20](https://roccitylibrary.org/wp-content/uploads/Brockport_Marraiges.pdf#page=155) [S41](https://roccitylibrary.org/wp-content/uploads/mens_names_index.pdf#page=10) [S98](https://orleans.nygenweb.net/cemeteries/boxwooda.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Read Democrat and Chronicle July 2, 1939 clippings in RVF Bio Men V.5, scrapbook p. 12; match Jay E. to the 1875 initials.
 
-Breadcrumb endpoint: Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved.
+Breadcrumb endpoint: Recorded as E. J. in 1875. Jay E. Allis is a possible identity: marriage and newspaper clipping indexes provide locators, but the initials have not been resolved. Lifetime review: Jay E. cemetery entry names James C. and Sarah Elizabeth Wheeler and gives June 3, 1858 to January 24, 1948. Matching parents and age support the E. J. census identity; original records remain to inspect. Next: Read Democrat and Chronicle July 2, 1939 clippings in RVF Bio Men V.5, scrapbook p. 12; match Jay E. to the 1875 initials.
 
 Research remains open; this is not an exhausted trail.
 
@@ -31,6 +31,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1875 | Recorded as a child in the linked Allis household. | [S18](https://orleans.nygenweb.net/census/cl1875a.htm); Published census transcription; no exact dates inferred.; [James C. Allis](../README.md), [Sarah E. Wheeler](../README.md) |
+| 1858-06-03 \* | Birth reported in the cited record. | [S98](https://orleans.nygenweb.net/cemeteries/boxwooda.htm); Jay E. cemetery entry names James C. and Sarah Wheeler, supporting the E. J. census identity; original records remain to inspect. |
+| 1948-01-24 \* | Death reported in the cited record. | [S98](https://orleans.nygenweb.net/cemeteries/boxwooda.htm); Jay E. cemetery entry names James C. and Sarah Wheeler, supporting the E. J. census identity; original records remain to inspect. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

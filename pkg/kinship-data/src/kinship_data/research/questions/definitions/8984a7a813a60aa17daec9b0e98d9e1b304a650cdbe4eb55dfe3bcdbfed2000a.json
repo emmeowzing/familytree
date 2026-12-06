@@ -1,0 +1,7 @@
+{
+  "id": "military.pensions",
+  "topic": "military",
+  "prompt": "What veteran, pension, benefit or dependent files are available?",
+  "criteria": "Distinguish veteran from dependent; retain claim numbers, identity evidence and missing original files.",
+  "scope": "historical"
+}

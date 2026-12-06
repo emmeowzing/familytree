@@ -8,14 +8,14 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1900a.htm) (S17
 
 ### May Coy Allis
 
-1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. [S17](https://orleans.nygenweb.net/census/cl1900a.htm)
+1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890. [S17](https://orleans.nygenweb.net/census/cl1900a.htm) [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: 1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1900: Recorded as a child in the linked Allis household. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery gives September 1889 and death in 1971, with both parents named; retained 1900 age estimate was 1890. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Research remains open; this is not an exhausted trail.
 
@@ -31,6 +31,8 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1900 | Recorded as a child in the linked Allis household. | [S17](https://orleans.nygenweb.net/census/cl1900a.htm); Published census transcription; no exact dates inferred.; [Oliver J. Allis](../README.md), [Hettie E. Coy](../README.md) |
+| 1889-09 \* | Birth reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery names both parents; the census-derived birth estimate is retained as a range. |
+| 1971 \* | Death reported in the cited record. | [S19](https://orleans.nygenweb.net/cemeteries/hllsda.htm); Cemetery names both parents; the census-derived birth estimate is retained as a range. |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

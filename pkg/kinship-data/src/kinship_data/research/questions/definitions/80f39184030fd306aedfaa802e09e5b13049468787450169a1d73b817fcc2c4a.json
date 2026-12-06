@@ -1,0 +1,7 @@
+{
+  "id": "migration.returns",
+  "topic": "migration",
+  "prompt": "Are return journeys, visits or repeated migrations documented?",
+  "criteria": "Check inbound and outbound travel, with actual search bounds and no inferred one-way history.",
+  "scope": "historical"
+}

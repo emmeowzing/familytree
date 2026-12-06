@@ -1,0 +1,7 @@
+{
+  "id": "military.wartime-duties",
+  "topic": "military",
+  "prompt": "What wartime duties, campaigns or POW-guard work are documented?",
+  "criteria": "Keep family reports separate until matched records establish duties, station and dates.",
+  "scope": "historical"
+}

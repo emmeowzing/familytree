@@ -1,0 +1,7 @@
+{
+  "id": "military.wounds",
+  "topic": "military",
+  "prompt": "Are wounds, wartime illness, gas exposure or service-related disability documented?",
+  "criteria": "Require linked medical, pension or service evidence; inability to work alone establishes no cause.",
+  "scope": "historical"
+}

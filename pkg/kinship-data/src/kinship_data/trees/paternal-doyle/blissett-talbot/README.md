@@ -8,7 +8,7 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 ### Charles C. Blissett *
 
-English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. [S73](https://orleans.nygenweb.net/census/ca1892b.htm) [S74](https://orleans.nygenweb.net/census/ca1900b.htm) [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm) [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT)
+English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. [S73](https://orleans.nygenweb.net/census/ca1892b.htm) [S74](https://orleans.nygenweb.net/census/ca1900b.htm) [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm) [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT)
 
 Own obituary: **matched**.
 
@@ -16,13 +16,13 @@ Own obituary: **matched**.
 
 Next records: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list.
 
-Breadcrumb endpoint: English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list.
+Breadcrumb endpoint: English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list.
 
 Research remains open; this is not an exhausted trail.
 
 ### Elisabeth Hannah Talbot *
 
-English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. [S73](https://orleans.nygenweb.net/census/ca1892b.htm) [S74](https://orleans.nygenweb.net/census/ca1900b.htm) [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm) [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT)
+English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Lifetime review: Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional. [S73](https://orleans.nygenweb.net/census/ca1892b.htm) [S74](https://orleans.nygenweb.net/census/ca1900b.htm) [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm) [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT)
 
 Own obituary: **matched**.
 
@@ -30,7 +30,7 @@ Own obituary: **matched**.
 
 Next records: Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement.
 
-Breadcrumb endpoint: English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Next: Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement.
+Breadcrumb endpoint: English-born wife of Charles Blissett, 1853-1916; cemetery and editorial obituary note name father James Talbot. Death is December 12 in the notice and December 13 in the cemetery. Her link to Harriet Emma remains provisional. Lifetime review: Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional. Next: Find the English Charles-Hannah marriage and birth registration, and resolve the December 1916 death-date disagreement.
 
 Research remains open; this is not an exhausted trail.
 

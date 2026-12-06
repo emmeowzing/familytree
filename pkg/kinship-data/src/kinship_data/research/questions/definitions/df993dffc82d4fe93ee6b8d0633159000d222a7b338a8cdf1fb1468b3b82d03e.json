@@ -1,0 +1,7 @@
+{
+  "id": "evidence.conflicts",
+  "topic": "evidence",
+  "prompt": "What conflicting names, dates, places or relationships remain unresolved?",
+  "criteria": "Record competing sources and the next discriminating record; do not silently choose convenient values.",
+  "scope": "identity"
+}

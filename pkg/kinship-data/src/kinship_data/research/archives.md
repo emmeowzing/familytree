@@ -18,9 +18,20 @@ No paid subscription, purchase or outreach was used for this pass.
 | Chronicling America | Selected U.S. newspaper pages through 1963 | Initial 20-second Clark Allis request timed out. A full-text page request with a 55-second limit returned 16 leads; their identities remain unreviewed. The script checks the archive's effective query before retaining results. |
 | U.S. Newspaper Directory | Title/holding discovery from 1690 onward | Use to find surviving titles for earlier New York/Massachusetts localities; a directory record is not full-text access. |
 | Fulton History | New York and other historical newspapers | Public-index Misso search returned no verified family newspaper page. Direct collection search remains pending. |
+| NARA AAD Army enlistment records | Army enlistments, approximately 1938-1946; incomplete coverage | Native Firefox successfully searched `DOYLE EARL` (8 results), `DOYLE EARLE` (0), and `DOYLE` with birth year 26 and New York residence code 23 (9). No secure Earl match. Two individual records were inspected; see S101 and the search receipts. Earlier web-reader failures remain surface-specific. |
 | Funeral-home websites | Modern subject-specific obituaries | Seven matched personal obituary/death-notice citations are retained; other family mentions remain collateral evidence. The additional Otto Misso obituary is a scanned Journal-Register page. |
 
 ### Access observations and recovery
+
+NARA's [Army enlistment search](https://aad.archives.gov/aad/fielded-search.jsp?dt=893&tf=F&cat=all)
+opened in native Firefox after the web reader failed on the AAD root, category,
+series and help-document routes. The integrated browser host was unavailable;
+that did not prevent native Firefox access. Use the **NAME** field, match birth
+year and residence, and inspect the returned individual record. The later
+three-query review found no secure match for Earl Doyle. NARA's
+[file guide](https://www.archives.gov/files/research/military/ww2/army-serial-number-merged-file.pdf)
+distinguishes enlistment information from a full service record; unit and posting
+questions may require other records.
 
 The direct NYS request returned HTTP 403 with a JavaScript/cookie challenge.
 The integrated browser host was unavailable, but native Firefox opened the
