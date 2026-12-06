@@ -30,6 +30,10 @@ The ancestry view follows the recorded ancestral line with approved name-only cu
 
 ## Life and work
 
+[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
+
+The [work and service study](studies/work-and-service/README.md) records civilian work for 28 people and affirmative military-service evidence for 10. Its pie counts each supported person-category pair once, allowing several careers per person. It lists every retained service observation, including candidates, and keeps missing work histories visible.
+
 | Relative | Work and contributions supported by retained evidence |
 | --- | --- |
 | Roger L. Misso | Eastman Kodak employee, Marine Corps service in 1959-1963, parish usher and former Knights of Columbus Grand Knight. |
@@ -41,10 +45,15 @@ The ancestry view follows the recorded ancestral line with approved name-only cu
 | Wesley Fillmore Barry | Farmer and later mechanic; official Civil War records identify the 8th New York Artillery and later 10th Infantry. Conflicting record details are preserved. |
 | Walter M. Lewis | Farmer; private in the 1st New York Artillery, Battery K then H, September 1864 to May 1865. |
 | Earl James Doyle | U.S. Army PFC in World War II, recorded in a VA-derived burial listing. Guarding German POWs near New York City remains family-reported. |
+| John Francis Panek | Two years in the Army, thirty years at Kodak, and development of Panek Farms, reported in his obituary. |
+| Otto Misso and Joseph Piazza Sr. | Otto's obituary reports World War II service and Harrison Radiator employment. Joseph's spouse's obituary identifies him as a veteran; branch and unit remain unknown. |
+| Abijah Lewis, Arthur and Ivan Barry, John M. Doyle, David G. Pratt | Carpentry in retained census and obituary evidence. |
 
 The [work, contributions and service review](pkg/kinship-data/src/kinship_data/research/work-and-service.md) provides sources, additional people and open employment, company, property and military questions. An occupation does not establish business ownership, and a draft record alone would not establish service.
 
 The [military review of all 54 ancestor identities](pkg/kinship-data/src/kinship_data/research/military-review.md) distinguishes affirmative evidence, provisional matches, bounded searches and name-only restrictions.
+
+[Service assignments](pkg/kinship-data/src/kinship_data/research/service-assignments.md) separate individual records from unit history. [International research](pkg/kinship-data/src/kinship_data/research/international-records.md) records the actual searches and remaining origin questions. The [official repository catalog](pkg/kinship-data/src/kinship_data/research/repositories.md) routes every mapped place and lists business registries for all 50 states, Canada and the referenced European countries.
 
 [One merged event history](studies/event-history/README.md) traces every recorded life along a single tall, annotated timeline, from the latest dated observation back to the earliest. [Open the full SVG](studies/event-history/family-event-history.svg).
 
@@ -62,7 +71,7 @@ The complete network plot and GraphML include these relationships. The historica
 
 ## Data contracts
 
-Typed attrs records and strict cattrs conversion define every person, research profile, life record and relationship. Thirteen JSON schemas are generated from those declarations. Validation checks identity coverage, source references and relationship endpoints while keeping household layout separate from genealogical claims.
+Typed attrs records and strict cattrs conversion define every person, research profile, life record, relationship, work observation and repository route. Fifteen JSON schemas are generated from those declarations. Validation checks identity coverage, source references and relationship endpoints while keeping household layout separate from genealogical claims.
 
 ```sh
 poetry run kinship --root . contracts check

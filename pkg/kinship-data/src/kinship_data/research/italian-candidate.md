@@ -48,6 +48,10 @@ the dotted line is a research question and is excluded from ancestry counts.
 
 ## Breadcrumb endpoint
 
+The later [Popoli register review](international-records.md#italy-popoli-and-the-separate-lettomanoppello-candidate)
+tests the different municipality and date reported by S100. Its bounded index
+search did not establish a match or resolve this child's U.S. identity.
+
 Medina Antina -> Italian name-index candidate -> original birth act -> named
 parents. The current endpoint is **identity unresolved**, not exhausted research.
 The next decisive check is a U.S. record naming Lettomanoppello, the December 29

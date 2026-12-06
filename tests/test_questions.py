@@ -25,6 +25,7 @@ from kinship.storage.serialization import CONVERTER
 from kinship_questions.cli.main import main
 from kinship_questions.domain.models import Evidence, Question, Record, Response
 from kinship_questions.exceptions import QuestionError
+from kinship_questions.storage.catalog import CATALOG_DIRECTORY, CATALOG_RESOURCE, read_catalog, source_catalog_path
 from kinship_questions.storage.journal import atomic_write, read_journal
 from kinship_questions.workflow.context import digest, evidence_digest, traversal
 from kinship_questions.workflow.mutations import put_questions, record_responses, synchronize
@@ -48,9 +49,36 @@ def questionnaire(archive: Path) -> Path:
     Returns:
         Path: Editable questionnaire with six pending pairs.
     """
-    write_json(archive / "research/questions/catalog.json", CONVERTER.unstructure(QUESTIONS))
+    package = archive / CATALOG_DIRECTORY
+    package.mkdir(parents=True)
+    (package / "pyproject.toml").write_text('[project]\nname = "kinship-questions"\n', encoding="utf-8")
+    write_json(package / CATALOG_RESOURCE, CONVERTER.unstructure(QUESTIONS))
     synchronize(archive)
     return archive
+
+
+def test_work_evidence_changes_only_its_subject_context(questionnaire: Path) -> None:
+    """
+    Reopen a subject's responses when reviewed occupational evidence changes.
+
+    Args:
+        questionnaire (Path): Synthetic archive with three independent identities.
+
+    Returns:
+        None: Verifies subject filtering, context freshness and retained evidence.
+    """
+    path = questionnaire / "research/work.json"
+    initial = load_state(questionnaire)
+    row = {"id": "work-a", "person_id": "parent-a", "role": "Carpenter"}
+    write_json(path, [row])
+    before = load_state(questionnaire)
+    write_json(path, [{**row, "role": "Cabinet maker"}])
+    after = load_state(questionnaire)
+    assert before.context.people["parent-a"].digest != after.context.people["parent-a"].digest
+    assert before.context.people["parent-b"].digest == after.context.people["parent-b"].digest
+    assert before.context.people["child"].digest == after.context.people["child"].digest
+    assert initial.context.people["parent-b"].digest == before.context.people["parent-b"].digest
+    assert initial.context.people["child"].digest == before.context.people["child"].digest
 
 
 def answer(root: Path, person: str = "child", question: str = "identity.test") -> Response:
@@ -448,10 +476,10 @@ def test_seed_imports_supported_fields_without_filling_history(archive: Path) ->
     """
     assert seed_retained(archive) == 6
     state = load_state(archive)
-    assert len(state.questions) == 65
+    assert len(state.questions) == len(read_catalog(archive))
     assert state.latest[("child", "identity.names")].response.status == "answered"
     assert state.latest[("child", "military.service")].response.status == "pending"
-    assert state.progress().remaining == 189
+    assert state.progress().remaining == 3 * len(state.questions) - 6
     assert seed_retained(archive) == 0
 
 
@@ -465,10 +493,54 @@ def test_catalog_removal_is_rejected_and_schemas_are_current(questionnaire: Path
     Returns:
         None: Asserts no silent obligation deletion and schema freshness.
     """
-    write_json(questionnaire / "research/questions/catalog.json", CONVERTER.unstructure(QUESTIONS[:1]))
+    write_json(source_catalog_path(questionnaire), CONVERTER.unstructure(QUESTIONS[:1]))
     with pytest.raises(QuestionError, match="cannot be silently removed"):
         load_state(questionnaire)
     for name, annotation in (("catalog", tuple[Question, ...]), ("responses", tuple[Response, ...]), ("record", Record)):
         expected = schema_for(annotation)
         retained = json.loads(files("kinship_questions").joinpath(f"schemas/{name}.schema.json").read_text())
         assert retained == expected
+
+
+def test_catalog_has_one_owner_and_preserves_archive_history(questionnaire: Path, archive: Path) -> None:
+    """
+    Keep active definitions in the question package and snapshots with responses.
+
+    Args:
+        questionnaire (Path): Initialized synthetic archive and source package.
+        archive (Path): The same selected fixture root.
+
+    Returns:
+        None: Verifies exclusive writes and explicit rejection of obsolete overrides.
+    """
+    owner = source_catalog_path(questionnaire)
+    history = (questionnaire / "research/questions/progress.jsonl").read_bytes()
+    assert not (questionnaire / "research/questions/catalog.json").exists()
+    assert synchronize(questionnaire).total == 6
+    assert (questionnaire / "research/questions/progress.jsonl").read_bytes() == history
+    revised = evolve(QUESTIONS[0], criteria="Review the separately named witness.")
+    assert put_questions(questionnaire, (revised,)) == 1
+    assert Codec(tuple[Question, ...]).read(owner)[0] == revised
+    assert len(tuple((archive / "research/questions/definitions").glob("*.json"))) == 3
+    assert not (questionnaire / "research/questions/catalog.json").exists()
+    write_json(questionnaire / "research/questions/catalog.json", CONVERTER.unstructure(QUESTIONS))
+    with pytest.raises(QuestionError, match="Obsolete archive catalog"):
+        load_state(questionnaire)
+
+
+def test_installed_archive_reads_package_without_mutating_it(archive: Path) -> None:
+    """
+    Allow standalone research while requiring source ownership for catalog edits.
+
+    Args:
+        archive (Path): Flat archive without a source question package.
+
+    Returns:
+        None: Verifies package fallback, no active copy and a write diagnostic.
+    """
+    packaged = files("kinship_questions").joinpath("catalog.json").read_bytes()
+    synchronize(archive)
+    assert not (archive / "research/questions/catalog.json").exists()
+    with pytest.raises(QuestionError, match="source checkout"):
+        put_questions(archive, (QUESTIONS[0],))
+    assert files("kinship_questions").joinpath("catalog.json").read_bytes() == packaged

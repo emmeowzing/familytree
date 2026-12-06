@@ -1,0 +1,69 @@
+{
+  "$defs": {
+    "WorkRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "civilian",
+            "military",
+            "civic"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "organization": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "supported",
+            "candidate",
+            "family-reported"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "person_id",
+        "kind",
+        "category",
+        "role",
+        "date",
+        "organization",
+        "sources",
+        "status",
+        "note"
+      ],
+      "title": "WorkRecord",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "items": {
+    "$ref": "#/$defs/WorkRecord"
+  },
+  "type": "array"
+}

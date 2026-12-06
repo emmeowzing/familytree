@@ -1,0 +1,7 @@
+{
+  "id": "research.local-repositories",
+  "topic": "research",
+  "prompt": "Which national, regional, county, municipal, parish, diocesan and specialist archives hold this person's local records?",
+  "criteria": "Start with official finding aids and follow the actual custody of the relevant record series. Include historical jurisdictions and transferred collections. Record direct catalog/search URLs, identifiers, date coverage and observed access rather than a generic country homepage alone. Do not create accounts, incur fees or contact repositories without separate authorization.",
+  "scope": "historical"
+}

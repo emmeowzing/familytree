@@ -206,7 +206,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S02](https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S100](https://orleans.nygenweb.net/cemeteries/stmarysm.htm), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S02](https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S100](https://orleans.nygenweb.net/cemeteries/stmarysm.htm), [S103](https://antenati.cultura.gov.it/ark:/12657/an_ua19206484/5dRRvYG), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Celeste M. Misso Rossi](people.md#person-celeste): ancestry layout; documented. No registered source ID on this statement.
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Otto Misso](people.md#person-otto): ancestry layout; documented. No registered source ID on this statement.
@@ -452,7 +452,7 @@ Identity evidence: unresolved. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/blissett-talbot/README.md)
 
-Sources: [S73](https://orleans.nygenweb.net/census/ca1892b.htm), [S74](https://orleans.nygenweb.net/census/ca1900b.htm), [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT).
+Sources: [S113](https://www.freebmd2.org.uk/6b14bd90d3c965673a77ab50/entry-information/10055332/charles-blissett-birth-middlesex-to-mar1965-holborn-v2-p151?record_hash=hg4krZdS6Duokum5E8thRg), [S73](https://orleans.nygenweb.net/census/ca1892b.htm), [S74](https://orleans.nygenweb.net/census/ca1900b.htm), [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT).
 
 - [Charles C. Blissett, 1913, transcribed notice](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT): matched; Carlton burial and dates agree; the link to Harriet remains provisional.
 
@@ -468,7 +468,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher/README.md)
 
-Sources: [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
+Sources: [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149), [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
 - [Charles Dayworker](people.md#person-charles-dayworker) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): parent-child; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 - [Charles Dayworker](people.md#person-charles-dayworker) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): reported father; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm).
@@ -618,7 +618,7 @@ Identity evidence: unresolved. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/daniel-ganson-aber/README.md)
 
-Sources: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3).
+Sources: [S105](https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-k-1st-artillery-regiment-light), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3).
 
 - [Lorenzo C. Aber](people.md#person-lorenzo-aber) -> [Daniel Ganson Aber *](people.md#person-daniel-ganson-aber): parent-child; unresolved. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
 - [Lydia Ann Aber](people.md#person-lydia-ann-aber) -> [Daniel Ganson Aber *](people.md#person-daniel-ganson-aber): parent-child; unresolved. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
@@ -735,7 +735,7 @@ Identity evidence: documented. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/README.md)
 
-Sources: [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg), [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm), [S101](https://aad.archives.gov/aad/fielded-search.jsp?dt=893&tf=F&cat=all), [S14](https://catalog.archives.gov/id/133758767), [S93](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/work-and-service.md#earl-doyles-record-and-family-recollection).
+Sources: [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg), [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm), [S101](https://aad.archives.gov/aad/fielded-search.jsp?dt=893&tf=F&cat=all), [S109](https://www.archives.gov/st-louis/military-personnel-archival), [S110](https://www.archives.gov/research/guide-fed-records/groups/389.html), [S14](https://catalog.archives.gov/id/133758767), [S93](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/work-and-service.md#earl-doyles-record-and-family-recollection).
 
 - [Earl James Doyle](people.md#person-earl-james-doyle) -> [Janet Barry Doyle Wooldridge](people.md#person-janet-barry): spouse; documented. [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge).
 - [John Martin Doyle](people.md#person-john-m-doyle) / [Frances Ellen Pratt](people.md#person-frances-e-doyle) -> [Earl James Doyle](people.md#person-earl-james-doyle): ancestry layout; documented. No registered source ID on this statement.
@@ -835,7 +835,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/README.md)
 
-Sources: [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
+Sources: [S111](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19826944&ecopy=e008188519), [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
 - [Charles Dayworker](people.md#person-charles-dayworker) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): parent-child; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 - [Hannah Fisher](people.md#person-hannah-fisher) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): parent-child; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
@@ -1051,7 +1051,7 @@ Identity evidence: unresolved. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/george-n-aber/README.md)
 
-Sources: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
+Sources: [S104](https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
 
 - [Lorenzo C. Aber](people.md#person-lorenzo-aber) -> [George N. Aber *](people.md#person-george-n-aber): parent-child; unresolved. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
 - [Lydia Ann Aber](people.md#person-lydia-ann-aber) -> [George N. Aber *](people.md#person-george-n-aber): parent-child; unresolved. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
@@ -1138,7 +1138,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher/README.md)
 
-Sources: [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
+Sources: [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149), [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
 - [Hannah Fisher](people.md#person-hannah-fisher) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): parent-child; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 - [Hannah Fisher](people.md#person-hannah-fisher) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): reported mother; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm).
@@ -1876,7 +1876,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook/README.md)
 
-Sources: [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
+Sources: [S102](https://apps.dos.ny.gov/publicInquiry/), [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
 - [John Philip Fackler Jr.](people.md#person-jonathan-jr) -> [John Edward Fackler](people.md#person-john-fackler): parent-child; transcription-supported. [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 - [John Philip Fackler Sr.](people.md#person-jonathan-sr) -> [John Philip Fackler Jr.](people.md#person-jonathan-jr): reported father; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm).
@@ -1898,7 +1898,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/README.md)
 
-Sources: [S47](https://orleans.nygenweb.net/census/al1892f.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
+Sources: [S102](https://apps.dos.ny.gov/publicInquiry/), [S47](https://orleans.nygenweb.net/census/al1892f.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
 - [John Philip Fackler Sr.](people.md#person-jonathan-sr) -> [John Philip Fackler Jr.](people.md#person-jonathan-jr): reported father; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm).
 - [John Philip Fackler Sr.](people.md#person-jonathan-sr) -> [Leonard Fackler](people.md#person-leonard): reported father; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm).
@@ -2133,7 +2133,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/leonard-fackler-and-elizabeth-dayworker/README.md)
 
-Sources: [S30](https://www.libraryweb.org/~digitized/miscdir/Directory_of_Orleans_County_1903.pdf#page=37), [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S47](https://orleans.nygenweb.net/census/al1892f.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm), [S59](https://www.nyshistoricnewspapers.org/?a=d&d=orl19000704-01.1.3).
+Sources: [S102](https://apps.dos.ny.gov/publicInquiry/), [S30](https://www.libraryweb.org/~digitized/miscdir/Directory_of_Orleans_County_1903.pdf#page=37), [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S47](https://orleans.nygenweb.net/census/al1892f.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm), [S59](https://www.nyshistoricnewspapers.org/?a=d&d=orl19000704-01.1.3).
 
 - [John Philip Fackler Sr.](people.md#person-jonathan-sr) -> [Leonard Fackler](people.md#person-leonard): reported father; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm).
 - [Elizabeth Spies](people.md#person-elizabeth-older) -> [Leonard Fackler](people.md#person-leonard): reported mother; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm).
@@ -2807,7 +2807,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso), [S108](https://www.archives.gov/research/military/marine-corps/muster-rolls), [S109](https://www.archives.gov/st-louis/military-personnel-archival), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [Roger L. Misso obituary](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso): matched; Name, Medina birth, spouse Phyllis and sibling cluster agree.
 
@@ -3270,7 +3270,7 @@ Identity evidence: transcription-supported. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/lewis-hile/README.md)
 
-Sources: [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm), [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS), [S71](https://orleans.nygenweb.net/census/ya1915l.htm), [S77](https://orleans.nygenweb.net/census/ya1900l.htm), [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249).
+Sources: [S105](https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-k-1st-artillery-regiment-light), [S106](https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-h-1st-artillery-regiment-light), [S66](https://orleans.nygenweb.net/cemeteries/lynhl.htm), [S67](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS), [S71](https://orleans.nygenweb.net/census/ya1915l.htm), [S77](https://orleans.nygenweb.net/census/ya1900l.htm), [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249).
 
 - [Walter M. Lewis, 1927, transcribed notice](https://orleans.nygenweb.net/obits/obitl.htm#LEWIS): matched; Age, date and Lynhaven burial match the cemetery; the notice itself does not name his children.
 
@@ -3288,7 +3288,7 @@ Identity evidence: unresolved. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/aber-household/wesley-alpheus-aber/README.md)
 
-Sources: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3).
+Sources: [S107](https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-e-1st-artillery-regiment-light), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3).
 
 - [Lorenzo C. Aber](people.md#person-lorenzo-aber) -> [Wesley Alpheus Aber *](people.md#person-wesley-alpheus-aber): parent-child; unresolved. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
 - [Lydia Ann Aber](people.md#person-lydia-ann-aber) -> [Wesley Alpheus Aber *](people.md#person-wesley-alpheus-aber): parent-child; unresolved. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S82](https://ancestors.familysearch.org/en/K85K-ZK5).
@@ -3301,7 +3301,7 @@ Identity evidence: transcription-supported. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/README.md)
 
-Sources: [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm), [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21).
+Sources: [S104](https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment), [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm), [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21).
 
 - [Wesley F. Barry](people.md#person-wesley-barry) -> [James Arthur Barry](people.md#person-arthur-barry): parent-child; transcription-supported. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm).
 - [James Barry](people.md#person-james-barry-1799) -> [Wesley F. Barry](people.md#person-wesley-barry): parent-child; transcription-supported. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm).

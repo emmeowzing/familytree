@@ -20,7 +20,7 @@ from kinship_questions.workflow.context import Context, digest, evidence_digest,
 if TYPE_CHECKING:
     pass
 
-from kinship_questions.storage.catalog import validate_catalog
+from kinship_questions.storage.catalog import read_catalog
 from kinship_questions.workflow.validation import validate_response
 
 __all__ = ["Key", "State", "load_state"]
@@ -110,11 +110,7 @@ def load_state(root: Path) -> State:
         QuestionError: Initialization is missing, catalog obligations were removed or current records are invalid.
     """
     context = load_context(root)
-    path = context.root / "research/questions/catalog.json"
-    if not path.exists():
-        raise QuestionError("Questionnaire is not initialized; run sync with an explicit --root")
-    questions = Codec(tuple[Question, ...]).read(path)
-    validate_catalog(questions)
+    questions = read_catalog(context.root)
     by_id = {question.id: question for question in questions}
     history = read_journal(context.root)
     if any(record.response.question_id not in by_id for record in history):

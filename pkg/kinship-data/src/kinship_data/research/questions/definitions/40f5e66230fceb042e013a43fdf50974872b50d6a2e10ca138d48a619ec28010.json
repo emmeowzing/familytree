@@ -1,0 +1,7 @@
+{
+  "id": "research.record-inventory",
+  "topic": "research",
+  "prompt": "Which potentially relevant public-record series exist for every evidenced jurisdiction and period of this person's life?",
+  "criteria": "Review civil and parish registers, censuses and household registers, land and tax, probate and notarial, court and prison, business and occupational, school, hospital and medical, poor-relief and institutional, military, consular, migration, newspapers and personal papers. Record repositories, series, coverage dates, languages and access limits. Separate unsearched, searched without match, unavailable, restricted and genuinely inapplicable categories; a catalog entry is not a person-level search.",
+  "scope": "historical"
+}

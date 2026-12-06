@@ -4,12 +4,14 @@ Compile complete household panels without inferring joint parentage.
 
 from __future__ import annotations
 
+from collections.abc import Sequence
+
 from attrs import frozen
 
 from kinship.domain.types import EvidenceStatus
 from kinship.graph.topology import Topology
 
-__all__ = ["HouseholdChild", "HouseholdPanel", "household_panels"]
+__all__ = ["HouseholdChild", "HouseholdPanel", "HouseholdContinuation", "household_panels", "household_continuations"]
 
 PARENT_KINDS = frozenset(
     {"parent-child", "biological-parent-child", "adoptive-parent-child", "foster-parent-child", "step-parent-stepchild", "guardian-ward"}
@@ -52,6 +54,51 @@ class HouseholdPanel:
     members: tuple[str, ...]
     children: tuple[HouseholdChild, ...]
     branch: str
+
+
+@frozen
+class HouseholdContinuation:
+    """
+    Connect a recorded child claim to another panel containing that same person.
+
+    Attributes:
+        ancestor_panel (str): Panel owning the original child or care claim.
+        descendant_panel (str): Panel containing the child as a named member.
+        child (HouseholdChild): Original evidence and wording, without a new parent claim.
+    """
+
+    ancestor_panel: str
+    descendant_panel: str
+    child: HouseholdChild
+
+
+def household_continuations(panels: Sequence[HouseholdPanel]) -> tuple[HouseholdContinuation, ...]:
+    """
+    Link household generations through exact person IDs while preserving every claim.
+
+    Args:
+        panels (Sequence[HouseholdPanel]): Complete independently owned panels, unchanged.
+
+    Returns:
+        tuple[HouseholdContinuation, ...]: Stable links, including qualified or repeated claims.
+
+    Self-panel links are omitted because the original claim remains inside its
+    panel. Longer cycles are retained for explicit renderer diagnostics.
+    """
+    memberships: dict[str, list[str]] = {}
+    for panel in panels:
+        for member in panel.members:
+            memberships.setdefault(member, []).append(panel.id)
+
+    # Membership supplies a navigation destination, never a new genealogical
+    # relationship between every member of the connected panels.
+    return tuple(
+        HouseholdContinuation(panel.id, destination, child)
+        for panel in panels
+        for child in panel.children
+        for destination in sorted(memberships.get(child.person_id, []))
+        if destination != panel.id
+    )
 
 
 def household_panels(topology: Topology) -> tuple[HouseholdPanel, ...]:

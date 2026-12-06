@@ -2,8 +2,9 @@
 
 `pkg/kinship-questions` applies one catalog to every independent identity in the
 family graph, including disconnected candidates and people in shared households.
-Its initial catalog has 65 questions covering the research topics already present
-in this archive. The catalog is extensible; it cannot enumerate every conceivable
+Its current catalog has 78 questions, including official business registries,
+international jurisdictions, historical medical records and military assignments.
+The catalog is extensible; it cannot enumerate every conceivable
 historical question. Add a newly requested question once and it becomes an
 obligation for every person.
 
@@ -142,8 +143,25 @@ fingerprints bind source-register rows, not the live contents of remote websites
 JSON Pointers bind the selected retained record; a whole-file reference binds all
 its bytes. Existing sources are never fetched by inspection or validation.
 
-The data package owns `research/questions/catalog.json` and the append-only
-revision history in `research/questions/progress.jsonl`. Writes use an advisory
+The question package exclusively owns the active definitions in
+`pkg/kinship-questions/src/kinship_questions/catalog.json`. Source-checkout reads
+use that owner; installed archives read the catalog shipped in `kinship-questions`.
+`sync` never copies the active catalog into the data package. `catalog put`
+requires an existing source checkout and updates the question package under its
+own writer lock. Installed users upgrade the question package to receive new
+definitions, then run `sync` against their editable archive.
+
+The data package owns the append-only revision history in
+`research/questions/progress.jsonl` and content-addressed historical question
+snapshots under `research/questions/definitions/`. These snapshots explain exactly
+what an earlier answer addressed; they are not an independently editable active
+catalog. The former duplicate was byte-backed-up locally, compared with the
+question-package definitions and removed without changing responses. A remaining
+legacy active catalog produces an explicit reconciliation error instead of
+silently overriding the package. Preserve and compare its definitions before
+removing it; reconcile differences through `catalog put` in the source checkout.
+
+Writes use an advisory
 POSIX lock, a synced temporary file and atomic replacement. A failed write leaves
 the previous complete journal available; a corrupt journal is an explicit error,
 never silently truncated. The lock lives in ignored `.cache/questions/` and is

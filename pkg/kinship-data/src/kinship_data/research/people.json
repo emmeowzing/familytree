@@ -315,11 +315,13 @@
       "S04",
       "S13",
       "S53",
-      "S100"
+      "S100",
+      "S103"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Continue Popoli 1900 December birth acts, supplements and adjacent-year/variant checks; the bounded annual-index review found no secure match. Retain the separate Lettomanoppello candidate until a U.S. bridge is found.",
       "Search original Popoli civil birth records around December 12, 1900 and compare parents with a U.S. marriage or naturalization record. Popoli is a cemetery-compiler lead, not an established municipality.",
       "Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md.",
       "Search Medina papers May 8-22, 1953, using maiden and married names."
@@ -720,7 +722,8 @@
       "S73",
       "S74",
       "S75",
-      "S76"
+      "S76",
+      "S113"
     ],
     "obituary_status": "matched",
     "obituaries": [
@@ -733,6 +736,7 @@
       }
     ],
     "next_steps": [
+      "Seek the Holborn 1846 birth certificate or original baptism and compare parents; registration quarter alone cannot establish identity.",
       "Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
     ],
     "breadcrumb": "English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list."
@@ -750,11 +754,13 @@
     "summary": "Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked.",
     "sources": [
       "S33",
-      "S52"
+      "S52",
+      "S112"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Compare Pelham 1881 Charles/Johanah/Anna with the marriage parents and other census years; the candidate surname and family identity remain unresolved.",
       "Find Charles, Hannah and Elizabeth together in Canadian census or church records."
     ]
   },
@@ -981,11 +987,13 @@
     "summary": "Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional.",
     "sources": [
       "S80",
-      "S81"
+      "S81",
+      "S105"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Compare individual muster/discharge records with Battery K Washington-defense context; preserve conflicting birth/discharge details and unproved kinship.",
       "Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching."
     ],
     "breadcrumb": "Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional. Next: Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching."
@@ -1167,11 +1175,14 @@
       "S07",
       "S14",
       "S93",
-      "S101"
+      "S101",
+      "S109",
+      "S110"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Obtain discharge/unit information before selecting POW guard-company orders or camp records in RG 389. No camp or guard posting is yet independently matched.",
       "Find an original discharge document or securely matched personnel record to identify Earl's unit and assignment. The completed AAD Earl/Earle and New York 1926 searches yielded no secure match; do not assign the Texas Earl or Niagara James E. record without a family bridge.",
       "Search Albion/Medina papers November 24-December 8, 1999; compare military service and burial records."
     ],
@@ -1338,11 +1349,13 @@
     "sources": [
       "S33",
       "S49",
-      "S52"
+      "S52",
+      "S111"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Compare the 1881 Louth candidate with the 1884 marriage original and 1871/1891 census; no parental or cross-border bridge is established.",
       "Identify the family in Canadian census and church records; the Ontario directory namesake remains unmerged."
     ],
     "breadcrumb": "Canadian-born wife of Leonard and daughter of Charles Dayworker and Hannah Fisher in marriage/cemetery transcriptions. Her birth year differs between 1861 and the 1900 census's March 1862; death is reported April 12, 1928. Lifetime review: Cemetery/marriage-derived 1861 conflicts with March 1862 in the 1900 census transcription; death reported April 12, 1928. Next: Identify the family in Canadian census and church records; the Ontario directory namesake remains unmerged."
@@ -1657,11 +1670,13 @@
     "summary": "Original 1867 report: Yates-born farmer, September 10, 1842; son of Lorenzo and Lydia Ann Covert; 8th Artillery, Company A. His identification as Jeanette's brother remains provisional. The compiled Bath death and Rochester household are leads.",
     "sources": [
       "S80",
-      "S82"
+      "S82",
+      "S104"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Obtain hospital, pension and return-to-duty evidence after Cold Harbor; unit history is context and the Jeanette sibling bridge remains unproved.",
       "Read the 8th Artillery roster, Bath soldiers' home register and July 1915 death record; inspect the 1905 Rochester household before adding Mary Jane Baker or their proposed children."
     ],
     "breadcrumb": "Original military identity established; family bridge to Jeanette and later household unresolved. Next: childhood census and Bath register."
@@ -1782,11 +1797,13 @@
     "summary": "Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified.",
     "sources": [
       "S33",
-      "S52"
+      "S52",
+      "S112"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Test whether the Pelham Johanah is Hannah Fisher through marriage/church evidence; preserve the candidate and do not merge from a similar given name.",
       "Find the Canadian family household and the Charles-Hannah marriage."
     ]
   },
@@ -2910,11 +2927,13 @@
       "S32",
       "S48",
       "S50",
-      "S52"
+      "S52",
+      "S102"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Identify which John appears in J. & L. Fackler through historical partnership/DBA or ownership records; a modern company search is insufficient.",
       "Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict."
     ],
     "breadcrumb": "John Philip, also Jonathan Phillip, married Mary Cook in Shelby in 1903 and farmed in 1915/1930. Census/compiler birth near 1858 conflicts with the 1862 marriage/cemetery dates. John Philip Sr. and Elizabeth are named parents. Lifetime review: Census/compiler birth near 1858 differs from 1862 in marriage/cemetery records. Retained as a conflicting envelope, not a selected exact year. Next: Verify the 1903 Shelby marriage original and 1880/1900/1920 census originals before resolving the birth conflict."
@@ -2935,11 +2954,13 @@
     "sources": [
       "S47",
       "S49",
-      "S52"
+      "S52",
+      "S102"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Check historical inactive NY corporation files and Orleans County partnership/DBA records for J. & L. Fackler; the modern statewide Fackler search did not identify the historical firm.",
       "Match the Mary Elizabeth passenger arriving March 31, 1854 in an original manifest.",
       "Find a naturalization, marriage, church or death record naming a German municipality."
     ]
@@ -3298,11 +3319,13 @@
       "S47",
       "S49",
       "S52",
-      "S59"
+      "S59",
+      "S102"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Inspect Orleans County historical business certificates and NY inactive files for the cigar-business lead; ownership remains unresolved.",
       "Read the 1941 Lockport obituary and Royalton census originals; inspect deeds and business notices.",
       "Trace the mortgage sale reported July 4, 1900: Albert Sanderson 60-acre Barre farm, purchasers Leonard and John Fackler; resolve which John and locate the deed."
     ],
@@ -4298,7 +4321,9 @@
     "sources": [
       "S01",
       "S03",
-      "S13"
+      "S13",
+      "S108",
+      "S109"
     ],
     "obituary_status": "matched",
     "obituaries": [
@@ -4311,6 +4336,7 @@
       }
     ],
     "next_steps": [
+      "Find a separation document or personnel-file unit, rank and service number; then select 1959-1963 Marine muster microfilm by unit/month. Online name-searchable rolls end in 1958.",
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
   },
@@ -5005,7 +5031,9 @@
       "S71",
       "S77",
       "S90",
-      "S92"
+      "S92",
+      "S105",
+      "S106"
     ],
     "obituary_status": "matched",
     "obituaries": [
@@ -5018,6 +5046,7 @@
       }
     ],
     "next_steps": [
+      "Establish the transfer date from Battery K to H through individual muster or transfer records before assigning Washington/Petersburg stations.",
       "Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement.",
       "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
     ],
@@ -5039,11 +5068,13 @@
     "summary": "S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. Lifetime review: Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional.",
     "sources": [
       "S80",
-      "S81"
+      "S81",
+      "S107"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Obtain individual rolls for the Battery E Petersburg period; the unit histories themselves disagree on June 6/16 muster-out.",
       "Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry."
     ],
     "breadcrumb": "S80 names Lorenzo and Lydia Ann Covert as parents and describes a Yates cigar maker born December 22, 1846. S81 confirms Battery E, 1st Artillery enlistment at Rochester September 2, 1864, but gives age 18. Proposed brother of Jeanette; distinct from Wesley Barry. Lifetime review: Official S80 gives December 22, 1846; S81 age 18 in September 1864 implies 1845-1846. The relationship to Jeanette remains provisional. Next: Compare the original muster roll, Yates childhood household and postwar census; search Aber and the roster's Abner cross-reference without merging Wesley Barry."
@@ -5065,11 +5096,13 @@
       "S65",
       "S72",
       "S89",
-      "S91"
+      "S91",
+      "S104"
     ],
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
+      "Compare company muster rolls and original transfer orders with the unit chronology in research/service-assignments.md; personal presence and June 5/7 transfer disagreement remain open.",
       "Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."
     ],
     "breadcrumb": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. Next: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."

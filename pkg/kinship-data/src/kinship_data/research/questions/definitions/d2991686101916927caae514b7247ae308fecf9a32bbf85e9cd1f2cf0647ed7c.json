@@ -1,0 +1,7 @@
+{
+  "id": "work.registry-filings",
+  "topic": "work",
+  "prompt": "What original formation, amendment, annual-return, merger, dissolution or historical company filings survive?",
+  "criteria": "Check current and inactive registry coverage, historical card indexes, archive transfers and local copies for the business's actual dates. Record named roles, changes and filing locators without inferring share ownership. A current online no-match does not establish that an older business did not exist. Record unavailable or paid-only files as open routes.",
+  "scope": "historical"
+}

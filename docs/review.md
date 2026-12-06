@@ -10,12 +10,12 @@ work. It does not certify complete research, full standards compliance or hosted
   the spouse and unallocated grandchildren retain their stated scope.
 - Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- One hundred twenty-five tests pass, covering existing research boundaries plus generation
+- One hundred forty-one tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
   the questionnaire's evidence, history, scope and completion contracts.
-- Thirteen generated JSON schemas validate 265 identities, 234 relationship
+- Fifteen generated JSON schemas validate 265 identities, 234 relationship
   claims, 23 household connectors and 69 lineage links. Seven legacy claims lack
   citation IDs; this remains explicit. The complete directed GraphML retains
   all 349 source edges, including repeated claims and memberships.
@@ -31,6 +31,7 @@ work. It does not certify complete research, full standards compliance or hosted
   analysis, presentation, validation and CLI responsibility. Questionnaire
   models, persistence, workflow and command composition have separate owners.
 - Households, relationships and lifetimes each render on one complete plot.
+  The household hierarchy contains 193 panels and 87 recorded continuations.
   The relationship figure has 297 relationship or unlinked-person rows.
 - Forty-two lifetime records were reviewed and updated. The lifetime view now
   retains 74 people with both endpoints, 33 with partial dates, 27 undated and
@@ -39,10 +40,21 @@ work. It does not certify complete research, full standards compliance or hosted
   historical identities received bounded searches; official Barry and Lewis
   service records, Earl's burial listing and Roger's obituary remain distinct
   evidence classes. Earl's unit and POW-duty recollection remain unresolved.
-- The questionnaire retains 65 common questions for all 265 identities and
+- The questionnaire retains 78 common questions for all 265 identities and
   append-only progress. Integrity validation passes; the separate full research
   completion gate remains incomplete, including responses reopened by changed
   person-context fingerprints. No historical answer is inferred from that gate.
+- The question package exclusively owns the active catalog. The data package
+  retains response history and immutable earlier question definitions.
+- The repository catalog covers all 50 U.S. states, Canadian federal and all 13
+  subdivision registries, and referenced European countries. Its 101 sources and
+  44 locality routes distinguish discovery from actual person-level searches.
+- The work register retains 53 observations, with supported civilian work for
+  28 people and affirmative military-service evidence for ten. Candidate identities
+  and general unit itineraries are not promoted into personal work or postings.
+- Archive acquisition and scanning accept files through 5 GiB with bounded reads;
+  search JSON retains its smaller limit. Sparse-file and interrupted-write tests
+  exercise size enforcement without downloading a multi-gigabyte archive.
 - The world map covers 38 places, 243 observations and 13 explicit movements for
   93 historical identities. Coverage receipts classify every active person.
   Physical presence, property, document origin and candidate identity remain
@@ -53,7 +65,7 @@ work. It does not certify complete research, full standards compliance or hosted
   source checksums, local links and complete inventory checks passed. No new
   visual inspection or hosted CI pass is claimed.
 - Core modules pass strict mypy and documentation checks. All Python files pass
-  the configured Ruff lint and format checks. The fourteen repository hooks are
+  the configured Ruff lint and format checks. The sixteen repository hooks are
   run against the final candidate before publication.
 - All three local distributions build as wheels and source archives. New schemas and
   pinned geographic assets are included; tests and caches are excluded.
@@ -72,7 +84,7 @@ work. It does not certify complete research, full standards compliance or hosted
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
 All three local distributions were rebuilt as wheels and source archives. The installed
-wheels validate all 265 identities, 234 relationship claims and thirteen archive schemas
+wheels validate all 265 identities, 234 relationship claims and fifteen archive schemas
 outside the checkout, using the locked development environment's dependencies.
 Contents checks exclude tests and caches. Builds ran from each package directory;
 the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no

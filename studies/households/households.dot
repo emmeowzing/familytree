@@ -1,0 +1,864 @@
+digraph households {
+	nodesep=0.6 pack=48 packmode=array3 rankdir=BT ranksep=1.2 splines=spline
+	node [fontname="DejaVu Sans" fontsize=11 margin="0.22,0.18" shape=box]
+	edge [arrowsize=0.55 fontname="DejaVu Sans" fontsize=9]
+	"jillian-doyle" [label="Jillian Doyle
+
+No child or ward link recorded"]
+	"lindsey-doyle" [label="Lindsey Doyle
+
+No child or ward link recorded"]
+	"serena-doyle" [label="Serena Doyle
+
+No child or ward link recorded"]
+	"j-arthur-elson" [label="J. Arthur Elson
+
+No child or ward link recorded"]
+	"john-1903" [label="John Fackler (1903 directory)
+
+No child or ward link recorded"]
+	"john-p-1903" [label="John P. Fackler (1903 directory)
+
+No child or ward link recorded"]
+	"alan-miller" [label="Alan Miller
+
+No child or ward link recorded"]
+	"alan-panek" [label="Alan Panek
+
+No child or ward link recorded"]
+	"albert-panek-brother" [label="Albert Panek (John's brother)
+
+No child or ward link recorded"]
+	"albert-panek-sr" [label="Albert Panek (John's father)
+
+Recorded child / care links
+John Francis Panek"]
+	"alice-panek" [label="Alice Panek
+
+No child or ward link recorded"]
+	"amelia-misso" [label="Amelia Ruth Misso
+
+No child or ward link recorded"]
+	"andrew-jr-fackler-grandchild" [label="Andrew Jr. (James Fackler's grandson)
+
+No child or ward link recorded"]
+	"anna-richard-grandchild" [label="Anna (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	anna [label="Anna Bernice Misso Piazza
+
+Recorded child / care links
+Joseph Piazza Jr.
+Sandra Messina
+Stephen Piazza"]
+	"anna-panek-sister" [label="Anna Panek (John's sister)
+
+No child or ward link recorded"]
+	"anna-polak" [label="Anna Polak
+
+Recorded child / care links
+John Francis Panek"]
+	"augusta-lindke" [label="Augusta Lindke
+
+Recorded child / care links
+Mary A. Cook *"]
+	"barbara-shuler" [label="Barbara Ann Shuler
+
+Recorded child / care links
+James Panek
+Peter Panek
+Todd Panek"]
+	"bernard-allen" [label="Bernard (Allen family)
+
+No child or ward link recorded"]
+	"bethany-bentivegna" [label="Bethany Bentivegna
+
+No child or ward link recorded"]
+	"beverly-fackler" [label="Beverly (Fackler family)
+
+No child or ward link recorded"]
+	bonnie [label="Bonnie Fackler Stremich
+
+Recorded child / care links
+Jason Stremich
+Jennifer Ratajczak
+Scott Stremich"]
+	"bradley-klotzbach" [label="Bradley Klotzbach
+
+No child or ward link recorded"]
+	"carla-miller" [label="Carla (Miller family)
+
+No child or ward link recorded"]
+	"carson-gardner" [label="Carson James Gardner
+
+No child or ward link recorded"]
+	"cathleen-mastrodicasa" [label="Cathleen Mastrodicasa
+
+No child or ward link recorded"]
+	"charles-dayworker" [label="Charles Dayworker
+
+Recorded child / care links
+Elizabeth Dayworker *
+  (reported father)
+Elizabeth Dayworker *"]
+	"dayworker-household" [label="Charles Dayworker
+Hannah Fisher
+
+No child or ward link recorded"]
+	"charlie-bonnie-grandchild" [label="Charlie (Bonnie's grandchild)
+
+No child or ward link recorded"]
+	"christine-miller" [label="Christine (Miller family)
+
+No child or ward link recorded"]
+	"christopher-panek" [label="Christopher Panek
+
+No child or ward link recorded"]
+	"christy-misso" [label="Christy (Misso family)
+
+No child or ward link recorded"]
+	"clement-allis-household" [label="Clement Coy Allis
+Ida Pearl Mead
+
+Recorded child / care links
+Albert Allis
+Arlene Allis
+Edna Allis
+Erma Allis
+Gordon Allis
+Irvin Allis
+Morris Allis
+Pearl Allis
+Viola Allis"]
+	"collin-fackler-grandchild" [label="Collin (James Fackler's grandson)
+
+No child or ward link recorded"]
+	"colson-richard-grandchild" [label="Colson (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"cora-bonnie-grandchild" [label="Cora (Bonnie's grandchild)
+
+No child or ward link recorded"]
+	"cory-will" [label="Cory Will
+
+No child or ward link recorded"]
+	"diane-fackler" [label="Diane (Fackler family)
+
+No child or ward link recorded"]
+	"dorothy-allen" [label="Dorothy Allen
+
+No child or ward link recorded"]
+	"dudley-panek" [label="Dudley Panek
+
+No child or ward link recorded"]
+	"edward-fackler-later" [label="Edward Fackler
+
+No child or ward link recorded"]
+	"elijah-allis" [label="Elijah Allis
+
+Recorded child / care links
+Thomas W. Allis *
+  (possible parent of Thomas)"]
+	"elizabeth-jayne-klotzbach" [label="Elizabeth Jayne Klotzbach
+
+No child or ward link recorded"]
+	"elizabeth-older" [label="Elizabeth Spies
+
+Recorded child / care links
+John Philip Fackler Jr. *
+  (reported mother)
+Leonard Fackler *
+  (reported mother)"]
+	"ellie-panek" [label="Ellie Panek
+
+No child or ward link recorded"]
+	"emma-bonnie-grandchild" [label="Emma (Bonnie's grandchild)
+
+No child or ward link recorded"]
+	"erica-gardner" [label="Erica Gardner
+
+No child or ward link recorded"]
+	"ethan-stremich" [label="Ethan Stremich
+
+No child or ward link recorded"]
+	"eulalie-panek" [label="Eulalie Panek
+
+No child or ward link recorded"]
+	"florence-rodon" [label="Florence Rodon
+
+No child or ward link recorded"]
+	"frank-panek" [label="Frank Panek
+
+No child or ward link recorded"]
+	"gary-will" [label="Gary Will
+
+No child or ward link recorded"]
+	"gina-yaskivich" [label="Gina Yaskivich
+
+No child or ward link recorded"]
+	"grace-richard-grandchild" [label="Grace (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"grady-panek" [label="Grady Panek
+
+No child or ward link recorded"]
+	"guinevere-panek" [label="Guinevere (Panek family)
+
+No child or ward link recorded"]
+	"hannah-richard-grandchild" [label="Hannah (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"hannah-fisher" [label="Hannah Fisher
+
+Recorded child / care links
+Elizabeth Dayworker *
+  (reported mother)
+Elizabeth Dayworker *"]
+	"henry-bonnie-grandchild" [label="Henry (Bonnie's grandchild)
+
+No child or ward link recorded"]
+	"jack-coffey" [label="Jack (Coffey family)
+
+No child or ward link recorded"]
+	"jack-maines" [label="Jack (Maines family)
+
+No child or ward link recorded"]
+	"jackson-bonnie-grandchild" [label="Jackson (Bonnie's grandchild)
+
+No child or ward link recorded"]
+	"jackson-lathrop" [label="Jackson Lathrop
+
+No child or ward link recorded"]
+	"jaiden-richard-grandchild" [label="Jaiden (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"james-allis-household" [label="James C. Allis
+Sarah E. Wheeler
+
+Recorded child / care links
+Clark Allis
+E. J. Allis
+Oliver J. Allis
+Ruth Allis
+Seth A. Allis"]
+	"james-f" [label="James L. Fackler
+
+Recorded child / care links
+Andrew Fackler
+Tim Fackler"]
+	"jason-lathrop" [label="Jason (Lathrop family)
+
+No child or ward link recorded"]
+	"jeff-rybicki" [label="Jeff (Rybicki family)
+
+No child or ward link recorded"]
+	"jennifer-rose" [label="Jennifer Rose
+
+No child or ward link recorded"]
+	"jesse-miller" [label="Jesse Miller
+
+Recorded child / care links
+Richard S. Miller"]
+	"jessica-panek" [label="Jessica (Panek family)
+
+No child or ward link recorded"]
+	"fackler-allis" [label="John Edward Fackler
+Pearl Allis
+
+Recorded child / care links
+Bonnie Fackler Stremich
+James L. Fackler
+Marguerite Fackler Churchill
+Mariea Fackler Draper
+Phyllis Fackler Misso"]
+	"john-francis-panek" [label="John Francis Panek
+
+Recorded child / care links
+James Panek
+Peter Panek
+Todd Panek"]
+	"misso-paolini" [label="John Misso
+Antina Paolini
+
+Recorded child / care links
+Anna Bernice Misso Piazza
+Celeste M. Misso Rossi
+Irene Misso
+John Misso Jr.
+Mildred Misso Princiavelli
+Nelson C. Misso
+Norman Misso
+Otto Misso
+Roger L. Misso"]
+	"fackler-jr-household" [label="John Philip Fackler Jr.
+Mary A. Cook
+
+Recorded child / care links
+Dorothy Elizabeth Fackler *
+Helen M. Fackler *
+Ruth W. Fackler *"]
+	"jonathan-jr" [label="John Philip Fackler Jr.
+
+Recorded child / care links
+Dorothy Elizabeth Fackler *
+  (reported father)
+John Edward Fackler *
+  (reported parent)
+John Edward Fackler *"]
+	"fackler-sr-household" [label="John Philip Fackler Sr.
+Elizabeth Spies
+
+Recorded child / care links
+John Philip Fackler Jr. *
+Leonard Fackler *
+Lizzie Fackler *
+Robert P. Fackler *"]
+	"jonathan-sr" [label="John Philip Fackler Sr.
+
+Recorded child / care links
+John Philip Fackler Jr. *
+  (reported father)
+Leonard Fackler *
+  (reported father)"]
+	"joseph-anna-grandchild" [label="Joseph (Anna's grandson)
+
+No child or ward link recorded"]
+	"joseph-piazza-sr" [label="Joseph Piazza
+
+Recorded child / care links
+Joseph Piazza Jr.
+Sandra Messina
+Stephen Piazza"]
+	"josephine-panek" [label="Josephine Panek
+
+No child or ward link recorded"]
+	"josh-misso" [label="Josh Misso
+
+No child or ward link recorded"]
+	"judy-maines" [label="Judy Maines
+
+No child or ward link recorded"]
+	"julia-gabriel" [label="Julia Gabriel
+
+No child or ward link recorded"]
+	"juliana-anna-greatgrandchild" [label="Juliana (Anna's great-grandchild)
+
+No child or ward link recorded"]
+	"karalyn-klotzbach" [label="Karalyn Klotzbach
+
+No child or ward link recorded"]
+	"kathryn-klotzbach" [label="Kathryn Klotzbach
+
+No child or ward link recorded"]
+	"kerry-panek" [label="Kerry (Panek family)
+
+No child or ward link recorded"]
+	"kevin-miller" [label="Kevin Miller
+
+No child or ward link recorded"]
+	"kim-panek" [label="Kim (Panek family)
+
+No child or ward link recorded"]
+	"kristin-will" [label="Kristin Will
+
+No child or ward link recorded"]
+	"lena-richard-grandchild" [label="Lena (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"leonard-household" [label="Leonard Fackler
+Elizabeth Dayworker
+
+Recorded child / care links
+Carl Fackler *
+Helen Fackler *
+Herbert L. Fackler *"]
+	"lorijean-panek" [label="Lorijean (Panek family)
+
+No child or ward link recorded"]
+	"lydia-richard-grandchild" [label="Lydia (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"lydia-warren" [label="Lydia Warren
+
+Recorded child / care links
+Thomas W. Allis *
+  (possible parent of Thomas)"]
+	"madelyn-richard-grandchild" [label="Madelyn (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"marilyn-fackler" [label="Marilyn (Fackler family)
+
+No child or ward link recorded"]
+	"marina-anna-grandchild" [label="Marina (Anna's grandchild)
+
+No child or ward link recorded"]
+	"mary-cook" [label="Mary A. Cook
+
+Recorded child / care links
+Dorothy Elizabeth Fackler *
+  (reported mother)
+John Edward Fackler *
+  (reported parent)
+John Edward Fackler *"]
+	"mary-sumeriski" [label="Mary Sumeriski
+
+No child or ward link recorded"]
+	"matt-gardner" [label="Matt (Gardner family)
+
+No child or ward link recorded"]
+	"matthew-panek" [label="Matthew Panek
+
+No child or ward link recorded"]
+	"megan-miller" [label="Megan (Miller family)
+
+No child or ward link recorded"]
+	"michele-panek" [label="Michele (Panek family)
+
+No child or ward link recorded"]
+	"mildred-robertson" [label="Mildred Robertson
+
+Recorded child / care links
+Richard S. Miller"]
+	"nellie-panek" [label="Nellie Panek
+
+No child or ward link recorded"]
+	"oliver-allis-household" [label="Oliver J. Allis
+Hettie E. Coy
+
+Recorded child / care links
+Clement Coy Allis
+Herbert Coy Allis
+May Coy Allis"]
+	"maternal-link" [label="Patricia Ann Doyle
+
+Recorded child / care links
+Emma Doyle *"]
+	"philip-panek" [label="Philip Panek
+
+No child or ward link recorded"]
+	"grandmother-link" [label="Phyllis Fackler Misso
+
+Recorded child / care links
+Patricia Ann Doyle *"]
+	"preston-richard-grandchild" [label="Preston (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"preston-panek" [label="Preston Alan Panek
+
+No child or ward link recorded"]
+	"raymond-ratajczak" [label="Raymond (Ratajczak family)
+
+No child or ward link recorded"]
+	"richard-rodon" [label="Richard (Rodon family)
+
+No child or ward link recorded"]
+	"richard-miller" [label="Richard S. Miller
+
+Recorded child / care links
+Kaitlyn Panek
+Paula Miller
+Rebecca Grillo
+Scott Miller
+Steven Miller"]
+	"roger-fackler" [label="Roger Fackler
+
+No child or ward link recorded"]
+	roger [label="Roger L. Misso
+
+Recorded child / care links
+Colleen Lathrop
+Patricia Ann Doyle *
+Roger Misso II
+Sharon Miller"]
+	"roger-misso-ii" [label="Roger Misso II
+
+Recorded child / care links
+Roger Misso III *"]
+	"ryan-klotzbach" [label="Ryan (Klotzbach family)
+
+No child or ward link recorded"]
+	"sabrina-goodyear" [label="Sabrina Goodyear
+
+No child or ward link recorded"]
+	"sadie-richard-grandchild" [label="Sadie (Richard Miller's grandchild)
+
+No child or ward link recorded"]
+	"sandra-misso" [label="Sandra (Misso family)
+
+No child or ward link recorded"]
+	"sean-maher" [label="Sean Maher
+
+No child or ward link recorded"]
+	"sharon-miller" [label="Sharon Miller
+
+Recorded child / care links
+Kaitlyn Panek *
+  (possible parent-child)
+Scott Miller *
+  (possible parent-child)"]
+	"shaun-panek" [label="Shaun Panek
+
+No child or ward link recorded"]
+	"sophia-anna-greatgrandchild" [label="Sophia (Anna's great-grandchild)
+
+No child or ward link recorded"]
+	"spence-stremich" [label="Spence (Stremich family)
+
+No child or ward link recorded"]
+	"stephen-anna-grandchild" [label="Stephen (Anna's grandson)
+
+No child or ward link recorded"]
+	"susan-coffey" [label="Susan Coffey
+
+No child or ward link recorded"]
+	"susie-miller" [label="Susie (Miller family)
+
+No child or ward link recorded"]
+	"thomas-allis-household" [label="Thomas W. Allis
+Elizabeth Allis
+
+Recorded child / care links
+James C. Allis"]
+	"valerie-anna-grandchild" [label="Valerie (Anna's grandchild)
+
+No child or ward link recorded"]
+	"william-cook" [label="William Cook
+
+Recorded child / care links
+Mary A. Cook *"]
+	"william-cook-household" [label="William Cook
+Augusta Lindke
+
+No child or ward link recorded"]
+	"abijah-lewis" [label="Abijah M. Lewis
+
+Recorded child / care links
+Pauline Lillian Lewis *"]
+	"lewis-blissett" [label="Abijah M. Lewis
+Harriet Emma Blissett
+
+Recorded child / care links
+Laverne A. Lewis *
+Marjorie Lewis *"]
+	"amanda-cooper" [label="Amanda (Cooper family)
+
+No child or ward link recorded"]
+	"ann-hile" [label="Ann Elizabeth Hile
+
+Recorded child / care links
+Abijah M. Lewis *"]
+	"ben-cooper" [label="Ben Cooper
+
+No child or ward link recorded"]
+	"bethany-ricci" [label="Bethany Ricci
+
+No child or ward link recorded"]
+	"brandon-ricci" [label="Brandon (Ricci family)
+
+No child or ward link recorded"]
+	"breianna-fatta" [label="Breianna Fatta
+
+No child or ward link recorded"]
+	"catherine-lewis" [label="Catherine Lewis
+
+Recorded child / care links
+Walter M. Lewis *"]
+	"blissett-talbot" [label="Charles C. Blissett *
+Elisabeth Hannah Talbot *
+
+No child or ward link recorded"]
+	"charles-blissett" [label="Charles C. Blissett *
+
+Recorded child / care links
+Harriet Emma Blissett *"]
+	"courtney-kleinbach" [label="Courtney Kleinbach
+
+No child or ward link recorded"]
+	"david-g-pratt" [label="David G. Pratt
+
+No child or ward link recorded"]
+	"derek-kleinbach" [label="Derek (Kleinbach family)
+
+No child or ward link recorded"]
+	"earl-james-doyle" [label="Earl James Doyle
+
+Recorded child / care links
+James Earl Doyle *"]
+	"hannah-talbot" [label="Elisabeth Hannah Talbot *
+
+Recorded child / care links
+Harriet Emma Blissett *"]
+	"emily-cooper" [label="Emily (Cooper family)
+
+No child or ward link recorded"]
+	"blissett-tilling" [label="Francis Blissett *
+Hannah Anne Tilling *
+
+No child or ward link recorded"]
+	"francis-blissett" [label="Francis Blissett *
+
+Recorded child / care links
+Charles C. Blissett * *"]
+	"hannah-tilling" [label="Hannah Anne Tilling *
+
+Recorded child / care links
+Charles C. Blissett * *"]
+	"harriet-blissett" [label="Harriet Emma Blissett
+
+Recorded child / care links
+Pauline Lillian Lewis *"]
+	"hezekiah-bullock" [label="Hezekiah Bullock
+
+Recorded child / care links
+Martha Bullock *"]
+	"ishiah-lewis" [label="Ishiah Lewis
+
+Recorded child / care links
+Walter M. Lewis *"]
+	"lewis-earlier" [label="Ishiah Lewis
+Catherine Lewis
+
+No child or ward link recorded"]
+	"barry-lewis" [label="Ivan Hugh Barry
+Pauline Lillian Lewis
+
+Recorded child / care links
+Janet Barry Doyle Wooldridge"]
+	"arthur-barry" [label="James Arthur Barry
+
+Recorded child / care links
+Ivan Hugh Barry *"]
+	"barry-plummer" [label="James Arthur Barry
+Lillian F. Plummer
+
+Recorded child / care links
+Byron A. Barry *
+David Laverne Barry *
+Floyd W. Barry *
+Jeanette S. Barry *
+Lola Barry *
+Margie Barry *"]
+	"barry-bullock" [label="James Barry
+Martha Bullock
+
+No child or ward link recorded"]
+	"james-barry-1799" [label="James Barry
+
+Recorded child / care links
+Wesley F. Barry *"]
+	"doyle-start" [label="James Earl Doyle
+
+Recorded child / care links
+Emma Doyle *"]
+	"james-talbot" [label="James Talbot *
+
+Recorded child / care links
+Elisabeth Hannah Talbot * *"]
+	"james-wooldridge-grandchild" [label="James Wooldridge (Janet's grandchild)
+
+No child or ward link recorded"]
+	"james-wooldridge-sr" [label="James Wooldridge (Janet's husband)
+
+No child or ward link recorded"]
+	"janet-barry" [label="Janet Barry Doyle Wooldridge
+
+Recorded child / care links
+James Earl Doyle
+John Doyle"]
+	"jeanette-aber" [label="Jeanette Aber
+
+Recorded child / care links
+James Arthur Barry *"]
+	"doyle-parents" [label="John Martin Doyle
+Frances Ellen Pratt
+
+Recorded child / care links
+Earl James Doyle
+Edward A. Doyle
+Irene Doyle Brown
+Jay B. Doyle
+Jean Catherine Doyle *
+Jerry Vernon Doyle *
+John F. Doyle *
+Stanley H. Doyle
+Thomas Doyle
+William M. Doyle"]
+	"hile-tucker" [label="Joseph Raver Hile
+Marriet Tucker
+
+No child or ward link recorded"]
+	"joseph-hile" [label="Joseph Raver Hile
+
+Recorded child / care links
+Ann Elizabeth Hile *"]
+	"kathy-gabby" [label="Kathy Gabby
+
+No child or ward link recorded"]
+	"kayla-janet-grandchild" [label="Kayla (Janet's grandchild)
+
+No child or ward link recorded"]
+	"lillian-plummer" [label="Lillian F. Plummer
+
+Recorded child / care links
+Ivan Hugh Barry *"]
+	"aber-household" [label="Lorenzo C. Aber
+Lydia Ann Aber
+
+Recorded child / care links
+Walter Aber *"]
+	"lorenzo-aber" [label="Lorenzo C. Aber
+
+Recorded child / care links
+Daniel Ganson Aber * *
+George N. Aber * *
+Jeanette Aber *
+Wesley Alpheus Aber * *"]
+	"lydia-ann-aber" [label="Lydia Ann Aber
+
+Recorded child / care links
+Daniel Ganson Aber * *
+George N. Aber * *
+Jeanette Aber *
+Wesley Alpheus Aber * *"]
+	"marriet-tucker" [label="Marriet Tucker
+
+Recorded child / care links
+Ann Elizabeth Hile *"]
+	"martha-bullock" [label="Martha Bullock
+
+Recorded child / care links
+Wesley F. Barry *"]
+	"mary-barry" [label="Mary (Barry family)
+
+No child or ward link recorded"]
+	"patience-irons" [label="Patience Irons *
+
+Recorded child / care links
+Martha Bullock *"]
+	"ronnie-barry" [label="Ronnie Barry
+
+No child or ward link recorded"]
+	"shane-janet-grandchild" [label="Shane (Janet's grandchild)
+
+No child or ward link recorded"]
+	"shane-cooper" [label="Shane Cooper
+
+No child or ward link recorded"]
+	"stephanie-doyle" [label="Stephanie (Doyle family)
+
+No child or ward link recorded"]
+	"frances-father" [label="Unnamed English-born father
+
+Recorded child / care links
+Frances Ellen Pratt *
+  (reported father)"]
+	"lewis-hile" [label="Walter M. Lewis
+Ann Elizabeth Hile
+
+Recorded child / care links
+Delphia Lewis *
+Sylvester S. Lewis *"]
+	"walter-lewis" [label="Walter M. Lewis
+
+Recorded child / care links
+Abijah M. Lewis *"]
+	"barry-aber" [label="Wesley F. Barry
+Jeanette Aber
+
+Recorded child / care links
+Edward Barry *
+Louis Lorenzo Barry *
+Melvin F. Barry *"]
+	"wesley-barry" [label="Wesley F. Barry
+
+Recorded child / care links
+James Arthur Barry *"]
+	"albert-panek-sr" -> "john-francis-panek" [label="John Francis Panek" id="continuation-0"]
+	"anna-polak" -> "john-francis-panek" [label="John Francis Panek" id="continuation-1"]
+	"augusta-lindke" -> "fackler-jr-household" [label="Mary A. Cook" id="continuation-2"]
+	"augusta-lindke" -> "mary-cook" [label="Mary A. Cook" id="continuation-3"]
+	"charles-dayworker" -> "leonard-household" [label="Elizabeth Dayworker" id="continuation-4"]
+	"charles-dayworker" -> "leonard-household" [label="Elizabeth Dayworker" id="continuation-5"]
+	"clement-allis-household" -> "fackler-allis" [label="Pearl Allis" id="continuation-6"]
+	"elijah-allis" -> "thomas-allis-household" [label="Thomas W. Allis" id="continuation-7"]
+	"elizabeth-older" -> "fackler-jr-household" [label="John Philip Fackler Jr." id="continuation-8"]
+	"elizabeth-older" -> "jonathan-jr" [label="John Philip Fackler Jr." id="continuation-9"]
+	"elizabeth-older" -> "leonard-household" [label="Leonard Fackler" id="continuation-10"]
+	"hannah-fisher" -> "leonard-household" [label="Elizabeth Dayworker" id="continuation-11"]
+	"hannah-fisher" -> "leonard-household" [label="Elizabeth Dayworker" id="continuation-12"]
+	"james-allis-household" -> "oliver-allis-household" [label="Oliver J. Allis" id="continuation-13"]
+	"jesse-miller" -> "richard-miller" [label="Richard S. Miller" id="continuation-14"]
+	"fackler-allis" -> bonnie [label="Bonnie Fackler Stremich" id="continuation-15"]
+	"fackler-allis" -> "james-f" [label="James L. Fackler" id="continuation-16"]
+	"fackler-allis" -> "grandmother-link" [label="Phyllis Fackler Misso" id="continuation-17"]
+	"misso-paolini" -> anna [label="Anna Bernice Misso Piazza" id="continuation-18"]
+	"misso-paolini" -> roger [label="Roger L. Misso" id="continuation-19"]
+	"jonathan-jr" -> "fackler-allis" [label="John Edward Fackler" id="continuation-20"]
+	"jonathan-jr" -> "fackler-allis" [label="John Edward Fackler" id="continuation-21"]
+	"fackler-sr-household" -> "fackler-jr-household" [label="John Philip Fackler Jr." id="continuation-22"]
+	"fackler-sr-household" -> "jonathan-jr" [label="John Philip Fackler Jr." id="continuation-23"]
+	"fackler-sr-household" -> "leonard-household" [label="Leonard Fackler" id="continuation-24"]
+	"jonathan-sr" -> "fackler-jr-household" [label="John Philip Fackler Jr." id="continuation-25"]
+	"jonathan-sr" -> "jonathan-jr" [label="John Philip Fackler Jr." id="continuation-26"]
+	"jonathan-sr" -> "leonard-household" [label="Leonard Fackler" id="continuation-27"]
+	"lydia-warren" -> "thomas-allis-household" [label="Thomas W. Allis" id="continuation-28"]
+	"mary-cook" -> "fackler-allis" [label="John Edward Fackler" id="continuation-29"]
+	"mary-cook" -> "fackler-allis" [label="John Edward Fackler" id="continuation-30"]
+	"mildred-robertson" -> "richard-miller" [label="Richard S. Miller" id="continuation-31"]
+	"oliver-allis-household" -> "clement-allis-household" [label="Clement Coy Allis" id="continuation-32"]
+	"grandmother-link" -> "maternal-link" [label="Patricia Ann Doyle" id="continuation-33"]
+	roger -> "maternal-link" [label="Patricia Ann Doyle" id="continuation-34"]
+	roger -> "roger-misso-ii" [label="Roger Misso II" id="continuation-35"]
+	roger -> "sharon-miller" [label="Sharon Miller" id="continuation-36"]
+	"thomas-allis-household" -> "james-allis-household" [label="James C. Allis" id="continuation-37"]
+	"william-cook" -> "fackler-jr-household" [label="Mary A. Cook" id="continuation-38"]
+	"william-cook" -> "mary-cook" [label="Mary A. Cook" id="continuation-39"]
+	"abijah-lewis" -> "barry-lewis" [label="Pauline Lillian Lewis" id="continuation-40"]
+	"ann-hile" -> "abijah-lewis" [label="Abijah M. Lewis" id="continuation-41"]
+	"ann-hile" -> "lewis-blissett" [label="Abijah M. Lewis" id="continuation-42"]
+	"catherine-lewis" -> "lewis-hile" [label="Walter M. Lewis" id="continuation-43"]
+	"catherine-lewis" -> "walter-lewis" [label="Walter M. Lewis" id="continuation-44"]
+	"charles-blissett" -> "harriet-blissett" [label="Harriet Emma Blissett" id="continuation-45"]
+	"charles-blissett" -> "lewis-blissett" [label="Harriet Emma Blissett" id="continuation-46"]
+	"earl-james-doyle" -> "doyle-start" [label="James Earl Doyle" id="continuation-47"]
+	"hannah-talbot" -> "harriet-blissett" [label="Harriet Emma Blissett" id="continuation-48"]
+	"hannah-talbot" -> "lewis-blissett" [label="Harriet Emma Blissett" id="continuation-49"]
+	"francis-blissett" -> "blissett-talbot" [label="Charles C. Blissett *" id="continuation-50"]
+	"francis-blissett" -> "charles-blissett" [label="Charles C. Blissett *" id="continuation-51"]
+	"hannah-tilling" -> "blissett-talbot" [label="Charles C. Blissett *" id="continuation-52"]
+	"hannah-tilling" -> "charles-blissett" [label="Charles C. Blissett *" id="continuation-53"]
+	"harriet-blissett" -> "barry-lewis" [label="Pauline Lillian Lewis" id="continuation-54"]
+	"hezekiah-bullock" -> "barry-bullock" [label="Martha Bullock" id="continuation-55"]
+	"hezekiah-bullock" -> "martha-bullock" [label="Martha Bullock" id="continuation-56"]
+	"ishiah-lewis" -> "lewis-hile" [label="Walter M. Lewis" id="continuation-57"]
+	"ishiah-lewis" -> "walter-lewis" [label="Walter M. Lewis" id="continuation-58"]
+	"barry-lewis" -> "janet-barry" [label="Janet Barry Doyle
+Wooldridge" id="continuation-59"]
+	"arthur-barry" -> "barry-lewis" [label="Ivan Hugh Barry" id="continuation-60"]
+	"james-barry-1799" -> "barry-aber" [label="Wesley F. Barry" id="continuation-61"]
+	"james-barry-1799" -> "wesley-barry" [label="Wesley F. Barry" id="continuation-62"]
+	"james-talbot" -> "blissett-talbot" [label="Elisabeth Hannah Talbot *" id="continuation-63"]
+	"james-talbot" -> "hannah-talbot" [label="Elisabeth Hannah Talbot *" id="continuation-64"]
+	"janet-barry" -> "doyle-start" [label="James Earl Doyle" id="continuation-65"]
+	"jeanette-aber" -> "arthur-barry" [label="James Arthur Barry" id="continuation-66"]
+	"jeanette-aber" -> "barry-plummer" [label="James Arthur Barry" id="continuation-67"]
+	"doyle-parents" -> "earl-james-doyle" [label="Earl James Doyle" id="continuation-68"]
+	"joseph-hile" -> "ann-hile" [label="Ann Elizabeth Hile" id="continuation-69"]
+	"joseph-hile" -> "lewis-hile" [label="Ann Elizabeth Hile" id="continuation-70"]
+	"lillian-plummer" -> "barry-lewis" [label="Ivan Hugh Barry" id="continuation-71"]
+	"lorenzo-aber" -> "barry-aber" [label="Jeanette Aber" id="continuation-72"]
+	"lorenzo-aber" -> "jeanette-aber" [label="Jeanette Aber" id="continuation-73"]
+	"lydia-ann-aber" -> "barry-aber" [label="Jeanette Aber" id="continuation-74"]
+	"lydia-ann-aber" -> "jeanette-aber" [label="Jeanette Aber" id="continuation-75"]
+	"marriet-tucker" -> "ann-hile" [label="Ann Elizabeth Hile" id="continuation-76"]
+	"marriet-tucker" -> "lewis-hile" [label="Ann Elizabeth Hile" id="continuation-77"]
+	"martha-bullock" -> "barry-aber" [label="Wesley F. Barry" id="continuation-78"]
+	"martha-bullock" -> "wesley-barry" [label="Wesley F. Barry" id="continuation-79"]
+	"patience-irons" -> "barry-bullock" [label="Martha Bullock" id="continuation-80"]
+	"patience-irons" -> "martha-bullock" [label="Martha Bullock" id="continuation-81"]
+	"frances-father" -> "doyle-parents" [label="Frances Ellen Pratt" id="continuation-82"]
+	"walter-lewis" -> "abijah-lewis" [label="Abijah M. Lewis" id="continuation-83"]
+	"walter-lewis" -> "lewis-blissett" [label="Abijah M. Lewis" id="continuation-84"]
+	"wesley-barry" -> "arthur-barry" [label="James Arthur Barry" id="continuation-85"]
+	"wesley-barry" -> "barry-plummer" [label="James Arthur Barry" id="continuation-86"]
+}

@@ -8,12 +8,12 @@ Parents named in Elizabeth Dayworker marriage transcription. Relationships here 
 
 ### Charles Dayworker
 
-Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked. [S33](https://orleans.nygenweb.net/marriages/marrd.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked. [S33](https://orleans.nygenweb.net/marriages/marrd.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm) [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149)
 
 Own obituary: **not-located**.
 
 
-Next records: Find Charles, Hannah and Elizabeth together in Canadian census or church records.
+Next records: Compare Pelham 1881 Charles/Johanah/Anna with the marriage parents and other census years; the candidate surname and family identity remain unresolved. Find Charles, Hannah and Elizabeth together in Canadian census or church records.
 
 Breadcrumb endpoint: Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked.
 
@@ -21,12 +21,12 @@ Research remains open; this is not an exhausted trail.
 
 ### Hannah Fisher
 
-Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified. [S33](https://orleans.nygenweb.net/marriages/marrd.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified. [S33](https://orleans.nygenweb.net/marriages/marrd.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm) [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149)
 
 Own obituary: **not-located**.
 
 
-Next records: Find the Canadian family household and the Charles-Hannah marriage.
+Next records: Test whether the Pelham Johanah is Hannah Fisher through marriage/church evidence; preserve the candidate and do not merge from a similar given name. Find the Canadian family household and the Charles-Hannah marriage.
 
 Breadcrumb endpoint: Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified.
 

@@ -119,7 +119,7 @@ def load_context(root: Path) -> Context:
     metadata = profiles(archive)
     timelines = Codec(dict[str, list[LifeEvent]]).read(archive / "timelines.json")
     extra: dict[str, list[dict[str, object]]] = {}
-    for filename in ("research/travel.json", "research/historical-records.json"):
+    for filename in ("research/travel.json", "research/historical-records.json", "research/work.json"):
         path = archive / filename
         extra[filename] = [object_map(row) for row in array(read_json(path))] if path.exists() else []
     lifespan_path = archive / "studies/lifetimes/lifespans.json"
@@ -152,6 +152,7 @@ def load_context(root: Path) -> Context:
                     or (isinstance(row.get("people"), list) and person_id in array(row["people"]))
                 ]
                 for filename, rows in extra.items()
+                if filename != "research/work.json" or any(row.get("person_id") == person_id for row in rows)
             },
         }
         contexts[person_id] = PersonContext(people[person_id], metadata[person_id], payload, digest(payload))

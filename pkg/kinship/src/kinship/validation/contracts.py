@@ -13,12 +13,14 @@ from typing import Literal
 from attrs import frozen
 
 from kinship.analysis.geography import Geography, HistoricalRecord, load_geography
+from kinship.analysis.work import WorkRecord
 from kinship.domain.events import LifeEvent, Lifespan
 from kinship.domain.layout import Family, NetworkOverrides, ResearchCluster
 from kinship.domain.people import Person, Profile
 from kinship.domain.relationships import Relationship
 from kinship.exceptions import ContractError
 from kinship.graph.topology import Household, LineageLink, RelationshipClaim, Topology, load_topology
+from kinship.research.repositories import RepositoryCatalog
 from kinship.storage.paths import CODE_DIRECTORY, data_root, repository_root
 from kinship.storage.schema import Codec, schema_for
 from kinship.storage.serialization import CONVERTER
@@ -80,6 +82,8 @@ SCHEMA_TYPES: dict[str, object] = {
     "archive": ArchiveContract,
     "locations": Geography,
     "historical-records": tuple[HistoricalRecord, ...],
+    "repositories": RepositoryCatalog,
+    "work-records": tuple[WorkRecord, ...],
 }
 
 
@@ -170,6 +174,14 @@ def command_check(args: argparse.Namespace) -> int:
         for record in records:
             if not set(record.people) <= known_people or not record.sources or not set(record.sources) <= source_ids:
                 raise ContractError("Historical records require known subjects and registered citations")
+    if (archive / "research/repositories.json").exists():
+        from kinship.research.repositories import load_catalog
+
+        load_catalog(archive)
+    if (archive / "research/work.json").exists():
+        from kinship.analysis.work import load_work
+
+        load_work(archive)
     directory = Path(__file__).with_name("schemas")
     expected = schema_documents()
     if {path.name for path in directory.glob("*.schema.json")} != set(expected):

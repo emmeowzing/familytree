@@ -71,7 +71,7 @@ pkg/
         parser.py            Command composition
         main.py              Thin process entry point
       schemas/               Generated questionnaire contracts
-      catalog.json           Packaged default question definitions
+      catalog.json           Sole active question-definition catalog
       exceptions.py          Questionnaire errors
   kinship-data/
     src/kinship_data/

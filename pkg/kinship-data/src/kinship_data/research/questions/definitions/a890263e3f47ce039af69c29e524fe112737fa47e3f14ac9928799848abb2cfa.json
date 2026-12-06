@@ -1,0 +1,7 @@
+{
+  "id": "work.partnership-records",
+  "topic": "work",
+  "prompt": "Do partnership, assumed-name, sole-trader, trade-license, chamber or notarial records identify the people behind a business listing?",
+  "criteria": "Select the county, municipal, court, chamber or national owner for the historical jurisdiction and legal form. Search business and personal-name variants with actual date bounds, distinguish directories from legal filings, and retain the document proving each person's role. Do not assume every business was incorporated.",
+  "scope": "historical"
+}

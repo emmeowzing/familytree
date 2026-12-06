@@ -8,13 +8,13 @@ S01 lists Roger L., age 10. S03 gives birth February 19, 1940 in Medina and deat
 
 ### Roger L. Misso
 
-Medina-born Marine Corps veteran (1959-1963), Eastman Kodak employee, and active parish volunteer. His obituary also records hunting and a 56-year marriage. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+Medina-born Marine Corps veteran (1959-1963), Eastman Kodak employee, and active parish volunteer. His obituary also records hunting and a 56-year marriage. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg) [S108](https://www.archives.gov/research/military/marine-corps/muster-rolls) [S109](https://www.archives.gov/st-louis/military-personnel-archival)
 
 Own obituary: **matched**.
 
 - [Roger L. Misso obituary](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso): Name, Medina birth, spouse Phyllis and sibling cluster agree.
 
-Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
+Next records: Find a separation document or personnel-file unit, rank and service number; then select 1959-1963 Marine muster microfilm by unit/month. Online name-searchable rolls end in 1958. Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
 Breadcrumb endpoint: Medina-born Marine Corps veteran (1959-1963), Eastman Kodak employee, and active parish volunteer. His obituary also records hunting and a 56-year marriage.
 

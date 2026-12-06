@@ -147,3 +147,26 @@ def test_retained_geography_and_ancestor_views_respect_current_scope() -> None:
     assert all(record.person_id in active for record in data.observations)
     assert "james-wooldridge-sr" not in ancestor_ids(topology, "tree-proband")
     assert not hierarchy_levels(topology, "tree-proband").conflicts
+
+
+def test_household_hierarchy_retains_continuations_without_joint_parentage() -> None:
+    """Link generations by exact identities without inheriting a partner's claims."""
+    from kinship.graph.households import household_continuations
+
+    tree = synthetic(
+        Relationship("grandparent", "parent", "parent-child", "documented"),
+        Relationship("parent", "child", "adoptive-parent-child", "unresolved"),
+    )
+    tree = evolve(tree, households=(Household("couple", ("parent", "spouse"), "synthetic.json#couple"),))
+    before = copy.deepcopy(tree)
+    panels = household_panels(tree)
+    links = household_continuations(panels)
+    assert {(link.ancestor_panel, link.descendant_panel, link.child.person_id) for link in links} == {
+        ("grandparent", "parent", "parent"),
+        ("grandparent", "couple", "parent"),
+    }
+    assert next(panel for panel in panels if panel.id == "couple").children == ()
+    assert next(panel for panel in panels if panel.id == "parent").children[0].wording == "adoptive-parent-child"
+    assert tree == before
+    assert household_continuations(panels) == links
+    assert any(panel.id == "unlinked" for panel in panels)

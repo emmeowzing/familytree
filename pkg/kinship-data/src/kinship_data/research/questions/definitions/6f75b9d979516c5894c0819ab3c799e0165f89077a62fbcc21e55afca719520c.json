@@ -1,0 +1,7 @@
+{
+  "id": "military.assignment-orders",
+  "topic": "military",
+  "prompt": "Why was this person assigned to a particular station, unit or duty, according to contemporary orders or official operational records?",
+  "criteria": "Separate a named individual's assignment order from a unit's documented mission and from later interpretation. Match the person's membership dates to the orders and preserve training, replacement, occupation, guard and operational roles. State explicitly when only general unit context is known; never invent personal motives or treat a family story as an order.",
+  "scope": "historical"
+}

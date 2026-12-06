@@ -1,0 +1,7 @@
+{
+  "id": "military.unit-movements",
+  "topic": "military",
+  "prompt": "What dated route of camps, garrisons, training stations, campaigns and deployments can be linked to this person's actual service?",
+  "criteria": "Build the sequence from matched personnel assignments, rolls, morning reports, war diaries, orders and official unit histories. Distinguish enlistment and muster-out sites from duty stations. A unit's itinerary is contextual until the person's presence during that interval is established; account for leave, hospitalization, detachment and transfer. Cite the reason or mission only where documented.",
+  "scope": "historical"
+}

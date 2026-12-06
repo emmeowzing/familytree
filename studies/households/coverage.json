@@ -3291,5 +3291,1166 @@
       ],
       "branch": "paternal-doyle"
     }
-  ]
+  ],
+  "continuations": [
+    {
+      "ancestor_panel": "albert-panek-sr",
+      "descendant_panel": "john-francis-panek",
+      "child": {
+        "person_id": "john-francis-panek",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S88"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/216"
+      }
+    },
+    {
+      "ancestor_panel": "anna-polak",
+      "descendant_panel": "john-francis-panek",
+      "child": {
+        "person_id": "john-francis-panek",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S88"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/217"
+      }
+    },
+    {
+      "ancestor_panel": "augusta-lindke",
+      "descendant_panel": "fackler-jr-household",
+      "child": {
+        "person_id": "mary-cook",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S51",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/20"
+      }
+    },
+    {
+      "ancestor_panel": "augusta-lindke",
+      "descendant_panel": "mary-cook",
+      "child": {
+        "person_id": "mary-cook",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S51",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/20"
+      }
+    },
+    {
+      "ancestor_panel": "charles-dayworker",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "elizabeth-dayworker",
+        "wording": "reported father",
+        "status": "transcription-supported",
+        "sources": [
+          "S33"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/6"
+      }
+    },
+    {
+      "ancestor_panel": "charles-dayworker",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "elizabeth-dayworker",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S33",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/21"
+      }
+    },
+    {
+      "ancestor_panel": "clement-allis-household",
+      "descendant_panel": "fackler-allis",
+      "child": {
+        "person_id": "pearl-allis",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/fackler-allis"
+      }
+    },
+    {
+      "ancestor_panel": "elijah-allis",
+      "descendant_panel": "thomas-allis-household",
+      "child": {
+        "person_id": "thomas-allis",
+        "wording": "possible parent of Thomas",
+        "status": "unresolved",
+        "sources": [],
+        "input": "studies/network-overrides.json#extra_edges/11"
+      }
+    },
+    {
+      "ancestor_panel": "elizabeth-older",
+      "descendant_panel": "fackler-jr-household",
+      "child": {
+        "person_id": "jonathan-jr",
+        "wording": "reported mother",
+        "status": "transcription-supported",
+        "sources": [
+          "S32"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/1"
+      }
+    },
+    {
+      "ancestor_panel": "elizabeth-older",
+      "descendant_panel": "jonathan-jr",
+      "child": {
+        "person_id": "jonathan-jr",
+        "wording": "reported mother",
+        "status": "transcription-supported",
+        "sources": [
+          "S32"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/1"
+      }
+    },
+    {
+      "ancestor_panel": "elizabeth-older",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "leonard",
+        "wording": "reported mother",
+        "status": "transcription-supported",
+        "sources": [
+          "S32"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/3"
+      }
+    },
+    {
+      "ancestor_panel": "hannah-fisher",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "elizabeth-dayworker",
+        "wording": "reported mother",
+        "status": "transcription-supported",
+        "sources": [
+          "S33"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/7"
+      }
+    },
+    {
+      "ancestor_panel": "hannah-fisher",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "elizabeth-dayworker",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S33",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/22"
+      }
+    },
+    {
+      "ancestor_panel": "james-allis-household",
+      "descendant_panel": "oliver-allis-household",
+      "child": {
+        "person_id": "oliver-allis",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/oliver-allis-household"
+      }
+    },
+    {
+      "ancestor_panel": "jesse-miller",
+      "descendant_panel": "richard-miller",
+      "child": {
+        "person_id": "richard-miller",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S87"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/214"
+      }
+    },
+    {
+      "ancestor_panel": "fackler-allis",
+      "descendant_panel": "bonnie",
+      "child": {
+        "person_id": "bonnie",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/bonnie"
+      }
+    },
+    {
+      "ancestor_panel": "fackler-allis",
+      "descendant_panel": "james-f",
+      "child": {
+        "person_id": "james-f",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/james-f"
+      }
+    },
+    {
+      "ancestor_panel": "fackler-allis",
+      "descendant_panel": "grandmother-link",
+      "child": {
+        "person_id": "grandmother-link",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/grandmother-link"
+      }
+    },
+    {
+      "ancestor_panel": "misso-paolini",
+      "descendant_panel": "anna",
+      "child": {
+        "person_id": "anna",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/anna"
+      }
+    },
+    {
+      "ancestor_panel": "misso-paolini",
+      "descendant_panel": "roger",
+      "child": {
+        "person_id": "roger",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/roger"
+      }
+    },
+    {
+      "ancestor_panel": "jonathan-jr",
+      "descendant_panel": "fackler-allis",
+      "child": {
+        "person_id": "john-fackler",
+        "wording": "reported parent",
+        "status": "transcription-supported",
+        "sources": [
+          "S48",
+          "S50",
+          "S52"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/10"
+      }
+    },
+    {
+      "ancestor_panel": "jonathan-jr",
+      "descendant_panel": "fackler-allis",
+      "child": {
+        "person_id": "john-fackler",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S48",
+          "S50",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/17"
+      }
+    },
+    {
+      "ancestor_panel": "fackler-sr-household",
+      "descendant_panel": "fackler-jr-household",
+      "child": {
+        "person_id": "jonathan-jr",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S32",
+          "S49",
+          "S50",
+          "S51",
+          "S52"
+        ],
+        "input": "family.json#branches/maternal-misso-paolini/people/fackler-jr-household"
+      }
+    },
+    {
+      "ancestor_panel": "fackler-sr-household",
+      "descendant_panel": "jonathan-jr",
+      "child": {
+        "person_id": "jonathan-jr",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S32",
+          "S49",
+          "S50",
+          "S51",
+          "S52"
+        ],
+        "input": "family.json#branches/maternal-misso-paolini/people/fackler-jr-household"
+      }
+    },
+    {
+      "ancestor_panel": "fackler-sr-household",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "leonard",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S32",
+          "S49",
+          "S50",
+          "S51",
+          "S52"
+        ],
+        "input": "family.json#branches/maternal-misso-paolini/people/leonard-household"
+      }
+    },
+    {
+      "ancestor_panel": "jonathan-sr",
+      "descendant_panel": "fackler-jr-household",
+      "child": {
+        "person_id": "jonathan-jr",
+        "wording": "reported father",
+        "status": "transcription-supported",
+        "sources": [
+          "S32"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/0"
+      }
+    },
+    {
+      "ancestor_panel": "jonathan-sr",
+      "descendant_panel": "jonathan-jr",
+      "child": {
+        "person_id": "jonathan-jr",
+        "wording": "reported father",
+        "status": "transcription-supported",
+        "sources": [
+          "S32"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/0"
+      }
+    },
+    {
+      "ancestor_panel": "jonathan-sr",
+      "descendant_panel": "leonard-household",
+      "child": {
+        "person_id": "leonard",
+        "wording": "reported father",
+        "status": "transcription-supported",
+        "sources": [
+          "S32"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/2"
+      }
+    },
+    {
+      "ancestor_panel": "lydia-warren",
+      "descendant_panel": "thomas-allis-household",
+      "child": {
+        "person_id": "thomas-allis",
+        "wording": "possible parent of Thomas",
+        "status": "unresolved",
+        "sources": [],
+        "input": "studies/network-overrides.json#extra_edges/12"
+      }
+    },
+    {
+      "ancestor_panel": "mary-cook",
+      "descendant_panel": "fackler-allis",
+      "child": {
+        "person_id": "john-fackler",
+        "wording": "reported parent",
+        "status": "transcription-supported",
+        "sources": [
+          "S50",
+          "S52"
+        ],
+        "input": "studies/fackler-leads/relationships.json#edges/11"
+      }
+    },
+    {
+      "ancestor_panel": "mary-cook",
+      "descendant_panel": "fackler-allis",
+      "child": {
+        "person_id": "john-fackler",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S50",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/18"
+      }
+    },
+    {
+      "ancestor_panel": "mildred-robertson",
+      "descendant_panel": "richard-miller",
+      "child": {
+        "person_id": "richard-miller",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S87"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/215"
+      }
+    },
+    {
+      "ancestor_panel": "oliver-allis-household",
+      "descendant_panel": "clement-allis-household",
+      "child": {
+        "person_id": "clement-allis",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/clement-allis-household"
+      }
+    },
+    {
+      "ancestor_panel": "grandmother-link",
+      "descendant_panel": "maternal-link",
+      "child": {
+        "person_id": "maternal-link",
+        "wording": "parent-child",
+        "status": "family-reported",
+        "sources": [],
+        "input": "studies/network-overrides.json#extra_edges/9"
+      }
+    },
+    {
+      "ancestor_panel": "roger",
+      "descendant_panel": "maternal-link",
+      "child": {
+        "person_id": "maternal-link",
+        "wording": "parent-child",
+        "status": "family-reported",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/maternal-link"
+      }
+    },
+    {
+      "ancestor_panel": "roger",
+      "descendant_panel": "roger-misso-ii",
+      "child": {
+        "person_id": "roger-misso-ii",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S03",
+          "S86"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/59"
+      }
+    },
+    {
+      "ancestor_panel": "roger",
+      "descendant_panel": "sharon-miller",
+      "child": {
+        "person_id": "sharon-miller",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S03",
+          "S86"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/56"
+      }
+    },
+    {
+      "ancestor_panel": "thomas-allis-household",
+      "descendant_panel": "james-allis-household",
+      "child": {
+        "person_id": "james-allis",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/maternal-misso-paolini/people/james-allis-household"
+      }
+    },
+    {
+      "ancestor_panel": "william-cook",
+      "descendant_panel": "fackler-jr-household",
+      "child": {
+        "person_id": "mary-cook",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S51",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/19"
+      }
+    },
+    {
+      "ancestor_panel": "william-cook",
+      "descendant_panel": "mary-cook",
+      "child": {
+        "person_id": "mary-cook",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S51",
+          "S52"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/19"
+      }
+    },
+    {
+      "ancestor_panel": "abijah-lewis",
+      "descendant_panel": "barry-lewis",
+      "child": {
+        "person_id": "pauline-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S64",
+          "S67",
+          "S71"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/31"
+      }
+    },
+    {
+      "ancestor_panel": "ann-hile",
+      "descendant_panel": "abijah-lewis",
+      "child": {
+        "person_id": "abijah-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/34"
+      }
+    },
+    {
+      "ancestor_panel": "ann-hile",
+      "descendant_panel": "lewis-blissett",
+      "child": {
+        "person_id": "abijah-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/34"
+      }
+    },
+    {
+      "ancestor_panel": "catherine-lewis",
+      "descendant_panel": "lewis-hile",
+      "child": {
+        "person_id": "walter-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/36"
+      }
+    },
+    {
+      "ancestor_panel": "catherine-lewis",
+      "descendant_panel": "walter-lewis",
+      "child": {
+        "person_id": "walter-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/36"
+      }
+    },
+    {
+      "ancestor_panel": "charles-blissett",
+      "descendant_panel": "harriet-blissett",
+      "child": {
+        "person_id": "harriet-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S67",
+          "S73",
+          "S74"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/39"
+      }
+    },
+    {
+      "ancestor_panel": "charles-blissett",
+      "descendant_panel": "lewis-blissett",
+      "child": {
+        "person_id": "harriet-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S67",
+          "S73",
+          "S74"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/39"
+      }
+    },
+    {
+      "ancestor_panel": "earl-james-doyle",
+      "descendant_panel": "doyle-start",
+      "child": {
+        "person_id": "doyle-start",
+        "wording": "parent-child",
+        "status": "family-reported",
+        "sources": [],
+        "input": "family.json#branches/paternal-doyle/people/doyle-start"
+      }
+    },
+    {
+      "ancestor_panel": "hannah-talbot",
+      "descendant_panel": "harriet-blissett",
+      "child": {
+        "person_id": "harriet-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S67",
+          "S73",
+          "S74"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/40"
+      }
+    },
+    {
+      "ancestor_panel": "hannah-talbot",
+      "descendant_panel": "lewis-blissett",
+      "child": {
+        "person_id": "harriet-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S67",
+          "S73",
+          "S74"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/40"
+      }
+    },
+    {
+      "ancestor_panel": "francis-blissett",
+      "descendant_panel": "blissett-talbot",
+      "child": {
+        "person_id": "charles-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S75",
+          "S76"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/41"
+      }
+    },
+    {
+      "ancestor_panel": "francis-blissett",
+      "descendant_panel": "charles-blissett",
+      "child": {
+        "person_id": "charles-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S75",
+          "S76"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/41"
+      }
+    },
+    {
+      "ancestor_panel": "hannah-tilling",
+      "descendant_panel": "blissett-talbot",
+      "child": {
+        "person_id": "charles-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S75",
+          "S76"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/42"
+      }
+    },
+    {
+      "ancestor_panel": "hannah-tilling",
+      "descendant_panel": "charles-blissett",
+      "child": {
+        "person_id": "charles-blissett",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S75",
+          "S76"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/42"
+      }
+    },
+    {
+      "ancestor_panel": "harriet-blissett",
+      "descendant_panel": "barry-lewis",
+      "child": {
+        "person_id": "pauline-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S64",
+          "S67",
+          "S71"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/32"
+      }
+    },
+    {
+      "ancestor_panel": "hezekiah-bullock",
+      "descendant_panel": "barry-bullock",
+      "child": {
+        "person_id": "martha-bullock",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/43"
+      }
+    },
+    {
+      "ancestor_panel": "hezekiah-bullock",
+      "descendant_panel": "martha-bullock",
+      "child": {
+        "person_id": "martha-bullock",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/43"
+      }
+    },
+    {
+      "ancestor_panel": "ishiah-lewis",
+      "descendant_panel": "lewis-hile",
+      "child": {
+        "person_id": "walter-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/35"
+      }
+    },
+    {
+      "ancestor_panel": "ishiah-lewis",
+      "descendant_panel": "walter-lewis",
+      "child": {
+        "person_id": "walter-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/35"
+      }
+    },
+    {
+      "ancestor_panel": "barry-lewis",
+      "descendant_panel": "janet-barry",
+      "child": {
+        "person_id": "janet-barry",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S38"
+        ],
+        "input": "family.json#branches/paternal-doyle/people/janet-barry"
+      }
+    },
+    {
+      "ancestor_panel": "arthur-barry",
+      "descendant_panel": "barry-lewis",
+      "child": {
+        "person_id": "ivan-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S63",
+          "S64"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/23"
+      }
+    },
+    {
+      "ancestor_panel": "james-barry-1799",
+      "descendant_panel": "barry-aber",
+      "child": {
+        "person_id": "wesley-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/27"
+      }
+    },
+    {
+      "ancestor_panel": "james-barry-1799",
+      "descendant_panel": "wesley-barry",
+      "child": {
+        "person_id": "wesley-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/27"
+      }
+    },
+    {
+      "ancestor_panel": "james-talbot",
+      "descendant_panel": "blissett-talbot",
+      "child": {
+        "person_id": "hannah-talbot",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S75",
+          "S76"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/44"
+      }
+    },
+    {
+      "ancestor_panel": "james-talbot",
+      "descendant_panel": "hannah-talbot",
+      "child": {
+        "person_id": "hannah-talbot",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S75",
+          "S76"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/44"
+      }
+    },
+    {
+      "ancestor_panel": "janet-barry",
+      "descendant_panel": "doyle-start",
+      "child": {
+        "person_id": "doyle-start",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S38"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/16"
+      }
+    },
+    {
+      "ancestor_panel": "jeanette-aber",
+      "descendant_panel": "arthur-barry",
+      "child": {
+        "person_id": "arthur-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S64",
+          "S65",
+          "S72"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/26"
+      }
+    },
+    {
+      "ancestor_panel": "jeanette-aber",
+      "descendant_panel": "barry-plummer",
+      "child": {
+        "person_id": "arthur-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S64",
+          "S65",
+          "S72"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/26"
+      }
+    },
+    {
+      "ancestor_panel": "doyle-parents",
+      "descendant_panel": "earl-james-doyle",
+      "child": {
+        "person_id": "earl-james-doyle",
+        "wording": "parent-child",
+        "status": "documented",
+        "sources": [],
+        "input": "family.json#branches/paternal-doyle/people/earl-james-doyle"
+      }
+    },
+    {
+      "ancestor_panel": "joseph-hile",
+      "descendant_panel": "ann-hile",
+      "child": {
+        "person_id": "ann-hile",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/37"
+      }
+    },
+    {
+      "ancestor_panel": "joseph-hile",
+      "descendant_panel": "lewis-hile",
+      "child": {
+        "person_id": "ann-hile",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/37"
+      }
+    },
+    {
+      "ancestor_panel": "lillian-plummer",
+      "descendant_panel": "barry-lewis",
+      "child": {
+        "person_id": "ivan-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S63",
+          "S64"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/24"
+      }
+    },
+    {
+      "ancestor_panel": "lorenzo-aber",
+      "descendant_panel": "barry-aber",
+      "child": {
+        "person_id": "jeanette-aber",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/29"
+      }
+    },
+    {
+      "ancestor_panel": "lorenzo-aber",
+      "descendant_panel": "jeanette-aber",
+      "child": {
+        "person_id": "jeanette-aber",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/29"
+      }
+    },
+    {
+      "ancestor_panel": "lydia-ann-aber",
+      "descendant_panel": "barry-aber",
+      "child": {
+        "person_id": "jeanette-aber",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/30"
+      }
+    },
+    {
+      "ancestor_panel": "lydia-ann-aber",
+      "descendant_panel": "jeanette-aber",
+      "child": {
+        "person_id": "jeanette-aber",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/30"
+      }
+    },
+    {
+      "ancestor_panel": "marriet-tucker",
+      "descendant_panel": "ann-hile",
+      "child": {
+        "person_id": "ann-hile",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/38"
+      }
+    },
+    {
+      "ancestor_panel": "marriet-tucker",
+      "descendant_panel": "lewis-hile",
+      "child": {
+        "person_id": "ann-hile",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/38"
+      }
+    },
+    {
+      "ancestor_panel": "martha-bullock",
+      "descendant_panel": "barry-aber",
+      "child": {
+        "person_id": "wesley-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/28"
+      }
+    },
+    {
+      "ancestor_panel": "martha-bullock",
+      "descendant_panel": "wesley-barry",
+      "child": {
+        "person_id": "wesley-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S65"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/28"
+      }
+    },
+    {
+      "ancestor_panel": "patience-irons",
+      "descendant_panel": "barry-bullock",
+      "child": {
+        "person_id": "martha-bullock",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S83"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/6"
+      }
+    },
+    {
+      "ancestor_panel": "patience-irons",
+      "descendant_panel": "martha-bullock",
+      "child": {
+        "person_id": "martha-bullock",
+        "wording": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S83"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/6"
+      }
+    },
+    {
+      "ancestor_panel": "frances-father",
+      "descendant_panel": "doyle-parents",
+      "child": {
+        "person_id": "frances-e-doyle",
+        "wording": "reported father",
+        "status": "unresolved",
+        "sources": [],
+        "input": "studies/network-overrides.json#extra_edges/10"
+      }
+    },
+    {
+      "ancestor_panel": "walter-lewis",
+      "descendant_panel": "abijah-lewis",
+      "child": {
+        "person_id": "abijah-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66",
+          "S71"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/33"
+      }
+    },
+    {
+      "ancestor_panel": "walter-lewis",
+      "descendant_panel": "lewis-blissett",
+      "child": {
+        "person_id": "abijah-lewis",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S66",
+          "S71"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/33"
+      }
+    },
+    {
+      "ancestor_panel": "wesley-barry",
+      "descendant_panel": "arthur-barry",
+      "child": {
+        "person_id": "arthur-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S64",
+          "S65",
+          "S72"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/25"
+      }
+    },
+    {
+      "ancestor_panel": "wesley-barry",
+      "descendant_panel": "barry-plummer",
+      "child": {
+        "person_id": "arthur-barry",
+        "wording": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S64",
+          "S65",
+          "S72"
+        ],
+        "input": "studies/network-overrides.json#extra_edges/25"
+      }
+    }
+  ],
+  "cycles": [],
+  "layout": "earlier households below descendants; disconnected components packed independently",
+  "raster_dpi": 115.7850658644326,
+  "source_sha256": "6c5c3d00bd3f22eb220c27240a15b80670fb9861c7762d045cdb131a35d48ef3"
 }

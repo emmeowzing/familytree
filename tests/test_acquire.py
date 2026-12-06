@@ -87,3 +87,65 @@ def test_public_zip_and_gazetteer_validation() -> None:
     for payload in (b"\n", b"not GEOID NAME INTPTLAT INTPTLONG", b"<html>login</html>"):
         with pytest.raises(ValueError):
             validate_payload(payload, "tsv")
+
+
+def test_sparse_large_archive_validation_and_size_boundary(tmp_path: Path) -> None:
+    """Validate a sparse archive above the former limit without reading it all."""
+    from kinship.research.acquire import validate_file
+    from kinship.research.limits import MAX_ARCHIVE_BYTES
+
+    path = tmp_path / "large.pdf"
+    with path.open("wb") as stream:
+        stream.write(b"%PDF-1.7\n")
+        stream.seek(60 * 1024**2)
+        stream.write(b"\n%%EOF\n")
+    validate_file(path, "pdf")
+    with path.open("r+b") as stream:
+        stream.truncate(MAX_ARCHIVE_BYTES + 1)
+    with pytest.raises(ValueError, match="5 GiB"):
+        validate_file(path, "pdf")
+
+
+def test_download_streams_and_rejects_actual_overflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Check actual transferred bytes even when an advertised length is missing."""
+    from email.message import Message
+
+    from kinship.research.acquire import download
+
+    class Response(io.BytesIO):
+        """Provide an unauthenticated synthetic response with bounded read calls."""
+
+        headers = Message()
+
+        def read(self, size: int | None = -1) -> bytes:
+            assert size is not None and 0 < size <= 8
+            return super().read(size)
+
+        def geturl(self) -> str:
+            return "https://example.org/document"
+
+    monkeypatch.setattr("kinship.research.acquire.STREAM_CHUNK_BYTES", 8)
+    monkeypatch.setattr("kinship.research.acquire.MAX_ARCHIVE_BYTES", 32)
+    monkeypatch.setattr("kinship.research.acquire.urlopen", lambda *args, **kwargs: Response(b"%PDF-1.7\nexample\n%%EOF"))
+    path = tmp_path / "source.pdf"
+    assert download(FILES["nara-m334"], path) == "https://example.org/document"
+    assert path.read_bytes().endswith(b"%%EOF")
+    monkeypatch.setattr("kinship.research.acquire.urlopen", lambda *args, **kwargs: Response(b"x" * 33))
+    with pytest.raises(ValueError, match="5 GiB"):
+        download(FILES["nara-m334"], tmp_path / "overflow.pdf")
+
+
+def test_interrupted_retention_never_exposes_partial_digest_file(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Keep failed copies out of content-addressed files and committed receipts."""
+    from typing import BinaryIO
+
+    def interrupted(source: BinaryIO, destination: BinaryIO) -> tuple[int, str]:
+        destination.write(b"partial")
+        raise OSError("synthetic interrupted transfer")
+
+    monkeypatch.setattr("kinship.research.acquire._copy_stream", interrupted)
+    with pytest.raises(OSError, match="interrupted"):
+        retain(tmp_path, "nara-m334", b"%PDF-1.7\n%%EOF", FILES["nara-m334"].url, "2026-12-05")
+    assert not list(tmp_path.rglob("source.*"))
+    assert not list(tmp_path.rglob("receipt-*.json"))
+    assert not list(tmp_path.rglob(".incoming-*"))

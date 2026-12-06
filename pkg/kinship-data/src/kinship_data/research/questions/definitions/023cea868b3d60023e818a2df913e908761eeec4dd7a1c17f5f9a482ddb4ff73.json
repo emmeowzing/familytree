@@ -1,0 +1,7 @@
+{
+  "id": "research.recursive-foreign-search",
+  "topic": "research",
+  "prompt": "Have supported ancestral and collateral leads been followed recursively in every country of origin and subsequent residence?",
+  "criteria": "For each new identity, retain a stable ID, exact relationship, source, confidence, locality and next record; apply the full question catalog again. Follow original civil, parish, household and other public records across historical borders, preserving original-language citations and English translations. Keep namesakes and tentative branches separate, deduplicate existing work, respect the later-life-spouse exception and living-person scope, and retain a resumable frontier rather than claiming an arbitrary depth is exhaustive.",
+  "scope": "historical"
+}

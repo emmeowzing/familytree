@@ -1,0 +1,7 @@
+{
+  "id": "family.older-generations",
+  "topic": "family",
+  "prompt": "Which earlier generations are established in every country of origin, and where does each ancestral trail currently stop?",
+  "criteria": "Follow supported parent links recursively through each historical municipality and country, using original civil, parish, household, probate and other relevant public records. Name the last supported link, conflicting candidates, repository and next discriminating record. Preserve original-language citations and English translations; provisional ancestors and surname-only associations remain qualified.",
+  "scope": "identity"
+}

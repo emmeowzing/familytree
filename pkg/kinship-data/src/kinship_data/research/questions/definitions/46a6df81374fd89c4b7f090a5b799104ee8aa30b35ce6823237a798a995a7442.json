@@ -1,0 +1,7 @@
+{
+  "id": "military.postings",
+  "topic": "military",
+  "prompt": "Where was this person stationed, trained, posted or deployed, when, and for what documented duty?",
+  "criteria": "Use dated assignment orders, personnel records, rolls, musters or unit records linked to this person. Separate confirmed individual locations from the unit's general itinerary and identify the source for the station's mission. Enlistment and discharge locations alone do not establish a duty posting; personal reasons remain unknown unless explicitly documented.",
+  "scope": "historical"
+}

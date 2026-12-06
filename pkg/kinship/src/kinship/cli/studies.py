@@ -21,6 +21,7 @@ COMMANDS = {
     "travel": ("kinship.presentation.plots.travel", "Render sourced migration observations"),
     "geography": ("kinship.presentation.plots.geography", "Map all reviewed historical places and explicit movements"),
     "records": ("kinship.presentation.plots.records", "Plot dated press, property, business and civil evidence"),
+    "work": ("kinship.presentation.plots.work", "Plot sourced occupations and list all military service evidence"),
     "history": ("kinship.presentation.plots.history", "Render the merged linear event history"),
     "family": ("kinship.presentation.documents.family", "Render every person as Mermaid with linked sources and an ancestor directory"),
     "index": ("kinship.presentation.documents.index", "Regenerate archive navigation and the root README"),
@@ -50,7 +51,7 @@ def render_all(root: Path, debug: bool) -> int:
     if status:
         return status
     order = (
-        "kinship.presentation.documents.timelines",
+        "timelines",
         "households",
         "network",
         "lifetimes",
@@ -58,6 +59,7 @@ def render_all(root: Path, debug: bool) -> int:
         "travel",
         "geography",
         "records",
+        "work",
         "family",
         "index",
         "history",

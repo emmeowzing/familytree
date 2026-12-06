@@ -1,0 +1,7 @@
+{
+  "id": "work.ownership",
+  "topic": "work",
+  "prompt": "Did this person own or operate a business?",
+  "criteria": "Separate employee, manager, officer, director, registered agent, proprietor, partner and shareholder. Consult the official business registry and historical/local partnership or assumed-name records for every supported jurisdiction and period, then require dated evidence of the actual ownership or operating role. A directory listing or modern registry no-match is not sufficient.",
+  "scope": "historical"
+}

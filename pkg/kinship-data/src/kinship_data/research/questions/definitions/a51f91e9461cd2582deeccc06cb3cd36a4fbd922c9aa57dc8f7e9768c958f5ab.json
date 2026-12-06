@@ -1,0 +1,7 @@
+{
+  "id": "research.jurisdictions",
+  "topic": "research",
+  "prompt": "Which countries, historical states, provinces, counties, municipalities and parishes are evidenced or proposed for this person's life?",
+  "criteria": "Inventory every retained place reference, including map observations, original-language spellings and qualified candidate places outside the map. Preserve date-specific borders and repository succession. Distinguish birth, residence, transit, business, military service and document publication; a port or publication place is not an ancestral birthplace. Unknown municipalities remain explicit.",
+  "scope": "historical"
+}

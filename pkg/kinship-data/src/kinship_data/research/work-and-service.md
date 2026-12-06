@@ -7,6 +7,10 @@ a comprehensive court search, or a claim that an unmentioned person did no work.
 
 ## Evidence retained
 
+The later [assignment reconstruction](service-assignments.md) adds unit context
+and personnel-file routes. The [official-registry review](international-records.md#official-business-research)
+records the completed New York Fackler search and historical-file limits.
+
 Source identifiers link through the [source register](../sources/README.md).
 The [individual research register](README.md) includes every current identity,
 its life summary, evidence restrictions and next records.

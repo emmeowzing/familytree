@@ -100,8 +100,8 @@
   {
     "id": "family.older-generations",
     "topic": "family",
-    "prompt": "Which earlier generations are established and where does the ancestral trail stop?",
-    "criteria": "Name the last supported link and next original record; provisional ancestors remain qualified.",
+    "prompt": "Which earlier generations are established in every country of origin, and where does each ancestral trail currently stop?",
+    "criteria": "Follow supported parent links recursively through each historical municipality and country, using original civil, parish, household, probate and other relevant public records. Name the last supported link, conflicting candidates, repository and next discriminating record. Preserve original-language citations and English translations; provisional ancestors and surname-only associations remain qualified.",
     "scope": "identity"
   },
   {
@@ -262,14 +262,14 @@
     "id": "work.ownership",
     "topic": "work",
     "prompt": "Did this person own or operate a business?",
-    "criteria": "Separate employee, manager, proprietor and shareholder; require evidence of ownership or role.",
+    "criteria": "Separate employee, manager, officer, director, registered agent, proprietor, partner and shareholder. Consult the official business registry and historical/local partnership or assumed-name records for every supported jurisdiction and period, then require dated evidence of the actual ownership or operating role. A directory listing or modern registry no-match is not sufficient.",
     "scope": "historical"
   },
   {
     "id": "work.company-records",
     "topic": "work",
-    "prompt": "What company, trade, aviation or professional archives can establish this person's work?",
-    "criteria": "Record matched archival material or bounded searches; an employer collection alone is only a lead.",
+    "prompt": "What official company, trade, aviation or professional archives can establish this person's work?",
+    "criteria": "Match the legal entity through its jurisdiction's registry and historical filing coverage, then review company archives, personnel collections, trade associations, licenses and relevant court or notarial records. Retain actual checked series and bounds. An employer collection or registry homepage is a lead until a person-level record has been inspected.",
     "scope": "historical"
   },
   {
@@ -345,8 +345,8 @@
   {
     "id": "military.postings",
     "topic": "military",
-    "prompt": "Where was this person posted, trained or deployed, and when?",
-    "criteria": "Use dated assignment, roster, muster or unit evidence linked to this person.",
+    "prompt": "Where was this person stationed, trained, posted or deployed, when, and for what documented duty?",
+    "criteria": "Use dated assignment orders, personnel records, rolls, musters or unit records linked to this person. Separate confirmed individual locations from the unit's general itinerary and identify the source for the station's mission. Enlistment and discharge locations alone do not establish a duty posting; personal reasons remain unknown unless explicitly documented.",
     "scope": "historical"
   },
   {
@@ -453,5 +453,96 @@
     "prompt": "What is the next concrete record needed to extend this person's history?",
     "criteria": "Name the archive, record type and identifying evidence needed; retain blocked routes and alternatives.",
     "scope": "identity"
+  },
+  {
+    "id": "work.registry-identity",
+    "topic": "work",
+    "prompt": "Which official corporation, company, organization or charity registry identifies each business associated with this person?",
+    "criteria": "Search every supported jurisdiction and relevant name variant; retain the registry, entity identifier, legal name, legal form, dates and original filings. Distinguish a corporation from an unincorporated partnership or trade name. A registered agent, incorporator, officer, director or employee is not automatically an owner. Link the actual person using dated identifying evidence.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.registry-filings",
+    "topic": "work",
+    "prompt": "What original formation, amendment, annual-return, merger, dissolution or historical company filings survive?",
+    "criteria": "Check current and inactive registry coverage, historical card indexes, archive transfers and local copies for the business's actual dates. Record named roles, changes and filing locators without inferring share ownership. A current online no-match does not establish that an older business did not exist. Record unavailable or paid-only files as open routes.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.partnership-records",
+    "topic": "work",
+    "prompt": "Do partnership, assumed-name, sole-trader, trade-license, chamber or notarial records identify the people behind a business listing?",
+    "criteria": "Select the county, municipal, court, chamber or national owner for the historical jurisdiction and legal form. Search business and personal-name variants with actual date bounds, distinguish directories from legal filings, and retain the document proving each person's role. Do not assume every business was incorporated.",
+    "scope": "historical"
+  },
+  {
+    "id": "work.business-associations",
+    "topic": "work",
+    "prompt": "Which partners, directors, proprietors, shareholders, successors and premises are explicitly connected to the person's business?",
+    "criteria": "Use dated registry filings, partnership agreements, tax, deeds, probate or contemporary business records. Keep each entity and person independently identified, separate a registered address from a factory or residence, and follow evidenced associates recursively without turning an association into kinship.",
+    "scope": "historical"
+  },
+  {
+    "id": "research.jurisdictions",
+    "topic": "research",
+    "prompt": "Which countries, historical states, provinces, counties, municipalities and parishes are evidenced or proposed for this person's life?",
+    "criteria": "Inventory every retained place reference, including map observations, original-language spellings and qualified candidate places outside the map. Preserve date-specific borders and repository succession. Distinguish birth, residence, transit, business, military service and document publication; a port or publication place is not an ancestral birthplace. Unknown municipalities remain explicit.",
+    "scope": "historical"
+  },
+  {
+    "id": "research.record-inventory",
+    "topic": "research",
+    "prompt": "Which potentially relevant public-record series exist for every evidenced jurisdiction and period of this person's life?",
+    "criteria": "Review civil and parish registers, censuses and household registers, land and tax, probate and notarial, court and prison, business and occupational, school, hospital and medical, poor-relief and institutional, military, consular, migration, newspapers and personal papers. Record repositories, series, coverage dates, languages and access limits. Separate unsearched, searched without match, unavailable, restricted and genuinely inapplicable categories; a catalog entry is not a person-level search.",
+    "scope": "historical"
+  },
+  {
+    "id": "research.local-repositories",
+    "topic": "research",
+    "prompt": "Which national, regional, county, municipal, parish, diocesan and specialist archives hold this person's local records?",
+    "criteria": "Start with official finding aids and follow the actual custody of the relevant record series. Include historical jurisdictions and transferred collections. Record direct catalog/search URLs, identifiers, date coverage and observed access rather than a generic country homepage alone. Do not create accounts, incur fees or contact repositories without separate authorization.",
+    "scope": "historical"
+  },
+  {
+    "id": "research.recursive-foreign-search",
+    "topic": "research",
+    "prompt": "Have supported ancestral and collateral leads been followed recursively in every country of origin and subsequent residence?",
+    "criteria": "For each new identity, retain a stable ID, exact relationship, source, confidence, locality and next record; apply the full question catalog again. Follow original civil, parish, household and other public records across historical borders, preserving original-language citations and English translations. Keep namesakes and tentative branches separate, deduplicate existing work, respect the later-life-spouse exception and living-person scope, and retain a resumable frontier rather than claiming an arbitrary depth is exhaustive.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.medical-records",
+    "topic": "life",
+    "prompt": "Which lawfully public historical medical, hospital, infirmary, asylum or health-related records concern this deceased person?",
+    "criteria": "Verify the archive's actual public-access rules and date coverage before examining a named record. Match identity, institution and period; separate a catalog lead, an admission entry and an inspected clinical record. Preserve the source's wording without inventing diagnoses or causes. Record closures and required permission as blockers; do not obtain restricted files, investigate living people's health, or publish sensitive information about living relatives.",
+    "scope": "historical"
+  },
+  {
+    "id": "life.institutional-records",
+    "topic": "life",
+    "prompt": "Do publicly accessible historical school, apprenticeship, poor-relief, workhouse, orphanage, prison or other institutional records add evidence?",
+    "criteria": "Select series by the person's evidenced locality and dates, verify public access, match namesakes carefully and retain original identifiers and wording. Institutional records do not automatically establish criminality, illness, parentage or a diagnosis. Keep unsupported associations separate and respect all living-person and access restrictions.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.service-file",
+    "topic": "military",
+    "prompt": "What can be reconstructed from this person's individual service file, attestation, muster, pay, promotion, transfer, medical and discharge records?",
+    "criteria": "Record service numbers, aliases, dated ranks and assignments, record-group or series locators, inspected pages, conflicts and missing intervals. Use official country-specific personnel and replacement sources where files were destroyed or remain closed. A draft card, pension index or unit history is not a complete individual service file.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.assignment-orders",
+    "topic": "military",
+    "prompt": "Why was this person assigned to a particular station, unit or duty, according to contemporary orders or official operational records?",
+    "criteria": "Separate a named individual's assignment order from a unit's documented mission and from later interpretation. Match the person's membership dates to the orders and preserve training, replacement, occupation, guard and operational roles. State explicitly when only general unit context is known; never invent personal motives or treat a family story as an order.",
+    "scope": "historical"
+  },
+  {
+    "id": "military.unit-movements",
+    "topic": "military",
+    "prompt": "What dated route of camps, garrisons, training stations, campaigns and deployments can be linked to this person's actual service?",
+    "criteria": "Build the sequence from matched personnel assignments, rolls, morning reports, war diaries, orders and official unit histories. Distinguish enlistment and muster-out sites from duty stations. A unit's itinerary is contextual until the person's presence during that interval is established; account for leave, hospitalization, detachment and transfer. Cite the reason or mission only where documented.",
+    "scope": "historical"
   }
 ]

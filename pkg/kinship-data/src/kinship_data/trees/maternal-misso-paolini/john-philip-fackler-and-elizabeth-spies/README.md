@@ -21,12 +21,12 @@ Research remains open; this is not an exhausted trail.
 
 ### John Philip Fackler Sr.
 
-Bavaria-born husband of Elizabeth; 1900 records farming and 1854 immigration. The cemetery gives 1830-1910. His parents and German municipality remain unknown; the proposed 1854 passenger is unverified. [S47](https://orleans.nygenweb.net/census/al1892f.htm) [S49](https://orleans.nygenweb.net/census/al1900f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+Bavaria-born husband of Elizabeth; 1900 records farming and 1854 immigration. The cemetery gives 1830-1910. His parents and German municipality remain unknown; the proposed 1854 passenger is unverified. [S47](https://orleans.nygenweb.net/census/al1892f.htm) [S49](https://orleans.nygenweb.net/census/al1900f.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm) [S102](https://apps.dos.ny.gov/publicInquiry/)
 
 Own obituary: **not-located**.
 
 
-Next records: Match the Mary Elizabeth passenger arriving March 31, 1854 in an original manifest. Find a naturalization, marriage, church or death record naming a German municipality.
+Next records: Check historical inactive NY corporation files and Orleans County partnership/DBA records for J. & L. Fackler; the modern statewide Fackler search did not identify the historical firm. Match the Mary Elizabeth passenger arriving March 31, 1854 in an original manifest. Find a naturalization, marriage, church or death record naming a German municipality.
 
 Breadcrumb endpoint: Bavaria-born husband of Elizabeth; 1900 records farming and 1854 immigration. The cemetery gives 1830-1910. His parents and German municipality remain unknown; the proposed 1854 passenger is unverified.
 

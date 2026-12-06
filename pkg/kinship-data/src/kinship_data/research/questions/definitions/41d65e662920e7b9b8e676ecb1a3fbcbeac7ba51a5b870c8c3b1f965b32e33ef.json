@@ -1,0 +1,7 @@
+{
+  "id": "work.business-associations",
+  "topic": "work",
+  "prompt": "Which partners, directors, proprietors, shareholders, successors and premises are explicitly connected to the person's business?",
+  "criteria": "Use dated registry filings, partnership agreements, tax, deeds, probate or contemporary business records. Keep each entity and person independently identified, separate a registered address from a factory or residence, and follow evidenced associates recursively without turning an association into kinship.",
+  "scope": "historical"
+}

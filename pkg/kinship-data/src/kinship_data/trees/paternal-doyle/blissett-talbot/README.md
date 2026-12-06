@@ -8,13 +8,13 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 ### Charles C. Blissett *
 
-English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. [S73](https://orleans.nygenweb.net/census/ca1892b.htm) [S74](https://orleans.nygenweb.net/census/ca1900b.htm) [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm) [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT)
+English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. [S73](https://orleans.nygenweb.net/census/ca1892b.htm) [S74](https://orleans.nygenweb.net/census/ca1900b.htm) [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm) [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT) [S113](https://www.freebmd2.org.uk/6b14bd90d3c965673a77ab50/entry-information/10055332/charles-blissett-birth-middlesex-to-mar1965-holborn-v2-p151?record_hash=hg4krZdS6Duokum5E8thRg)
 
 Own obituary: **matched**.
 
 - [Charles C. Blissett, 1913, transcribed notice](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT): Carlton burial and dates agree; the link to Harriet remains provisional.
 
-Next records: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list.
+Next records: Seek the Holborn 1846 birth certificate or original baptism and compare parents; registration quarter alone cannot establish identity. Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list.
 
 Breadcrumb endpoint: English-born farmer, reported 1845-1913; husband of Elisabeth Hannah Talbot. Cemetery names Francis Blissett and Hannah Anne Tilling as parents. His link to Harriet Emma remains provisional; 1900 reports immigration in 1875. Lifetime review: Cemetery: December 22, 1845 to July 11, 1913. His identity is described by the record; the ancestry link through Harriet remains provisional. Next: Resolve Harriet's direct parentage; then inspect the English marriage, birth and 1875 passenger list.
 

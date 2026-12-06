@@ -82,11 +82,15 @@ def main(argv: Sequence[str] | None = None) -> int:
     from kinship.analysis.travel import register_parser
     from kinship.research.acquire import register_parser as register_acquire
     from kinship.research.lifetimes import register_parser as register_lifetimes
+    from kinship.research.repositories import register_parser as register_repositories
+    from kinship.research.work import register_parser as register_work
     from kinship.validation.contracts import register_parser as register_contracts
 
     register_acquire(commands)
     register_geography(commands)
     register_lifetimes(commands)
+    register_repositories(commands)
+    register_work(commands)
     register_contracts(commands)
     register_parser(commands)
     args = parser.parse_args(argv)
@@ -103,6 +107,9 @@ def main(argv: Sequence[str] | None = None) -> int:
             args.command in {"search", "scan", "record"}
             or (args.command == "event" and args.apply)
             or (args.command == "lifetimes" and args.lifetime_command == "record" and args.apply)
+            or (args.command == "repositories" and args.repository_command == "put")
+            or (args.command == "work" and args.work_command == "put")
+            or (args.command == "repositories" and args.repository_command == "render" and not args.check)
             or (args.command == "render" and not args.check)
             or (args.command == "acquire" and not args.list)
             or (

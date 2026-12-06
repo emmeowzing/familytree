@@ -1,0 +1,126 @@
+{
+  "$defs": {
+    "PlaceRoute": {
+      "additionalProperties": false,
+      "properties": {
+        "country": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "place_id": {
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "place_id",
+        "country",
+        "sources",
+        "note"
+      ],
+      "title": "PlaceRoute",
+      "type": "object"
+    },
+    "Repository": {
+      "additionalProperties": false,
+      "properties": {
+        "access": {
+          "type": "string"
+        },
+        "authority_url": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "coverage": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "jurisdiction": {
+          "type": "string"
+        },
+        "kinds": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "language": {
+          "type": "string"
+        },
+        "next_step": {
+          "type": "string"
+        },
+        "observed_on": {
+          "type": "string"
+        },
+        "review": {
+          "enum": [
+            "directory-listed",
+            "guide-reviewed",
+            "portal-reviewed",
+            "record-reviewed"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "country",
+        "jurisdiction",
+        "kinds",
+        "url",
+        "authority_url",
+        "language",
+        "coverage",
+        "access",
+        "observed_on",
+        "review",
+        "next_step"
+      ],
+      "title": "Repository",
+      "type": "object"
+    },
+    "RepositoryCatalog": {
+      "additionalProperties": false,
+      "properties": {
+        "places": {
+          "items": {
+            "$ref": "#/$defs/PlaceRoute"
+          },
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Repository"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "sources",
+        "places"
+      ],
+      "title": "RepositoryCatalog",
+      "type": "object"
+    }
+  },
+  "$ref": "#/$defs/RepositoryCatalog",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

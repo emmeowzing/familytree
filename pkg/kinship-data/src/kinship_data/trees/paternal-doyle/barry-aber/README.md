@@ -21,12 +21,12 @@ Research remains open; this is not an exhausted trail.
 
 ### Wesley F. Barry
 
-Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm) [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128) [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21)
+Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm) [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm) [S72](https://orleans.nygenweb.net/census/ya1875b.htm) [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128) [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21) [S104](https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment)
 
 Own obituary: **not-searched**.
 
 
-Next records: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies.
+Next records: Compare company muster rolls and original transfer orders with the unit chronology in research/service-assignments.md; personal presence and June 5/7 transfer disagreement remain open. Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies.
 
 Breadcrumb endpoint: Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. Next: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies.
 

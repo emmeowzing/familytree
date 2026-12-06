@@ -1,0 +1,2282 @@
+{
+  "sources": [
+    {
+      "id": "archives-ca-lac",
+      "title": "Library and Archives Canada genealogy",
+      "country": "Canada",
+      "jurisdiction": "CA",
+      "kinds": [
+        "civil",
+        "census",
+        "church",
+        "migration",
+        "military",
+        "land",
+        "probate",
+        "institutional"
+      ],
+      "url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history.html",
+      "authority_url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history.html",
+      "language": "English",
+      "coverage": "National census, immigration, naturalization and military discovery; provincial vital and local institutional custody varies.",
+      "access": "Native census browser reviewed: Dayw* all years/provinces returned 64, first 25 screened; two 1881 Ontario originals inspected as unlinked candidates. Other series unsearched.",
+      "observed_on": "2026-12-05",
+      "review": "record-reviewed",
+      "next_step": "Compare Louth and Pelham candidates with U.S. marriage and Canadian census/church originals before assigning a province to the family."
+    },
+    {
+      "id": "archives-ca-vital",
+      "title": "Library and Archives Canada vital-record custody guide",
+      "country": "Canada",
+      "jurisdiction": "CA",
+      "kinds": [
+        "civil",
+        "church",
+        "probate"
+      ],
+      "url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/birth-marriage-death-records.html",
+      "authority_url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/birth-marriage-death-records.html",
+      "language": "English",
+      "coverage": "LAC selected indexes plus provincial, territorial and religious custody for most vital, probate and adoption records.",
+      "access": "Official guide reviewed; an index reference does not establish inspection of its original.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Establish province and denomination for the Dayworker/Elson leads before selecting a local record."
+    },
+    {
+      "id": "archives-de-bavaria",
+      "title": "Bavarian State Archives family-research guidance",
+      "country": "Germany",
+      "jurisdiction": "DE-BY",
+      "kinds": [
+        "civil",
+        "church",
+        "military",
+        "migration",
+        "land",
+        "probate",
+        "institutional"
+      ],
+      "url": "https://www.gda.bayern.de/de/benutzen/hilfsmittel/anleitung-zur-familienforschung/index.html",
+      "authority_url": "https://www.gda.bayern.de/de/benutzen/hilfsmittel/anleitung-zur-familienforschung/index.html",
+      "language": "German",
+      "coverage": "Bavarian genealogy sources, including emigration and military records; town, confession and period determine custody.",
+      "access": "Official German guide reviewed. No municipality for Albion John Philip Fackler has been established.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Obtain a precise birthplace from U.S. naturalization, church, marriage or death evidence; then compare German parish/civil and emigration originals."
+    },
+    {
+      "id": "archives-de-bundesarchiv",
+      "title": "Bundesarchiv military records guidance",
+      "country": "Germany",
+      "jurisdiction": "DE",
+      "kinds": [
+        "military",
+        "medical"
+      ],
+      "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/personen-und-familienforschung/militaerische-unterlagen-im-bundesarchiv/",
+      "authority_url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/personen-und-familienforschung/militaerische-unterlagen-im-bundesarchiv/",
+      "language": "German",
+      "coverage": "Military and surviving personnel records with substantial wartime losses; federal and former-state custody differ.",
+      "access": "Official guidance reviewed. No individual German military or medical match established.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Establish identity, jurisdiction, dates and unit before a targeted holdings inquiry; use Bavarian state custody when applicable."
+    },
+    {
+      "id": "archives-fr-le-havre",
+      "title": "Le Havre municipal person-research guide",
+      "country": "France",
+      "jurisdiction": "FR-76",
+      "kinds": [
+        "civil",
+        "migration",
+        "military",
+        "institutional"
+      ],
+      "url": "https://archives.lehavre.fr/rechercher-une-personne",
+      "authority_url": "https://archives.lehavre.fr/rechercher-une-personne",
+      "language": "French",
+      "coverage": "Local civil, maritime and migration routes; passage through a port does not establish French ancestry.",
+      "access": "Official French guide reviewed; maritime holdings are routed to Seine-Maritime departmental archives.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Follow the 1854 Havre departure as a shipping lead, using ship and date; do not invent residence or parentage in France."
+    },
+    {
+      "id": "archives-gb-civil",
+      "title": "England and Wales civil registration guidance",
+      "country": "United Kingdom",
+      "jurisdiction": "GB-ENG",
+      "kinds": [
+        "civil",
+        "census",
+        "church"
+      ],
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/birth-marriage-death-england-and-wales/",
+      "authority_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/birth-marriage-death-england-and-wales/",
+      "language": "English",
+      "coverage": "Civil indexes and certificates; earlier parish records and local archives require a locality.",
+      "access": "Official guide reviewed; certificates or partner databases can require payment. No fee-bearing access used.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Anchor the Blissett/Talbot/Tilling and Pratt identities in originals before selecting same-name English parents."
+    },
+    {
+      "id": "archives-it-antenati",
+      "title": "Antenati civil registration and archival discovery",
+      "country": "Italy",
+      "jurisdiction": "IT",
+      "kinds": [
+        "civil",
+        "church",
+        "military",
+        "migration",
+        "institutional"
+      ],
+      "url": "https://antenati.cultura.gov.it/",
+      "authority_url": "https://antenati.cultura.gov.it/",
+      "language": "Italian",
+      "coverage": "State-archive civil registers and genealogical guides; coverage and indexing vary by municipality and period.",
+      "access": "Native browser succeeds where the web reader failed. Name indexes cover only part of available images.",
+      "observed_on": "2026-12-05",
+      "review": "portal-reviewed",
+      "next_step": "Search exact municipality/year registers and their handwritten indexes; preserve Italian text, locator, English translation and identity uncertainty."
+    },
+    {
+      "id": "archives-it-pescara",
+      "title": "Pescara State Archives holdings",
+      "country": "Italy",
+      "jurisdiction": "IT-PE",
+      "kinds": [
+        "civil",
+        "military",
+        "land",
+        "probate",
+        "institutional"
+      ],
+      "url": "https://archiviodistatopescara.cultura.gov.it/patrimonio/patrimonio-documentale/elenco-alfabetico-fondi",
+      "authority_url": "https://archiviodistatopescara.cultura.gov.it/patrimonio/patrimonio-documentale/elenco-alfabetico-fondi",
+      "language": "Italian",
+      "coverage": "Civil, notarial, judicial and other fonds. Historical jurisdiction changes require period-specific custody checks.",
+      "access": "Official holdings and research guidance inspected; not a completed surname search.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Follow the Lettomanoppello civil candidate and associated parent records while retaining the unproved U.S. identity bridge."
+    },
+    {
+      "id": "archives-it-popoli-1900",
+      "title": "Popoli 1900 birth register, Pescara 35.144",
+      "country": "Italy",
+      "jurisdiction": "IT-PE",
+      "kinds": [
+        "civil"
+      ],
+      "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua19206484/",
+      "authority_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua19206484/",
+      "language": "Italian",
+      "coverage": "Popoli births, 1900, 184 images; live portal identifies Pescara as custodian for this series.",
+      "access": "Native-browser register cover and handwritten annual index image 182 inspected. No securely readable Antina/Antonina Paolini match in the reviewed P column. The incomplete online name index also returned no result. Direct IIIF download returned HTTP 403.",
+      "observed_on": "2026-12-05",
+      "review": "record-reviewed",
+      "next_step": "Read December birth acts, supplements, variants and adjacent years. The bounded index review does not prove absence; compare the separate Lettomanoppello candidate."
+    },
+    {
+      "id": "archives-it-popoli-earlier",
+      "title": "L'Aquila civil-register inventory, 1809-1865",
+      "country": "Italy",
+      "jurisdiction": "IT-AQ",
+      "kinds": [
+        "civil"
+      ],
+      "url": "https://archiviodistatolaquila.cultura.gov.it/fileadmin/risorse/INVENTARI/Stato_civile_Comuni_prov_AQ__P_MUZI_2003__inv._13.1.pdf",
+      "authority_url": "https://archiviodistatolaquila.cultura.gov.it/fileadmin/risorse/INVENTARI/Stato_civile_Comuni_prov_AQ__P_MUZI_2003__inv._13.1.pdf",
+      "language": "Italian",
+      "coverage": "Popoli entry lists volumes 3029-3077 and years 1809-1865; this does not cover a 1900 birth.",
+      "access": "Official inventory text inspected; no ancestor record obtained. Later Popoli registers are separately cataloged under Pescara.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Use only for the matching earlier period after establishing the parents and locality."
+    },
+    {
+      "id": "archives-it-salerno",
+      "title": "Salerno civil and genealogical records",
+      "country": "Italy",
+      "jurisdiction": "IT-SA",
+      "kinds": [
+        "civil",
+        "military",
+        "land",
+        "probate",
+        "institutional"
+      ],
+      "url": "https://archiviodistatosalerno.cultura.gov.it/ricerche/ricerche-anagrafiche",
+      "authority_url": "https://archiviodistatosalerno.cultura.gov.it/ricerche/ricerche-anagrafiche",
+      "language": "Italian",
+      "coverage": "Civil registration and additional fonds for the Salerno area, including Centola.",
+      "access": "Official guide and inventory discovery reviewed; no new Centola personal record inspected.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Use the 1911 manifest candidate's identifiers to check the matching Centola birth and conscription registers without assuming he is Medina John."
+    },
+    {
+      "id": "archives-us-ma",
+      "title": "Massachusetts Archives family history",
+      "country": "United States",
+      "jurisdiction": "US-MA",
+      "kinds": [
+        "civil",
+        "census",
+        "migration",
+        "land",
+        "probate",
+        "military"
+      ],
+      "url": "https://www.sec.state.ma.us/divisions/archives/research/family-history.htm",
+      "authority_url": "https://www.sec.state.ma.us/divisions/archives/research/family-history.htm",
+      "language": "English",
+      "coverage": "Vital, census, immigration, naturalization, military and land-research routes; court and local custody may differ.",
+      "access": "Official guide reviewed; digitized and onsite collections differ. No fee-bearing copies ordered.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "For Conway and Hampshire-area families identify the historical town/county and original vital, probate, land and church series."
+    },
+    {
+      "id": "archives-us-ny",
+      "title": "New York local-government genealogy guide",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "civil",
+        "census",
+        "land",
+        "probate",
+        "business",
+        "institutional"
+      ],
+      "url": "https://www.archives.nysed.gov/publications/local-government-records-useful-family-history-research",
+      "authority_url": "https://www.archives.nysed.gov/publications/local-government-records-useful-family-history-research",
+      "language": "English",
+      "coverage": "Guide to county, city, town and village holdings; custodians and survival differ by record series.",
+      "access": "Official guide reviewed, not a search of a particular clerk's records.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Use the specific town/county and date to locate vital, deed, probate, business-certificate, poor-relief and institutional originals."
+    },
+    {
+      "id": "archives-us-states",
+      "title": "NARA directory of state archives",
+      "country": "United States",
+      "jurisdiction": "US",
+      "kinds": [
+        "civil",
+        "census",
+        "church",
+        "land",
+        "probate",
+        "military",
+        "institutional"
+      ],
+      "url": "https://www.archives.gov/research/alic/reference/state-archives.html",
+      "authority_url": "https://www.archives.gov/research/alic/reference/state-archives.html",
+      "language": "English",
+      "coverage": "State archive and historical-society destinations, including Arizona, Indiana, Michigan, Ohio, Vermont, New Hampshire and Virginia.",
+      "access": "Official directory reviewed; it labels its contact information April 2022. Local title/date coverage and current access remain to verify.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Open the relevant state archive, then resolve county, municipality, institution and historical period before querying names."
+    },
+    {
+      "id": "business-ca-ab",
+      "title": "Alberta corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-AB",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.alberta.ca/register-out-of-province-corporation",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-bc",
+      "title": "British Columbia corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-BC",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/technology-innovation-and-citizens-services/bc-registries-online-services",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Corporations Canada directory link retained; web-reader destination access failed. This does not establish absence of the registry or records.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-cross-registry",
+      "title": "Canada business registries discovery",
+      "country": "Canada",
+      "jurisdiction": "CA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://ised-isde.canada.ca/cbr-rec/en",
+      "authority_url": "https://ised-isde.canada.ca/cbr-rec/en",
+      "language": "English",
+      "coverage": "Cross-registry discovery, with participating registries rather than universal historical coverage.",
+      "access": "Portal expressly prohibits automated copying, searches or retrieval of results; catalog-only use here.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Use as a human-reviewed discovery route under its terms; do not run an automated name search."
+    },
+    {
+      "id": "business-ca-federal",
+      "title": "Corporations Canada federal search",
+      "country": "Canada",
+      "jurisdiction": "CA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Federal corporations; not a substitute for provincial or territorial registers.",
+      "access": "Public search form inspected; no entity query performed.",
+      "observed_on": "2026-12-05",
+      "review": "portal-reviewed",
+      "next_step": "Identify the business before comparing federal and provincial filings."
+    },
+    {
+      "id": "business-ca-mb",
+      "title": "Manitoba corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-MB",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://companiesoffice.gov.mb.ca/index.html",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-nb",
+      "title": "New Brunswick corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-NB",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www2.snb.ca/content/snb/en/sites/corporate-registry.html",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Agency guide reviewed. It prohibits automated group-result copying and may deny automated searches or retrieval; no automated entity queries performed. Copies may cost money.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-nl",
+      "title": "Newfoundland and Labrador corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-NL",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.gov.nl.ca/gs/registries/companies/",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-ns",
+      "title": "Nova Scotia corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-NS",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.novascotia.ca/sns/paal/rjs/paal264.asp",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Corporations Canada directory link retained; web-reader destination access failed. This does not establish absence of the registry or records.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-nt",
+      "title": "Northwest Territories corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-NT",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.justice.gov.nt.ca/en/divisions/legal-registries-division/corporate-registries/",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Corporations Canada directory link retained; web-reader destination access failed. This does not establish absence of the registry or records.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-nu",
+      "title": "Nunavut corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-NU",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.gov.nu.ca/justice/information/legal-registries",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Corporations Canada directory link redirected to an explicit 403 permission-denied page in the web reader. No entity search performed.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-on",
+      "title": "Ontario corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-ON",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.ontario.ca/page/extra-provincial-corporations-doing-business-ontario",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Corporations Canada directory link retained; web-reader destination access failed. This does not establish absence of the registry or records.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-pe",
+      "title": "Prince Edward Island corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-PE",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/types-of-businesses",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-qc",
+      "title": "Quebec corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-QC",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/obtenir-renseignements-entreprise/recherche-registre-entreprises/acceder-registre-entreprises",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "French",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-sk",
+      "title": "Saskatchewan corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-SK",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.saskregistries.ca/",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-ca-yt",
+      "title": "Yukon corporate registry authority",
+      "country": "Canada",
+      "jurisdiction": "CA-YT",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://yukon.ca/en/doing-business/businesses-societies-and-securities",
+      "authority_url": "https://www.ised-isde.canada.ca/site/corporations-canada/en/register-federal-corporation-province-or-territory",
+      "language": "English",
+      "coverage": "Provincial or territorial register; federal incorporation alone does not cover provincial filings.",
+      "access": "Listed by Corporations Canada; agency destination or redirect inspected, but no entity query, account or paid request performed. Historical coverage and free-document availability remain to check.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Resolve the ancestor's province and historical legal form, then review permitted free search and archive routes before any entity lookup."
+    },
+    {
+      "id": "business-de",
+      "title": "German joint Registerportal",
+      "country": "Germany",
+      "jurisdiction": "DE",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.handelsregister.de/rp_web/information/welcome.xhtml",
+      "authority_url": "https://www.handelsregister.de/rp_web/information/welcome.xhtml",
+      "language": "German",
+      "coverage": "Registers of the German federal states. Current, chronological and historical excerpts are different products.",
+      "access": "Official information and help pages reviewed; no entity query performed. Reuse conditions apply.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Identify the municipality and register court, then examine the appropriate historical excerpt."
+    },
+    {
+      "id": "business-eu-bris",
+      "title": "EU interconnected business registers (BRIS)",
+      "country": "International",
+      "jurisdiction": "EU",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en?clang=en",
+      "authority_url": "https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en?clang=en",
+      "language": "English",
+      "coverage": "EU interconnected national registers and national access guidance; not all European countries or historical unincorporated businesses.",
+      "access": "Official discovery guidance inspected; records, languages and charges vary by national register.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Choose the actual country, legal form and dates before a national search."
+    },
+    {
+      "id": "business-fr",
+      "title": "French Registre national des entreprises / DATA INPI",
+      "country": "France",
+      "jurisdiction": "FR",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.registre.entreprises.gouv.fr/",
+      "authority_url": "https://www.registre.entreprises.gouv.fr/",
+      "language": "French",
+      "coverage": "National enterprise register; older company files may be held in departmental archives.",
+      "access": "Official portal and INPI discovery guidance reviewed; no named query or document retrieval performed.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Identify the entity and period; use local commercial-court archives for older firms."
+    },
+    {
+      "id": "business-gb",
+      "title": "UK Companies House company search guidance",
+      "country": "United Kingdom",
+      "jurisdiction": "GB",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.gov.uk/get-information-about-a-company",
+      "authority_url": "https://www.gov.uk/get-information-about-a-company",
+      "language": "English",
+      "coverage": "Free company details and filing-history discovery; historical dissolved-company survival must be checked separately.",
+      "access": "Official public-search guidance reviewed; no entity query performed.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Identify a company number/name and investigate dissolved-company records where needed."
+    },
+    {
+      "id": "business-it",
+      "title": "Italian Registro Imprese",
+      "country": "Italy",
+      "jurisdiction": "IT",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.registroimprese.it/web/guest/home",
+      "authority_url": "https://www.registroimprese.it/web/guest/home",
+      "language": "Italian",
+      "coverage": "Chambers of Commerce official business register; basic active-company discovery and separate historical or detailed products.",
+      "access": "Basic Trova Impresa is public; Telemaco historical documents can require registration or purchase. No account or paid request made.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Search only after identifying the historical company and chamber; inspect historical chamber records for pre-register firms."
+    },
+    {
+      "id": "business-us-ak",
+      "title": "Alaska official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-AK",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.commerce.alaska.gov/cbp/main/search/entities",
+      "authority_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/ObtainCopies.aspx",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Official guide says most filed documents are available online without charge; no entity query performed.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-al",
+      "title": "Alabama official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-AL",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.alabamainteractive.org/sos/welcome.action",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ar",
+      "title": "Arkansas official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-AR",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-az",
+      "title": "Arizona official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-AZ",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://azcc.gov/corporations/",
+      "authority_url": "https://azcc.gov/corporations/",
+      "language": "English",
+      "coverage": "Arizona Corporation Commission, corporations and LLCs. Its current page identifies Arizona Business Center as the replacement for eCorp from January 12, 2026.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Follow the current Search Corporations and LLCs link; do not substitute the Secretary of State trade-name search for corporate filings."
+    },
+    {
+      "id": "business-us-ca",
+      "title": "California official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-CA",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://www.sos.ca.gov/business/be/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-co",
+      "title": "Colorado official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-CO",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://www.sos.state.co.us/pubs/business/main.html",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ct",
+      "title": "Connecticut official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-CT",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://portal.ct.gov/SOTS/Business-Services/BSD",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-dc",
+      "title": "District of Columbia official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-DC",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://dcra.dc.gov/page/corporation-services-0",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-de",
+      "title": "Delaware official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-DE",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://corp.delaware.gov/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-fl",
+      "title": "Florida official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-FL",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://sunbiz.org/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ga",
+      "title": "Georgia official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-GA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.ga.gov/index.php/corporations",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-hi",
+      "title": "Hawaii official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-HI",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://cca.hawaii.gov/breg/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ia",
+      "title": "Iowa official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-IA",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://sos.iowa.gov/business/FormsAndFees.html",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-id",
+      "title": "Idaho official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-ID",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sosbiz.idaho.gov/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-il",
+      "title": "Illinois official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-IL",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.ilsos.gov/departments/business_services/home.html",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-in",
+      "title": "Indiana official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-IN",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://inbiz.in.gov/start",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ks",
+      "title": "Kansas official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-KS",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.ks.gov/businesses/register-a-business.html",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ky",
+      "title": "Kentucky official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-KY",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://www.sos.ky.gov/bus/Pages/default.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-la",
+      "title": "Louisiana official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-LA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sos.la.gov/business-services/start-a-business",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ma",
+      "title": "Massachusetts official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx",
+      "authority_url": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
+      "language": "English",
+      "coverage": "Corporate search linked by the Secretary of the Commonwealth; historical corporation cards have a separate search.",
+      "access": "Public form and agency links inspected; no person or entity search performed.",
+      "observed_on": "2026-12-05",
+      "review": "portal-reviewed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ma-cards",
+      "title": "Massachusetts historical corporation card search",
+      "country": "United States",
+      "jurisdiction": "US-MA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://corp.sec.state.ma.us/CorpWeb/CardSearch/CardSearch.aspx",
+      "authority_url": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
+      "language": "English",
+      "coverage": "Separate corporation card-file search with exact, full-text and Soundex options.",
+      "access": "Public form opened; no named Massachusetts entity search performed.",
+      "observed_on": "2026-12-05",
+      "review": "portal-reviewed",
+      "next_step": "Use when a dated Massachusetts business is identified; distinguish corporate officers, agents and ownership."
+    },
+    {
+      "id": "business-us-md",
+      "title": "Maryland official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MD",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fUBD%2fCreate",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-me",
+      "title": "Maine official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-ME",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.maine.gov/sos/cec/corp/index.html",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-mi",
+      "title": "Michigan official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MI",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://www.michigan.gov/lara/0,4601,7-154-61343_35413---,00.html",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-mn",
+      "title": "Minnesota official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MN",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.mn.gov/business-liens/start-a-business/how-to-register-your-business/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-mo",
+      "title": "Missouri official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MO",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://www.sos.mo.gov/business/corporations/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ms",
+      "title": "Mississippi official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MS",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.ms.gov/sos/onestopshop",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-mt",
+      "title": "Montana official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-MT",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sosmt.gov/business/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-nc",
+      "title": "North Carolina official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NC",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sosnc.gov/divisions/business_registration",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-nd",
+      "title": "North Dakota official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-ND",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://www.nd.gov/sos/businessserv/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ne",
+      "title": "Nebraska official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NE",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.nebraska.gov/business-services/new-business-information",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-nh",
+      "title": "New Hampshire official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NH",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sos.nh.gov/corporations-0/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-nj",
+      "title": "New Jersey official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NJ",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.state.nj.us/treasury/taxation/br1.shtml",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-nm",
+      "title": "New Mexico official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NM",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://enterprise.sos.nm.gov/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-nv",
+      "title": "Nevada official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NV",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.nvsos.gov/sos/businesses",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ny",
+      "title": "New York official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://apps.dos.ny.gov/publicInquiry/",
+      "authority_url": "https://dos.ny.gov/node/35461",
+      "language": "English",
+      "coverage": "Corporations, LLCs, limited partnerships and LLPs, including their assumed names. Pre-December 5, 1977 dissolved corporations require manual inactive-file research; the modern search is not complete historical coverage.",
+      "access": "Native-browser Contains Fackler query, all statuses and all four entity classes, completed with one modern LLC first filed October 19, 2010 in New York County. No historical Albion match was identified; unrelated company details were not retained.",
+      "observed_on": "2026-12-05",
+      "review": "portal-reviewed",
+      "next_step": "Check pre-1977 inactive corporation files and the Orleans County assumed-name/partnership series for J. & L. Fackler. The modern result set cannot settle historical ownership."
+    },
+    {
+      "id": "business-us-ny-monroe",
+      "title": "Monroe County Clerk historical records and guest index",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "business",
+        "land",
+        "court"
+      ],
+      "url": "https://www.monroecounty.gov/clerk-records-subscription",
+      "authority_url": "https://www.monroecounty.gov/clerk-records-subscription",
+      "language": "English",
+      "coverage": "County records index; date and image coverage vary. Relevant to Rochester business and property leads.",
+      "access": "Guest index search remains free; image viewing requires a subscription after April 1, 2026, or free onsite terminals. No subscription or order made.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Inspect index coverage before a bounded historical business query; use onsite public images if needed."
+    },
+    {
+      "id": "business-us-ny-orleans",
+      "title": "Orleans County Clerk records and historical business certificates",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "business",
+        "land",
+        "court",
+        "migration"
+      ],
+      "url": "https://orleanscountyny.com/departments/county-clerk/",
+      "authority_url": "https://cms9files.revize.com/orleanscountynynew/YEAR%20END%20REPORT%2023.pdf",
+      "language": "English",
+      "coverage": "County clerk business-certificate route; the official 2023 report describes checking both old DBA names and current-system names.",
+      "access": "County page could not be read by the web tool. Official annual-report search excerpt establishes old-name holdings; no underlying Fackler certificate inspected.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Locate the historical assumed-name/partnership index for J. & L. Fackler and inspect originals. No request sent."
+    },
+    {
+      "id": "business-us-oh",
+      "title": "Ohio official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-OH",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.ohiosos.gov/business",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ok",
+      "title": "Oklahoma official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-OK",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sos.ok.gov/business/default.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-or",
+      "title": "Oregon official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-OR",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.oregon.gov/business/register/Pages/default.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-pa",
+      "title": "Pennsylvania official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-PA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://file.dos.pa.gov/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-pr",
+      "title": "Puerto Rico official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-PR",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://prcorpfiling.f1hst.com/CorporationSearch.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ri",
+      "title": "Rhode Island official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-RI",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sos.ri.gov/divisions/business-services",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-sc",
+      "title": "South Carolina official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-SC",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.sc.gov/online-filings/business-entities",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-sd",
+      "title": "South Dakota official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-SD",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sdsos.gov/business-services/corporations/default.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-tn",
+      "title": "Tennessee official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-TN",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.tn.gov/business-services",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-tx",
+      "title": "Texas official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-TX",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.sos.texas.gov/business/start-a-texas-business/begin",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-ut",
+      "title": "Utah official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-UT",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://corporations.utah.gov/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-va",
+      "title": "Virginia official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-VA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://www.scc.virginia.gov/businesses/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-vt",
+      "title": "Vermont official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-VT",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://sos.vermont.gov/business-services/business-filings/domestic-formation/",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-wa",
+      "title": "Washington official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-WA",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://ccfs.sos.wa.gov/",
+      "authority_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/online-filing-system-tools-resources",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Official guide describes free public searches, filing history and View Documents; no entity query performed.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-wi",
+      "title": "Wisconsin official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-WI",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://apps.dfi.wi.gov/apps/CorpSearch/Search.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-wv",
+      "title": "West Virginia official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-WV",
+      "kinds": [
+        "business"
+      ],
+      "url": "https://business4.wv.gov/startmybusiness/pages/register-your-business.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "business-us-wy",
+      "title": "Wyoming official business registration agency",
+      "country": "United States",
+      "jurisdiction": "US-WY",
+      "kinds": [
+        "business"
+      ],
+      "url": "http://soswy.state.wy.us/Business/Business.aspx",
+      "authority_url": "https://www.nass.org/business-services/corporate-registration",
+      "language": "English",
+      "coverage": "NASS-listed state or territory registration authority. Exact entity types and historical date coverage need destination review.",
+      "access": "Directory destination recorded; no entity search or paid copy request performed. Some agency pages redirect or require interactive navigation.",
+      "observed_on": "2026-12-05",
+      "review": "directory-listed",
+      "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
+    },
+    {
+      "id": "medical-ca-ontario",
+      "title": "Archives of Ontario patient and practitioner records guide",
+      "country": "Canada",
+      "jurisdiction": "CA-ON",
+      "kinds": [
+        "medical",
+        "institutional"
+      ],
+      "url": "https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/research_guide_224_patient_health_practitioner-1.pdf",
+      "authority_url": "https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/research_guide_224_patient_health_practitioner-1.pdf",
+      "language": "English",
+      "coverage": "Institution-specific patient holdings and access procedures in Ontario; this is a conditional route, not evidence any ancestor lived or received care there.",
+      "access": "Official guide search text reviewed; unrestricted holdings may require onsite microfilm or containers. No personal patient record located.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Determine province, institution and dates first; inspect the relevant series and access conditions before requesting anything."
+    },
+    {
+      "id": "medical-fr-discovery",
+      "title": "AP-HP historical hospital-record guidance",
+      "country": "France",
+      "jurisdiction": "FR",
+      "kinds": [
+        "medical",
+        "institutional"
+      ],
+      "url": "https://archives.aphp.fr/dossier-medical/",
+      "authority_url": "https://archives.aphp.fr/dossier-medical/",
+      "language": "French",
+      "coverage": "Paris hospital archival guidance distinguishes selected historic medical holdings from current patient files and other hospitals.",
+      "access": "Official guide reviewed. Historical samples are not a comprehensive named patient index. No French hospitalization is established.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Use only if a hospital is identified; Le Havre transit alone is not a medical-record lead."
+    },
+    {
+      "id": "medical-gb",
+      "title": "UK hospital archive discovery",
+      "country": "United Kingdom",
+      "jurisdiction": "GB",
+      "kinds": [
+        "medical",
+        "institutional"
+      ],
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/hospitals/",
+      "authority_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/hospitals/",
+      "language": "English",
+      "coverage": "Hospital Records Database and local repository discovery, not an all-patient index.",
+      "access": "Official guide reviewed. Individual holdings may be closed; the custodian must decide access.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Identify a deceased person's hospital and dates, check its catalog and specific closure conditions, and retain denied/unavailable outcomes."
+    },
+    {
+      "id": "medical-it-access",
+      "title": "Pescara State Archives consultation and privacy rules",
+      "country": "Italy",
+      "jurisdiction": "IT",
+      "kinds": [
+        "medical",
+        "institutional"
+      ],
+      "url": "https://archiviodistatopescara.cultura.gov.it/servizi/sala-studio/consultazione-e-privacy",
+      "authority_url": "https://archiviodistatopescara.cultura.gov.it/servizi/sala-studio/consultazione-e-privacy",
+      "language": "Italian",
+      "coverage": "Italian State Archives consultation guidance gives a 70-year threshold for health-related and certain other highly sensitive documents.",
+      "access": "Official Italian rule reviewed; elapsed time does not prove a file survives, is digitized or has unrestricted reuse.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Find the actual institution and fonds, then verify the particular record and access terms."
+    },
+    {
+      "id": "medical-us-ny",
+      "title": "New York State Archives restricted patient-record access",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "medical",
+        "institutional"
+      ],
+      "url": "https://www.archives.nysed.gov/research/res_serv_access",
+      "authority_url": "https://www.archives.nysed.gov/research/res_serv_access",
+      "language": "English",
+      "coverage": "Access policy for psychiatric-center patient records held by the State Archives. It is not a universal patient index.",
+      "access": "State Archives describes psychiatric patient records as indefinitely restricted regardless of age. OMH states that copies are not provided for genealogy searches. No patient file requested.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Identify a specific publicly accessible holding before research. Do not treat age or a census disability entry as authority to obtain a restricted clinical file."
+    },
+    {
+      "id": "military-us-marines-rolls",
+      "title": "NARA Marine Corps muster rolls",
+      "country": "United States",
+      "jurisdiction": "US",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://www.archives.gov/research/military/marine-corps/muster-rolls",
+      "authority_url": "https://www.archives.gov/research/military/marine-corps/muster-rolls",
+      "language": "English",
+      "coverage": "Digitized name-searchable series 1798-1958; 1959-1980 microfilm. 1959-1970 can be consulted onsite; post-1970 access has privacy restrictions.",
+      "access": "Roger's reported 1959-1963 service is outside the digitized series. No microfilm or paid copies obtained.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Find Roger's unit/month from separation or personnel records, then locate its code and reel. No assignment inferred from namesakes."
+    },
+    {
+      "id": "military-us-ny1-e",
+      "title": "New York Military Museum 1st Artillery Battery E",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-e-1st-artillery-regiment-light",
+      "authority_url": "https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-e-1st-artillery-regiment-light",
+      "language": "English",
+      "coverage": "Officially hosted published histories describe Petersburg mortar duty and later Ninth Corps attachment; relevant to Wesley Alpheus Aber.",
+      "access": "Historical accounts disagree between June 6 and June 16, 1865 muster-out. Unit context does not establish individual attendance.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Compare S80/S81 and original muster/transfer records before assigning dates to the person."
+    },
+    {
+      "id": "military-us-ny1-h",
+      "title": "New York Military Museum 1st Artillery Battery H",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-h-1st-artillery-regiment-light",
+      "authority_url": "https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-h-1st-artillery-regiment-light",
+      "language": "English",
+      "coverage": "Battery H history, including Fifth Corps artillery from March 1864; Walter's transfer date remains unknown.",
+      "access": "Officially hosted history inspected; unit campaigns do not establish individual participation.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Align a documented transfer and individual roll dates with battery orders and operational reports."
+    },
+    {
+      "id": "military-us-ny1-k",
+      "title": "New York Military Museum 1st Artillery Battery K",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-k-1st-artillery-regiment-light",
+      "authority_url": "https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-k-1st-artillery-regiment-light",
+      "language": "English",
+      "coverage": "Battery K history, including Washington defenses from March 1864; relevant to Walter Lewis and Daniel G. Aber.",
+      "access": "Officially hosted history inspected; individual attendance is not supplied.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Obtain individual muster rolls and Walter's transfer date to Battery H."
+    },
+    {
+      "id": "military-us-ny8",
+      "title": "New York Military Museum 8th Artillery history",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment",
+      "authority_url": "https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment",
+      "language": "English",
+      "coverage": "Regimental chronology and published histories; unit-level context for Wesley Barry and George N. Aber.",
+      "access": "Officially hosted history inspected; it does not establish each soldier's daily presence.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Compare company muster rolls, hospital/pension files and transfer dates before making individual posting claims."
+    },
+    {
+      "id": "military-us-ompf",
+      "title": "NARA archival Official Military Personnel Files",
+      "country": "United States",
+      "jurisdiction": "US",
+      "kinds": [
+        "military",
+        "medical"
+      ],
+      "url": "https://www.archives.gov/st-louis/military-personnel-archival",
+      "authority_url": "https://www.archives.gov/st-louis/military-personnel-archival",
+      "language": "English",
+      "coverage": "Records become archival 62 years after separation; consult branch/date holdings and the original separation date.",
+      "access": "Archival retrieval is a separate process and may carry fees. The 1973 Army-file loss is a risk, not proof Earl's particular file was destroyed.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Locate a discharge/service number or sufficient identity anchors; seek assignment history and preserved alternative records through approved access."
+    },
+    {
+      "id": "military-us-pow-administration",
+      "title": "NARA Record Group 389, Provost Marshal General",
+      "country": "United States",
+      "jurisdiction": "US",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/389.html",
+      "authority_url": "https://www.archives.gov/research/guide-fed-records/groups/389.html",
+      "language": "English",
+      "coverage": "Finding aid for provost-marshal and enemy-prisoner-of-war administration; a route to camp records, not a personnel roster for every guard.",
+      "access": "Official finding aid inspected; no file identifies Earl Doyle or a particular New York camp.",
+      "observed_on": "2026-12-05",
+      "review": "guide-reviewed",
+      "next_step": "Establish his unit or discharge assignment, then compare the matching camp, guard-company and orders series."
+    }
+  ],
+  "places": [
+    {
+      "place_id": "albion",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "barre",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "bavaria",
+      "country": "Germany",
+      "sources": [
+        "archives-de-bavaria",
+        "archives-de-bundesarchiv",
+        "business-de"
+      ],
+      "note": "Bavaria/Germany is a broad origin. Municipality and confession remain unresolved; surname alone does not identify a parish."
+    },
+    {
+      "place_id": "brockport",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-monroe"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "canada",
+      "country": "Canada",
+      "sources": [
+        "archives-ca-lac",
+        "business-ca-federal",
+        "archives-ca-vital",
+        "medical-ca-ontario"
+      ],
+      "note": "Province unknown. All 13 provincial/territorial business authorities are retained separately; do not assign one without evidence."
+    },
+    {
+      "place_id": "carlton",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "centola",
+      "country": "Italy",
+      "sources": [
+        "archives-it-antenati",
+        "business-it",
+        "archives-it-salerno",
+        "medical-it-access"
+      ],
+      "note": "Unmerged 1911 manifest candidate; Centola does not establish the Medina family's origin."
+    },
+    {
+      "place_id": "clarence",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "clarendon",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "cold-harbor",
+      "country": "United States",
+      "sources": [
+        "business-us-va",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed."
+    },
+    {
+      "place_id": "conway",
+      "country": "United States",
+      "sources": [
+        "business-us-ma",
+        "military-us-ompf",
+        "archives-us-ma",
+        "archives-us-states",
+        "business-us-ma-cards"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "elmira",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "england",
+      "country": "United Kingdom",
+      "sources": [
+        "archives-gb-civil",
+        "medical-gb",
+        "business-gb"
+      ],
+      "note": "England is reported; parish and original civil identities remain unresolved. Do not substitute Welsh, Scottish or Irish namesakes."
+    },
+    {
+      "place_id": "gaines",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "genoa",
+      "country": "Italy",
+      "sources": [
+        "archives-it-antenati",
+        "business-it",
+        "medical-it-access"
+      ],
+      "note": "Distinguish embarkation port, broad birthplace report and actual municipality. No ancestry or residence inferred from travel."
+    },
+    {
+      "place_id": "germany",
+      "country": "Germany",
+      "sources": [
+        "archives-de-bavaria",
+        "archives-de-bundesarchiv",
+        "business-de"
+      ],
+      "note": "Bavaria/Germany is a broad origin. Municipality and confession remain unresolved; surname alone does not identify a parish."
+    },
+    {
+      "place_id": "gorham",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "hampshire",
+      "country": "United States",
+      "sources": [
+        "business-us-ma",
+        "military-us-ompf",
+        "archives-us-ma",
+        "archives-us-states",
+        "business-us-ma-cards"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "holley",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "indiana",
+      "country": "United States",
+      "sources": [
+        "business-us-in",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed."
+    },
+    {
+      "place_id": "italy",
+      "country": "Italy",
+      "sources": [
+        "archives-it-antenati",
+        "business-it",
+        "medical-it-access"
+      ],
+      "note": "Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "kendall",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "le-havre",
+      "country": "France",
+      "sources": [
+        "archives-fr-le-havre",
+        "business-fr",
+        "medical-fr-discovery"
+      ],
+      "note": "Le Havre is an embarkation lead, not evidence of French ancestry."
+    },
+    {
+      "place_id": "lettomanoppello",
+      "country": "Italy",
+      "sources": [
+        "archives-it-pescara",
+        "archives-it-antenati",
+        "medical-it-access"
+      ],
+      "note": "S53 1900 birth is a candidate with different birth day and known parents; its link to Medina Antina remains unproved."
+    },
+    {
+      "place_id": "lockport",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "louth-candidate",
+      "country": "Canada",
+      "sources": [
+        "archives-ca-lac",
+        "business-ca-on"
+      ],
+      "note": "Ontario 1881 census candidate only; no accepted family identity or occupation is inferred."
+    },
+    {
+      "place_id": "medina",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "michigan",
+      "country": "United States",
+      "sources": [
+        "business-us-mi",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed."
+    },
+    {
+      "place_id": "naples",
+      "country": "Italy",
+      "sources": [
+        "archives-it-antenati",
+        "business-it",
+        "medical-it-access"
+      ],
+      "note": "Distinguish embarkation port, broad birthplace report and actual municipality. No ancestry or residence inferred from travel."
+    },
+    {
+      "place_id": "new-hampshire-parent-lead",
+      "country": "United States",
+      "sources": [
+        "business-us-nh",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "S25 reports Ida Mead's unnamed mother born in New Hampshire. Identify the parent and town before person-specific research."
+    },
+    {
+      "place_id": "new-york-city",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "new-york-state",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "ohio",
+      "country": "United States",
+      "sources": [
+        "business-us-oh",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed."
+    },
+    {
+      "place_id": "palmyra",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "pelham-candidate",
+      "country": "Canada",
+      "sources": [
+        "archives-ca-lac",
+        "business-ca-on"
+      ],
+      "note": "Ontario 1881 census candidate only; no accepted family identity or occupation is inferred."
+    },
+    {
+      "place_id": "phoenix",
+      "country": "United States",
+      "sources": [
+        "business-us-az",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed."
+    },
+    {
+      "place_id": "popoli",
+      "country": "Italy",
+      "sources": [
+        "archives-it-popoli-1900",
+        "archives-it-popoli-earlier",
+        "archives-it-antenati",
+        "medical-it-access"
+      ],
+      "note": "S100 compiler birthplace for Antina is unverified; custody depends on date. The live 1900 register is under Pescara."
+    },
+    {
+      "place_id": "queensbury",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "rochester",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-monroe"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "shelby",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "spencerport",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-monroe"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    },
+    {
+      "place_id": "united-states",
+      "country": "United States",
+      "sources": [
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "Country-level observation only. Resolve state/county before selecting civil, probate, business or medical records."
+    },
+    {
+      "place_id": "vermont-parent-lead",
+      "country": "United States",
+      "sources": [
+        "business-us-vt",
+        "military-us-ompf",
+        "archives-us-states"
+      ],
+      "note": "S25 reports Ida Mead's unnamed father born in Vermont. Identify the parent and town before person-specific research."
+    },
+    {
+      "place_id": "yates",
+      "country": "United States",
+      "sources": [
+        "business-us-ny",
+        "military-us-ompf",
+        "archives-us-ny",
+        "medical-us-ny",
+        "archives-us-states",
+        "business-us-ny-orleans"
+      ],
+      "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "life.institutional-records",
+  "topic": "life",
+  "prompt": "Do publicly accessible historical school, apprenticeship, poor-relief, workhouse, orphanage, prison or other institutional records add evidence?",
+  "criteria": "Select series by the person's evidenced locality and dates, verify public access, match namesakes carefully and retain original identifiers and wording. Institutional records do not automatically establish criminality, illness, parentage or a diagnosis. Keep unsupported associations separate and respect all living-person and access restrictions.",
+  "scope": "historical"
+}

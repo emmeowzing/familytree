@@ -8,12 +8,12 @@ Two official publications agree on his enlistment and battery but disagree on hi
 
 ### Daniel Ganson Aber *
 
-Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional. [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3)
+Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional. [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3) [S105](https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-k-1st-artillery-regiment-light)
 
 Own obituary: **not-located**.
 
 
-Next records: Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching.
+Next records: Compare individual muster/discharge records with Battery K Washington-defense context; preserve conflicting birth/discharge details and unproved kinship. Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching.
 
 Breadcrumb endpoint: Official publications identify a Battery K, 1st Artillery soldier enlisting at Rochester September 2, 1864. S80 gives December 24, 1840 birth and June 23, 1865 discharge; S81 gives enlistment age 20 and June 20 muster-out. Proposed brother of Jeanette, not yet proved. Lifetime review: Official S80 gives December 24, 1840; S81 age 20 in September 1864 implies 1843-1844. Envelope covers the conflict; the relationship to Jeanette remains provisional. Next: Obtain the underlying muster roll and Yates childhood household; establish spouse, children and death separately. Exclude the Daniel George Aber born in 1882 from Civil War identity matching.
 

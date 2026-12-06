@@ -30,9 +30,9 @@ def catalog_command(options: Options) -> int:
     """
     from kinship.storage.serialization import CONVERTER
 
-    from kinship_questions.workflow.state import load_state
+    from kinship_questions.storage.catalog import read_catalog
 
-    emit(CONVERTER.unstructure(load_state(root_for(options)).questions))
+    emit(CONVERTER.unstructure(read_catalog(root_for(options))))
     return 0
 
 

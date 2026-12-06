@@ -60,13 +60,21 @@ junction; only recorded shared parentage may use that junction for a child path.
 
 # Open research questions
 
-The common [questionnaire](docs/questions.md) tracks 65 questions for every
+The common [questionnaire](docs/questions.md) tracks 78 questions for every
 independent person, including disconnected candidates. Use
 `kinship-questions --root . next` or `show` to read a current task and its retained
 context, then insert reviewed findings with `record` or the blocking `run`
 command. Add newly requested questions through `catalog put` so they apply to
 every person. Run `sync` after graph changes; never narrow the completion gate
 to a selected branch or a few ancestors.
+
+Use `kinship --root . repositories list --place PLACE_ID` for official custodians,
+record coverage and access conditions. The [international review](pkg/kinship-data/src/kinship_data/research/international-records.md)
+distinguishes actual searches from routes still awaiting research. After every new
+geographic observation, run `repositories check` and add its reviewed route through
+`repositories put`. National guidance does not substitute for the exact local
+series. Keep unit movements separate from individual military postings; use the
+[assignment review](pkg/kinship-data/src/kinship_data/research/service-assignments.md).
 
 Before declaring a whole-family research request complete, run
 `kinship-questions --root . check`. Missing, partial, blocked and stale responses

@@ -15,11 +15,14 @@ import io
 import json
 import logging
 import math
+import os
+import tempfile
 import time
+from collections.abc import Iterator
 from datetime import UTC, datetime
 from http import HTTPStatus
 from pathlib import Path
-from typing import Literal
+from typing import IO, BinaryIO, Literal
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from uuid import uuid4
@@ -28,8 +31,9 @@ from zipfile import BadZipFile, ZipFile
 from attrs import define
 from cattrs import unstructure
 
+from kinship.research.limits import MAX_ARCHIVE_BYTES, MAX_TEXT_LINE_BYTES, STREAM_CHUNK_BYTES
+
 LOGGER = logging.getLogger("kinship.research.acquire")
-MAX_BYTES = 25_000_000
 
 
 @define(frozen=True)
@@ -136,38 +140,36 @@ class Acquisition:
     file: str
 
 
-def validate_payload(body: bytes, format: str) -> None:
+def _validate_stream(stream: BinaryIO, format: str) -> None:
     """
-    Reject empty files, HTML challenges and incompatible data layouts.
+    Validate a seekable archive using bounded reads and format-specific invariants.
 
     Args:
-        body (bytes): Complete bounded response, left unchanged.
-        format (str): Catalog format: pdf, xlsx, csv, zip or tsv.
+        stream (BinaryIO): Caller-owned stream, left open with an unspecified position.
+        format (str): Supported catalog format.
 
     Returns:
-        None: Structural checks passed; authenticity and record identity are not inferred.
+        None: Completes when signatures, containers and structured rows are valid.
 
     Raises:
-        ValueError: Content is oversized, empty, malformed or an unexpected format.
+        ValueError: Size, structure, member paths or data values violate the contract.
     """
-    if not body or len(body) > MAX_BYTES:
-        raise ValueError("Public file is empty or exceeds the 25 MB limit")
+    stream.seek(0, os.SEEK_END)
+    size = stream.tell()
+    if not 0 < size <= MAX_ARCHIVE_BYTES:
+        raise ValueError("Expected a nonempty public file of at most 5 GiB")
+    stream.seek(0)
     if format == "pdf":
-        if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-4096:]:
+        header = stream.read(5)
+        stream.seek(max(0, size - 4096))
+        if header != b"%PDF-" or b"%%EOF" not in stream.read(4096):
             raise ValueError("Expected a complete PDF, not a login/challenge page")
-    elif format == "xlsx":
+    elif format in {"xlsx", "zip"}:
         try:
-            with ZipFile(io.BytesIO(body)) as archive:
-                if not {"[Content_Types].xml", "xl/workbook.xml"}.issubset(archive.namelist()):
-                    raise ValueError("Expected an XLSX workbook container")
-        except BadZipFile as error:
-            raise ValueError("Expected an XLSX workbook, not a login/challenge page") from error
-    elif format == "zip":
-        try:
-            with ZipFile(io.BytesIO(body)) as archive:
+            with ZipFile(stream) as archive:
                 entries = archive.infolist()
-                if not entries or sum(entry.file_size for entry in entries) > 100_000_000:
-                    raise ValueError("Public ZIP is empty or exceeds the unpacked size limit")
+                if not entries or len(entries) > 100_000 or sum(entry.file_size for entry in entries) > MAX_ARCHIVE_BYTES:
+                    raise ValueError("Public ZIP is empty or exceeds the expanded archive bounds")
                 if any(
                     Path(entry.filename).is_absolute()
                     or ".." in Path(entry.filename).parts
@@ -176,24 +178,42 @@ def validate_payload(body: bytes, format: str) -> None:
                     for entry in entries
                 ):
                     raise ValueError("Public ZIP contains an unsafe member path")
+                if format == "xlsx" and not {"[Content_Types].xml", "xl/workbook.xml"}.issubset(archive.namelist()):
+                    raise ValueError("Expected an XLSX workbook container")
                 if archive.testzip() is not None:
                     raise ValueError("Public ZIP failed its member checksum check")
         except BadZipFile as error:
-            raise ValueError("Expected a ZIP dataset, not a login/challenge page") from error
+            raise ValueError("Expected a ZIP container, not a login/challenge page") from error
     elif format == "tsv":
-        text = body.decode("utf-8-sig")
-        lines = text.splitlines()
-        fields = {field.strip() for field in lines[0].split("\t")} if lines else set()
+        header = stream.readline(MAX_TEXT_LINE_BYTES + 1)
+        if len(header) > MAX_TEXT_LINE_BYTES:
+            raise ValueError("Gazetteer header exceeds the bounded text-line size")
+        fields = {field.strip() for field in header.decode("utf-8-sig").split("\t")}
         if not {"GEOID", "NAME", "INTPTLAT", "INTPTLONG"} <= fields:
             raise ValueError("Expected a Census gazetteer header")
     elif format == "csv":
-        # FHFA publishes this file without a header: state, year, quarter, index.
-        rows = list(csv.reader(io.StringIO(body.decode("utf-8-sig"))))
+        # Decode one bounded line at a time; a malformed giant row must not turn
+        # the archive allowance into an equally large in-memory string.
+        def lines() -> Iterator[str]:
+            """
+            Yield bounded UTF-8 input lines while retaining the source stream.
+
+            Yields:
+                str: Next decoded line, with a possible first-line BOM removed.
+
+            Raises:
+                ValueError: A line exceeds the supported structured-text bound.
+            """
+            first = True
+            while line := stream.readline(MAX_TEXT_LINE_BYTES + 1):
+                if len(line) > MAX_TEXT_LINE_BYTES:
+                    raise ValueError("CSV row exceeds the bounded text-line size")
+                yield line.decode("utf-8-sig" if first else "utf-8")
+                first = False
+
         keys: set[tuple[str, str, str]] = set()
-        if not rows:
-            raise ValueError("FHFA CSV has no observations")
-        for row in rows:
-            if len(row) != 4 or len(row[0]) != 2 or not row[0].isalpha() or row[0] != row[0].upper():
+        for row in csv.reader(lines()):
+            if len(row) != 4 or len(row[0]) != 2 or not row[0].isascii() or not row[0].isalpha() or row[0] != row[0].upper():
                 raise ValueError("Unexpected FHFA state CSV layout")
             value = float(row[3])
             key = (row[0], row[1], row[2])
@@ -206,34 +226,104 @@ def validate_payload(body: bytes, format: str) -> None:
             ):
                 raise ValueError("Invalid or duplicate FHFA state observation")
             keys.add(key)
+        if not keys:
+            raise ValueError("FHFA CSV has no observations")
     else:
         raise ValueError("Unsupported public file format")
 
 
-def download(source: PublicFile) -> tuple[bytes, str]:
+def validate_payload(body: bytes, format: str) -> None:
     """
-    Fetch a public file with bounded HTTP retries and response size.
+    Validate an already resident small payload through the streaming format contract.
+
+    Invalid archives propagate ValueError from the shared stream validator.
+
+    Args:
+        body (bytes): Caller-owned response bytes.
+        format (str): Supported catalog format.
+
+    Returns:
+        None: Uses the same format checks as file-backed acquisitions.
+    """
+    with io.BytesIO(body) as stream:
+        _validate_stream(stream, format)
+
+
+def validate_file(path: Path, format: str) -> None:
+    """
+    Validate a caller-owned archive without loading its complete contents.
+
+    Invalid archives propagate ValueError from the shared stream validator.
+
+    Args:
+        path (Path): Existing archive file, preserved unchanged.
+        format (str): Supported catalog format.
+
+    Returns:
+        None: Performs bounded signature, container and row checks.
+    """
+    with path.open("rb") as stream:
+        _validate_stream(stream, format)
+
+
+def _copy_stream(source: BinaryIO, destination: IO[bytes]) -> tuple[int, str]:
+    """
+    Copy at most the archive allowance while computing its actual content identity.
+
+    Args:
+        source (BinaryIO): Caller-owned readable stream at the intended starting point.
+        destination (IO[bytes]): Caller-owned writable stream receiving bounded chunks.
+
+    Returns:
+        tuple[int, str]: Copied byte count and SHA-256 digest.
+
+    Raises:
+        ValueError: The input exceeds the archive allowance.
+    """
+    digest = hashlib.sha256()
+    total = 0
+    while chunk := source.read(min(STREAM_CHUNK_BYTES, MAX_ARCHIVE_BYTES - total + 1)):
+        total += len(chunk)
+        if total > MAX_ARCHIVE_BYTES:
+            raise ValueError("Archive exceeds the 5 GiB limit")
+        destination.write(chunk)
+        digest.update(chunk)
+    return total, digest.hexdigest()
+
+
+def download(source: PublicFile, destination: Path) -> str:
+    """
+    Stream a reviewed public file into a caller-selected new staging path.
 
     DNS, connection and timeout errors propagate without a negative-search claim.
+    The caller owns cleanup of its staging directory, including an interrupted file.
 
     Args:
         source (PublicFile): Reviewed public download; no credentials or cookies are sent.
+        destination (Path): Nonexistent file in the caller's temporary directory.
 
     Returns:
-        tuple[bytes, str]: Validated response bytes and final response URL.
+        str: Final response URL after bounded streaming and structural validation.
 
     Raises:
         HTTPError: Access failed or transient HTTP retries were exhausted.
-        ValueError: Download fails the structural checks.
+        ValueError: The file exceeds the allowance or fails structural checks.
     """
     for attempt in range(3):
         try:
             request = Request(source.url, headers={"User-Agent": "Kinship-research/1.0"})
             with urlopen(request, timeout=45) as response:
-                body = response.read(MAX_BYTES + 1)
-                resolved = response.geturl()
-            validate_payload(body, source.format)
-            return body, resolved
+                length = response.headers.get("Content-Length", "")
+                if length.isdigit() and int(length) > MAX_ARCHIVE_BYTES:
+                    raise ValueError("Archive Content-Length exceeds 5 GiB")
+                with destination.open("xb") as output:
+                    size, _ = _copy_stream(response, output)
+                resolved: object = response.geturl()
+                if not isinstance(resolved, str):
+                    raise ValueError("Public download returned an invalid destination URL")
+            validate_file(destination, source.format)
+            LOGGER.info("Downloaded and validated %d archive bytes", size)
+            return resolved
         except HTTPError as error:
             if (
                 error.code
@@ -243,7 +333,6 @@ def download(source: PublicFile) -> tuple[bytes, str]:
                 raise
             delay = 2 ** (attempt + 1)
             requested = error.headers.get("Retry-After", "") if error.headers else ""
-            # Do not disregard a date-form or long retry instruction.
             if requested:
                 if not requested.isdigit() or int(requested) > 30:
                     raise
@@ -253,43 +342,96 @@ def download(source: PublicFile) -> tuple[bytes, str]:
     raise ValueError("Public download retries exhausted")
 
 
+def _retain_stream(root: Path, key: str, stream: BinaryIO, resolved: str, timestamp: str) -> Acquisition:
+    """
+    Publish a validated content-addressed file atomically and append its receipt.
+
+    Args:
+        root (Path): Workspace owning the ignored cache.
+        key (str): Reviewed FILES key.
+        stream (BinaryIO): Caller-owned seekable input, preserved and left open.
+        resolved (str): Final public response URL.
+        timestamp (str): Retrieval time supplied by the I/O boundary.
+
+    Returns:
+        Acquisition: Receipt for complete retained bytes.
+
+    Raises:
+        ValueError: Validation fails or an existing digest path is inconsistent.
+    """
+    source = FILES[key]
+    _validate_stream(stream, source.format)
+    cache = root / ".cache/research/downloads"
+    cache.mkdir(parents=True, exist_ok=True)
+    # Only a completed, synced and validated temporary file can become visible
+    # under a content digest. Interrupted copies never masquerade as acquisitions.
+    with tempfile.NamedTemporaryFile(dir=cache, prefix=".incoming-", delete=False) as output:
+        temporary = Path(output.name)
+        try:
+            stream.seek(0)
+            size, digest = _copy_stream(stream, output.file)
+            output.flush()
+            os.fsync(output.fileno())
+            validate_file(temporary, source.format)
+            folder = cache / key / digest
+            folder.mkdir(parents=True, exist_ok=True)
+            target = folder / f"source.{source.format}"
+            try:
+                os.link(temporary, target)
+            except FileExistsError:
+                with target.open("rb") as retained:
+                    if hashlib.file_digest(retained, "sha256").hexdigest() != digest:
+                        raise ValueError("Cached public-file bytes disagree with their digest") from None
+            receipt = Acquisition(key, source.url, resolved, timestamp, digest, size, target.relative_to(root).as_posix())
+            with (folder / f"receipt-{uuid4().hex}.json").open("x", encoding="utf-8") as handle:
+                json.dump(unstructure(receipt), handle, indent=2)
+                handle.write("\n")
+        finally:
+            temporary.unlink(missing_ok=True)
+    LOGGER.info("Retained %s: %d bytes, SHA-256 %s", key, size, digest)
+    return receipt
+
+
 def retain(root: Path, key: str, body: bytes, resolved: str, timestamp: str) -> Acquisition:
     """
-    Retain content-addressed bytes and an exclusive receipt in the ignored cache.
+    Retain an already resident payload through the same validated cache transaction.
 
-    Filesystem errors propagate; previous acquisitions are preserved.
+    Validation failures and inconsistent cached bytes propagate ValueError.
 
     Args:
         root (Path): Existing repository root.
         key (str): Key in FILES.
-        body (bytes): Downloaded bytes, validated again before writing.
+        body (bytes): Caller-owned small payload, preserved.
         resolved (str): Final response URL.
-        timestamp (str): Actual retrieval time, provided by the I/O boundary.
+        timestamp (str): Actual retrieval time supplied by the caller.
 
     Returns:
-        Acquisition: Receipt pointing to the byte-for-byte retained artifact.
+        Acquisition: Receipt for complete retained bytes.
 
-    Raises:
-        ValueError: Content fails validation or an existing digest path is inconsistent.
     """
-    source = FILES[key]
-    validate_payload(body, source.format)
-    digest = hashlib.sha256(body).hexdigest()
-    folder = root / ".cache/research/downloads" / key / digest
-    folder.mkdir(parents=True, exist_ok=True)
-    target = folder / f"source.{source.format}"
-    try:
-        with target.open("xb") as handle:
-            handle.write(body)
-    except FileExistsError:
-        if target.read_bytes() != body:
-            raise ValueError("Cached public-file bytes disagree with their digest") from None
-    receipt = Acquisition(key, source.url, resolved, timestamp, digest, len(body), target.relative_to(root).as_posix())
-    with (folder / f"receipt-{uuid4().hex}.json").open("x") as handle:
-        json.dump(unstructure(receipt), handle, indent=2)
-        handle.write("\n")
-    LOGGER.info("Retained %s: %d bytes, SHA-256 %s", key, len(body), digest)
-    return receipt
+    with io.BytesIO(body) as stream:
+        return _retain_stream(root, key, stream, resolved, timestamp)
+
+
+def retain_file(root: Path, key: str, path: Path, resolved: str, timestamp: str) -> Acquisition:
+    """
+    Retain a staged archive through bounded reads without changing the source file.
+
+    Validation failures and inconsistent cached bytes propagate ValueError.
+
+    Args:
+        root (Path): Existing repository root.
+        key (str): Key in FILES.
+        path (Path): Caller-owned staging file.
+        resolved (str): Final response URL.
+        timestamp (str): Actual retrieval time supplied by the caller.
+
+    Returns:
+        Acquisition: Receipt for complete retained bytes.
+
+    """
+    with path.open("rb") as stream:
+        return _retain_stream(root, key, stream, resolved, timestamp)
 
 
 def command_acquire(args: argparse.Namespace) -> int:
@@ -308,8 +450,13 @@ def command_acquire(args: argparse.Namespace) -> int:
     # Emit each completed receipt immediately so a later failure cannot hide it.
     for key in dict.fromkeys(args.source):
         LOGGER.info("Downloading public source %s", key)
-        body, resolved = download(FILES[key])
-        receipt = retain(getattr(args, "cache_root", None) or args.root, key, body, resolved, datetime.now(UTC).isoformat())
+        workspace = getattr(args, "cache_root", None) or args.root
+        staging = workspace / ".cache/research/staging"
+        staging.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=staging) as directory:
+            path = Path(directory) / "download"
+            resolved = download(FILES[key], path)
+            receipt = retain_file(workspace, key, path, resolved, datetime.now(UTC).isoformat())
         print(json.dumps(unstructure(receipt)), flush=True)
     return 0
 

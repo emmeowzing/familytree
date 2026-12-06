@@ -1,0 +1,7 @@
+{
+  "id": "military.service-file",
+  "topic": "military",
+  "prompt": "What can be reconstructed from this person's individual service file, attestation, muster, pay, promotion, transfer, medical and discharge records?",
+  "criteria": "Record service numbers, aliases, dated ranks and assignments, record-group or series locators, inspected pages, conflicts and missing intervals. Use official country-specific personnel and replacement sources where files were destroyed or remain closed. A draft card, pension index or unit history is not a complete individual service file.",
+  "scope": "historical"
+}

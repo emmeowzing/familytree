@@ -1,0 +1,7 @@
+{
+  "id": "work.registry-identity",
+  "topic": "work",
+  "prompt": "Which official corporation, company, organization or charity registry identifies each business associated with this person?",
+  "criteria": "Search every supported jurisdiction and relevant name variant; retain the registry, entity identifier, legal name, legal form, dates and original filings. Distinguish a corporation from an unincorporated partnership or trade name. A registered agent, incorporator, officer, director or employee is not automatically an owner. Link the actual person using dated identifying evidence.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "life.medical-records",
+  "topic": "life",
+  "prompt": "Which lawfully public historical medical, hospital, infirmary, asylum or health-related records concern this deceased person?",
+  "criteria": "Verify the archive's actual public-access rules and date coverage before examining a named record. Match identity, institution and period; separate a catalog lead, an admission entry and an inspected clinical record. Preserve the source's wording without inventing diagnoses or causes. Record closures and required permission as blockers; do not obtain restricted files, investigate living people's health, or publish sensitive information about living relatives.",
+  "scope": "historical"
+}

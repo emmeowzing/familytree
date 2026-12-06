@@ -1,0 +1,758 @@
+[
+  {
+    "id": "abijah-lewis-civilian-carpentry",
+    "person_id": "abijah-lewis",
+    "kind": "civilian",
+    "category": "Carpentry",
+    "role": "Carpenter",
+    "date": "1915",
+    "organization": "",
+    "sources": [
+      "S64",
+      "S71"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "antina-paolini-civilian-household-work",
+    "person_id": "antina-paolini",
+    "kind": "civilian",
+    "category": "Household work",
+    "role": "Housework at home",
+    "date": "1940",
+    "organization": "",
+    "sources": [
+      "S13"
+    ],
+    "status": "supported",
+    "note": "Census household-work category; no paid employment is inferred."
+  },
+  {
+    "id": "arthur-barry-civilian-carpentry",
+    "person_id": "arthur-barry",
+    "kind": "civilian",
+    "category": "Carpentry",
+    "role": "Carpenter",
+    "date": "Undated",
+    "organization": "",
+    "sources": [
+      "S63",
+      "S70"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "bonnie-civilian-care-work",
+    "person_id": "bonnie",
+    "kind": "civilian",
+    "category": "Care work",
+    "role": "Certified nursing assistant for 46 years",
+    "date": "2026 obituary",
+    "organization": "",
+    "sources": [
+      "S09"
+    ],
+    "status": "supported",
+    "note": "Brockport and Spencerport workplaces are stated; a personnel file was not obtained."
+  },
+  {
+    "id": "charles-blissett-civilian-agriculture",
+    "person_id": "charles-blissett",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1900",
+    "organization": "",
+    "sources": [
+      "S74",
+      "S76"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "clark-allis-civic-association-leadership",
+    "person_id": "clark-allis",
+    "kind": "civic",
+    "category": "Association leadership",
+    "role": "Fruit growers' association leadership",
+    "date": "County history",
+    "organization": "",
+    "sources": [
+      "S44"
+    ],
+    "status": "supported",
+    "note": "Association role distinct from farming employment; exact terms require minutes."
+  },
+  {
+    "id": "clark-allis-civilian-agriculture",
+    "person_id": "clark-allis",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Fruit grower",
+    "date": "1912",
+    "organization": "",
+    "sources": [
+      "S43",
+      "S44"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "clement-allis-civilian-agriculture",
+    "person_id": "clement-allis",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farm laborer",
+    "date": "1915; 1930",
+    "organization": "",
+    "sources": [
+      "S16",
+      "S21",
+      "S25"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "daniel-ganson-aber-military-military-service",
+    "person_id": "daniel-ganson-aber",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Battery K soldier",
+    "date": "1864-1865",
+    "organization": "1st New York Artillery",
+    "sources": [
+      "S80",
+      "S81"
+    ],
+    "status": "supported",
+    "note": "Individual age/discharge details disagree; ancestry link to Jeanette remains unproved."
+  },
+  {
+    "id": "david-g-pratt-civilian-carpentry",
+    "person_id": "david-g-pratt",
+    "kind": "civilian",
+    "category": "Carpentry",
+    "role": "Carpenter",
+    "date": "1930",
+    "organization": "",
+    "sources": [
+      "S68"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "earl-james-doyle-civilian-agriculture",
+    "person_id": "earl-james-doyle",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Probable farm helper",
+    "date": "1950",
+    "organization": "",
+    "sources": [
+      "S05"
+    ],
+    "status": "candidate",
+    "note": "Probable census entry; excluded from supported occupation counts."
+  },
+  {
+    "id": "earl-james-doyle-military-assignment-claim",
+    "person_id": "earl-james-doyle",
+    "kind": "military",
+    "category": "Assignment claim",
+    "role": "Guarding German POWs near New York City",
+    "date": "World War II",
+    "organization": "",
+    "sources": [
+      "S93"
+    ],
+    "status": "family-reported",
+    "note": "Family recollection only; no camp, unit or individual assignment original established."
+  },
+  {
+    "id": "earl-james-doyle-military-military-service",
+    "person_id": "earl-james-doyle",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Private first class",
+    "date": "World War II",
+    "organization": "U.S. Army",
+    "sources": [
+      "S07"
+    ],
+    "status": "supported",
+    "note": "VA-derived burial listing; unit and service dates not supplied."
+  },
+  {
+    "id": "george-n-aber-civilian-agriculture",
+    "person_id": "george-n-aber",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1862",
+    "organization": "",
+    "sources": [
+      "S80"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "george-n-aber-military-military-service",
+    "person_id": "george-n-aber",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Company A soldier",
+    "date": "1862-1865",
+    "organization": "8th New York Artillery",
+    "sources": [
+      "S80"
+    ],
+    "status": "supported",
+    "note": "Official report records a Cold Harbor wound; ancestry link to Jeanette remains unproved."
+  },
+  {
+    "id": "hezekiah-bullock-military-service-lead",
+    "person_id": "hezekiah-bullock",
+    "kind": "military",
+    "category": "Service lead",
+    "role": "Possible War of 1812 claimant",
+    "date": "War of 1812",
+    "organization": "",
+    "sources": [
+      "S84"
+    ],
+    "status": "candidate",
+    "note": "Unlinked claimant index, excluded from affirmative service counts."
+  },
+  {
+    "id": "irvin-allis-military-service-lead",
+    "person_id": "irvin-allis",
+    "kind": "military",
+    "category": "Service lead",
+    "role": "Cemetery-listed veteran lead",
+    "date": "Undated",
+    "organization": "",
+    "sources": [
+      "S97"
+    ],
+    "status": "candidate",
+    "note": "Cemetery compilation is a lead; individual military record and branch remain unverified."
+  },
+  {
+    "id": "ivan-barry-civilian-agriculture",
+    "person_id": "ivan-barry",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farm laborer",
+    "date": "1915",
+    "organization": "",
+    "sources": [
+      "S79"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "ivan-barry-civilian-carpentry",
+    "person_id": "ivan-barry",
+    "kind": "civilian",
+    "category": "Carpentry",
+    "role": "Carpenter",
+    "date": "Personal obituary",
+    "organization": "",
+    "sources": [
+      "S63"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "james-allis-civilian-agriculture",
+    "person_id": "james-allis",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1875",
+    "organization": "",
+    "sources": [
+      "S18"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "james-f-civilian-agriculture",
+    "person_id": "james-f",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "2020 obituary",
+    "organization": "",
+    "sources": [
+      "S10"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "james-f-civilian-dispatch",
+    "person_id": "james-f",
+    "kind": "civilian",
+    "category": "Dispatch",
+    "role": "County dispatcher",
+    "date": "2020 obituary",
+    "organization": "Orleans County",
+    "sources": [
+      "S10"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "janet-barry-civilian-care-work",
+    "person_id": "janet-barry",
+    "kind": "civilian",
+    "category": "Care work",
+    "role": "Nurse's aide",
+    "date": "2021 obituary",
+    "organization": "Orleans County Nursing Home",
+    "sources": [
+      "S38"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "john-fackler-civilian-agriculture",
+    "person_id": "john-fackler",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farm laborer, later farmer",
+    "date": "1930; 1950",
+    "organization": "",
+    "sources": [
+      "S12",
+      "S48",
+      "S52"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "john-francis-panek-civilian-agriculture",
+    "person_id": "john-francis-panek",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farm developer and operator",
+    "date": "2015 obituary",
+    "organization": "",
+    "sources": [
+      "S88"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "john-francis-panek-civilian-employer-known---role-unknown",
+    "person_id": "john-francis-panek",
+    "kind": "civilian",
+    "category": "Employer known / role unknown",
+    "role": "Employee for thirty years, job title unspecified",
+    "date": "2015 obituary",
+    "organization": "Eastman Kodak",
+    "sources": [
+      "S88"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "john-francis-panek-military-military-service",
+    "person_id": "john-francis-panek",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Army service for two years",
+    "date": "Undated",
+    "organization": "U.S. Army",
+    "sources": [
+      "S88"
+    ],
+    "status": "supported",
+    "note": "Obituary reports service duration; rank, dates and unit unknown."
+  },
+  {
+    "id": "john-m-doyle-civilian-carpentry",
+    "person_id": "john-m-doyle",
+    "kind": "civilian",
+    "category": "Carpentry",
+    "role": "Carpenter",
+    "date": "1930",
+    "organization": "",
+    "sources": [
+      "S68"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "jonathan-jr-civilian-agriculture",
+    "person_id": "jonathan-jr",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1915; 1930",
+    "organization": "",
+    "sources": [
+      "S48",
+      "S50"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "jonathan-jr-civilian-cigar-making",
+    "person_id": "jonathan-jr",
+    "kind": "civilian",
+    "category": "Cigar making",
+    "role": "Cigar maker",
+    "date": "1892",
+    "organization": "",
+    "sources": [
+      "S47"
+    ],
+    "status": "supported",
+    "note": "Occupation does not establish company ownership; the Aber ancestry link remains provisional."
+  },
+  {
+    "id": "jonathan-sr-civilian-agriculture",
+    "person_id": "jonathan-sr",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1900",
+    "organization": "",
+    "sources": [
+      "S49"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "jonathan-sr-civilian-cigar-making",
+    "person_id": "jonathan-sr",
+    "kind": "civilian",
+    "category": "Cigar making",
+    "role": "Cigar maker",
+    "date": "1892",
+    "organization": "",
+    "sources": [
+      "S47"
+    ],
+    "status": "supported",
+    "note": "Occupation does not establish company ownership; the Aber ancestry link remains provisional."
+  },
+  {
+    "id": "joseph-piazza-sr-military-military-service",
+    "person_id": "joseph-piazza-sr",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Veteran",
+    "date": "Undated",
+    "organization": "",
+    "sources": [
+      "S04"
+    ],
+    "status": "supported",
+    "note": "Spouse obituary reports veteran status; branch, dates and unit unknown."
+  },
+  {
+    "id": "leonard-civilian-agriculture",
+    "person_id": "leonard",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farm laborer, later farmer",
+    "date": "1900; 1903",
+    "organization": "",
+    "sources": [
+      "S49",
+      "S30"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "leonard-civilian-cigar-making",
+    "person_id": "leonard",
+    "kind": "civilian",
+    "category": "Cigar making",
+    "role": "Cigar maker",
+    "date": "1892",
+    "organization": "",
+    "sources": [
+      "S47"
+    ],
+    "status": "supported",
+    "note": "Occupation does not establish company ownership; the Aber ancestry link remains provisional."
+  },
+  {
+    "id": "martha-bullock-civic-community-service",
+    "person_id": "martha-bullock",
+    "kind": "civic",
+    "category": "Community service",
+    "role": "Methodist church involvement",
+    "date": "Personal obituary",
+    "organization": "",
+    "sources": [
+      "S63"
+    ],
+    "status": "supported",
+    "note": "Church involvement does not establish paid work or military service."
+  },
+  {
+    "id": "oliver-allis-civilian-agriculture",
+    "person_id": "oliver-allis",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1900",
+    "organization": "",
+    "sources": [
+      "S17"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "otto-civilian-employer-known---role-unknown",
+    "person_id": "otto",
+    "kind": "civilian",
+    "category": "Employer known / role unknown",
+    "role": "Employee, job title unspecified",
+    "date": "1974 obituary",
+    "organization": "Harrison Radiator",
+    "sources": [
+      "S45"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "otto-military-military-service",
+    "person_id": "otto",
+    "kind": "military",
+    "category": "Military service",
+    "role": "World War II veteran",
+    "date": "World War II",
+    "organization": "",
+    "sources": [
+      "S45"
+    ],
+    "status": "supported",
+    "note": "Obituary reports service; branch, unit and dates unknown."
+  },
+  {
+    "id": "richard-miller-civilian-agriculture",
+    "person_id": "richard-miller",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Dairy farmer",
+    "date": "2025 obituary",
+    "organization": "",
+    "sources": [
+      "S87"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "robert-fackler-civilian-agriculture",
+    "person_id": "robert-fackler",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1892",
+    "organization": "",
+    "sources": [
+      "S47"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "roger-civic-community-service",
+    "person_id": "roger",
+    "kind": "civic",
+    "category": "Community service",
+    "role": "Parish usher/greeter and former Grand Knight",
+    "date": "2018 obituary",
+    "organization": "Knights of Columbus",
+    "sources": [
+      "S03"
+    ],
+    "status": "supported",
+    "note": "Community roles; no paid employment inferred."
+  },
+  {
+    "id": "roger-civilian-employer-known---role-unknown",
+    "person_id": "roger",
+    "kind": "civilian",
+    "category": "Employer known / role unknown",
+    "role": "Employee, job title unspecified",
+    "date": "2018 obituary",
+    "organization": "Eastman Kodak",
+    "sources": [
+      "S03"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "roger-military-military-service",
+    "person_id": "roger",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Marine",
+    "date": "1959-1963",
+    "organization": "U.S. Marine Corps",
+    "sources": [
+      "S03"
+    ],
+    "status": "supported",
+    "note": "Obituary supports service; rank, unit and individual postings unknown."
+  },
+  {
+    "id": "thomas-allis-civic-public-office",
+    "person_id": "thomas-allis",
+    "kind": "civic",
+    "category": "Public office",
+    "role": "Justice of the peace; town offices",
+    "date": "1863 account",
+    "organization": "",
+    "sources": [
+      "S27"
+    ],
+    "status": "supported",
+    "note": "Reported civilian public offices; exact terms require town records."
+  },
+  {
+    "id": "thomas-allis-civilian-agriculture",
+    "person_id": "thomas-allis",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer and pioneer memoirist",
+    "date": "1863 account",
+    "organization": "",
+    "sources": [
+      "S27"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "walter-lewis-civilian-agriculture",
+    "person_id": "walter-lewis",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1864",
+    "organization": "",
+    "sources": [
+      "S90"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "walter-lewis-military-military-service",
+    "person_id": "walter-lewis",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Private, Battery K then H",
+    "date": "1864-1865",
+    "organization": "1st New York Artillery",
+    "sources": [
+      "S90",
+      "S92"
+    ],
+    "status": "supported",
+    "note": "Transfer date unknown; individual discharge May 30, 1865 differs from later unit muster-out dates."
+  },
+  {
+    "id": "wesley-alpheus-aber-civilian-cigar-making",
+    "person_id": "wesley-alpheus-aber",
+    "kind": "civilian",
+    "category": "Cigar making",
+    "role": "Cigar maker",
+    "date": "1864",
+    "organization": "",
+    "sources": [
+      "S80"
+    ],
+    "status": "supported",
+    "note": "Occupation does not establish company ownership; the Aber ancestry link remains provisional."
+  },
+  {
+    "id": "wesley-alpheus-aber-military-military-service",
+    "person_id": "wesley-alpheus-aber",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Battery E soldier",
+    "date": "1864-1865",
+    "organization": "1st New York Artillery",
+    "sources": [
+      "S80",
+      "S81"
+    ],
+    "status": "supported",
+    "note": "Official individual records; ancestry link to Jeanette remains unproved."
+  },
+  {
+    "id": "wesley-barry-civilian-agriculture",
+    "person_id": "wesley-barry",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer before enlistment",
+    "date": "1863",
+    "organization": "",
+    "sources": [
+      "S89"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "wesley-barry-civilian-mechanical-work",
+    "person_id": "wesley-barry",
+    "kind": "civilian",
+    "category": "Mechanical work",
+    "role": "Mechanic",
+    "date": "1875",
+    "organization": "",
+    "sources": [
+      "S72"
+    ],
+    "status": "supported",
+    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+  },
+  {
+    "id": "wesley-barry-military-military-service",
+    "person_id": "wesley-barry",
+    "kind": "military",
+    "category": "Military service",
+    "role": "Private, Company A then Company K",
+    "date": "1863-1865",
+    "organization": "8th New York Artillery; 10th New York Infantry",
+    "sources": [
+      "S89",
+      "S91"
+    ],
+    "status": "supported",
+    "note": "Official publications disagree on transfer date and include printed age/muster anomalies."
+  }
+]

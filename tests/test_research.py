@@ -437,3 +437,32 @@ def test_travel_retains_candidate_identity_and_requires_original_images(archive:
     research_write_json(path, [row])
     with pytest.raises(ValueError, match="Unregistered"):
         load_records(archive)
+
+
+def test_archive_scan_uses_file_limit_and_separate_text_bound(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """
+    Keep large-file permission separate from bounded page text in memory.
+
+    Args:
+        tmp_path (Path): Isolated archive inputs.
+        monkeypatch (pytest.MonkeyPatch): Restored small bounds for boundary tests.
+
+    Returns:
+        None: Verifies early page completion and explicit oversize diagnostics.
+    """
+    from kinship.research.limits import MAX_ARCHIVE_BYTES
+
+    path = tmp_path / "pages.txt"
+    with path.open("wb") as stream:
+        stream.write(b"first\fsecond\f")
+        stream.seek(60 * 1024**2)
+        stream.write(b"end")
+    assert extract_pages(path, 1) == (["first"], True)
+    monkeypatch.setattr("kinship.research.scan.MAX_EXTRACTED_TEXT_BYTES", 16)
+    path.write_bytes(b"x" * 17)
+    with pytest.raises(ValueError, match="Inspected page text"):
+        extract_pages(path, 1)
+    with path.open("wb") as stream:
+        stream.truncate(MAX_ARCHIVE_BYTES + 1)
+    with pytest.raises(ValueError, match="5 GiB"):
+        extract_pages(path, 1)

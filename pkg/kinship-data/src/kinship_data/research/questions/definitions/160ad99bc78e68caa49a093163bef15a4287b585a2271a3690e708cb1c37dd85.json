@@ -1,0 +1,7 @@
+{
+  "id": "work.company-records",
+  "topic": "work",
+  "prompt": "What official company, trade, aviation or professional archives can establish this person's work?",
+  "criteria": "Match the legal entity through its jurisdiction's registry and historical filing coverage, then review company archives, personnel collections, trade associations, licenses and relevant court or notarial records. Retain actual checked series and bounds. An employer collection or registry homepage is a lead until a person-level record has been inspected.",
+  "scope": "historical"
+}

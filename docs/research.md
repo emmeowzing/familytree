@@ -136,7 +136,11 @@ kinship --root . scan --all --manifest .cache/research/issues/manifest.json --ma
 kinship --root . render
 ```
 
-Each batch accepts 1-50 files of at most 50 MB each and extracts each file once.
+Each batch accepts 1-50 files of at most 5 GiB each and extracts each file once.
+Text input is read incrementally. PDF extraction spools to temporary disk;
+the inspected text has a separate 50 MiB bound and extraction retains its
+30-second timeout. Reduce the page range or split a text export when that bound
+is reached. Later uninspected pages remain explicit gaps.
 `--max-pages` accepts 1-500 per file. Use `--person PERSON_ID` in place of
 `--all` for one or several selected people. Name matching normalizes case and
 whitespace and includes reviewed aliases. It never assigns an identity or adds
@@ -269,3 +273,84 @@ for diagnostic logs on stderr. Six current observations concern five people;
 observations are not a count of distinct voyages. The
 [immigration scope](../pkg/kinship-data/src/kinship_data/research/immigration.md) records the actual port searches
 and unresolved outbound, return and land-border checks.
+
+## Official repositories and international routes
+
+The offline [repository catalog](../pkg/kinship-data/src/kinship_data/research/repositories.md)
+records authority URLs, languages, jurisdiction, period, access, review depth and
+next work. It has a model-derived schema in the core package. These commands do
+not contact archives, create accounts or refresh observations:
+
+```sh
+poetry run kinship --root . repositories list --place popoli
+poetry run kinship --root . repositories list --country Germany --kind military
+poetry run kinship --root . repositories list --prefix business-us- --offset 0 --limit 100
+poetry run kinship --root . repositories check
+poetry run kinship --root . repositories render --check
+```
+
+`list` returns the current SHA-256 digest, total matches, bounded source rows and
+locality routes. `check` requires business-registry entries for all 50 states and
+13 Canadian provinces/territories, plus a correctly matched country route for
+every mapped place. It always reports `research_complete: false`: discovery
+coverage cannot certify person-level research. Unknown places and invalid
+pagination fail explicitly. Source evidence and review dates remain observations,
+not promises of current remote availability.
+
+To revise a catalog, prepare a `RepositoryCatalog` JSON object with `sources` and
+`places` arrays. Obtain the exact shape using `repositories schema`, preview with
+`repositories put --input FILE`, then apply the reviewed batch:
+
+```sh
+poetry run kinship --root . repositories put --input .cache/research/repository-followup.json --expected-digest "$CATALOG_SHA256" --apply
+poetry run kinship --root . repositories render
+```
+
+Set the shell variable `CATALOG_SHA256` to the inspected `list` output digest.
+Updates merge by stable ID, preserve unselected rows, reject duplicate IDs and
+broken/cross-country routes, and compare the digest under a lock before atomic
+replacement. `put` needs an explicit editable `--root`, including preview because
+it creates the local lock. Queries never mutate the bundled data. New schema
+files are generated with `contracts schema --write`; hooks check schemas, catalog
+routing and Markdown freshness.
+
+Keep actual searches in `record` receipts and question responses. Record the exact
+query, reviewed pages, successful or blocked interaction surface and limits. A
+catalog guide is not a person's original document. Read the
+[international findings](../pkg/kinship-data/src/kinship_data/research/international-records.md)
+and [service reconstruction](../pkg/kinship-data/src/kinship_data/research/service-assignments.md)
+for the present evidence and remaining work.
+
+Public-file acquisition streams downloads and retained copies in bounded chunks,
+with a 5 GiB file allowance and SHA-256 receipts. ZIP/XLSX containers also have a
+5 GiB expanded-size limit and checked member paths/checksums. Staging uses ignored
+temporary disk space and is removed on return; retention exposes only a completed
+file under its digest. Budget disk space for staging plus the retained copy.
+These limits do not change the Library of Congress JSON-response cap of 8,000,000
+bytes. Listing the acquisition catalog remains offline.
+
+## Work, occupations and service
+
+`kinship --root . work list --kind military` lists retained observations with
+citations and evidence status. Use `--person`, `--category`, `--prefix`, `--offset`
+and `--limit` to bound a query. `work check` validates source bindings and reports
+historical people without a supported civilian-work observation. A missing entry
+means missing evidence, not unemployment or absence of military service.
+
+Prepare a reviewed `WorkRecord` JSON array and run `work put --input FILE` for a
+preview. Applying it requires `--apply --expected-digest SHA256`, using the digest
+from `work list`. The writer preserves other observations and rejects a changed
+register. The `work-records` schema is available through `contracts schema`.
+
+`kinship-study work` renders the occupation pie and complete service table. The pie
+counts unique supported person-category pairs, not mutually exclusive people.
+Repeated census entries do not increase a category. Several careers may put one
+person into several categories. Candidate and family-reported claims remain in
+the tables but do not enter supported totals. Military and civic roles have their
+own tables; household work does not imply paid employment, and a named employer
+does not establish a specific job title.
+
+`kinship-study all` regenerates every study from the current retained evidence,
+then validates the archive. It does not perform fresh online searches. Repository
+routing, research receipts and questionnaire responses distinguish actual record
+inspection from a catalog entry or a planned search.

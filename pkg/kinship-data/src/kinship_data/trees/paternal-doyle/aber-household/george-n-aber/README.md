@@ -8,12 +8,12 @@ The soldier is documented in an original official report. His identification as 
 
 ### George N. Aber *
 
-Original 1867 report: Yates-born farmer, September 10, 1842; son of Lorenzo and Lydia Ann Covert; 8th Artillery, Company A. His identification as Jeanette's brother remains provisional. The compiled Bath death and Rochester household are leads. [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) [S82](https://ancestors.familysearch.org/en/K85K-ZK5)
+Original 1867 report: Yates-born farmer, September 10, 1842; son of Lorenzo and Lydia Ann Covert; 8th Artillery, Company A. His identification as Jeanette's brother remains provisional. The compiled Bath death and Rochester household are leads. [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) [S82](https://ancestors.familysearch.org/en/K85K-ZK5) [S104](https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment)
 
 Own obituary: **not-located**.
 
 
-Next records: Read the 8th Artillery roster, Bath soldiers' home register and July 1915 death record; inspect the 1905 Rochester household before adding Mary Jane Baker or their proposed children.
+Next records: Obtain hospital, pension and return-to-duty evidence after Cold Harbor; unit history is context and the Jeanette sibling bridge remains unproved. Read the 8th Artillery roster, Bath soldiers' home register and July 1915 death record; inspect the 1905 Rochester household before adding Mary Jane Baker or their proposed children.
 
 Breadcrumb endpoint: Original military identity established; family bridge to Jeanette and later household unresolved. Next: childhood census and Bath register.
 
