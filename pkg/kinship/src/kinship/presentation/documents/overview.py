@@ -47,7 +47,7 @@ def render_overview(evidence: Overview) -> str:
     Returns:
         str: Complete Markdown with GitHub superscript footnotes and a final newline.
     """
-    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/"
+    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/"
     archive = "pkg/kinship-data/src/kinship_data/"
 
     def sources(*identifiers: str) -> str:
@@ -57,6 +57,9 @@ def render_overview(evidence: Overview) -> str:
         "# Kinship",
         "",
         "My family tree.",
+        "",
+        "[Open the interactive family explorer](https://tree.aperiodicity.com/) to search people, pan and zoom through "
+        "the tree, and follow timelines, documents and source evidence. [Website development and deployment](docs/website.md).",
         "",
         "## Family tree",
         "",
@@ -148,6 +151,7 @@ def render_overview(evidence: Overview) -> str:
         "```sh",
         "poetry sync",
         "npm ci --prefix .config/diagrams",
+        "npm ci --prefix web --ignore-scripts",
         "poetry run pre-commit install",
         "poetry run kinship --root . inventory",
         "poetry run kinship-study all",

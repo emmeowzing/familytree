@@ -97,6 +97,12 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: website-checks
+        name: Website data, types and navigation
+        entry: poetry run python -m scripts.website --check
+        language: system
+        pass_filenames: false
+        always_run: true
       - id: workflow-contracts
         name: GitHub workflow and embedded shell contracts
         entry: poetry run actionlint

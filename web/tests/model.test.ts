@@ -1,0 +1,88 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { indexArchive, lifeLabel, personEdges, plotText, resolveLink, searchPeople, selectView, traverse } from '../src/model.ts';
+import type { WebArchive } from '../src/archive.generated';
+import { readableLabels } from '../src/labels.ts';
+
+const archive: WebArchive = JSON.parse(readFileSync(new URL('../public/data/archive.json', import.meta.url), 'utf8'));
+const index = indexArchive(archive);
+
+test('whole-tree navigation retains every identity, disconnected leads and parallel source edges', () => {
+  const view = selectView(archive, index, 'tree-proband', 'all', '', 2);
+  assert.deepEqual(view.people.map(row => row.person.id), archive.people.map(row => row.person.id));
+  assert.deepEqual(view.edges, archive.edges);
+  assert.equal(new Set(view.people.map(row => row.person.id)).size, archive.people.length);
+});
+
+test('bounded traversal terminates on cycles and preserves isolated people', () => {
+  const adjacency = new Map([['a', new Set(['b'])], ['b', new Set(['a', 'c'])], ['c', new Set(['b'])], ['alone', new Set<string>()]]);
+  assert.deepEqual([...traverse(adjacency, 'a', 1)], ['a', 'b']);
+  assert.deepEqual([...traverse(adjacency, 'a', Infinity)], ['a', 'b', 'c']);
+  assert.deepEqual([...traverse(adjacency, 'alone', 2)], ['alone']);
+  assert.equal(traverse(adjacency, 'missing', 2).size, 0);
+});
+
+test('search distinguishes independent namesakes and accepts name/place terms', () => {
+  const results = searchPeople(archive.people, 'John Fackler');
+  assert.ok(results.length > 1);
+  assert.equal(new Set(results.map(row => row.person.id)).size, results.length);
+  assert.ok(searchPeople(archive.people, 'impossible nonexistent name').length === 0);
+});
+
+test('restricted profiles export no life details and provisional relationships stay provisional', () => {
+  for (const row of archive.people.filter(row => !row.profile.search_allowed)) {
+    assert.deepEqual(row.events, []);
+    assert.equal(row.lifespan, null);
+    assert.deepEqual(row.profile.places, []);
+    assert.equal(lifeLabel(row), 'Name & relationships');
+  }
+  assert.ok(personEdges(archive, index, 'elijah-allis').some(edge => edge.status === 'unresolved'));
+});
+
+test('source links route documents locally, retain pinned original links and reject unsafe schemes', () => {
+  const source = 'pkg/kinship-data/src/kinship_data/sources/README.md';
+  assert.match(resolveLink('photos.md', source, archive) ?? '', /^#doc=/);
+  const original = archive.files.find(path => path.startsWith('pkg/kinship-data/src/kinship_data/sources/') && path.endsWith('.jpg'))!;
+  assert.equal(resolveLink(original.split('/').at(-1)!, source, archive), `https://github.com/${archive.repository}/blob/${archive.revision}/${original}`);
+  for (const unsafe of ['javascript:alert(1)', 'data:text/html,x', '//other.invalid/x', '../../../../../../../etc/passwd', 'missing.pdf']) {
+    assert.equal(resolveLink(unsafe, source, archive), undefined);
+  }
+  assert.equal(resolveLink('https://example.org/record', source, archive), 'https://example.org/record');
+  assert.equal(plotText('<script>&'), '&lt;script&gt;&amp;');
+});
+
+test('person selection, scope and branch filters never mutate the full archive', () => {
+  const before = JSON.stringify(archive);
+  for (const row of archive.people) {
+    const focused = selectView(archive, index, row.person.id, 'nearby', '', 1);
+    assert.ok(focused.people.some(person => person.person.id === row.person.id));
+  }
+  const maternal = selectView(archive, index, 'tree-proband', 'all', 'maternal-misso-paolini', 2);
+  assert.ok(maternal.people.length < archive.people.length);
+  assert.ok(maternal.people.every(row => row.person.branch === 'maternal-misso-paolini'));
+  assert.equal(JSON.stringify(archive), before);
+});
+
+test('crowded map labels remain contained and nonoverlapping at different zoom scales', () => {
+  const candidates = [
+    { id: 'a', name: 'A long family name', x: 100, y: 40 },
+    { id: 'b', name: 'Another family name', x: 110, y: 40 },
+    { id: 'c', name: 'Third person', x: 230, y: 120 },
+  ];
+  const before = JSON.stringify(candidates);
+  const compact = readableLabels(candidates, 'b', 400, 220, text => text.length * 7);
+  assert.ok(compact.some(label => label.id === 'b'));
+  assert.ok(!compact.some(label => label.id === 'a'));
+  const expanded = readableLabels(candidates.map((row, i) => ({ ...row, x: 100 + i * 220 })), 'b', 700, 220, text => text.length * 7);
+  assert.equal(expanded.length, 3);
+  for (const labels of [compact, expanded]) {
+    for (const a of labels) {
+      assert.ok(a.x >= 0 && a.y >= 0);
+      for (const b of labels.filter(other => other.id !== a.id)) {
+        assert.ok(a.x + a.width <= b.x || b.x + b.width <= a.x || a.y + a.height <= b.y || b.y + b.height <= a.y);
+      }
+    }
+  }
+  assert.equal(JSON.stringify(candidates), before);
+});

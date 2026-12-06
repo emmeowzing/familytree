@@ -26,6 +26,7 @@ jobs:
         with:
           native: "true"
           diagrams: "true"
+          website: "true"
       - name: Run the same source hooks as local development
         run: pre-commit run --all-files --show-diff-on-failure
       - name: Replay declared event routes

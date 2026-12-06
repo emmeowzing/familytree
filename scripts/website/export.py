@@ -1,0 +1,306 @@
+"""
+Project validated archive records into a bounded static website payload.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import logging
+import re
+import subprocess
+from pathlib import Path
+
+from attrs import evolve, frozen
+from cattrs import Converter
+from kinship.domain.events import LifeEvent, Lifespan
+from kinship.graph.hierarchy import hierarchy_levels
+from kinship.graph.topology import Topology, load_topology, validate_topology
+from kinship.research.inventory import profiles, source_urls
+from kinship.storage.paths import data_root
+from kinship.storage.schema import Codec, schema_for, validate_value
+from kinship.storage.serialization import CONVERTER
+
+from scripts.ci.common import digest, repository_name
+from scripts.website.models import Document, Point, Source, WebArchive, WebEdge, WebHousehold, WebPerson
+
+LOGGER = logging.getLogger(__name__)
+ARCHIVE = "pkg/kinship-data/src/kinship_data"
+
+
+@frozen
+class LayoutNode:
+    """
+    Read only the official Graphviz JSON fields needed for node positions.
+
+    Attributes:
+        name (str): Original node ID.
+        pos (str): Comma-separated coordinates in points; empty for subgraphs.
+    """
+
+    name: str
+    pos: str = ""
+
+
+@frozen
+class LayoutResult:
+    """
+    Decode Graphviz's node array while leaving unrelated drawing operations unused.
+
+    Attributes:
+        objects (tuple[LayoutNode, ...]): Node and subgraph records emitted by Graphviz.
+    """
+
+    objects: tuple[LayoutNode, ...]
+
+
+def source_edges(topology: Topology) -> tuple[WebEdge, ...]:
+    """
+    Preserve relationship, lineage and membership layers independently.
+
+    Args:
+        topology (Topology): Validated source graph, unchanged by this projection.
+
+    Returns:
+        tuple[WebEdge, ...]: Source-bound edges with exact wording and multiplicity.
+    """
+    edges = [
+        WebEdge(
+            claim.input,
+            relation.a,
+            relation.b,
+            relation.kind,
+            relation.status,
+            relation.wording,
+            relation.basis,
+            relation.date,
+            relation.sources,
+        )
+        for claim in topology.relationships
+        for relation in (claim.relationship,)
+    ]
+    edges.extend(
+        WebEdge(link.input, link.ancestor, link.child, "lineage", link.status, "Recorded ancestry layout", "", "", link.sources)
+        for link in topology.lineage
+    )
+    edges.extend(
+        WebEdge(
+            f"{group.input}/{member}",
+            member,
+            group.id,
+            "membership",
+            "layout-only",
+            "Household membership",
+            "A shared household is not itself proof of marriage or parentage.",
+            "",
+            (),
+        )
+        for group in topology.households
+        for member in group.members
+    )
+    return tuple(edges)
+
+
+def quote(value: str) -> str:
+    """
+    Quote an archive label for Graphviz without turning backslashes into commands.
+
+    Args:
+        value (str): Literal node identifier or display name.
+
+    Returns:
+        str: Double-quoted UTF-8 text with escaped quotes and backslashes.
+    """
+    return json.dumps(value, ensure_ascii=False)
+
+
+def positions(topology: Topology, edges: tuple[WebEdge, ...]) -> dict[str, Point]:
+    """
+    Place every identity and household using declared relative generation constraints.
+
+    Args:
+        topology (Topology): Validated source graph.
+        edges (tuple[WebEdge, ...]): Complete source edges, retained even when layout constraints conflict.
+
+    Returns:
+        dict[str, Point]: Finite positions for every person and connector.
+
+    Raises:
+        ValueError: Graphviz omits a node or returns a nonfinite coordinate.
+    """
+    from math import isfinite
+
+    levels = hierarchy_levels(topology, "tree-proband").levels
+    graph = ["digraph family {", "graph [rankdir=TB,nodesep=0.35,ranksep=1.1,splines=line];"]
+    for person in topology.people:
+        graph.append(f"{quote(person.id)} [label={quote(person.name)},shape=box,width=2.7,height=0.7,fontsize=14];")
+    for group in topology.households:
+        graph.append(f'{quote(group.id)} [label="",shape=point,width=0.1];')
+
+    # Display levels preserve existing generation semantics, including uncertain routes.
+    for level in sorted(set(levels.values())):
+        nodes = ";".join(quote(node) for node in sorted(node for node, value in levels.items() if value == level))
+        graph.append(f"{{rank=same;{quote(f'@level:{level}')} [shape=point,style=invis];{nodes};}}")
+    ordered_levels = sorted(set(levels.values()))
+    for earlier, later in zip(ordered_levels, ordered_levels[1:]):
+        graph.append(f"{quote(f'@level:{earlier}')} -> {quote(f'@level:{later}')} [style=invis,weight=1000];")
+    for edge in edges:
+        graph.append(f"{quote(edge.a)} -> {quote(edge.b)} [constraint=false];")
+    graph.append("}")
+    completed = subprocess.run(
+        ["dot", "-Tjson"],
+        input="\n".join(graph),
+        capture_output=True,
+        text=True,
+        check=True,
+        timeout=60,
+    )
+    result = Converter().structure(json.loads(completed.stdout), LayoutResult)
+    points = {
+        node.name: Point(*map(float, node.pos.split(","))) for node in result.objects if node.pos and not node.name.startswith("@level:")
+    }
+    expected = {person.id for person in topology.people} | {group.id for group in topology.households}
+    if set(points) != expected or any(not isfinite(point.x) or not isfinite(point.y) for point in points.values()):
+        raise ValueError("The website layout must retain finite coordinates for every node")
+    return points
+
+
+def registered_sources(text: str) -> tuple[Source, ...]:
+    """
+    Preserve canonical Markdown table rows without flattening their record links.
+
+    Args:
+        text (str): Original source register Markdown.
+
+    Returns:
+        tuple[Source, ...]: Every registered source row in source order.
+
+    Raises:
+        ValueError: A source row is malformed or duplicated.
+    """
+    rows: list[Source] = []
+    for line in text.splitlines():
+        if re.match(r"^\| S\d+ \|", line):
+            cells = re.split(r"(?<!\\)\|", line)[1:-1]
+            if len(cells) != 3:
+                raise ValueError("Source register rows must retain three Markdown columns")
+            rows.append(Source(*(cell.strip() for cell in cells)))
+    if len({row.id for row in rows}) != len(rows):
+        raise ValueError("Source identifiers must be unique")
+    return tuple(rows)
+
+
+def public_files(root: Path) -> tuple[str, ...]:
+    """
+    Allowlist tracked archive and explanatory documents, excluding runtime or history journals.
+
+    Args:
+        root (Path): Existing Git workspace.
+
+    Returns:
+        tuple[str, ...]: Sorted repository-relative files safe for public source links.
+    """
+    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
+    return tuple(
+        sorted(
+            path
+            for path in tracked
+            if path
+            and (path == "README.md" or path.startswith((f"{ARCHIVE}/", "studies/", "docs/")))
+            and "/questions/" not in path
+            and not path.endswith(".jsonl")
+            and (root / path).is_file()
+            and not (root / path).is_symlink()
+        )
+    )
+
+
+def export_archive(root: Path, output: Path, repository: str, revision: str, dirty: bool) -> WebArchive:
+    """
+    Export reviewed static data and Markdown with exact source hashes and narrow privacy scope.
+
+    Args:
+        root (Path): Existing source checkout with its validated archive.
+        output (Path): Task-owned generated directory for JSON and Markdown payloads.
+        repository (str): Explicit GitHub owner/name for published source links.
+        revision (str): Full source commit hash.
+        dirty (bool): Whether the source includes local unpublished edits.
+
+    Returns:
+        WebArchive: Validated payload, also written to archive.json with its generated schema.
+
+    Raises:
+        ValueError: Source identity, citation coverage, or archive contracts are inconsistent.
+    """
+    repository_name(repository)
+    if re.fullmatch(r"[0-9a-f]{40}", revision) is None:
+        raise ValueError("Website source identity requires a full Git commit")
+    LOGGER.info("Exporting the reviewed family archive")
+    archive_root = data_root(root)
+    topology = load_topology(root)
+    sources = registered_sources((archive_root / "sources/README.md").read_text())
+    validate_topology(topology, frozenset(source_urls(root)))
+    reviewed = profiles(root)
+    timelines = Codec(dict[str, tuple[LifeEvent, ...]]).read(archive_root / "timelines.json")
+    lifespans = Codec(dict[str, Lifespan]).read(archive_root / "studies/lifetimes/lifespans.json")
+    edges = source_edges(topology)
+    points = positions(topology, edges)
+    people: list[WebPerson] = []
+
+    # Apply the public scope at this boundary even if an input later gains extra fields.
+    for person in sorted(topology.people, key=lambda item: item.id):
+        profile = reviewed[person.id]
+        historical = profile.search_allowed
+        if not historical:
+            profile = evolve(
+                profile,
+                aliases=(),
+                places=(),
+                obituaries=(),
+                breadcrumb="",
+                next_steps=(),
+                summary="Only approved names and recorded relationships are shown for this person.",
+            )
+        people.append(
+            WebPerson(
+                person,
+                profile,
+                timelines.get(person.id, ()) if historical else (),
+                lifespans.get(person.id) if historical else None,
+                points[person.id],
+            )
+        )
+
+    files = public_files(root)
+    output.mkdir(parents=True, exist_ok=True)
+    (output / "documents").mkdir(exist_ok=True)
+    documents: list[Document] = []
+    hashes = {path: digest(root / path) for path in files if path.endswith((".json", ".md", ".csv", ".sha256"))}
+    for path in files:
+        if not path.endswith(".md"):
+            continue
+        content = (root / path).read_bytes()
+        identity = hashlib.sha256(content).hexdigest()
+        filename = f"documents/{identity}.md"
+        (output / filename).write_bytes(content)
+        heading = re.search(r"^# (.+)$", content.decode(), re.M)
+        documents.append(Document(path, heading[1] if heading else Path(path).stem, f"data/{filename}", identity))
+    payload = WebArchive(
+        1,
+        repository,
+        revision,
+        dirty,
+        tuple(people),
+        tuple(WebHousehold(group.id, group.members, points[group.id]) for group in topology.households),
+        edges,
+        sources,
+        tuple(documents),
+        files,
+        hashes,
+    )
+    plain = CONVERTER.unstructure(payload)
+    validate_value(plain, WebArchive)
+    (output / "archive.json").write_text(json.dumps(plain, ensure_ascii=True, separators=(",", ":")) + "\n")
+    (output / "schema.json").write_text(json.dumps(schema_for(WebArchive), indent=2) + "\n")
+    LOGGER.info("Exported %d people, %d source edges and %d documents", len(people), len(edges), len(documents))
+    return payload

@@ -14,6 +14,14 @@ Run the locked hooks and `python -m scripts.ci events` before delivery. README
 generators own their navigation; use `kinship-study contents --check` to validate
 every root and nested README. Test success is separate from research completion.
 
+The React and Plotly explorer lives under `web/`. Run `python -m scripts.website`
+from the repository root to export validated records and generate the browser's
+schema; `npm run build --prefix web` generates its TypeScript contract and builds
+the static site. See [website operations](docs/website.md). Preserve source edge
+multiplicity, provisional identities and name-only living-person scope. The
+existing CI workflow deploys the tested artifact only from `master` through the
+`github-pages` environment. A website build is not a completed deployment.
+
 Use this existing checkout to investigate historical lives. Begin with
 `kinship --root . inventory`, then inspect each person's entry in
 [`research/people.json`](pkg/kinship-data/src/kinship_data/research/people.json). The

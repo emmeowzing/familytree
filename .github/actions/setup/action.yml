@@ -7,6 +7,9 @@ inputs:
   native:
     description: Install Graphviz for layout tests and diagram checks.
     default: "false"
+  website:
+    description: Install the locked React and Plotly website tooling.
+    default: "false"
 outputs:
   cosign:
     description: Declared Cosign release.
@@ -21,11 +24,13 @@ runs:
       with:
         python-version: ${{ steps.versions.outputs.python }}
     - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0, node24
-      if: inputs.diagrams == 'true'
+      if: inputs.diagrams == 'true' || inputs.website == 'true'
       with:
         node-version: ${{ steps.versions.outputs.node }}
         cache: npm
-        cache-dependency-path: .config/diagrams/package-lock.json
+        cache-dependency-path: |
+          .config/diagrams/package-lock.json
+          web/package-lock.json
     - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0, node24
       id: dependencies
       with:
@@ -65,3 +70,9 @@ runs:
       run: |
         echo 'INFO Installing locked Mermaid tooling' >&2
         npm ci --prefix .config/diagrams
+    - name: Install locked website tooling
+      if: inputs.website == 'true'
+      shell: bash
+      run: |
+        echo 'INFO Installing locked website dependencies' >&2
+        npm ci --prefix web --ignore-scripts

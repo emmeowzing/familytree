@@ -156,3 +156,29 @@ The archive uses public citations and short paraphrases. Selected original page 
 working downloads remain outside the repository. Living-person profiles retain
 the existing name/relationship limits. The Italian birth-image download remains
 blocked by its archive; its original viewer and partial translation are linked.
+
+## Interactive website validation
+
+The React and Plotly exporter retains all 283 independent people, 378 source
+statements and the maintained documents. It strips restricted life details at the
+browser-data boundary and keeps original sources linked to the exported revision.
+The production build, generated TypeScript contract, lint and seven navigation and
+label-layout checks pass. Four real Chrome checks exercise desktop and mobile
+search, independent namesakes, citations, library navigation, zoom controls and
+desktop wheel zoom. Both viewport screenshots were inspected; map labels retain
+margin space, and the mobile controls and document access remain available.
+
+The archive link checker now inventories maintained Git files, including untracked
+source documents, instead of traversing ignored browser exports and dependencies.
+Its regression preserves source-file coverage before and after staging. The full
+Python suite contains 237 tests. The existing CommonMark parser now checks links
+without misreading angle-bracket URLs, parentheses or code examples. Pages
+deployment is restricted to a successful
+primary-branch CI run and its tested artifact; local checks alone do not establish
+that the custom domain is serving the new build.
+
+The reviewed [deployment work graph](work-graph.md) is generated from
+`.config/work-graph.json` with the public typed work-graph exporter. Its current
+input and Markdown were checked together. This repository does not yet install
+that exporter in CI; automatic work-graph freshness remains a tooling adoption
+gap. The separate source-intent graph client also remains unavailable.

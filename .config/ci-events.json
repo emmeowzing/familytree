@@ -1,12 +1,106 @@
 [
-  {"id":"pr-opened","event":"pull_request","action":"opened","ref":"refs/pull/7/merge","expected":{"checks":true,"release":false}},
-  {"id":"pr-updated","event":"pull_request","action":"synchronize","ref":"refs/pull/7/merge","expected":{"checks":true,"release":false}},
-  {"id":"pr-reopened","event":"pull_request","action":"reopened","ref":"refs/pull/7/merge","expected":{"checks":true,"release":false}},
-  {"id":"pr-ready","event":"pull_request","action":"ready_for_review","ref":"refs/pull/7/merge","expected":{"checks":true,"release":false}},
-  {"id":"feature-push","event":"push","ref":"refs/heads/example","expected":{"checks":true,"release":false}},
-  {"id":"primary-push","event":"push","ref":"refs/heads/master","expected":{"checks":true,"release":false}},
-  {"id":"release-tag","event":"push","ref":"refs/tags/v0.0.2","expected":{"checks":true,"release":true}},
-  {"id":"prerelease-tag","event":"push","ref":"refs/tags/v0.0.2rc1","expected":{"checks":true,"release":true}},
-  {"id":"manual-check","event":"workflow_dispatch","ref":"refs/heads/master","expected":{"checks":true,"release":false}},
-  {"id":"manual-tag-check","event":"workflow_dispatch","ref":"refs/tags/v0.0.2","expected":{"checks":true,"release":false}}
+  {
+    "id": "pr-opened",
+    "event": "pull_request",
+    "action": "opened",
+    "ref": "refs/pull/7/merge",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": false
+    }
+  },
+  {
+    "id": "pr-updated",
+    "event": "pull_request",
+    "action": "synchronize",
+    "ref": "refs/pull/7/merge",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": false
+    }
+  },
+  {
+    "id": "pr-reopened",
+    "event": "pull_request",
+    "action": "reopened",
+    "ref": "refs/pull/7/merge",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": false
+    }
+  },
+  {
+    "id": "pr-ready",
+    "event": "pull_request",
+    "action": "ready_for_review",
+    "ref": "refs/pull/7/merge",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": false
+    }
+  },
+  {
+    "id": "feature-push",
+    "event": "push",
+    "ref": "refs/heads/example",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": false
+    }
+  },
+  {
+    "id": "primary-push",
+    "event": "push",
+    "ref": "refs/heads/master",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": true
+    }
+  },
+  {
+    "id": "release-tag",
+    "event": "push",
+    "ref": "refs/tags/v0.0.2",
+    "expected": {
+      "checks": true,
+      "release": true,
+      "pages": false
+    }
+  },
+  {
+    "id": "prerelease-tag",
+    "event": "push",
+    "ref": "refs/tags/v0.0.2rc1",
+    "expected": {
+      "checks": true,
+      "release": true,
+      "pages": false
+    }
+  },
+  {
+    "id": "manual-check",
+    "event": "workflow_dispatch",
+    "ref": "refs/heads/master",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": true
+    }
+  },
+  {
+    "id": "manual-tag-check",
+    "event": "workflow_dispatch",
+    "ref": "refs/tags/v0.0.2",
+    "expected": {
+      "checks": true,
+      "release": false,
+      "pages": false
+    }
+  }
 ]

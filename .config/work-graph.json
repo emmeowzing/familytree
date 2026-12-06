@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hosts": [{"id": "github", "provider": "github", "url": "https://github.com"}],
+  "nodes": [
+    {"id": "account", "kind": "account", "label": "emmeowzing", "host": "github", "url": "https://github.com/emmeowzing"},
+    {"id": "project", "kind": "project", "label": "Kinship", "host": "github", "parent": "account", "path": "emmeowzing/kinship", "url": "https://github.com/emmeowzing/kinship"},
+    {"id": "master", "kind": "branch", "label": "Protected master", "host": "github", "parent": "project", "url": "https://github.com/emmeowzing/kinship/tree/master", "state": "protected"},
+    {"id": "research", "kind": "branch", "label": "Family research and explorer", "host": "github", "parent": "project", "url": "https://github.com/emmeowzing/kinship/tree/research/political-activity-and-affiliations", "work": "active"},
+    {"id": "ci", "kind": "check", "label": "Required CI gate", "host": "github", "parent": "master", "url": "https://github.com/emmeowzing/kinship/actions/workflows/ci.yml", "state": "required"},
+    {"id": "pages", "kind": "publication", "label": "Family explorer on GitHub Pages", "host": "github", "parent": "project", "url": "https://github.com/emmeowzing/kinship/deployments", "state": "deployment pending"}
+  ],
+  "links": [
+    {"id": "base", "source": "research", "target": "master", "kind": "based_on", "evidence": "The work branch contains the current protected master revision; publication refreshes the target before pushing."},
+    {"id": "deployment-gate", "source": "pages", "target": "ci", "kind": "depends_on", "evidence": ".github/workflows/ci.yml requires the aggregate source gate and successful website artifact before Pages deployment."},
+    {"id": "deployment-branch", "source": "pages", "target": "master", "kind": "depends_on", "evidence": "The existing github-pages environment and workflow restrict deployment to the protected primary branch."}
+  ]
+}

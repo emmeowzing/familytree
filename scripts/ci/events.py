@@ -22,7 +22,7 @@ LOGGER = logging.getLogger(__name__)
 
 def route(event: str, ref: str, action: str = "") -> dict[str, bool]:
     """
-    Classify supported events without granting publication to PR or manual contexts.
+    Classify source checks, signed releases and the protected primary-branch website.
 
     Args:
         event (str): GitHub's event name.
@@ -30,7 +30,7 @@ def route(event: str, ref: str, action: str = "") -> dict[str, bool]:
         action (str): Pull-request activity, when applicable.
 
     Returns:
-        dict[str, bool]: Whether source checks and tag publication are eligible.
+        dict[str, bool]: Whether source checks, tag publication and Pages are eligible before their required gates.
 
     Raises:
         AutomationError: An event or ref has no declared route.
@@ -38,15 +38,15 @@ def route(event: str, ref: str, action: str = "") -> dict[str, bool]:
     if event == "pull_request":
         if action not in {"opened", "reopened", "synchronize", "ready_for_review"} or not re.fullmatch(r"refs/pull/[0-9]+/merge", ref):
             raise AutomationError("Unsupported pull-request event route")
-        return {"checks": True, "release": False}
+        return {"checks": True, "release": False, "pages": False}
     if event == "workflow_dispatch" and (
         ref.startswith("refs/heads/") or re.fullmatch(r"refs/tags/v[0-9]+\.[0-9]+\.[0-9]+(?:(?:a|b|rc)[0-9]+)?", ref)
     ):
-        return {"checks": True, "release": False}
+        return {"checks": True, "release": False, "pages": ref == "refs/heads/master"}
     if event == "push" and ref.startswith("refs/heads/"):
-        return {"checks": True, "release": False}
+        return {"checks": True, "release": False, "pages": ref == "refs/heads/master"}
     if event == "push" and re.fullmatch(r"refs/tags/v[0-9]+\.[0-9]+\.[0-9]+(?:(?:a|b|rc)[0-9]+)?", ref):
-        return {"checks": True, "release": True}
+        return {"checks": True, "release": True, "pages": False}
     raise AutomationError("Unsupported event/ref route")
 
 

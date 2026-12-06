@@ -6,7 +6,6 @@ import csv
 import hashlib
 import json
 import logging
-import re
 import subprocess
 from collections import Counter
 from pathlib import Path
@@ -14,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 
 import networkx as nx
 from attrs import asdict
+from markdown_it import MarkdownIt
 from PIL import Image
 
 from kinship.analysis.evidence import research_evidence
@@ -26,6 +26,53 @@ from kinship.presentation.network.projection import evidence_graph
 from kinship.research.inventory import profiles
 from kinship.storage.paths import data_root, repository_root
 from kinship.storage.schema import Codec
+
+
+def markdown_links(document: str) -> tuple[str, ...]:
+    """
+    Read inline destinations, including links inside the archive's footnote definitions.
+
+    Args:
+        document (str): Maintained Markdown source.
+
+    Returns:
+        tuple[str, ...]: Inline destinations, excluding code, raw HTML and reference-only links.
+    """
+    # Footnote definitions contain prose and links, not ordinary reference-link URLs.
+    pending = list(MarkdownIt("commonmark").disable("reference").parse(document))
+    destinations: list[str] = []
+    while pending:
+        token = pending.pop()
+        destination = token.attrGet("href") if token.type == "link_open" else token.attrGet("src") if token.type == "image" else None
+        if destination is not None:
+            destinations.append(destination)
+        pending.extend(token.children or ())
+    return tuple(destinations)
+
+
+def maintained_markdown(root: Path) -> tuple[Path, ...]:
+    """
+    Select maintained Markdown without traversing ignored browser build copies.
+
+    Args:
+        root (Path): Existing source checkout.
+
+    Returns:
+        tuple[Path, ...]: Sorted tracked or nonignored Markdown files, excluding symlinks.
+    """
+    names = subprocess.check_output(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=root, text=True).split(
+        "\0"
+    )
+    return tuple(
+        sorted(
+            root / name
+            for name in set(names)
+            if name.endswith(".md")
+            and not any(part.startswith(".") for part in Path(name).parts)
+            and (root / name).is_file()
+            and not (root / name).is_symlink()
+        )
+    )
 
 
 def main(root: Path | None = None, debug: bool = False) -> int:
@@ -63,10 +110,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             else:
                 assert f.parent == archive / "trees" / b["id"], f
     assert len(people) == len(set(people))
-    for f in root.rglob("*.md"):
-        if any(part.startswith(".") for part in f.relative_to(root).parts):
-            continue
-        for link in re.findall(r"\]\(([^)]+)\)", f.read_text()):
+    for f in maintained_markdown(root):
+        for link in markdown_links(f.read_text()):
             u = urlsplit(link)
             if not u.scheme and u.path:
                 assert (f.parent / unquote(u.path)).is_file(), (f, link)

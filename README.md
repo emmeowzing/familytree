@@ -2,6 +2,8 @@
 
 My family tree.
 
+[Open the interactive family explorer](https://tree.aperiodicity.com/) to search people, pan and zoom through the tree, and follow timelines, documents and source evidence. [Website development and deployment](docs/website.md).
+
 <!-- toc:start -->
 - [Family tree](#family-tree)
 - [Life and work](#life-and-work)
@@ -15,7 +17,7 @@ My family tree.
 
 ## Family tree
 
-[![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
+[![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
 
 The archive follows **283 people**. This ancestry view shows 57 people, including name-only current anchors. The family views retain each household and its children, with matching references for people who appear in later partnerships. Dashed links preserve uncertainty.[^tree]
 
@@ -25,7 +27,7 @@ The [merged life history](studies/event-history/README.md) brings together **792
 
 ## Life and work
 
-[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
+[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
 
 Retained records describe civilian work for **30 people** and affirmative military service for **11 people**. The chart allows several careers in one life, counting each person once per category.[^work]
 
@@ -55,13 +57,13 @@ The [service study](studies/work-and-service/README.md) retains every military o
 
 ## Places and journeys
 
-[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/world-map/world-map.png)](studies/world-map/README.md)
+[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/world-map/world-map.png)](studies/world-map/README.md)
 
 The world map brings together **40 reviewed places**. Birthplaces, residences, property and document origins remain distinct. A line represents a sourced movement, not a journey inferred between two dates.[^places]
 
 [Travel and migration](studies/travel/README.md) preserves passenger candidates and census-reported arrival years. The arrival search covers U.S. and Canadian ports, land borders and possible returns, with its actual search limits recorded.[^travel]
 
-[![Travel and migration evidence](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/travel/travel.png)](studies/travel/README.md)
+[![Travel and migration evidence](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/travel/travel.png)](studies/travel/README.md)
 
 ## Current relatives
 
@@ -89,6 +91,7 @@ Use Python 3.13 and Poetry. On macOS, `brew bundle` supplies native prerequisite
 ```sh
 poetry sync
 npm ci --prefix .config/diagrams
+npm ci --prefix web --ignore-scripts
 poetry run pre-commit install
 poetry run kinship --root . inventory
 poetry run kinship-study all

@@ -1,0 +1,9 @@
+{
+  "foreground": "#183049",
+  "background": "#F7F9FC",
+  "series": ["#227D6A", "#4668A2", "#665987", "#986623", "#778697", "#197B68", "#A87634"],
+  "scope": "Kinship",
+  "source": "pkg/kinship/src/kinship/presentation/plots/history.py and geography.py",
+  "reviewed_at": "2026-12-06",
+  "derivation": "Existing archive branch and evidence colors; no inferred ancestry meaning in change charts."
+}

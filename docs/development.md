@@ -1,5 +1,10 @@
 # Development and repository operations
 
+The [React and Plotly website](website.md) uses the same archive and CI gate.
+Install its locked tools with `npm ci --prefix web --ignore-scripts` before running
+the repository hooks. `poetry run python -m scripts.website --check` exports the
+reviewed data and runs frontend contract, type, lint and navigation checks.
+
 Use the Python patch and Poetry version in [the automation manifest](../.config/automation.json)
 and the Node version in [.tool-versions](../.tool-versions). The supported Python
 minor remains 3.13. On macOS, `brew bundle` installs native prerequisites.

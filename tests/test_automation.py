@@ -83,7 +83,11 @@ def test_non_tag_events_cannot_release(event: str, ref: str, action: str) -> Non
     Returns:
         None: Only source checks are eligible.
     """
-    assert route(event, ref, action) == {"checks": True, "release": False}
+    assert route(event, ref, action) == {
+        "checks": True,
+        "release": False,
+        "pages": event == "workflow_dispatch" and ref == "refs/heads/master",
+    }
 
 
 @pytest.mark.parametrize("ref", ["refs/tags/v0.0.2", "refs/tags/v0.1.0rc1"])
