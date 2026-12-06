@@ -121,6 +121,7 @@ def execute(args: argparse.Namespace) -> None:
                         f"--cov-report=json:{output / 'coverage.json'}",
                         "-q",
                     ],
+                    stream_output=True,
                     timeout=1200,
                     environment=dict(child, COVERAGE_FILE=str(output / ".coverage"), MPLCONFIGDIR=str(ROOT / ".cache/matplotlib")),
                 )

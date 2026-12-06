@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 import pytest
@@ -15,7 +16,7 @@ from scripts import env
 from scripts.ci import contributors, hosting, signing
 from scripts.ci.__main__ import main
 from scripts.ci.build import versioned_manifest
-from scripts.ci.common import PACKAGES, Provenance, digest, read_provenance
+from scripts.ci.common import PACKAGES, Provenance, digest, read_provenance, run
 from scripts.ci.events import event_environment, route
 from scripts.ci.exceptions import AutomationError
 
@@ -361,3 +362,18 @@ def test_event_environment_excludes_credentials(tmp_path: Path, monkeypatch: pyt
     assert child["GITHUB_EVENT_NAME"] == "pull_request"
     assert child["GITHUB_EVENT_PATH"] == str(event)
     assert json.loads(event.read_text())["action"] == "synchronize"
+
+
+def test_failed_test_process_keeps_its_diagnostic(capfd: pytest.CaptureFixture[str]) -> None:
+    """
+    Preserve a failing test runner's standard-output evidence instead of discarding it.
+
+    Args:
+        capfd (pytest.CaptureFixture[str]): Captures the child process's actual output descriptor.
+
+    Returns:
+        None: Failure remains nonzero and its diagnostic is visible to the caller.
+    """
+    with pytest.raises(AutomationError):
+        run([sys.executable, "-c", "print('synthetic failure evidence'); raise SystemExit(1)"], stream_output=True)
+    assert "synthetic failure evidence" in capfd.readouterr().out

@@ -51,6 +51,7 @@ def run(
     cwd: Path = ROOT,
     input_text: str | None = None,
     environment: dict[str, str] | None = None,
+    stream_output: bool = False,
     timeout: int = 600,
 ) -> str:
     """
@@ -61,10 +62,11 @@ def run(
         cwd (Path): Existing working directory.
         input_text (str | None): Optional text passed through standard input.
         environment (dict[str, str] | None): Explicit child environment or the central snapshot.
+        stream_output (bool): Whether to preserve live non-sensitive command output, including failures.
         timeout (int): Maximum execution duration in seconds.
 
     Returns:
-        str: Captured standard output; diagnostics remain on standard error.
+        str: Captured standard output, or an empty string when streamed; stderr is unchanged.
 
     Raises:
         AutomationError: The program fails, is unavailable, or exceeds its deadline.
@@ -76,14 +78,14 @@ def run(
             cwd=cwd,
             input=input_text,
             env=env if environment is None else environment,
-            stdout=subprocess.PIPE,
+            stdout=None if stream_output else subprocess.PIPE,
             text=True,
             check=True,
             timeout=timeout,
         )
     except (OSError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
-        raise AutomationError(f"{Path(arguments[0]).name} failed; see its diagnostics above") from error
-    return completed.stdout
+        raise AutomationError(f"{Path(arguments[0]).name} failed") from error
+    return "" if stream_output else completed.stdout
 
 
 def digest(path: Path) -> str:
