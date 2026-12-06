@@ -11,6 +11,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 
 from kinship.analysis.geography import birthplace_coverage, load_geography
+from kinship.graph.layers import DEFAULT_GENERATION_LENIENCE
 from kinship.graph.relationships import relationship_rows
 from kinship.graph.topology import load_topology
 from kinship.presentation.labels import check_labels
@@ -20,13 +21,14 @@ from kinship.research.inventory import profiles
 from kinship.storage.paths import data_root, repository_root
 
 
-def main(root: Path | None = None, debug: bool = False) -> int:
+def main(root: Path | None = None, debug: bool = False, generation_lenience: int = DEFAULT_GENERATION_LENIENCE) -> int:
     """
     Run render studies in an explicitly located source workspace.
 
     Args:
         root (Path | None): Workspace directory, defaulting to the current directory.
         debug (bool): Whether to emit diagnostic logs on stderr.
+        generation_lenience (int): Extra display rows allowed within each generation.
 
     Returns:
         int: Zero after writing or validating the requested archive output.
@@ -103,19 +105,25 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "[![Birthplace coverage](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/country-density/country-density.png)](country-density.svg)",
         "",
-        f"All {len(topology.people)} active identities appear exactly once. Repeated census or book observations do not add people. Country markers describe evidence geography, not ethnicity or ancestry percentages. Candidate identities, conflicting country statements, missing birthplaces and approved name-only records remain distinct.",
+        f"All {len(topology.people)} people appear exactly once. The chart separates supported and candidate birthplaces, conflicting countries, unknown birthplaces and name-only records. Repeated census or book observations do not add people. These are record counts, not ethnicity or ancestry percentages.[^birthplaces]",
         "",
-        "[Per-person coverage](coverage.json) | [Reviewed place evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) | [Original birthplace transcription](../../pkg/kinship-data/src/kinship_data/studies/country-density/birthplaces.csv)",
+        "[Explore the world map](../world-map/README.md)",
         "",
         "| Category | People |",
         "| --- | --- |",
     ]
     rows.extend(f"| {label} | {count} |" for label, count in zip(countries, left))
+    rows.extend(
+        [
+            "",
+            "[^birthplaces]: [Per-person coverage](coverage.json), [reviewed place evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [original birthplace transcription](../../pkg/kinship-data/src/kinship_data/studies/country-density/birthplaces.csv).",
+        ]
+    )
     (country / "README.md").write_text("\n".join(rows) + "\n")
 
     network = study / "kinship-network"
     network.mkdir(parents=True, exist_ok=True)
-    render_complete_kinship(topology, network, archive)
+    render_complete_kinship(topology, network, archive, generation_lenience)
     names = {person.id: person.name for person in topology.people}
     statements = tuple(claim.relationship for claim in topology.relationships)
     selected = frozenset(names)

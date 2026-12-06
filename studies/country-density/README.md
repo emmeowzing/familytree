@@ -4,9 +4,9 @@ Which birth countries are supported, and whose birthplace remains unknown?
 
 [![Birthplace coverage](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/country-density/country-density.png)](country-density.svg)
 
-All 269 active identities appear exactly once. Repeated census or book observations do not add people. Country markers describe evidence geography, not ethnicity or ancestry percentages. Candidate identities, conflicting country statements, missing birthplaces and approved name-only records remain distinct.
+All 269 people appear exactly once. The chart separates supported and candidate birthplaces, conflicting countries, unknown birthplaces and name-only records. Repeated census or book observations do not add people. These are record counts, not ethnicity or ancestry percentages.[^birthplaces]
 
-[Per-person coverage](coverage.json) | [Reviewed place evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) | [Original birthplace transcription](../../pkg/kinship-data/src/kinship_data/studies/country-density/birthplaces.csv)
+[Explore the world map](../world-map/README.md)
 
 | Category | People |
 | --- | --- |
@@ -19,3 +19,5 @@ All 269 active identities appear exactly once. Repeated census or book observati
 | United States (candidate) | 4 |
 | Name-only / restricted | 131 |
 | No reviewed birthplace | 70 |
+
+[^birthplaces]: [Per-person coverage](coverage.json), [reviewed place evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [original birthplace transcription](../../pkg/kinship-data/src/kinship_data/studies/country-density/birthplaces.csv).

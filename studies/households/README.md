@@ -4,6 +4,8 @@ Which children are linked to each parent or household?
 
 [![All household panels](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/households/households.png)](households.svg)
 
-One hierarchical plot retains all 269 active people. Earlier households sit below descendants within each connected component. Links continue through the exact child's identity into later households or parent roles. Each panel preserves the stated parent or household owner; a partner is not silently made the parent of another person's child. Unlinked identities remain visible.
+Follow all 269 people from earlier households into their descendants' families. Each continuation passes through the same child's identity. A parent's later partner does not inherit their earlier children, and unlinked people retain their own panels.[^households]
 
-[Coverage and panel ownership](coverage.json) | [Complete relationship chart](../current-relatives/README.md)
+[Explore the relationship chart](../current-relatives/README.md) | [Browse every person](../family-tree/people.md)
+
+[^households]: [Panel ownership and coverage](coverage.json) and [household method](../../docs/studies.md#family-views).

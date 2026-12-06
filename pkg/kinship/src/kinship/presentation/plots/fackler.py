@@ -61,7 +61,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "john-fackler": (3.5, 1.2),
         "j-arthur-elson": (10.7, 1.2),
     }
-    fig, ax = plt.subplots(figsize=(21, 9))
+    # Keep long relationship labels separated at the shared readable font size.
+    fig, ax = plt.subplots(figsize=(40, 14))
     fig.patch.set_facecolor("#f7f9fc")
     ax.set_facecolor("#f7f9fc")
     for confidence, color, style in [

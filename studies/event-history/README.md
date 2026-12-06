@@ -10,9 +10,9 @@ One tall timeline merges every person's recorded events, lifespan observations a
 
 ## Read the timeline
 
-[Open the full zoomable timeline (SVG)](family-event-history.svg) | [Tall PNG](family-event-history.png) | [All observations (JSON)](events.json) | [Coverage and input hashes](receipt.json)
+[Open the full zoomable timeline](family-event-history.svg) | [Download PNG](family-event-history.png)
 
-The full chart is intentionally tall. Open the SVG directly and zoom to read the annotations. Every annotation names its person, original date expression, event, source IDs and qualifications. Names with existing profile pages link to them. The [source register](../../pkg/kinship-data/src/kinship_data/sources/README.md) resolves citation IDs.
+Open the SVG and zoom to follow one life or compare several. Each annotation names its person, original date expression, event, source IDs and qualifications. Names with existing profiles link to them.[^evidence]
 
 The shared calendar scale is linear. Annotations move vertically to avoid collisions, with leader lines connecting them to their calendar positions. Maternal records are green, paternal blue, the subject purple and separate Fackler leads ochre. Names and written evidence status remain visible independently of color.
 
@@ -41,3 +41,5 @@ poetry run pytest tests/test_history.py
 ```
 
 Rendering logs starts and outcomes to stderr. Add `--debug` for diagnostic logging. The renderer validates person coverage and measures annotation collisions and figure bounds before exporting. `--check` verifies input and artifact hashes without rendering.
+
+[^evidence]: [All observations](events.json), [coverage and input hashes](receipt.json) and the [source register](../../pkg/kinship-data/src/kinship_data/sources/README.md).

@@ -1,10 +1,10 @@
 # Family lifetimes by calendar year
 
-[Large PNG](family-lifetimes.png) | [Zoomable SVG](family-lifetimes.svg) | [Dates and source IDs](../../pkg/kinship-data/src/kinship_data/studies/lifetimes/lifespans.json) | [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
+[Open the full lifetime chart](family-lifetimes.svg) | [Download PNG](family-lifetimes.png)
 
 Which recorded lives and dated observations overlap in time?
 
-All 269 independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.
+All 269 people appear once, including identities without supported dates. Follow their lives left to right on a shared calendar, with separate groups for maternal, paternal, subject and unlinked records. An unlinked candidate remains a candidate.[^dates]
 
 - **Filled box:** birth to death where both years are supported. Hatching flags an approximate endpoint.
 - **Hatched end cap:** the inclusive range of supported years for that endpoint. Conflicting records are not silently reconciled.
@@ -15,11 +15,9 @@ All 269 independently registered people and unresolved identities appear exactly
 
 Census-derived years are estimates. No box extends to the present by default, and being named as having predeceased someone does not establish a death year. Family-approved names do not authorize unpublished birth dates.
 
-Regenerate from the data package: `poetry run kinship-study lifetimes`.
-
 Coverage: **76 with both endpoints**, **33 partial**, **29 undated** and **131 name-only**. Both endpoints can still be approximate, conflicting, or attached to a provisional family link.
 
-Inspect or record reviewed dates with `poetry run kinship --root . lifetimes audit --gaps` and `lifetimes record`; see [the research workflow](../../docs/research.md#lifetime-coverage). [The coverage manifest](coverage.json) retains every person ID, source, qualification and next record.
+The coverage record keeps every person's sources, qualifications and next record to pursue.[^coverage]
 
 ## Every person's retained dates
 
@@ -294,3 +292,10 @@ Inspect or record reviewed dates with `poetry run kinship --root . lifetimes aud
 | Wesley F. Barry | 1839 | 1920 | both-endpoints | S64, S65, S72, S89, S91. Birth year 1839 agrees, but S89 gives January 24 and cemetery gives June. Death May 31, 1920. Official military dates and printed anomalies remain qualified in the timeline |
 | William Cook | Unknown | Unknown | undated | S51, S52 |
 | William M. Doyle | 1912-1913 | 1994 | both-endpoints | S06, S08, S14, S69. Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913 |
+
+## Maintain these dates
+
+Regenerate with `poetry run kinship-study lifetimes`. The [lifetime workflow](../../docs/research.md#lifetime-coverage) explains reviewing and recording new dates.
+
+[^dates]: [Retained dates and source IDs](../../pkg/kinship-data/src/kinship_data/studies/lifetimes/lifespans.json) and [source register](../../pkg/kinship-data/src/kinship_data/sources/README.md).
+[^coverage]: [Complete per-person coverage and next records](coverage.json).

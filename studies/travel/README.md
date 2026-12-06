@@ -4,11 +4,11 @@ Countries and travellers are separate nodes. Solid green links preserve census-r
 
 [![Countries and travellers](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/travel/travel.png)](travel.svg)
 
-[SVG](travel.svg) | [GraphML with every observation](travel.graphml) | [Structured evidence](../../pkg/kinship-data/src/kinship_data/research/travel.json) | [Search scope and port coverage](../../pkg/kinship-data/src/kinship_data/research/immigration.md)
+[Open the full travel graph](travel.svg) | [Explore all historical places](../world-map/README.md)
 
 ## Evidence table
 
-Observations are not unique journey counts. In particular, the two John Fackler records may concern one migration. Germany is a geographic grouping for Bavaria in S58; the original country wording remains in the data. No outbound or return journey has been established.
+The two John Fackler records may concern one migration, so observations are not unique journey counts. Bavaria retains its original country wording within the Germany grouping. No outbound or return journey has been established.[^scope]
 
 | Traveller | Date | Evidence and identity | Departure | Arrival | Vessel | Original or source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,4 +30,6 @@ poetry run kinship --root . travel
 poetry run kinship-study travel
 ```
 
-Add `--debug` to the renderer for diagnostic logs on stderr. Every country/person label uses the shared 11-point size; the renderer checks label collisions and box containment.
+Add `--debug` to the renderer for diagnostic logs on stderr. Every country/person label uses the shared 14-point size; the renderer checks label collisions and box containment.
+
+[^scope]: [Structured crossing evidence](../../pkg/kinship-data/src/kinship_data/research/travel.json), [source graph](travel.graphml) and [port coverage](../../pkg/kinship-data/src/kinship_data/research/immigration.md).

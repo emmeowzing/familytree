@@ -20,7 +20,7 @@ from matplotlib.path import Path as PlotPath
 
 from kinship.graph.households import household_continuations, household_panels
 from kinship.graph.topology import load_topology
-from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, save_figure
+from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, label_dimensions, save_figure
 from kinship.storage.paths import repository_root
 
 PALETTE = {"maternal-misso-paolini": "#227D6A", "paternal-doyle": "#4668A2", "both": "#665987"}
@@ -72,7 +72,15 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         else:
             lines.append("No child or ward link recorded")
         labels[panel.id] = "\n".join(lines)
-        dot.node(panel.id, label=graphviz.escape(labels[panel.id]))
+        # Matplotlib owns the final text metrics. Reserve its measured extent
+        # before Graphviz routes edges, keeping every card at the shared font size.
+        text_width, text_height = label_dimensions(labels[panel.id])
+        dot.node(
+            panel.id,
+            label=graphviz.escape(labels[panel.id]),
+            width=str((text_width + 32) / 72),
+            height=str((text_height + 28) / 72),
+        )
     for index, link in enumerate(links):
         dot.edge(
             link.ancestor_panel,

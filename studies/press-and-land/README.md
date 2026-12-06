@@ -4,11 +4,11 @@ What do the retained press, business, land and civil records actually document?
 
 [![Historical record timeline](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/press-and-land/historical-records.png)](historical-records.svg)
 
-The plot contains all 23 reviewed entries in the [record register](../../pkg/kinship-data/src/kinship_data/research/historical-records.json). It shows documentary observations, not a complete transaction history or an exhaustive court-record search.
+Read 23 retained documents across time, from press accounts and business listings to land and civil records. These observations are a starting record of the family's activities; court and transaction searches remain open.[^records]
 
 Official Orleans County index and assessment entries were located for the historical Misso property. The underlying deed images remain unavailable anonymously. The index reference 862/1469 and assessment references 862/1475 and 863/705 remain distinct, unresolved observations. No 2020 act is attributed to Roger after his 2018 death, and current owners or occupants are not cataloged.
 
-See the [property evidence review](../../pkg/kinship-data/src/kinship_data/research/property-records.md), [Fackler evidence](../../pkg/kinship-data/src/kinship_data/research/fackler-evidence.md), and [work and service coverage](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).
+The property, Fackler and work reviews retain the identity and ownership questions behind these entries.[^reviews]
 
 | Date | Record | People | Sources | Evidence and limits |
 | --- | --- | --- | --- | --- |
@@ -37,3 +37,6 @@ See the [property evidence review](../../pkg/kinship-data/src/kinship_data/resea
 | 1801 | Elijah Allis and John Warren deed-index lead | Elijah Allis | [S29](https://www.ontariocountyny.gov/DocumentCenter/View/17505/LAND-RECORDS_GRANTEE_DEED_INDEX_1789-1845#page=16) | Liber 7, folio 203; index only. The original and identity connection to Thomas remain unverified. |
 
 Regenerate with `poetry run kinship-study records`.
+
+[^records]: [Reviewed record register](../../pkg/kinship-data/src/kinship_data/research/historical-records.json) and [coverage](coverage.json).
+[^reviews]: [Property evidence](../../pkg/kinship-data/src/kinship_data/research/property-records.md), [Fackler identities](../../pkg/kinship-data/src/kinship_data/research/fackler-evidence.md) and [work and service](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).

@@ -16,8 +16,10 @@ import graphviz
 import networkx as nx
 
 from kinship.graph.hierarchy import ancestor_ids, hierarchy_levels
+from kinship.graph.layers import DEFAULT_GENERATION_LENIENCE, layout_layers
 from kinship.graph.partnerships import aligned_partner_positions, partner_blocks
 from kinship.graph.topology import Topology
+from kinship.presentation.labels import NODE_FONT_SIZE
 from kinship.presentation.network.drawing import _export_original_style
 from kinship.presentation.network.partners import connect_partners
 from kinship.presentation.network.projection import evidence_graph, presentation_graph
@@ -25,7 +27,15 @@ from kinship.presentation.network.projection import evidence_graph, presentation
 __all__ = ["_render_view", "render_complete_kinship", "PALETTE"]
 
 
-def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, archive: Path, stem: str, title: str) -> dict:
+def _render_view(
+    topology: Topology,
+    graph: nx.MultiDiGraph,
+    destination: Path,
+    archive: Path,
+    stem: str,
+    title: str,
+    generation_lenience: int = DEFAULT_GENERATION_LENIENCE,
+) -> dict:
     """Write one source-accounted top-down hierarchy and return its coverage receipt."""
     display, accounting = presentation_graph(graph)
     blocks = partner_blocks(topology, frozenset(graph))
@@ -39,6 +49,13 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
     for node, record in display.nodes(data=True):
         if record["node_type"] == "generation-group":
             levels[node] = levels[record["ancestor"]] + record["delta"]
+    weights = {
+        node: 1.0
+        if record["node_type"] in {"household", "partnership"}
+        else float(4 + max(map(len, textwrap.wrap(record["label"], 25, break_long_words=False, break_on_hyphens=False))))
+        for node, record in display.nodes(data=True)
+    }
+    rows = layout_layers(levels, blocks, weights, generation_lenience)
     dot = graphviz.Digraph(stem, engine="dot", strict=False)
     dot.attr(
         bgcolor="#F7F9FC",
@@ -61,7 +78,7 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
         style="rounded,filled",
         fillcolor="white",
         fontname="DejaVu Sans",
-        fontsize="14",
+        fontsize=str(NODE_FONT_SIZE),
         margin="0.18,0.16",
         penwidth="1.4",
     )
@@ -83,7 +100,7 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
         if record["status"] in {"unresolved", "family-reported"}:
             attrs["style"] = "rounded,filled,dashed"
         if record["node_type"] == "generation-group":
-            attrs.update(shape="box", style="rounded,dashed", fontsize="11")
+            attrs.update(shape="box", style="rounded,dashed")
         if record["folder"]:
             attrs["URL"] = os.path.relpath(archive / record["folder"] / "README.md", destination)
         dot.node(node, **attrs)
@@ -92,11 +109,11 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
             cluster.attr(style="invis", margin="0", rank="same")
             for node in block.sequence:
                 cluster.node(node)
-    for level in sorted(set(levels.values())):
-        with dot.subgraph(name=f"level_{level}") as rank:
+    for level in sorted(set(rows.values())):
+        with dot.subgraph(name=f"display_row_{level}") as rank:
             rank.attr(rank="same")
             for node in sorted(display):
-                if levels[node] == level:
+                if rows[node] == level:
                     rank.node(node)
     compact = {
         "grandparent-grandchild": "G",
@@ -142,7 +159,7 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
             style="dashed" if uncertain else "solid",
             color=color,
             constraint="true" if forward else "false",
-            minlen=str(max(1, levels[right] - levels[left])),
+            minlen=str(max(1, rows[right] - rows[left])) if forward else "0",
             dir="none",
             **ports,
         )
@@ -150,6 +167,11 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
     # Invisible ordering edges constrain layout only. They are not relationship
     # claims and are excluded from source-edge accounting and the drawn export.
     ordering_edges = []
+    representatives = [min(node for node in rows if rows[node] == row) for row in sorted(set(rows.values()))]
+    for index, (left, right) in enumerate(zip(representatives, representatives[1:])):
+        identity = f"display-row-order-{index}"
+        ordering_edges.append(identity)
+        dot.edge(left, right, id=identity, style="invis", minlen="1", weight="100", constraint="true")
     for index, block in enumerate(blocks):
         for offset, (left, right) in enumerate(zip(block.sequence, block.sequence[1:])):
             identity = f"partner-order-{index}-{offset}"
@@ -228,6 +250,11 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
         "presentation": "original Matplotlib evidence palette and rounded cards; Graphviz geometry only",
         "rank_direction": "current-to-earliest-top-down",
         "layout_levels": levels,
+        "layout_rows": rows,
+        "generation_lenience": generation_lenience,
+        "generation_count": len(set(levels.values())),
+        "display_row_count": len(set(rows.values())),
+        "node_font_size": NODE_FONT_SIZE,
         "unplaced": sorted(set(hierarchy.unplaced) & set(graph)),
         "layout_conflicts": list(hierarchy.conflicts),
         "partner_blocks": [list(block.sequence) for block in blocks],
@@ -238,7 +265,9 @@ def _render_view(topology: Topology, graph: nx.MultiDiGraph, destination: Path, 
     return receipt
 
 
-def render_complete_kinship(topology: Topology, destination: Path, archive: Path) -> None:
+def render_complete_kinship(
+    topology: Topology, destination: Path, archive: Path, generation_lenience: int = DEFAULT_GENERATION_LENIENCE
+) -> None:
     """
     Write historical ancestry and complete current-family views of the evidence.
 
@@ -246,6 +275,7 @@ def render_complete_kinship(topology: Topology, destination: Path, archive: Path
         topology (Topology): All registered identities and source-bound claims.
         destination (Path): Owned generated study directory.
         archive (Path): Data owner used for links to individual profiles.
+        generation_lenience (int): Extra display rows allowed within each nominal generation, from zero through four.
 
     Returns:
         None: Writes two DOT/SVG/PNG/GraphML views, coverage and a statement register.
@@ -259,8 +289,24 @@ def render_complete_kinship(topology: Topology, destination: Path, archive: Path
     ancestors = ancestor_ids(topology, "tree-proband") | {"tree-proband"}
     groups = {group.id for group in topology.households if set(group.members) <= ancestors}
     historical = graph.subgraph(ancestors | groups).copy()
-    _render_view(topology, historical, destination, archive, "kinship-ancestors", "Historical ancestry with name-only current anchors")
-    _render_view(topology, graph, destination, archive, "kinship-network", "Complete family network, including current relatives")
+    _render_view(
+        topology,
+        historical,
+        destination,
+        archive,
+        "kinship-ancestors",
+        "Historical ancestry with name-only current anchors",
+        generation_lenience,
+    )
+    _render_view(
+        topology,
+        graph,
+        destination,
+        archive,
+        "kinship-network",
+        "Complete family network, including current relatives",
+        generation_lenience,
+    )
     lines = [
         "# Relationship statement register",
         "",

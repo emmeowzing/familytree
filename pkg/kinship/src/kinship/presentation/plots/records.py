@@ -119,11 +119,11 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "[![Historical record timeline](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/press-and-land/historical-records.png)](historical-records.svg)",
         "",
-        f"The plot contains all {len(records)} reviewed entries in the [record register](../../pkg/kinship-data/src/kinship_data/research/historical-records.json). It shows documentary observations, not a complete transaction history or an exhaustive court-record search.",
+        f"Read {len(records)} retained documents across time, from press accounts and business listings to land and civil records. These observations are a starting record of the family's activities; court and transaction searches remain open.[^records]",
         "",
         "Official Orleans County index and assessment entries were located for the historical Misso property. The underlying deed images remain unavailable anonymously. The index reference 862/1469 and assessment references 862/1475 and 863/705 remain distinct, unresolved observations. No 2020 act is attributed to Roger after his 2018 death, and current owners or occupants are not cataloged.",
         "",
-        "See the [property evidence review](../../pkg/kinship-data/src/kinship_data/research/property-records.md), [Fackler evidence](../../pkg/kinship-data/src/kinship_data/research/fackler-evidence.md), and [work and service coverage](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).",
+        "The property, Fackler and work reviews retain the identity and ownership questions behind these entries.[^reviews]",
         "",
         "| Date | Record | People | Sources | Evidence and limits |",
         "| --- | --- | --- | --- | --- |",
@@ -133,7 +133,14 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         lines.append(
             f"| {record.date} | {record.title} | {', '.join(names[person] for person in record.people)} | {links} | {record.note} |"
         )
-    lines += ["", "Regenerate with " + chr(96) + "poetry run kinship-study records" + chr(96) + ".", ""]
+    lines += [
+        "",
+        "Regenerate with `poetry run kinship-study records`.",
+        "",
+        "[^records]: [Reviewed record register](../../pkg/kinship-data/src/kinship_data/research/historical-records.json) and [coverage](coverage.json).",
+        "[^reviews]: [Property evidence](../../pkg/kinship-data/src/kinship_data/research/property-records.md), [Fackler identities](../../pkg/kinship-data/src/kinship_data/research/fackler-evidence.md) and [work and service](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).",
+        "",
+    ]
     (destination / "README.md").write_text("\n".join(lines))
     logging.info("Wrote one plot and a %d-record evidence table", len(records))
     return 0

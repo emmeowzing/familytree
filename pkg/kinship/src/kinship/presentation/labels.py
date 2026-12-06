@@ -2,9 +2,29 @@
 
 from itertools import combinations
 
+from matplotlib.backends.backend_agg import RendererAgg
+from matplotlib.figure import Figure
 from matplotlib.text import Text
 
-NODE_FONT_SIZE = 11
+NODE_FONT_SIZE = 14
+
+
+def label_dimensions(label: str) -> tuple[float, float]:
+    """
+    Measure the actual shared card font before requesting external layout geometry.
+
+    Args:
+        label (str): Complete card text, including intentional line breaks.
+
+    Returns:
+        tuple[float, float]: Text width and height in points at the shared size and line spacing.
+    """
+    figure = Figure(figsize=(1, 1), dpi=72)
+    renderer = RendererAgg(72, 72, 72)
+    text = Text(0, 0, label, fontsize=NODE_FONT_SIZE, linespacing=1.2)
+    text.set_figure(figure)
+    bounds = text.get_window_extent(renderer)
+    return bounds.width, bounds.height
 
 
 def save_figure(figure, path, dpi=160):

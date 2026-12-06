@@ -156,13 +156,11 @@ def main(root: Path | None = None, debug: bool = False, check: bool = False) -> 
         "How does every registered relative or research candidate connect, and which records support each link?",
         "",
         f"The diagram includes **all {len(people)} people**, {len(topology.households)} household connectors, "
-        f"{len(topology.lineage)} ancestry-layout links and {len(topology.relationships)} relationship statements.",
+        f"{len(topology.lineage)} ancestry-layout links and {len(topology.relationships)} relationship statements.[^coverage]",
         "",
         "- [Mermaid diagram](#mermaid-diagram)",
         "- [Hierarchical ancestor directory](directory.md)",
         "- [Every person and source](people.md)",
-        "- [Download Mermaid source](family-tree.mmd)",
-        "- [Coverage receipt](coverage.json)",
         "",
         "## Mermaid diagram",
         "",
@@ -186,6 +184,8 @@ def main(root: Path | None = None, debug: bool = False, check: bool = False) -> 
         "",
         "The historical ancestry plot and complete network plot retain the larger cards and adjacent partner junctions. "
         "See [the plot study](../kinship-network/README.md) and [generation guide](../../docs/studies.md).",
+        "",
+        "[^coverage]: [Complete person and source register](people.md), [coverage receipt](coverage.json) and [Mermaid source](family-tree.mmd).",
         "",
     ]
     outputs = {

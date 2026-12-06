@@ -10,7 +10,7 @@ work. It does not certify complete research, full standards compliance or hosted
   the spouse and unallocated grandchildren retain their stated scope.
 - Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- One hundred forty-six tests pass, covering existing research boundaries plus generation
+- One hundred fifty-four tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
@@ -24,6 +24,18 @@ work. It does not certify complete research, full standards compliance or hosted
   original Matplotlib evidence palette and person cards, with 240-dpi PNG and SVG.
 - Partner junctions now sit between adjacent spouse cards; the full and ancestral
   views pass adjacency, node overlap and generation-order checks.
+- Generation lenience is configurable from zero through four. The default keeps
+  ten nominal levels in twenty display rows in the complete graph, and nine in
+  seventeen rows in the ancestry view. The complete layout's width decreased
+  from 13,435 to 9,098 points while preserving all people, claims and 14-point
+  card labels. This is geometry evidence, not a claim of optimal crossings.
+  Property tests check row bounds, ordering, input preservation and deterministic
+  allocation; partner chains remain indivisible. Household and travel card space
+  is measured before routing, and the final text-fit checks pass.
+- The root and study READMEs lead with family findings and figures, with source
+  footnotes and maintenance details below. Every footnote has exactly one
+  definition and all local citation targets pass link validation. The Fackler
+  overview now reflects the retained transcription-supported parental bridge.
 - The complete Mermaid page retains all 269 people and all 354 source edges.
   Its linked register covers every person; the recursive directory covers all
   54 recorded ancestors. The pinned local Mermaid render passes.

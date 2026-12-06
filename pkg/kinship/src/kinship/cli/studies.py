@@ -10,6 +10,7 @@ import logging
 from collections.abc import Sequence
 from pathlib import Path
 
+from kinship.graph.layers import DEFAULT_GENERATION_LENIENCE
 from kinship.storage.paths import data_root, repository_root
 
 LOGGER = logging.getLogger("kinship.cli.studies")
@@ -31,13 +32,14 @@ COMMANDS = {
 }
 
 
-def render_all(root: Path, debug: bool) -> int:
+def render_all(root: Path, debug: bool, generation_lenience: int = DEFAULT_GENERATION_LENIENCE) -> int:
     """
     Refresh all owned studies in dependency order using retained offline evidence.
 
     Args:
         root (Path): Existing source workspace.
         debug (bool): Whether each generator emits diagnostic logs.
+        generation_lenience (int): Extra display rows allowed within each kinship generation.
 
     Returns:
         int: First nonzero generator status, or zero after final integrity checks.
@@ -61,14 +63,16 @@ def render_all(root: Path, debug: bool) -> int:
         "records",
         "work",
         "family",
-        "index",
         "history",
+        "index",
         "validate",
     )
     for command in order:
         LOGGER.info("Refreshing study stage %s", command)
         renderer = importlib.import_module(COMMANDS[command][0])
-        result: object = renderer.main(root=root, debug=debug)
+        result: object = renderer.main(
+            root=root, debug=debug, **({"generation_lenience": generation_lenience} if command == "network" else {})
+        )
         if not isinstance(result, int):
             raise ValueError(f"Study {command} did not return an exit status")
         if result:
@@ -90,24 +94,42 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--root", type=Path, help="Source workspace; defaults to the current directory")
     parser.add_argument("--debug", action="store_true", help="Emit diagnostic logs on stderr")
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("all", help="Refresh every study offline and validate the complete archive")
+    all_command = commands.add_parser("all", help="Refresh every study offline and validate the complete archive")
+    all_command.add_argument(
+        "--generation-lenience",
+        type=int,
+        choices=range(5),
+        default=DEFAULT_GENERATION_LENIENCE,
+        help="Extra rows allowed per kinship generation; 0 keeps peers aligned (default: %(default)s)",
+    )
     for name, (module, description) in COMMANDS.items():
         child = commands.add_parser(name, help=description)
         child.set_defaults(module=module)
         if name in {"history", "family"}:
             child.add_argument("--check", action="store_true", help="Verify saved input and artifact hashes without rendering")
+        if name == "network":
+            child.add_argument(
+                "--generation-lenience",
+                type=int,
+                choices=range(5),
+                default=DEFAULT_GENERATION_LENIENCE,
+                help="Extra rows allowed per generation; 0 keeps peers aligned (default: %(default)s)",
+            )
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.debug else logging.INFO, format="%(levelname)s %(message)s")
     LOGGER.info("Starting study command %s", args.command)
     try:
         root = repository_root(args.root)
         if args.command == "all":
-            all_result = render_all(root, args.debug)
+            all_result = render_all(root, args.debug, args.generation_lenience)
             LOGGER.info("Finished all study stages with status %d", all_result)
             return all_result
         renderer = importlib.import_module(args.module)
         result: object = renderer.main(
-            root=root, debug=args.debug, **({"check": args.check} if args.command in {"history", "family"} else {})
+            root=root,
+            debug=args.debug,
+            **({"check": args.check} if args.command in {"history", "family"} else {}),
+            **({"generation_lenience": args.generation_lenience} if args.command == "network" else {}),
         )
         if not isinstance(result, int):
             LOGGER.error("Study command did not return an exit status")

@@ -14,24 +14,38 @@
   <key id="d1" for="node" attr.name="status" attr.type="string" />
   <key id="d0" for="node" attr.name="label" attr.type="string" />
   <graph edgedefault="directed">
-    <node id="ann-hile">
-      <data key="d0">Ann Elizabeth Hile</data>
+    <node id="maternal-link">
+      <data key="d0">Patricia Ann Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="jeanette-aber">
+      <data key="d0">Jeanette Aber</data>
       <data key="d1">transcription-supported</data>
       <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/lewis-hile</data>
+      <data key="d3">trees/paternal-doyle/barry-aber</data>
       <data key="d4">person</data>
     </node>
-    <node id="elizabeth-allis">
-      <data key="d0">Elizabeth Allis</data>
-      <data key="d1">documented</data>
+    <node id="joseph-hile">
+      <data key="d0">Joseph Raver Hile</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hile-tucker</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="augusta-lindke">
+      <data key="d0">Augusta Lindke</data>
+      <data key="d1">transcription-supported</data>
       <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
+      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
       <data key="d4">person</data>
     </node>
-    <node id="lydia-warren">
-      <data key="d0">Lydia Warren</data>
+    <node id="frances-father">
+      <data key="d0">Unnamed English-born father</data>
       <data key="d1">unresolved</data>
-      <data key="d2">maternal-misso-paolini</data>
+      <data key="d2">paternal-doyle</data>
       <data key="d3" />
       <data key="d4">person</data>
     </node>
@@ -42,77 +56,77 @@
       <data key="d3" />
       <data key="d4">household</data>
     </node>
-    <node id="pauline-lewis">
-      <data key="d0">Pauline Lillian Lewis</data>
-      <data key="d1">documented</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="wesley-barry">
-      <data key="d0">Wesley F. Barry</data>
+    <node id="ann-hile">
+      <data key="d0">Ann Elizabeth Hile</data>
       <data key="d1">transcription-supported</data>
       <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/barry-aber</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile</data>
       <data key="d4">person</data>
     </node>
-    <node id="pearl-allis">
-      <data key="d0">Pearl Allis</data>
+    <node id="john-fackler">
+      <data key="d0">John Edward Fackler</data>
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
       <data key="d4">person</data>
     </node>
-    <node id="blissett-talbot">
+    <node id="earl-james-doyle">
+      <data key="d0">Earl James Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="lewis-earlier">
       <data key="d0">Household</data>
       <data key="d1">junction</data>
       <data key="d2" />
       <data key="d3" />
       <data key="d4">household</data>
     </node>
-    <node id="aber-household">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="james-allis-household">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="james-allis">
-      <data key="d0">James C. Allis</data>
+    <node id="john-misso">
+      <data key="d0">John Misso</data>
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
       <data key="d4">person</data>
     </node>
-    <node id="frances-e-doyle">
-      <data key="d0">Frances Ellen Pratt</data>
-      <data key="d1">documented</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="thomas-allis-household">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="arthur-barry">
-      <data key="d0">James Arthur Barry</data>
+    <node id="hezekiah-bullock">
+      <data key="d0">Hezekiah Bullock</data>
       <data key="d1">transcription-supported</data>
       <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/barry-plummer</data>
+      <data key="d3">trees/paternal-doyle/hezekiah-bullock</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="elizabeth-allis">
+      <data key="d0">Elizabeth Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="marriet-tucker">
+      <data key="d0">Marriet Tucker</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/hile-tucker</data>
       <data key="d4">person</data>
     </node>
     <node id="hile-tucker">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="william-cook">
+      <data key="d0">William Cook</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="james-allis-household">
       <data key="d0">Household</data>
       <data key="d1">junction</data>
       <data key="d2" />
@@ -126,68 +140,19 @@
       <data key="d3">trees/paternal-doyle/barry-plummer</data>
       <data key="d4">person</data>
     </node>
-    <node id="jeanette-aber">
-      <data key="d0">Jeanette Aber</data>
+    <node id="jonathan-sr">
+      <data key="d0">John Philip Fackler Sr.</data>
       <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/barry-aber</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
       <data key="d4">person</data>
     </node>
-    <node id="oliver-allis-household">
+    <node id="thomas-allis-household">
       <data key="d0">Household</data>
       <data key="d1">junction</data>
       <data key="d2" />
       <data key="d3" />
       <data key="d4">household</data>
-    </node>
-    <node id="john-fackler">
-      <data key="d0">John Edward Fackler</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="martha-bullock">
-      <data key="d0">Martha Bullock</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/barry-bullock</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="grandmother-link">
-      <data key="d0">Phyllis Fackler Misso</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="hezekiah-bullock">
-      <data key="d0">Hezekiah Bullock</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/hezekiah-bullock</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="thomas-allis">
-      <data key="d0">Thomas W. Allis</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="elijah-allis">
-      <data key="d0">Elijah Allis</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3" />
-      <data key="d4">person</data>
-    </node>
-    <node id="antina-paolini">
-      <data key="d0">Antina Paolini</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
-      <data key="d4">person</data>
     </node>
     <node id="fackler-sr-household">
       <data key="d0">Household</data>
@@ -196,172 +161,11 @@
       <data key="d3" />
       <data key="d4">household</data>
     </node>
-    <node id="hettie-coy">
-      <data key="d0">Hettie E. Coy</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
-      <data key="d4">person</data>
-    </node>
     <node id="patience-irons">
       <data key="d0">Patience Irons *</data>
       <data key="d1">unresolved</data>
       <data key="d2">paternal-doyle</data>
       <data key="d3">trees/paternal-doyle/hezekiah-bullock/patience-irons</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="ivan-barry">
-      <data key="d0">Ivan Hugh Barry</data>
-      <data key="d1">documented</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="blissett-tilling">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="clement-allis-household">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="doyle-parents">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="lewis-earlier">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="maternal-link">
-      <data key="d0">Patricia Ann Doyle</data>
-      <data key="d1">family-reported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso/patricia-ann-doyle</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="jonathan-jr">
-      <data key="d0">John Philip Fackler Jr.</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="elizabeth-older">
-      <data key="d0">Elizabeth Spies</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="misso-paolini">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="mary-cook">
-      <data key="d0">Mary A. Cook</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="charles-blissett">
-      <data key="d0">Charles C. Blissett *</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="frances-father">
-      <data key="d0">Unnamed English-born father</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3" />
-      <data key="d4">person</data>
-    </node>
-    <node id="jonathan-sr">
-      <data key="d0">John Philip Fackler Sr.</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="walter-lewis">
-      <data key="d0">Walter M. Lewis</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/lewis-hile</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="william-cook">
-      <data key="d0">William Cook</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="augusta-lindke">
-      <data key="d0">Augusta Lindke</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/william-cook-and-augusta-lindke</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="john-misso">
-      <data key="d0">John Misso</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="lydia-ann-aber">
-      <data key="d0">Lydia Ann Aber</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/aber-household</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="lewis-hile">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="roger">
-      <data key="d0">Roger L. Misso</data>
-      <data key="d1">documented</data>
-      <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="barry-bullock">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
-    <node id="james-talbot">
-      <data key="d0">James Talbot *</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/james-talbot</data>
       <data key="d4">person</data>
     </node>
     <node id="ida-mead">
@@ -371,55 +175,6 @@
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
       <data key="d4">person</data>
     </node>
-    <node id="earl-james-doyle">
-      <data key="d0">Earl James Doyle</data>
-      <data key="d1">documented</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="marriet-tucker">
-      <data key="d0">Marriet Tucker</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/hile-tucker</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="ishiah-lewis">
-      <data key="d0">Ishiah Lewis</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="janet-barry">
-      <data key="d0">Janet Barry Doyle Wooldridge</data>
-      <data key="d1">documented</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis/1935-janet-barry</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="james-barry-1799">
-      <data key="d0">James Barry</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/barry-bullock</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="john-m-doyle">
-      <data key="d0">John Martin Doyle</data>
-      <data key="d1">documented</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="barry-plummer">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
-    </node>
     <node id="lewis-blissett">
       <data key="d0">Household</data>
       <data key="d1">junction</data>
@@ -427,40 +182,19 @@
       <data key="d3" />
       <data key="d4">household</data>
     </node>
-    <node id="hannah-talbot">
-      <data key="d0">Elisabeth Hannah Talbot *</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="tree-proband">
-      <data key="d0">Emma Doyle</data>
-      <data key="d1">family-reported</data>
-      <data key="d2">both</data>
-      <data key="d3" />
-      <data key="d4">person</data>
-    </node>
-    <node id="francis-blissett">
-      <data key="d0">Francis Blissett *</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="sarah-wheeler">
-      <data key="d0">Sarah E. Wheeler</data>
+    <node id="grandmother-link">
+      <data key="d0">Phyllis Fackler Misso</data>
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
-      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/phyllis-fackler-misso</data>
       <data key="d4">person</data>
     </node>
-    <node id="barry-aber">
-      <data key="d0">Household</data>
-      <data key="d1">junction</data>
-      <data key="d2" />
-      <data key="d3" />
-      <data key="d4">household</data>
+    <node id="hettie-coy">
+      <data key="d0">Hettie E. Coy</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
+      <data key="d4">person</data>
     </node>
     <node id="barry-lewis">
       <data key="d0">Household</data>
@@ -469,6 +203,41 @@
       <data key="d3" />
       <data key="d4">household</data>
     </node>
+    <node id="misso-paolini">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="wesley-barry">
+      <data key="d0">Wesley F. Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-aber</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="elizabeth-older">
+      <data key="d0">Elizabeth Spies</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="elijah-allis">
+      <data key="d0">Elijah Allis</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="arthur-barry">
+      <data key="d0">James Arthur Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-plummer</data>
+      <data key="d4">person</data>
+    </node>
     <node id="oliver-allis">
       <data key="d0">Oliver J. Allis</data>
       <data key="d1">documented</data>
@@ -476,63 +245,42 @@
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
       <data key="d4">person</data>
     </node>
-    <node id="harriet-blissett">
-      <data key="d0">Harriet Emma Blissett</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="lorenzo-aber">
-      <data key="d0">Lorenzo C. Aber</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/aber-household</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="catherine-lewis">
-      <data key="d0">Catherine Lewis</data>
-      <data key="d1">transcription-supported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="fackler-jr-household">
+    <node id="blissett-talbot">
       <data key="d0">Household</data>
       <data key="d1">junction</data>
       <data key="d2" />
       <data key="d3" />
       <data key="d4">household</data>
     </node>
-    <node id="abijah-lewis">
-      <data key="d0">Abijah M. Lewis</data>
+    <node id="martha-bullock">
+      <data key="d0">Martha Bullock</data>
       <data key="d1">transcription-supported</data>
       <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
+      <data key="d3">trees/paternal-doyle/barry-bullock</data>
       <data key="d4">person</data>
     </node>
-    <node id="joseph-hile">
-      <data key="d0">Joseph Raver Hile</data>
-      <data key="d1">transcription-supported</data>
+    <node id="clement-allis-household">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="janet-barry">
+      <data key="d0">Janet Barry Doyle Wooldridge</data>
+      <data key="d1">documented</data>
       <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/hile-tucker</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis/1935-janet-barry</data>
       <data key="d4">person</data>
     </node>
-    <node id="doyle-start">
-      <data key="d0">James Earl Doyle</data>
-      <data key="d1">family-reported</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-earl-doyle</data>
+    <node id="thomas-allis">
+      <data key="d0">Thomas W. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth</data>
       <data key="d4">person</data>
     </node>
-    <node id="hannah-tilling">
-      <data key="d0">Hannah Anne Tilling *</data>
-      <data key="d1">unresolved</data>
-      <data key="d2">paternal-doyle</data>
-      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
-      <data key="d4">person</data>
-    </node>
-    <node id="fackler-allis">
+    <node id="oliver-allis-household">
       <data key="d0">Household</data>
       <data key="d1">junction</data>
       <data key="d2" />
@@ -546,162 +294,264 @@
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead</data>
       <data key="d4">person</data>
     </node>
-    <edge source="ann-hile" target="lewis-hile" id="studies/network-overrides.json#couples/lewis-hile/ann-hile">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/lewis-hile</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="ann-hile" target="abijah-lewis" id="studies/network-overrides.json#extra_edges/34">
+    <node id="james-barry-1799">
+      <data key="d0">James Barry</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/barry-bullock</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="sarah-wheeler">
+      <data key="d0">Sarah E. Wheeler</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="tree-proband">
+      <data key="d0">Emma Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">both</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="fackler-allis">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="harriet-blissett">
+      <data key="d0">Harriet Emma Blissett</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="hannah-talbot">
+      <data key="d0">Elisabeth Hannah Talbot *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="jonathan-jr">
+      <data key="d0">John Philip Fackler Jr.</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="barry-bullock">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="abijah-lewis">
+      <data key="d0">Abijah M. Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-blissett</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="antina-paolini">
+      <data key="d0">Antina Paolini</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="aber-household">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="lorenzo-aber">
+      <data key="d0">Lorenzo C. Aber</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="francis-blissett">
+      <data key="d0">Francis Blissett *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="john-m-doyle">
+      <data key="d0">John Martin Doyle</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="pearl-allis">
+      <data key="d0">Pearl Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="barry-aber">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="charles-blissett">
+      <data key="d0">Charles C. Blissett *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-talbot</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="blissett-tilling">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="lewis-hile">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="doyle-parents">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="barry-plummer">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="catherine-lewis">
+      <data key="d0">Catherine Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="pauline-lewis">
+      <data key="d0">Pauline Lillian Lewis</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="james-talbot">
+      <data key="d0">James Talbot *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/james-talbot</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="doyle-start">
+      <data key="d0">James Earl Doyle</data>
+      <data key="d1">family-reported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle/1926-earl-james-doyle/james-earl-doyle</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="ishiah-lewis">
+      <data key="d0">Ishiah Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-earlier</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="lydia-warren">
+      <data key="d0">Lydia Warren</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="fackler-jr-household">
+      <data key="d0">Household</data>
+      <data key="d1">junction</data>
+      <data key="d2" />
+      <data key="d3" />
+      <data key="d4">household</data>
+    </node>
+    <node id="james-allis">
+      <data key="d0">James C. Allis</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="hannah-tilling">
+      <data key="d0">Hannah Anne Tilling *</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/blissett-tilling</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="mary-cook">
+      <data key="d0">Mary A. Cook</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/john-philip-fackler-and-elizabeth-spies/john-philip-fackler-and-mary-cook</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="ivan-barry">
+      <data key="d0">Ivan Hugh Barry</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/ivan-barry-and-pauline-lewis</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="frances-e-doyle">
+      <data key="d0">Frances Ellen Pratt</data>
+      <data key="d1">documented</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/c1886-john-m-doyle-and-c1894-frances-e-doyle</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="lydia-ann-aber">
+      <data key="d0">Lydia Ann Aber</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/aber-household</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="roger">
+      <data key="d0">Roger L. Misso</data>
+      <data key="d1">documented</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/roger-l-misso</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="walter-lewis">
+      <data key="d0">Walter M. Lewis</data>
+      <data key="d1">transcription-supported</data>
+      <data key="d2">paternal-doyle</data>
+      <data key="d3">trees/paternal-doyle/lewis-hile</data>
+      <data key="d4">person</data>
+    </node>
+    <edge source="maternal-link" target="tree-proband" id="studies/network-overrides.json#extra_edges/13">
       <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S66</data>
+      <data key="d6">family-reported</data>
+      <data key="d7" />
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/34</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="elizabeth-allis" target="thomas-allis-household" id="studies/network-overrides.json#couples/thomas-allis-household/elizabeth-allis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/thomas-allis-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="lydia-warren" target="thomas-allis" id="studies/network-overrides.json#extra_edges/12">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7" />
-      <data key="d8">possible parent of Thomas</data>
-      <data key="d9">studies/network-overrides.json#extra_edges/12</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="pauline-lewis" target="barry-lewis" id="studies/network-overrides.json#couples/barry-lewis/pauline-lewis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/barry-lewis</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="wesley-barry" target="barry-aber" id="studies/network-overrides.json#couples/barry-aber/wesley-barry">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/barry-aber</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="wesley-barry" target="arthur-barry" id="studies/network-overrides.json#extra_edges/25">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S64,S65,S72</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/25</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="pearl-allis" target="fackler-allis" id="studies/network-overrides.json#couples/fackler-allis/pearl-allis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/fackler-allis</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="james-allis-household" target="oliver-allis" id="family.json#branches/maternal-misso-paolini/people/oliver-allis-household">
-      <data key="d5">ancestry-layout</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/oliver-allis-household</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
-      <data key="d12" />
-    </edge>
-    <edge source="james-allis" target="james-allis-household" id="studies/network-overrides.json#couples/james-allis-household/james-allis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/james-allis-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="frances-e-doyle" target="doyle-parents" id="studies/network-overrides.json#couples/doyle-parents/frances-e-doyle">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/doyle-parents</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="thomas-allis-household" target="james-allis" id="family.json#branches/maternal-misso-paolini/people/james-allis-household">
-      <data key="d5">ancestry-layout</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/james-allis-household</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
-      <data key="d12" />
-    </edge>
-    <edge source="arthur-barry" target="barry-plummer" id="studies/network-overrides.json#couples/barry-plummer/arthur-barry">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/barry-plummer</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="arthur-barry" target="ivan-barry" id="studies/network-overrides.json#extra_edges/23">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S63,S64</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/23</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="lillian-plummer" target="barry-plummer" id="studies/network-overrides.json#couples/barry-plummer/lillian-plummer">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/barry-plummer</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="lillian-plummer" target="ivan-barry" id="studies/network-overrides.json#extra_edges/24">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S63,S64</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/24</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/13</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -726,14 +576,74 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="oliver-allis-household" target="clement-allis" id="family.json#branches/maternal-misso-paolini/people/clement-allis-household">
-      <data key="d5">ancestry-layout</data>
+    <edge source="joseph-hile" target="hile-tucker" id="studies/network-overrides.json#couples/hile-tucker/joseph-hile">
+      <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/clement-allis-household</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/hile-tucker</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="joseph-hile" target="ann-hile" id="studies/network-overrides.json#extra_edges/37">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S66</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/37</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="augusta-lindke" target="william-cook-household" id="studies/network-overrides.json#couples/william-cook-household/augusta-lindke">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/william-cook-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="augusta-lindke" target="mary-cook" id="studies/network-overrides.json#extra_edges/20">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S51,S52</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/20</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="frances-father" target="frances-e-doyle" id="studies/network-overrides.json#extra_edges/10">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7" />
+      <data key="d8">reported father</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/10</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="ann-hile" target="lewis-hile" id="studies/network-overrides.json#couples/lewis-hile/ann-hile">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/lewis-hile</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="ann-hile" target="abijah-lewis" id="studies/network-overrides.json#extra_edges/34">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S66</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/34</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
       <data key="d12" />
     </edge>
     <edge source="john-fackler" target="fackler-allis" id="studies/network-overrides.json#couples/fackler-allis/john-fackler">
@@ -742,6 +652,316 @@
       <data key="d7" />
       <data key="d8">Membership only</data>
       <data key="d9">studies/network-overrides.json#couples/fackler-allis</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="earl-james-doyle" target="doyle-start" id="family.json#branches/paternal-doyle/people/doyle-start">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">family-reported</data>
+      <data key="d7" />
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/paternal-doyle/people/doyle-start</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="earl-james-doyle" target="janet-barry" id="studies/network-overrides.json#extra_edges/15">
+      <data key="d5">spouse</data>
+      <data key="d6">documented</data>
+      <data key="d7">S38</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/15</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="john-misso" target="misso-paolini" id="studies/network-overrides.json#couples/misso-paolini/john-misso">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/misso-paolini</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="hezekiah-bullock" target="patience-irons" id="studies/network-overrides.json#extra_edges/7">
+      <data key="d5">spouse</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S83,S85</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/7</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="hezekiah-bullock" target="martha-bullock" id="studies/network-overrides.json#extra_edges/43">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S65</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/43</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="elizabeth-allis" target="thomas-allis-household" id="studies/network-overrides.json#couples/thomas-allis-household/elizabeth-allis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/thomas-allis-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="marriet-tucker" target="hile-tucker" id="studies/network-overrides.json#couples/hile-tucker/marriet-tucker">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/hile-tucker</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="marriet-tucker" target="ann-hile" id="studies/network-overrides.json#extra_edges/38">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S66</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/38</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="william-cook" target="william-cook-household" id="studies/network-overrides.json#couples/william-cook-household/william-cook">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/william-cook-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="william-cook" target="mary-cook" id="studies/network-overrides.json#extra_edges/19">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S51,S52</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/19</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="james-allis-household" target="oliver-allis" id="family.json#branches/maternal-misso-paolini/people/oliver-allis-household">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/oliver-allis-household</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="lillian-plummer" target="barry-plummer" id="studies/network-overrides.json#couples/barry-plummer/lillian-plummer">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/barry-plummer</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="lillian-plummer" target="ivan-barry" id="studies/network-overrides.json#extra_edges/24">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S63,S64</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/24</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="jonathan-sr" target="fackler-sr-household" id="studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/fackler-sr-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="jonathan-sr" target="jonathan-jr" id="studies/fackler-leads/relationships.json#edges/0">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S32</data>
+      <data key="d8">reported father</data>
+      <data key="d9">studies/fackler-leads/relationships.json#edges/0</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="thomas-allis-household" target="james-allis" id="family.json#branches/maternal-misso-paolini/people/james-allis-household">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/james-allis-household</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="fackler-sr-household" target="jonathan-jr" id="family.json#branches/maternal-misso-paolini/people/fackler-jr-household">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S32,S49,S50,S51,S52</data>
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/fackler-jr-household</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="patience-irons" target="martha-bullock" id="studies/network-overrides.json#extra_edges/6">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S83</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/6</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="ida-mead" target="clement-allis-household" id="studies/network-overrides.json#couples/clement-allis-household/ida-mead">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/clement-allis-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="grandmother-link" target="maternal-link" id="studies/network-overrides.json#extra_edges/9">
+      <data key="d5">parent-child</data>
+      <data key="d6">family-reported</data>
+      <data key="d7" />
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/9</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="hettie-coy" target="oliver-allis-household" id="studies/network-overrides.json#couples/oliver-allis-household/hettie-coy">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/oliver-allis-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="barry-lewis" target="janet-barry" id="family.json#branches/paternal-doyle/people/janet-barry">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">documented</data>
+      <data key="d7">S38</data>
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/paternal-doyle/people/janet-barry</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="misso-paolini" target="roger" id="family.json#branches/maternal-misso-paolini/people/roger">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/roger</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="wesley-barry" target="barry-aber" id="studies/network-overrides.json#couples/barry-aber/wesley-barry">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/barry-aber</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="wesley-barry" target="arthur-barry" id="studies/network-overrides.json#extra_edges/25">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S64,S65,S72</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/25</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="elizabeth-older" target="fackler-sr-household" id="studies/network-overrides.json#couples/fackler-sr-household/elizabeth-older">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/fackler-sr-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="elizabeth-older" target="jonathan-jr" id="studies/fackler-leads/relationships.json#edges/1">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S32</data>
+      <data key="d8">reported mother</data>
+      <data key="d9">studies/fackler-leads/relationships.json#edges/1</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="elijah-allis" target="thomas-allis" id="studies/network-overrides.json#extra_edges/11">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7" />
+      <data key="d8">possible parent of Thomas</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/11</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="arthur-barry" target="barry-plummer" id="studies/network-overrides.json#couples/barry-plummer/arthur-barry">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/barry-plummer</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="arthur-barry" target="ivan-barry" id="studies/network-overrides.json#extra_edges/23">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S63,S64</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/23</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="oliver-allis" target="oliver-allis-household" id="studies/network-overrides.json#couples/oliver-allis-household/oliver-allis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/oliver-allis-household</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
@@ -766,32 +986,22 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="grandmother-link" target="maternal-link" id="studies/network-overrides.json#extra_edges/9">
-      <data key="d5">parent-child</data>
-      <data key="d6">family-reported</data>
+    <edge source="clement-allis-household" target="pearl-allis" id="family.json#branches/maternal-misso-paolini/people/fackler-allis">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">documented</data>
       <data key="d7" />
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/9</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/fackler-allis</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
       <data key="d12" />
     </edge>
-    <edge source="hezekiah-bullock" target="patience-irons" id="studies/network-overrides.json#extra_edges/7">
-      <data key="d5">spouse</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S83,S85</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/7</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="hezekiah-bullock" target="martha-bullock" id="studies/network-overrides.json#extra_edges/43">
+    <edge source="janet-barry" target="doyle-start" id="studies/network-overrides.json#extra_edges/16">
       <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S65</data>
+      <data key="d6">documented</data>
+      <data key="d7">S38</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/43</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/16</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -806,92 +1016,102 @@
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="elijah-allis" target="thomas-allis" id="studies/network-overrides.json#extra_edges/11">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
+    <edge source="oliver-allis-household" target="clement-allis" id="family.json#branches/maternal-misso-paolini/people/clement-allis-household">
+      <data key="d5">ancestry-layout</data>
+      <data key="d6">documented</data>
       <data key="d7" />
-      <data key="d8">possible parent of Thomas</data>
-      <data key="d9">studies/network-overrides.json#extra_edges/11</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
+      <data key="d8">Ancestry layout</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/clement-allis-household</data>
+      <data key="d10">lineage</data>
+      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
       <data key="d12" />
     </edge>
-    <edge source="antina-paolini" target="misso-paolini" id="studies/network-overrides.json#couples/misso-paolini/antina-paolini">
+    <edge source="clement-allis" target="clement-allis-household" id="studies/network-overrides.json#couples/clement-allis-household/clement-allis">
       <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/misso-paolini</data>
+      <data key="d9">studies/network-overrides.json#couples/clement-allis-household</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="fackler-sr-household" target="jonathan-jr" id="family.json#branches/maternal-misso-paolini/people/fackler-jr-household">
-      <data key="d5">ancestry-layout</data>
+    <edge source="james-barry-1799" target="barry-bullock" id="studies/network-overrides.json#couples/barry-bullock/james-barry-1799">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/barry-bullock</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="james-barry-1799" target="wesley-barry" id="studies/network-overrides.json#extra_edges/27">
+      <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
-      <data key="d7">S32,S49,S50,S51,S52</data>
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/fackler-jr-household</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
-      <data key="d12" />
-    </edge>
-    <edge source="hettie-coy" target="oliver-allis-household" id="studies/network-overrides.json#couples/oliver-allis-household/hettie-coy">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/oliver-allis-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="patience-irons" target="martha-bullock" id="studies/network-overrides.json#extra_edges/6">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S83</data>
+      <data key="d7">S65</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/6</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/27</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="ivan-barry" target="barry-lewis" id="studies/network-overrides.json#couples/barry-lewis/ivan-barry">
+    <edge source="sarah-wheeler" target="james-allis-household" id="studies/network-overrides.json#couples/james-allis-household/sarah-wheeler">
       <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/barry-lewis</data>
+      <data key="d9">studies/network-overrides.json#couples/james-allis-household</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="clement-allis-household" target="pearl-allis" id="family.json#branches/maternal-misso-paolini/people/fackler-allis">
+    <edge source="fackler-allis" target="grandmother-link" id="family.json#branches/maternal-misso-paolini/people/grandmother-link">
       <data key="d5">ancestry-layout</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/fackler-allis</data>
+      <data key="d9">family.json#branches/maternal-misso-paolini/people/grandmother-link</data>
       <data key="d10">lineage</data>
       <data key="d11">Original directory lineage; no extra biological-parent claim</data>
       <data key="d12" />
     </edge>
-    <edge source="doyle-parents" target="earl-james-doyle" id="family.json#branches/paternal-doyle/people/earl-james-doyle">
-      <data key="d5">ancestry-layout</data>
+    <edge source="harriet-blissett" target="lewis-blissett" id="studies/network-overrides.json#couples/lewis-blissett/harriet-blissett">
+      <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/paternal-doyle/people/earl-james-doyle</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/lewis-blissett</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="maternal-link" target="tree-proband" id="studies/network-overrides.json#extra_edges/13">
+    <edge source="harriet-blissett" target="pauline-lewis" id="studies/network-overrides.json#extra_edges/32">
       <data key="d5">parent-child</data>
-      <data key="d6">family-reported</data>
-      <data key="d7" />
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S64,S67,S71</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/13</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/32</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="hannah-talbot" target="blissett-talbot" id="studies/network-overrides.json#couples/blissett-talbot/hannah-talbot">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/blissett-talbot</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="hannah-talbot" target="harriet-blissett" id="studies/network-overrides.json#extra_edges/40">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S67,S73,S74</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/40</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -936,34 +1156,234 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="elizabeth-older" target="fackler-sr-household" id="studies/network-overrides.json#couples/fackler-sr-household/elizabeth-older">
+    <edge source="abijah-lewis" target="lewis-blissett" id="studies/network-overrides.json#couples/lewis-blissett/abijah-lewis">
       <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/fackler-sr-household</data>
+      <data key="d9">studies/network-overrides.json#couples/lewis-blissett</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="elizabeth-older" target="jonathan-jr" id="studies/fackler-leads/relationships.json#edges/1">
+    <edge source="abijah-lewis" target="pauline-lewis" id="studies/network-overrides.json#extra_edges/31">
       <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
-      <data key="d7">S32</data>
-      <data key="d8">reported mother</data>
-      <data key="d9">studies/fackler-leads/relationships.json#edges/1</data>
+      <data key="d7">S64,S67,S71</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/31</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="misso-paolini" target="roger" id="family.json#branches/maternal-misso-paolini/people/roger">
+    <edge source="antina-paolini" target="misso-paolini" id="studies/network-overrides.json#couples/misso-paolini/antina-paolini">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/misso-paolini</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="lorenzo-aber" target="aber-household" id="studies/network-overrides.json#couples/aber-household/lorenzo-aber">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/aber-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="lorenzo-aber" target="jeanette-aber" id="studies/network-overrides.json#extra_edges/29">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S65</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/29</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="francis-blissett" target="blissett-tilling" id="studies/network-overrides.json#couples/blissett-tilling/francis-blissett">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/blissett-tilling</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="francis-blissett" target="charles-blissett" id="studies/network-overrides.json#extra_edges/41">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S75,S76</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/41</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="john-m-doyle" target="doyle-parents" id="studies/network-overrides.json#couples/doyle-parents/john-m-doyle">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/doyle-parents</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="pearl-allis" target="fackler-allis" id="studies/network-overrides.json#couples/fackler-allis/pearl-allis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/fackler-allis</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="charles-blissett" target="blissett-talbot" id="studies/network-overrides.json#couples/blissett-talbot/charles-blissett">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/blissett-talbot</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="charles-blissett" target="harriet-blissett" id="studies/network-overrides.json#extra_edges/39">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S67,S73,S74</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/39</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="doyle-parents" target="earl-james-doyle" id="family.json#branches/paternal-doyle/people/earl-james-doyle">
       <data key="d5">ancestry-layout</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/roger</data>
+      <data key="d9">family.json#branches/paternal-doyle/people/earl-james-doyle</data>
       <data key="d10">lineage</data>
       <data key="d11">Original directory lineage; no extra biological-parent claim</data>
+      <data key="d12" />
+    </edge>
+    <edge source="catherine-lewis" target="lewis-earlier" id="studies/network-overrides.json#couples/lewis-earlier/catherine-lewis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/lewis-earlier</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="catherine-lewis" target="walter-lewis" id="studies/network-overrides.json#extra_edges/36">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S66</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/36</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="pauline-lewis" target="barry-lewis" id="studies/network-overrides.json#couples/barry-lewis/pauline-lewis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/barry-lewis</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="james-talbot" target="hannah-talbot" id="studies/network-overrides.json#extra_edges/44">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S75,S76</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/44</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="doyle-start" target="tree-proband" id="studies/network-overrides.json#extra_edges/14">
+      <data key="d5">parent-child</data>
+      <data key="d6">family-reported</data>
+      <data key="d7" />
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/14</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="ishiah-lewis" target="lewis-earlier" id="studies/network-overrides.json#couples/lewis-earlier/ishiah-lewis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/lewis-earlier</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="ishiah-lewis" target="walter-lewis" id="studies/network-overrides.json#extra_edges/35">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S66</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/35</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lydia-warren" target="thomas-allis" id="studies/network-overrides.json#extra_edges/12">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7" />
+      <data key="d8">possible parent of Thomas</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/12</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="james-allis" target="james-allis-household" id="studies/network-overrides.json#couples/james-allis-household/james-allis">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/james-allis-household</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="hannah-tilling" target="blissett-tilling" id="studies/network-overrides.json#couples/blissett-tilling/hannah-tilling">
+      <data key="d5">household</data>
+      <data key="d6">documented</data>
+      <data key="d7" />
+      <data key="d8">Membership only</data>
+      <data key="d9">studies/network-overrides.json#couples/blissett-tilling</data>
+      <data key="d10">membership</data>
+      <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="hannah-tilling" target="charles-blissett" id="studies/network-overrides.json#extra_edges/42">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S75,S76</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/42</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
       <data key="d12" />
     </edge>
     <edge source="mary-cook" target="fackler-jr-household" id="studies/network-overrides.json#couples/fackler-jr-household/mary-cook">
@@ -996,122 +1416,22 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="charles-blissett" target="blissett-talbot" id="studies/network-overrides.json#couples/blissett-talbot/charles-blissett">
+    <edge source="ivan-barry" target="barry-lewis" id="studies/network-overrides.json#couples/barry-lewis/ivan-barry">
       <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/blissett-talbot</data>
+      <data key="d9">studies/network-overrides.json#couples/barry-lewis</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="charles-blissett" target="harriet-blissett" id="studies/network-overrides.json#extra_edges/39">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S67,S73,S74</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/39</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="frances-father" target="frances-e-doyle" id="studies/network-overrides.json#extra_edges/10">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7" />
-      <data key="d8">reported father</data>
-      <data key="d9">studies/network-overrides.json#extra_edges/10</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="jonathan-sr" target="fackler-sr-household" id="studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr">
+    <edge source="frances-e-doyle" target="doyle-parents" id="studies/network-overrides.json#couples/doyle-parents/frances-e-doyle">
       <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/fackler-sr-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="jonathan-sr" target="jonathan-jr" id="studies/fackler-leads/relationships.json#edges/0">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S32</data>
-      <data key="d8">reported father</data>
-      <data key="d9">studies/fackler-leads/relationships.json#edges/0</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="walter-lewis" target="lewis-hile" id="studies/network-overrides.json#couples/lewis-hile/walter-lewis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/lewis-hile</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="walter-lewis" target="abijah-lewis" id="studies/network-overrides.json#extra_edges/33">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S66,S71</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/33</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="william-cook" target="william-cook-household" id="studies/network-overrides.json#couples/william-cook-household/william-cook">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/william-cook-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="william-cook" target="mary-cook" id="studies/network-overrides.json#extra_edges/19">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S51,S52</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/19</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="augusta-lindke" target="william-cook-household" id="studies/network-overrides.json#couples/william-cook-household/augusta-lindke">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/william-cook-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="augusta-lindke" target="mary-cook" id="studies/network-overrides.json#extra_edges/20">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S51,S52</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/20</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="john-misso" target="misso-paolini" id="studies/network-overrides.json#couples/misso-paolini/john-misso">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/misso-paolini</data>
+      <data key="d9">studies/network-overrides.json#couples/doyle-parents</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
@@ -1156,344 +1476,24 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="james-talbot" target="hannah-talbot" id="studies/network-overrides.json#extra_edges/44">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S75,S76</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/44</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="ida-mead" target="clement-allis-household" id="studies/network-overrides.json#couples/clement-allis-household/ida-mead">
+    <edge source="walter-lewis" target="lewis-hile" id="studies/network-overrides.json#couples/lewis-hile/walter-lewis">
       <data key="d5">household</data>
       <data key="d6">documented</data>
       <data key="d7" />
       <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/clement-allis-household</data>
+      <data key="d9">studies/network-overrides.json#couples/lewis-hile</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
-    <edge source="earl-james-doyle" target="doyle-start" id="family.json#branches/paternal-doyle/people/doyle-start">
-      <data key="d5">ancestry-layout</data>
-      <data key="d6">family-reported</data>
-      <data key="d7" />
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/paternal-doyle/people/doyle-start</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
-      <data key="d12" />
-    </edge>
-    <edge source="earl-james-doyle" target="janet-barry" id="studies/network-overrides.json#extra_edges/15">
-      <data key="d5">spouse</data>
-      <data key="d6">documented</data>
-      <data key="d7">S38</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/15</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="marriet-tucker" target="hile-tucker" id="studies/network-overrides.json#couples/hile-tucker/marriet-tucker">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/hile-tucker</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="marriet-tucker" target="ann-hile" id="studies/network-overrides.json#extra_edges/38">
+    <edge source="walter-lewis" target="abijah-lewis" id="studies/network-overrides.json#extra_edges/33">
       <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
-      <data key="d7">S66</data>
+      <data key="d7">S66,S71</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/38</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/33</data>
       <data key="d10">claim</data>
       <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="ishiah-lewis" target="lewis-earlier" id="studies/network-overrides.json#couples/lewis-earlier/ishiah-lewis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/lewis-earlier</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="ishiah-lewis" target="walter-lewis" id="studies/network-overrides.json#extra_edges/35">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S66</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/35</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="janet-barry" target="doyle-start" id="studies/network-overrides.json#extra_edges/16">
-      <data key="d5">parent-child</data>
-      <data key="d6">documented</data>
-      <data key="d7">S38</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/16</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="james-barry-1799" target="barry-bullock" id="studies/network-overrides.json#couples/barry-bullock/james-barry-1799">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/barry-bullock</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="james-barry-1799" target="wesley-barry" id="studies/network-overrides.json#extra_edges/27">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S65</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/27</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="john-m-doyle" target="doyle-parents" id="studies/network-overrides.json#couples/doyle-parents/john-m-doyle">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/doyle-parents</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="hannah-talbot" target="blissett-talbot" id="studies/network-overrides.json#couples/blissett-talbot/hannah-talbot">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/blissett-talbot</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="hannah-talbot" target="harriet-blissett" id="studies/network-overrides.json#extra_edges/40">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S67,S73,S74</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/40</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="francis-blissett" target="blissett-tilling" id="studies/network-overrides.json#couples/blissett-tilling/francis-blissett">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/blissett-tilling</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="francis-blissett" target="charles-blissett" id="studies/network-overrides.json#extra_edges/41">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S75,S76</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/41</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="sarah-wheeler" target="james-allis-household" id="studies/network-overrides.json#couples/james-allis-household/sarah-wheeler">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/james-allis-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="barry-lewis" target="janet-barry" id="family.json#branches/paternal-doyle/people/janet-barry">
-      <data key="d5">ancestry-layout</data>
-      <data key="d6">documented</data>
-      <data key="d7">S38</data>
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/paternal-doyle/people/janet-barry</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
-      <data key="d12" />
-    </edge>
-    <edge source="oliver-allis" target="oliver-allis-household" id="studies/network-overrides.json#couples/oliver-allis-household/oliver-allis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/oliver-allis-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="harriet-blissett" target="lewis-blissett" id="studies/network-overrides.json#couples/lewis-blissett/harriet-blissett">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/lewis-blissett</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="harriet-blissett" target="pauline-lewis" id="studies/network-overrides.json#extra_edges/32">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S64,S67,S71</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/32</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="lorenzo-aber" target="aber-household" id="studies/network-overrides.json#couples/aber-household/lorenzo-aber">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/aber-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="lorenzo-aber" target="jeanette-aber" id="studies/network-overrides.json#extra_edges/29">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S65</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/29</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="catherine-lewis" target="lewis-earlier" id="studies/network-overrides.json#couples/lewis-earlier/catherine-lewis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/lewis-earlier</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="catherine-lewis" target="walter-lewis" id="studies/network-overrides.json#extra_edges/36">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S66</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/36</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="abijah-lewis" target="lewis-blissett" id="studies/network-overrides.json#couples/lewis-blissett/abijah-lewis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/lewis-blissett</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="abijah-lewis" target="pauline-lewis" id="studies/network-overrides.json#extra_edges/31">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S64,S67,S71</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/31</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="joseph-hile" target="hile-tucker" id="studies/network-overrides.json#couples/hile-tucker/joseph-hile">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/hile-tucker</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="joseph-hile" target="ann-hile" id="studies/network-overrides.json#extra_edges/37">
-      <data key="d5">parent-child</data>
-      <data key="d6">transcription-supported</data>
-      <data key="d7">S66</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/37</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="doyle-start" target="tree-proband" id="studies/network-overrides.json#extra_edges/14">
-      <data key="d5">parent-child</data>
-      <data key="d6">family-reported</data>
-      <data key="d7" />
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/14</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="hannah-tilling" target="blissett-tilling" id="studies/network-overrides.json#couples/blissett-tilling/hannah-tilling">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/blissett-tilling</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
-      <data key="d12" />
-    </edge>
-    <edge source="hannah-tilling" target="charles-blissett" id="studies/network-overrides.json#extra_edges/42">
-      <data key="d5">parent-child</data>
-      <data key="d6">unresolved</data>
-      <data key="d7">S75,S76</data>
-      <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/42</data>
-      <data key="d10">claim</data>
-      <data key="d11" />
-      <data key="d12" />
-    </edge>
-    <edge source="fackler-allis" target="grandmother-link" id="family.json#branches/maternal-misso-paolini/people/grandmother-link">
-      <data key="d5">ancestry-layout</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Ancestry layout</data>
-      <data key="d9">family.json#branches/maternal-misso-paolini/people/grandmother-link</data>
-      <data key="d10">lineage</data>
-      <data key="d11">Original directory lineage; no extra biological-parent claim</data>
-      <data key="d12" />
-    </edge>
-    <edge source="clement-allis" target="clement-allis-household" id="studies/network-overrides.json#couples/clement-allis-household/clement-allis">
-      <data key="d5">household</data>
-      <data key="d6">documented</data>
-      <data key="d7" />
-      <data key="d8">Membership only</data>
-      <data key="d9">studies/network-overrides.json#couples/clement-allis-household</data>
-      <data key="d10">membership</data>
-      <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
   </graph>

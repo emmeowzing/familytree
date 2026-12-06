@@ -2,22 +2,33 @@
 
 How do current relatives and earlier generations connect?
 
-Both plots run top-down, from current family toward earlier generations, using the original evidence colors and person cards. The ancestry view includes name-only current anchors. Canvas width grows to preserve full-size names; SVG is scalable and PNG is exported at 240 dpi.
+Start with the present and follow the family downward into earlier generations. Spouses sit together with a junction between them. Dashed paths keep uncertain relationships visible, and extra rows give branches room without adding people or ancestors.[^layout]
 
 ## Historical ancestry
 
 [![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-ancestors.png)](kinship-ancestors.svg)
 
-55 people in the recorded ancestral closure. Provisional links remain qualified. [SVG](kinship-ancestors.svg) | [PNG](kinship-ancestors.png) | [GraphML](kinship-ancestors.graphml) | [Coverage](kinship-ancestors-coverage.json)
+55 people across 9 nominal generation levels, including name-only current anchors. The current layout uses 17 display rows.[^ancestors]
+
+[Open the full ancestry view](kinship-ancestors.svg) | [Browse its people](../family-tree/directory.md)
 
 ## All current and historical relatives
 
 [![Complete family network](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-network.png)](kinship-network.svg)
 
-The GraphML contains 269 individual people, 23 household connectors and 354 source-bound edges. Every active identity appears in this plot, including unlinked research identities. A household connector is not a person or a separate parent assertion.
+The complete view keeps all 269 people and 354 source statements, including current relatives and disconnected research leads. Its 10 nominal generation levels occupy 20 display rows.[^complete]
 
-[SVG](kinship-network.svg) | [PNG](kinship-network.png) | [Complete GraphML](kinship-network.graphml) | [DOT](kinship-network.dot) | [Coverage and line accounting](coverage.json)
+[Open the full network](kinship-network.svg) | [Explore the linked family tree](../family-tree/README.md)
 
-Repeated claims share drawing lines. Sibling or grandparent claims already represented by an explicit ancestral path remain in the [complete statement register](statements.md). Groups marked Parents not assigned are layout connectors, never invented ancestors. The GraphML retains every original claim, including multiplicity, direction, source, status and wording.
+Repeated claims can share a line. Groups marked Parents not assigned identify a gap; they do not create missing ancestors. The statement register preserves every claim's wording, status and sources.[^statements]
 
-Missing parents, late-remarriage scope and uncertain identities remain explicit. [Research scope](../../pkg/kinship-data/src/kinship_data/research/scope.md) | [One household plot](../households/README.md) | [One relationship plot](../current-relatives/README.md) | [One lifetime plot](../lifetimes/README.md)
+[Households](../households/README.md) | [Relationships](../current-relatives/README.md) | [Lifetimes](../lifetimes/README.md)
+
+## Sources and settings
+
+The saved layout uses generation lenience **1**. The [generation guide](../../docs/studies.md#family-views) explains the setting, source-preserving constraints and commands. All person cards use the same font size.
+
+[^layout]: [Layout method and settings](../../docs/studies.md#family-views) and [research scope](../../pkg/kinship-data/src/kinship_data/research/scope.md).
+[^ancestors]: [Ancestry coverage](kinship-ancestors-coverage.json) and [source graph](kinship-ancestors.graphml).
+[^complete]: [Coverage and line accounting](coverage.json), [source graph](kinship-network.graphml) and [layout source](kinship-network.dot). The source graph also retains 23 household connectors, which are not people.
+[^statements]: [Complete relationship statement register](statements.md).

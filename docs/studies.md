@@ -25,6 +25,30 @@ Both use top-down generation ordering, the established pastel evidence colors,
 rounded person cards and 240-dpi PNG exports. SVG remains scalable. Canvas width
 grows to keep names at the same font size.
 
+Generation lenience controls how tightly peers share a row. The default is `1`,
+allowing one extra display row within each nominal generation. Use `0` to align
+all peers, or `2` through `4` for more rows. The complete graph currently has ten
+nominal generation levels; extra drawing rows do not add genealogical generations.
+
+```sh
+poetry run kinship-study network --generation-lenience 1
+poetry run kinship-study all --generation-lenience 2
+```
+
+Each invocation records the selected value in the coverage receipt; omitting it
+uses the default again. The renderer groups spouses into indivisible adjacent
+chains and balances estimated card widths across the permitted rows. Earlier
+generations remain below every later generation. Skipped generations and repeated
+ancestry paths keep their existing evidence and identities. This is a deterministic
+width-balancing heuristic, not a guarantee of the fewest line crossings.
+
+The implementation distinguishes nominal `layout_levels` from `layout_rows`.
+Invisible row-order constraints affect geometry only and are excluded from source
+edge accounting. [Graphviz rank constraints](https://graphviz.org/docs/attrs/rank/)
+align a selected row; [minimum edge length](https://graphviz.org/docs/attrs/minlen/)
+supplies lower bounds on rank separation. Mechanical checks verify parent order,
+partner adjacency, full coverage and non-overlapping card bounds after routing.
+
 Graphviz computes orthogonal geometry; Matplotlib applies the established chart
 style. Partner chains occupy adjacent positions on the same row. A small junction
 sits between each pair, with shared child paths attached only when both parent

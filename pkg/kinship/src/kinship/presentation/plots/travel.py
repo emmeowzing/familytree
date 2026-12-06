@@ -19,7 +19,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 from kinship.analysis.travel import load_records
-from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, save_figure
+from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, label_dimensions, save_figure
 from kinship.research.inventory import inventory
 from kinship.storage.paths import repository_root
 
@@ -77,9 +77,32 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     for i, node in enumerate(origins):
         positions[node] = (1.5, (len(ordered) - 1) * (1 - i / max(1, len(origins) - 1)))
     positions["country:United States"] = (10.5, (len(ordered) - 1) / 2)
+    labels = {}
+    figure_width = 18.0
+    figure_height = max(9.0, len(ordered) * 1.5)
+    # Reserve enough physical space for the largest retained observation card.
+    # Keeping the shared font fixed also preserves readability as evidence grows.
+    for node in positions:
+        is_country = node.startswith("country:")
+        label = graph.nodes[node]["label"]
+        if not is_country:
+            details = []
+            for row in sorted(by_person[node], key=lambda item: (item.date, item.id)):
+                prefix = "Candidate" if row.identity == "candidate" else "Census report"
+                details.append(f"{prefix}: {row.date.split(' ')[0]}")
+                if row.kind == "manifest":
+                    details.append(row.vessel)
+            label = "\n".join(textwrap.wrap(label, 30) + details)
+        elif node == "country:Germany":
+            label += "\nBavaria in S58"
+        labels[node] = label
+        card_width, card_height = (2.0, 0.65) if is_country else (3.2, 0.84)
+        text_width, text_height = label_dimensions(label)
+        figure_width = max(figure_width, (text_width + 16) / card_width * 12 / (0.92 * 72))
+        figure_height = max(figure_height, (text_height + 16) / card_height * (len(ordered) + 0.4) / (0.67 * 72))
     matplotlib.use("Agg")
     matplotlib.rcParams.update({"svg.hashsalt": "kinship-travel", "svg.fonttype": "none"})
-    fig, ax = plt.subplots(figsize=(18, max(9, len(ordered) * 1.5)))
+    fig, ax = plt.subplots(figsize=(figure_width, figure_height))
     fig.patch.set_facecolor("#F7F9FC")
     ax.set_facecolor("#F7F9FC")
     ax.set(xlim=(0, 12), ylim=(-0.7, len(ordered) - 0.3))
@@ -118,18 +141,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     boxes = []
     for node, (x, y) in positions.items():
         is_country = node.startswith("country:")
-        label = graph.nodes[node]["label"]
-        if not is_country:
-            observations = by_person[node]
-            details = []
-            for row in sorted(observations, key=lambda item: (item.date, item.id)):
-                prefix = "Candidate" if row.identity == "candidate" else "Census report"
-                details.append(f"{prefix}: {row.date.split(' ')[0]}")
-                if row.kind == "manifest":
-                    details.append(row.vessel)
-            label = "\n".join(textwrap.wrap(label, 30) + details)
-        elif node == "country:Germany":
-            label += "\nBavaria in S58"
+        label = labels[node]
         width, height = (2.0, 0.65) if is_country else (3.2, 0.84)
         box = FancyBboxPatch(
             (x - width / 2, y - height / 2),
@@ -178,11 +190,11 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "[![Countries and travellers](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/travel/travel.png)](travel.svg)",
         "",
-        "[SVG](travel.svg) | [GraphML with every observation](travel.graphml) | [Structured evidence](../../pkg/kinship-data/src/kinship_data/research/travel.json) | [Search scope and port coverage](../../pkg/kinship-data/src/kinship_data/research/immigration.md)",
+        "[Open the full travel graph](travel.svg) | [Explore all historical places](../world-map/README.md)",
         "",
         "## Evidence table",
         "",
-        "Observations are not unique journey counts. In particular, the two John Fackler records may concern one migration. Germany is a geographic grouping for Bavaria in S58; the original country wording remains in the data. No outbound or return journey has been established.",
+        "The two John Fackler records may concern one migration, so observations are not unique journey counts. Bavaria retains its original country wording within the Germany grouping. No outbound or return journey has been established.[^scope]",
         "",
         "| Traveller | Date | Evidence and identity | Departure | Arrival | Vessel | Original or source |",
         "| --- | --- | --- | --- | --- | --- | --- |",
@@ -206,11 +218,13 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "poetry run kinship-study travel",
         "```",
         "",
-        "Add `--debug` to the renderer for diagnostic logs on stderr. Every country/person label uses the shared 11-point size; the renderer checks label collisions and box containment.",
+        f"Add `--debug` to the renderer for diagnostic logs on stderr. Every country/person label uses the shared {NODE_FONT_SIZE}-point size; the renderer checks label collisions and box containment.",
+        "",
+        "[^scope]: [Structured crossing evidence](../../pkg/kinship-data/src/kinship_data/research/travel.json), [source graph](travel.graphml) and [port coverage](../../pkg/kinship-data/src/kinship_data/research/immigration.md).",
     ]
     (destination / "README.md").write_text("\n".join(lines) + "\n")
-    return 0
     LOGGER.info("Rendered %d country/person nodes and %d evidence edges", len(graph), graph.number_of_edges())
+    return 0
 
 
 if __name__ == "__main__":

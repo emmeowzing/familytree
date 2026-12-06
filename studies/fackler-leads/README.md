@@ -1,15 +1,22 @@
 # Albion Fackler research cluster
 
-[Working graph](fackler-leads.svg) · [GraphML](fackler-leads.graphml) · [Evidence and next checks, by person](../../pkg/kinship-data/src/kinship_data/studies/fackler-leads/relationships.json) · [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
+Follow the Fackler households, their Canadian connections and the business records that still need an identity match.
 
-This is a side study, **not an attachment of this family to J. Edward Fackler**. The two marriage entries list the same named parents, so Jonathan Phillip and Leonard are strong sibling candidates. A census or original certificates would help distinguish them from same-name people and confirm how the directory entries fit together.
+[![Fackler family and research leads](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/fackler-leads/fackler-leads.png)](fackler-leads.svg)
 
-| Lead | What the record says | What would link it |
+The retained census and cemetery transcriptions now connect J. Edward and Dorothy to John Philip Fackler Jr. and Mary A. Cook. Marriage transcriptions name the earlier Fackler parents and the Dayworker parents. These are supported transcription links; the original records remain separate verification steps.[^family]
+
+| Person or record | Retained finding | Next evidence |
 | --- | --- | --- |
-| Older John and John P. | The 1903 directory puts a farmer named John and a boarder named John P. at 50 West Avenue, Albion. S30. | A census household or vital records with full names; the directory alone gives no kinship. |
-| Jonathan Phillip | Marriage transcription: born 1862, Jersey City; parents Jonathan P. and Elizabeth; married Mary A. Cook June 25, 1903 in Shelby. S32. | Marriage original and earlier/later census households. Likely, not proven, the 1903 John P. |
-| Leonard | Marriage transcription: born 1865, Rochester; same named parents; married Elizabeth Dayworker July 24, 1891 in Albion. Age and place make the 1903 farmer and 1940 widower strong matches. The original 1940 schedule records age 75, born New York, a resident of Niagara County Infirmary, and 1935 residence Town of Royalton. S30, S32–S35. | Royalton census and death or probate record; neither census nor directory names a child. |
-| Elizabeth Dayworker | Marriage transcription gives a Canadian birth around 1861 and names Charles Dayworker and Hannah Fisher as her parents. S33. A Charles Dayworker appears in an [Ontario directory](https://www.collectionscanada.gc.ca/obj/001075/f2/e010780603_p4.pdf#page=7), not yet linked. | Look for the couple and daughter together in Ontario records before identifying an origin or adding a boundary crossing. |
-| Cigar directory | An original national directory lists J. & L. Fackler in Albion (S34). Rochester business directories list a cigarmaker John Fackler at 132 Lake Avenue ([1870](https://www.libraryweb.org/rochcitydir/images/1870/1870businessdir.pdf#page=38); [1875](https://www.libraryweb.org/businessdir/images/1875/1875_Rochester_city_and_Monroe_County_business_directory.pdf#page=76)). | The original 1872 Rochester directory lists John at 132 and John P. boarding next door at 133 (S37). The 1862-born Jonathan Phillip would have been about ten, a reason not to equate him with the 1872 boarder. Initials and an occupational match support a hypothesis, not a merge. Bookkeeping, probate, or a household record could resolve it. |
-| Dorothy E. Fackler | The [Mount Albion burial transcription](https://peoplelegacy.com/dorothy_elizabeth_fackler-3u2z7Q) gives a 1904–1927 lifespan and plot 901 CACTS. The original death index independently records November 26, 1927, Shelby, state file 66694 (S36). A [1925 Ontario County index](https://www.ontariocountyny.gov/DocumentCenter/View/2251#page=13) lists Dorothy E. in East Bloomfield, district 1, page 20. | Check the original 1925 page and 1927 obituary or death certificate. No parent has been assigned. |
-| J. Edward | 1950 Albion census, age 36, married Pearl and headed a farm household (S12); children's obituaries confirm the family (S09–S10). | His marriage application, birth/death record, or a childhood household is the missing bridge. Limited OCR checks of 1913–1915 birth and nearby marriage indexes were inconclusive. |
+| John Philip Fackler Sr. and Elizabeth Spies | The older household is connected through the cited family records. The 1854 passenger remains a candidate. | An original identifying their German municipality and an independent passenger-to-family bridge. |
+| John Philip Fackler Jr. and Mary A. Cook | The 1903 marriage and later household evidence support the parental bridge to J. Edward and Dorothy. | Marriage and census originals, including the conflicting birth details. |
+| Leonard and Elizabeth Dayworker | The 1891 marriage names Elizabeth's parents, Charles Dayworker and Hannah Fisher. | A Canadian family record linking the exact parents and daughter. Census namesakes remain unmerged. |
+| J. Arthur Elson | The 1900 household lists him as a nephew. | His parents and the exact connection to Leonard or Elizabeth. |
+| John and John P. in the 1903 directory | Two separately retained entries share a historical address. | Household or vital records resolving the identities. A shared address alone supplies no kinship. |
+| J. & L. Fackler | The national cigar directory lists the firm in Albion. | Historical business, deed or probate records identifying the owners. Initials do not establish ownership or merge Rochester namesakes. |
+
+The [Fackler evidence review](../../pkg/kinship-data/src/kinship_data/research/fackler-evidence.md) retains the dated records and disagreements. The [international review](../../pkg/kinship-data/src/kinship_data/research/international-records.md) carries the Canadian and German searches; [property research](../../pkg/kinship-data/src/kinship_data/research/property-records.md) tracks the unresolved deed and company questions.
+
+[Open the full graph](fackler-leads.svg) | [Explore the complete family](../family-tree/README.md)
+
+[^family]: [Every retained cluster relationship and next record](../../pkg/kinship-data/src/kinship_data/studies/fackler-leads/relationships.json), [source graph](fackler-leads.graphml) and [source register](../../pkg/kinship-data/src/kinship_data/sources/README.md). The graph distinguishes original evidence, transcriptions and unresolved identities.

@@ -8,76 +8,76 @@ The pie counts **36 unique person-category pairs across 29 people**, not all peo
 
 The full inventory contains 269 people: 109 historical identities have no supported civilian-work entry and 131 have restricted research scope. Source-supported service here includes obituaries and official publications; it does not imply a complete personnel file.
 
-The [register](../../pkg/kinship-data/src/kinship_data/research/work.json) owns these observations. [Assignment research](../../pkg/kinship-data/src/kinship_data/research/service-assignments.md) distinguishes unit history from individual presence. [The research review](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md) retains business and employment questions.
+Each entry below preserves its source and uncertainty. Individual postings remain separate from unit history, and a named employer does not establish ownership.[^methods]
 
 ## Every retained military-service observation
 
 | Person | Date | Role / organization | Evidence | Limits |
 | --- | --- | --- | --- | --- |
-| Daniel Ganson Aber * | 1864-1865 | Battery K soldier; 1st New York Artillery | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3) | Individual age/discharge details disagree; ancestry link to Jeanette remains unproved. |
-| Earl James Doyle | World War II | Guarding German POWs near New York City | family-reported: [S93](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/work-and-service.md#earl-doyles-record-and-family-recollection) | Family recollection only; no camp, unit or individual assignment original established. |
-| Earl James Doyle | World War II | Private first class; U.S. Army | supported: [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm) | VA-derived burial listing; unit and service dates not supplied. |
-| George N. Aber * | 1862-1865 | Company A soldier; 8th New York Artillery | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) | Official report records a Cold Harbor wound; ancestry link to Jeanette remains unproved. |
-| Hezekiah Bullock | War of 1812 | Possible War of 1812 claimant | candidate: [S84](https://www.archives.nysed.gov/research/name-index-by-series/A3352?order=field_first_name&page=228&sort=desc) | Unlinked claimant index, excluded from affirmative service counts. |
-| Irvin Allis | Undated | Cemetery-listed veteran lead | candidate: [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm) | Cemetery compilation is a lead; individual military record and branch remain unverified. |
-| John Francis Panek | Undated | Army service for two years; U.S. Army | supported: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek) | Obituary reports service duration; rank, dates and unit unknown. |
-| Joseph Piazza | Undated | Veteran | supported: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419) | Spouse obituary reports veteran status; branch, dates and unit unknown. |
-| Otto Misso | World War II | World War II veteran | supported: [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3) | Obituary reports service; branch, unit and dates unknown. |
-| Roger L. Misso | 1959-1963 | Marine; U.S. Marine Corps | supported: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) | Obituary supports service; rank, unit and individual postings unknown. |
-| Walter M. Lewis | 1864-1865 | Private, Battery K then H; 1st New York Artillery | supported: [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249) | Transfer date unknown; individual discharge May 30, 1865 differs from later unit muster-out dates. |
-| Wesley Alpheus Aber * | 1864-1865 | Battery E soldier; 1st New York Artillery | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3) | Official individual records; ancestry link to Jeanette remains unproved. |
-| Wesley F. Barry | 1863-1865 | Private, Company A then Company K; 8th New York Artillery; 10th New York Infantry | supported: [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21), [S115](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11) | Official publications disagree on transfer and discharge dates. S115 gives June 30, 1865 muster-out at Munson's Hill; S89 separately gives July 3. No unsupported explanation is selected. |
+| Daniel Ganson Aber * | 1864-1865 | Battery K soldier; 1st New York Artillery | supported: [^S80][^S81] | Individual age/discharge details disagree; ancestry link to Jeanette remains unproved. |
+| Earl James Doyle | World War II | Guarding German POWs near New York City | family-reported: [^S93] | Family recollection only; no camp, unit or individual assignment original established. |
+| Earl James Doyle | World War II | Private first class; U.S. Army | supported: [^S07] | VA-derived burial listing; unit and service dates not supplied. |
+| George N. Aber * | 1862-1865 | Company A soldier; 8th New York Artillery | supported: [^S80] | Official report records a Cold Harbor wound; ancestry link to Jeanette remains unproved. |
+| Hezekiah Bullock | War of 1812 | Possible War of 1812 claimant | candidate: [^S84] | Unlinked claimant index, excluded from affirmative service counts. |
+| Irvin Allis | Undated | Cemetery-listed veteran lead | candidate: [^S97] | Cemetery compilation is a lead; individual military record and branch remain unverified. |
+| John Francis Panek | Undated | Army service for two years; U.S. Army | supported: [^S88] | Obituary reports service duration; rank, dates and unit unknown. |
+| Joseph Piazza | Undated | Veteran | supported: [^S04] | Spouse obituary reports veteran status; branch, dates and unit unknown. |
+| Otto Misso | World War II | World War II veteran | supported: [^S45] | Obituary reports service; branch, unit and dates unknown. |
+| Roger L. Misso | 1959-1963 | Marine; U.S. Marine Corps | supported: [^S03] | Obituary supports service; rank, unit and individual postings unknown. |
+| Walter M. Lewis | 1864-1865 | Private, Battery K then H; 1st New York Artillery | supported: [^S90][^S92] | Transfer date unknown; individual discharge May 30, 1865 differs from later unit muster-out dates. |
+| Wesley Alpheus Aber * | 1864-1865 | Battery E soldier; 1st New York Artillery | supported: [^S80][^S81] | Official individual records; ancestry link to Jeanette remains unproved. |
+| Wesley F. Barry | 1863-1865 | Private, Company A then Company K; 8th New York Artillery; 10th New York Infantry | supported: [^S89][^S91][^S115] | Official publications disagree on transfer and discharge dates. S115 gives June 30, 1865 muster-out at Munson's Hill; S89 separately gives July 3. No unsupported explanation is selected. |
 
 ## Civilian occupations
 
 | Person | Date | Role / organization | Evidence | Limits |
 | --- | --- | --- | --- | --- |
-| Abijah M. Lewis | 1915 | Carpenter | supported: [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S71](https://orleans.nygenweb.net/census/ya1915l.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Antina Paolini | 1940 | Housework at home | supported: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg) | Census household-work category; no paid employment is inferred. |
-| Bonnie Fackler Stremich | 2026 obituary | Certified nursing assistant for 46 years | supported: [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich) | Brockport and Spencerport workplaces are stated; a personnel file was not obtained. |
-| Charles C. Blissett * | 1900 | Farmer | supported: [S74](https://orleans.nygenweb.net/census/ca1900b.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Clark Allis | 1912 | Fruit grower | supported: [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5), [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Clement Coy Allis | 1915; 1930 | Farm laborer | supported: [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S21](https://orleans.nygenweb.net/census/cl1915a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| David G. Pratt | 1930 | Carpenter | supported: [S68](https://orleans.nygenweb.net/census/al1930d.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Earl James Doyle | 1950 | Probable farm helper | candidate: [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg) | Probable census entry; excluded from supported occupation counts. |
-| Frederick Francis Blissett | 1900 | Farmer | supported: [S74](https://orleans.nygenweb.net/census/ca1900b.htm) | Carlton census transcription, household 111-D2; occupation does not establish land or business ownership. Original census remains uninspected. |
-| George N. Aber * | 1862 | Farmer | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Ivan Hugh Barry | 1915 | Farm laborer | supported: [S79](https://orleans.nygenweb.net/census/ya1915m.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Ivan Hugh Barry | Personal obituary | Carpenter | supported: [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| James Arthur Barry | Undated | Carpenter | supported: [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY), [S70](https://orleans.nygenweb.net/census/ya1915b.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| James C. Allis | 1875 | Farmer | supported: [S18](https://orleans.nygenweb.net/census/cl1875a.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| James L. Fackler | 2020 obituary | Farmer | supported: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| James L. Fackler | 2020 obituary | County dispatcher; Orleans County | supported: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Janet Barry Doyle Wooldridge | 2021 obituary | Nurse's aide; Orleans County Nursing Home | supported: [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| John Edward Fackler | 1930; 1950 | Farm laborer, later farmer | supported: [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg), [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| John Francis Panek | 2015 obituary | Farm developer and operator | supported: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| John Francis Panek | 2015 obituary | Employee for thirty years, job title unspecified; Eastman Kodak | supported: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| John Martin Doyle | 1930 | Carpenter | supported: [S68](https://orleans.nygenweb.net/census/al1930d.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| John Philip Fackler Jr. | 1892 | Cigar maker | supported: [S47](https://orleans.nygenweb.net/census/al1892f.htm) | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
-| John Philip Fackler Jr. | 1915; 1930 | Farmer | supported: [S48](https://orleans.nygenweb.net/census/sh1930f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| John Philip Fackler Sr. | 1892 | Cigar maker | supported: [S47](https://orleans.nygenweb.net/census/al1892f.htm) | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
-| John Philip Fackler Sr. | 1900 | Farmer | supported: [S49](https://orleans.nygenweb.net/census/al1900f.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Leonard Fackler | 1892 | Cigar maker | supported: [S47](https://orleans.nygenweb.net/census/al1892f.htm) | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
-| Leonard Fackler | 1900; 1903 | Farm laborer, later farmer | supported: [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S30](https://www.libraryweb.org/~digitized/miscdir/Directory_of_Orleans_County_1903.pdf#page=37) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Oliver J. Allis | 1900 | Farmer | supported: [S17](https://orleans.nygenweb.net/census/cl1900a.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Otto Misso | 1974 obituary | Employee, job title unspecified; Harrison Radiator | supported: [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Richard S. Miller | 2025 obituary | Dairy farmer | supported: [S87](https://www.mitchellfamilyfuneralhomes.com/obituaries/richard-dick-miller) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Robert P. Fackler | 1892 | Farmer | supported: [S47](https://orleans.nygenweb.net/census/al1892f.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Roger L. Misso | 2018 obituary | Employee, job title unspecified; Eastman Kodak | supported: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Thomas W. Allis | 1863 account | Farmer and pioneer memoirist | supported: [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Walter M. Lewis | 1864 | Farmer | supported: [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Wesley Alpheus Aber * | 1864 | Cigar maker | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
-| Wesley F. Barry | 1863 | Farmer before enlistment | supported: [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128) | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Wesley F. Barry | 1875 | Mechanic | supported: [S72](https://orleans.nygenweb.net/census/ya1875b.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Abijah M. Lewis | 1915 | Carpenter | supported: [^S64][^S71] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Antina Paolini | 1940 | Housework at home | supported: [^S13] | Census household-work category; no paid employment is inferred. |
+| Bonnie Fackler Stremich | 2026 obituary | Certified nursing assistant for 46 years | supported: [^S09] | Brockport and Spencerport workplaces are stated; a personnel file was not obtained. |
+| Charles C. Blissett * | 1900 | Farmer | supported: [^S74][^S76] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Clark Allis | 1912 | Fruit grower | supported: [^S43][^S44] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Clement Coy Allis | 1915; 1930 | Farm laborer | supported: [^S16][^S21][^S25] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| David G. Pratt | 1930 | Carpenter | supported: [^S68] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Earl James Doyle | 1950 | Probable farm helper | candidate: [^S05] | Probable census entry; excluded from supported occupation counts. |
+| Frederick Francis Blissett | 1900 | Farmer | supported: [^S74] | Carlton census transcription, household 111-D2; occupation does not establish land or business ownership. Original census remains uninspected. |
+| George N. Aber * | 1862 | Farmer | supported: [^S80] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Ivan Hugh Barry | 1915 | Farm laborer | supported: [^S79] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Ivan Hugh Barry | Personal obituary | Carpenter | supported: [^S63] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| James Arthur Barry | Undated | Carpenter | supported: [^S63][^S70] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| James C. Allis | 1875 | Farmer | supported: [^S18] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| James L. Fackler | 2020 obituary | Farmer | supported: [^S10] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| James L. Fackler | 2020 obituary | County dispatcher; Orleans County | supported: [^S10] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Janet Barry Doyle Wooldridge | 2021 obituary | Nurse's aide; Orleans County Nursing Home | supported: [^S38] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| John Edward Fackler | 1930; 1950 | Farm laborer, later farmer | supported: [^S12][^S48][^S52] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| John Francis Panek | 2015 obituary | Farm developer and operator | supported: [^S88] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| John Francis Panek | 2015 obituary | Employee for thirty years, job title unspecified; Eastman Kodak | supported: [^S88] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| John Martin Doyle | 1930 | Carpenter | supported: [^S68] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| John Philip Fackler Jr. | 1892 | Cigar maker | supported: [^S47] | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
+| John Philip Fackler Jr. | 1915; 1930 | Farmer | supported: [^S48][^S50] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| John Philip Fackler Sr. | 1892 | Cigar maker | supported: [^S47] | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
+| John Philip Fackler Sr. | 1900 | Farmer | supported: [^S49] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Leonard Fackler | 1892 | Cigar maker | supported: [^S47] | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
+| Leonard Fackler | 1900; 1903 | Farm laborer, later farmer | supported: [^S49][^S30] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Oliver J. Allis | 1900 | Farmer | supported: [^S17] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Otto Misso | 1974 obituary | Employee, job title unspecified; Harrison Radiator | supported: [^S45] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Richard S. Miller | 2025 obituary | Dairy farmer | supported: [^S87] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Robert P. Fackler | 1892 | Farmer | supported: [^S47] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Roger L. Misso | 2018 obituary | Employee, job title unspecified; Eastman Kodak | supported: [^S03] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Thomas W. Allis | 1863 account | Farmer and pioneer memoirist | supported: [^S27] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Walter M. Lewis | 1864 | Farmer | supported: [^S90] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Wesley Alpheus Aber * | 1864 | Cigar maker | supported: [^S80] | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
+| Wesley F. Barry | 1863 | Farmer before enlistment | supported: [^S89] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Wesley F. Barry | 1875 | Mechanic | supported: [^S72] | Retained source observation; fuller employment dates and personnel records remain unverified. |
 
 ## Public office and community contributions
 
 | Person | Date | Role / organization | Evidence | Limits |
 | --- | --- | --- | --- | --- |
-| Clark Allis | County history | Fruit growers' association leadership | supported: [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/) | Association role distinct from farming employment; exact terms require minutes. |
-| Martha Bullock | Personal obituary | Methodist church involvement | supported: [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) | Church involvement does not establish paid work or military service. |
-| Roger L. Misso | 2018 obituary | Parish usher/greeter and former Grand Knight; Knights of Columbus | supported: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) | Community roles; no paid employment inferred. |
-| Thomas W. Allis | 1863 account | Justice of the peace; town offices | supported: [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up) | Reported civilian public offices; exact terms require town records. |
+| Clark Allis | County history | Fruit growers' association leadership | supported: [^S44] | Association role distinct from farming employment; exact terms require minutes. |
+| Martha Bullock | Personal obituary | Methodist church involvement | supported: [^S63] | Church involvement does not establish paid work or military service. |
+| Roger L. Misso | 2018 obituary | Parish usher/greeter and former Grand Knight; Knights of Columbus | supported: [^S03] | Community roles; no paid employment inferred. |
+| Thomas W. Allis | 1863 account | Justice of the peace; town offices | supported: [^S27] | Reported civilian public offices; exact terms require town records. |
 
 ## Research coverage
 
@@ -194,3 +194,53 @@ Historical identities without supported civilian work:
 - [William M. Doyle](../family-tree/people.md#william-doyle)
 
 Regenerate with `poetry run kinship-study work`. Query with `poetry run kinship --root . work list`.
+
+## Sources
+
+[^S03]: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso)
+[^S04]: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419)
+[^S05]: [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg)
+[^S07]: [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm)
+[^S09]: [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich)
+[^S10]: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler)
+[^S115]: [S115](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11)
+[^S12]: [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg)
+[^S13]: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+[^S16]: [S16](https://orleans.nygenweb.net/census/ba1930a.htm)
+[^S17]: [S17](https://orleans.nygenweb.net/census/cl1900a.htm)
+[^S18]: [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
+[^S21]: [S21](https://orleans.nygenweb.net/census/cl1915a.htm)
+[^S25]: [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
+[^S27]: [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
+[^S30]: [S30](https://www.libraryweb.org/~digitized/miscdir/Directory_of_Orleans_County_1903.pdf#page=37)
+[^S38]: [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge)
+[^S43]: [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5)
+[^S44]: [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/)
+[^S45]: [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3)
+[^S47]: [S47](https://orleans.nygenweb.net/census/al1892f.htm)
+[^S48]: [S48](https://orleans.nygenweb.net/census/sh1930f.htm)
+[^S49]: [S49](https://orleans.nygenweb.net/census/al1900f.htm)
+[^S50]: [S50](https://orleans.nygenweb.net/census/sh1915f.htm)
+[^S52]: [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm)
+[^S63]: [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY)
+[^S64]: [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm)
+[^S68]: [S68](https://orleans.nygenweb.net/census/al1930d.htm)
+[^S70]: [S70](https://orleans.nygenweb.net/census/ya1915b.htm)
+[^S71]: [S71](https://orleans.nygenweb.net/census/ya1915l.htm)
+[^S72]: [S72](https://orleans.nygenweb.net/census/ya1875b.htm)
+[^S74]: [S74](https://orleans.nygenweb.net/census/ca1900b.htm)
+[^S76]: [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT)
+[^S79]: [S79](https://orleans.nygenweb.net/census/ya1915m.htm)
+[^S80]: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127)
+[^S81]: [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3)
+[^S84]: [S84](https://www.archives.nysed.gov/research/name-index-by-series/A3352?order=field_first_name&page=228&sort=desc)
+[^S87]: [S87](https://www.mitchellfamilyfuneralhomes.com/obituaries/richard-dick-miller)
+[^S88]: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek)
+[^S89]: [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128)
+[^S90]: [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137)
+[^S91]: [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21)
+[^S92]: [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249)
+[^S93]: [S93](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/work-and-service.md#earl-doyles-record-and-family-recollection)
+[^S97]: [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm)
+
+[^methods]: [Work register](../../pkg/kinship-data/src/kinship_data/research/work.json), [assignment research](../../pkg/kinship-data/src/kinship_data/research/service-assignments.md) and [employment and business review](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).

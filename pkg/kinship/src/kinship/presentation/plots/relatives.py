@@ -16,7 +16,7 @@ from attrs import asdict
 from matplotlib.patches import FancyBboxPatch
 
 from kinship.graph.relationships import RelationshipRow
-from kinship.presentation.labels import check_labels, save_figure
+from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, save_figure
 
 
 def render_relatives(rows: Sequence[RelationshipRow], names: Mapping[str, str], selected: frozenset[str], destination: Path) -> None:
@@ -71,7 +71,7 @@ def render_relatives(rows: Sequence[RelationshipRow], names: Mapping[str, str], 
             color = "#A87634" if status in {"unresolved", "family-reported"} else "#227D6A"
             for x, label in ((2.0, row.left), (10.0, row.right)):
                 ax.add_patch(FancyBboxPatch((x - 1.72, y - 0.36), 3.44, 0.72, boxstyle="round,pad=.04", facecolor="white", edgecolor=color))
-                ax.text(x, y, textwrap.fill(label, 27), ha="center", va="center", fontsize=10, color="#183049")
+                ax.text(x, y, textwrap.fill(label, 27), ha="center", va="center", fontsize=NODE_FONT_SIZE, color="#183049")
             ax.annotate(
                 "",
                 xy=(8.18, y),

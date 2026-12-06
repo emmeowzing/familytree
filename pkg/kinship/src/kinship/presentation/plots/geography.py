@@ -240,11 +240,11 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "[![World map](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](world-map.svg)",
         "",
-        f"{len(data.places)} places and {len(data.observations)} observations cover {len(represented)} historical identities. {len(data.journeys)} explicit movement statements are drawn. The [coverage receipt](coverage.json) classifies every one of the {len(names)} active identities, including unknown and restricted records.",
+        f"Follow {len(represented)} historical identities through {len(data.places)} places, {len(data.observations)} observations and {len(data.journeys)} explicitly recorded movements. People without a reviewed location remain visible in the coverage record.[^coverage]",
         "",
         "Markers distinguish physical presence, property associations and document origins. A book publication office, a filing office or an employer headquarters never establishes that a person visited that place. Journeys use source-supported endpoints; connecting arcs are schematic, not reconstructed itineraries. Candidate passengers remain dashed and cannot establish family origins.",
         "",
-        f"Coordinates represent the named locality, county, region or country. [Coordinate provenance]({prefix}research/geography/coordinate-rows.json), [full data]({prefix}research/geography/locations.json), and [pinned basemap assets]({prefix}research/geography/assets.json) make offline regeneration possible. Natural Earth is public domain; the Bavaria regional coordinate is from GeoNames under CC BY 4.0.",
+        "A coordinate represents the place at the precision stated below, from a locality to a whole country.[^coordinates]",
         "",
         "## Places",
         "",
@@ -276,6 +276,9 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         + "poetry run kinship-study geography"
         + chr(96)
         + ". The command reads pinned local assets and performs no geocoding or network requests.",
+        "",
+        f"[^coverage]: [Per-person coverage](coverage.json) accounts for all {len(names)} identities, including unknown and restricted records.",
+        f"[^coordinates]: [Coordinate provenance]({prefix}research/geography/coordinate-rows.json), [full evidence]({prefix}research/geography/locations.json) and [pinned basemap assets]({prefix}research/geography/assets.json). Natural Earth is public domain; the Bavaria regional coordinate is from GeoNames under CC BY 4.0.",
         "",
     ]
     (output / "README.md").write_text("\n".join(lines))

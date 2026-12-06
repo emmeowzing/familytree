@@ -1,106 +1,117 @@
 # Kinship
 
-A sourced family-history archive with individual timelines, obituary evidence and readable household diagrams. The maternal Misso-Paolini and Fackler-Allis branches and paternal Doyle and Barry branches connect through Emma Doyle. Unconfirmed identities remain explicit research leads.
+The lives, work and journeys of the Misso-Paolini, Fackler-Allis, Doyle and Barry families, connected through Emma Doyle. Each person has an independent record. Original documents, transcriptions and family recollections retain their own evidence status.
 
-## Contents
-
-- [Quick start](#quick-start)
 - [Family tree](#family-tree)
 - [Life and work](#life-and-work)
+- [Places and journeys](#places-and-journeys)
 - [Current relatives](#current-relatives)
-- [Data contracts](#data-contracts)
-- [Branches and sources](#branches-and-sources)
-- [Maintain the archive](#maintain-the-archive)
-
-## Quick start
-
-Use Python 3.13 and Poetry. On macOS, `brew bundle` installs the native prerequisites.
-
-```sh
-poetry sync
-poetry run kinship --root . inventory
-poetry run kinship --root . render --check
-```
+- [Research in progress](#research-in-progress)
+- [Contribute](#contribute)
+- [Sources and methods](#sources-and-methods)
 
 ## Family tree
 
 [![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
 
-The ancestry view follows the recorded ancestral line with approved name-only current anchors. [The complete network, including current relatives](studies/kinship-network/kinship-network.svg), uses the same top-down hierarchy. Spouses sit side by side with adjoining junctions. [The complete Mermaid family tree](studies/family-tree/README.md) links every person to sources, and the [ancestor directory](studies/family-tree/directory.md) provides clickable hierarchical navigation. [One household chart](studies/households/README.md) and [one relationship chart](studies/current-relatives/README.md) retain the complete active inventory. The [complete GraphML](studies/kinship-network/kinship-network.graphml) retains individual identities, household junctions, spouse links and provisional relationships.
+The archive follows **269 people**. This ancestry view shows 55 people, including name-only current anchors, from the present toward earlier generations. Spouses sit together; branches can use extra rows to keep their paths separate. Dashed links preserve uncertainty.[^tree]
+
+[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | [Open the complete network](studies/kinship-network/kinship-network.svg)
+
+The [merged life history](studies/event-history/README.md) brings together **734 source observations**. A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]
 
 ## Life and work
 
 [![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
 
-The [work and service study](studies/work-and-service/README.md) records civilian work for 29 people and affirmative military-service evidence for 10. Its pie counts each supported person-category pair once, allowing several careers per person. It lists every retained service observation, including candidates, and keeps missing work histories visible.
+Retained records describe civilian work for **29 people** and affirmative military service for **10 people**. The chart allows several careers in one life, counting each person once per category.[^work]
 
-| Relative | Work and contributions supported by retained evidence |
+| Relative | Work and contributions |
 | --- | --- |
-| Roger L. Misso | Eastman Kodak employee, Marine Corps service in 1959-1963, parish usher and former Knights of Columbus Grand Knight. |
-| Janet Doyle Wooldridge and Bonnie Fackler Stremich | Janet was a nurse's aide at Orleans County Nursing Home; Bonnie worked as a certified nursing assistant for 46 years. |
-| James L. Fackler | Orleans County dispatcher and farmer. |
-| John Philip Fackler Sr., John Philip Fackler Jr. and Leonard Fackler | Cigar-making and agricultural occupations; company ownership and the identities behind some business listings remain unresolved. |
-| Clark Allis and Thomas Wells Allis | Clark's fruit-growing and association work; Thomas's pioneer-farming memoir and reported service as a justice of the peace. |
-| George N., Daniel Ganson and Wesley Alpheus Aber | Civil War service in official publications; their proposed relationship to Jeanette Aber remains unproved. |
-| Wesley Fillmore Barry | Farmer and later mechanic; official Civil War records identify the 8th New York Artillery and later 10th Infantry. Conflicting record details are preserved. |
-| Walter M. Lewis | Farmer; private in the 1st New York Artillery, Battery K then H, September 1864 to May 1865. |
-| Earl James Doyle | U.S. Army PFC in World War II, recorded in a VA-derived burial listing. Guarding German POWs near New York City remains family-reported. |
-| John Francis Panek | Two years in the Army, thirty years at Kodak, and development of Panek Farms, reported in his obituary. |
-| Otto Misso and Joseph Piazza Sr. | Otto's obituary reports World War II service and Harrison Radiator employment. Joseph's spouse's obituary identifies him as a veteran; branch and unit remain unknown. |
-| Abijah Lewis, Arthur and Ivan Barry, John M. Doyle, David G. Pratt | Carpentry in retained census and obituary evidence. |
+| Roger L. Misso | Kodak employee, parish usher and former Knights of Columbus Grand Knight.[^roger] |
+| Janet Doyle Wooldridge and Bonnie Fackler Stremich | Janet was a nurse's aide at Orleans County Nursing Home; Bonnie worked as a certified nursing assistant for 46 years.[^care] |
+| James L. Fackler | Orleans County dispatcher and farmer.[^dispatch] |
+| John Philip Fackler Sr., John Philip Fackler Jr. and Leonard Fackler | Cigar-making and agricultural work. The J. & L. Fackler listing remains an ownership question.[^fackler] |
+| Clark Allis and Thomas Wells Allis | Clark's fruit-growing and association work; Thomas's farming memoir and reported service as a justice of the peace.[^allis] |
+| John Francis Panek | Thirty years at Kodak and development of Panek Farms.[^panek] |
+| Abijah Lewis, Arthur and Ivan Barry, John M. Doyle and David G. Pratt | Carpentry in census and obituary evidence.[^work] |
 
-The [work, contributions and service review](pkg/kinship-data/src/kinship_data/research/work-and-service.md) provides sources, additional people and open employment, company, property and military questions. An occupation does not establish business ownership, and a draft record alone would not establish service.
+### Military service
 
-The [military review of all 54 ancestor identities](pkg/kinship-data/src/kinship_data/research/military-review.md) distinguishes affirmative evidence, provisional matches, bounded searches and name-only restrictions.
+| Relative | What the records establish |
+| --- | --- |
+| Roger L. Misso | Marine Corps, 1959-1963.[^roger] |
+| George N., Daniel Ganson and Wesley Alpheus Aber | Civil War service in official publications. Their proposed connection to Jeanette Aber remains unproved.[^aber] |
+| Wesley Fillmore Barry | Company A, 8th New York Artillery, then Company K, 10th Infantry. The final register places his June 30, 1865 muster-out at Munson's Hill, Virginia; the separate July 3 discharge report remains unresolved.[^barry] |
+| Walter M. Lewis | Private, 1st New York Artillery, Battery K then H, September 1864 to May 1865.[^lewis] |
+| Earl James Doyle | Army PFC in World War II. Guarding German POWs near New York City remains family-reported.[^doyle] |
+| John Francis Panek | Two years in the Army, according to his obituary.[^panek] |
+| Otto Misso and Joseph Piazza Sr. | Otto's obituary reports World War II service; Joseph's spouse's obituary identifies him as a veteran. Their units remain unknown.[^other-service] |
 
-[Service assignments](pkg/kinship-data/src/kinship_data/research/service-assignments.md) separate individual records from unit history. [International research](pkg/kinship-data/src/kinship_data/research/international-records.md) records the actual searches and remaining origin questions. The [official repository catalog](pkg/kinship-data/src/kinship_data/research/repositories.md) routes every mapped place and lists business registries for all 50 states, Canada and the referenced European countries.
+The [service study](studies/work-and-service/README.md) retains every military observation, including unconfirmed candidates. The assignment review distinguishes an individual's documented presence from the movements of a whole unit.[^assignments]
 
-[One merged event history](studies/event-history/README.md) traces every recorded life along a single tall, annotated timeline, from the latest dated observation back to the earliest. [Open the full SVG](studies/event-history/family-event-history.svg).
+## Places and journeys
 
-[Every person's research and obituary status](pkg/kinship-data/src/kinship_data/research/README.md) links life summaries, individual profiles, sources and next records. A notice mentioning a relative is not that relative's own obituary. Searches and archive failures are retained in [bounded receipts](pkg/kinship-data/src/kinship_data/research/searches.jsonl).
+[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](studies/world-map/README.md)
 
-[One lifetime chart](studies/lifetimes/README.md) retains every active identity, including people with no dates. [Archive coverage](pkg/kinship-data/src/kinship_data/research/archives.md) distinguishes searchable holdings from unavailable pages. Research is ongoing; no all-newspaper or complete obituary coverage is claimed.
+The world map brings together **40 reviewed places**. Birthplaces, residences, property and document origins remain distinct. A line represents a sourced movement, not a journey inferred between two dates.[^places]
 
-[Travel and migration](studies/travel/README.md) connects countries and travellers with retained manifest images, census-reported migration years and explicit candidate identities. [Port coverage](pkg/kinship-data/src/kinship_data/research/immigration.md) includes U.S. and Canadian arrivals, land borders, departures and returns.
+[Travel and migration](studies/travel/README.md) preserves passenger candidates and census-reported arrival years. The arrival search covers U.S. and Canadian ports, land borders and possible returns, with its actual search limits recorded.[^travel]
 
 ## Current relatives
 
-[The descendant register](pkg/kinship-data/src/kinship_data/research/current-relatives.md) includes Emma's sisters Lindsey, Serena and Jillian Doyle; confirmed cousins; both parents' named siblings; and the wider families reached through the cited notices. [One relationship chart](studies/current-relatives/README.md) retains 269 active identities and 302 relationship or unlinked-person rows, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.
+The descendant register includes Emma's sisters Lindsey, Serena and Jillian Doyle, confirmed cousins, both parents' named siblings, and wider families identified in the cited notices. Some first-name-only relatives remain unresolved identities.[^relatives]
 
-The complete network plot and GraphML include these relationships. The historical ancestry view follows only the recorded ancestral line. Later-life spouses remain, but their separate families are not expanded without an independent blood connection; [scope decisions](pkg/kinship-data/src/kinship_data/research/scope.md) preserve the uncertainty. Missing parents, step relationships and named companions remain explicit; a shared surname or property does not supply a parent-child link.
+[The complete relationship chart](studies/current-relatives/README.md) keeps 302 relationship or unlinked-person rows. [The household hierarchy](studies/households/README.md) follows children into their later households while preserving each parent's stated role. Later spouses remain in the archive; their separate families need an independent blood connection before expansion.[^scope]
 
-## Data contracts
+## Research in progress
 
-Typed attrs records and strict cattrs conversion define every person, research profile, life record, relationship, work observation and repository route. Fifteen JSON schemas are generated from those declarations. Validation checks identity coverage, source references and relationship endpoints while keeping household layout separate from genealogical claims.
+| Branch or record | Next evidence needed |
+| --- | --- |
+| Italian origins | Original records connecting John Misso and Antina Paolini to their towns and parents. Passenger and civil-record namesakes remain separate. |
+| German and Canadian links | A locality and family bridge for the Fackler and Dayworker candidates. |
+| English ancestry | Parish and civil records for the Blissett, Collier and Talbot leads, including the Wroughton coverage gap. |
+| Business, land and service | Historical ownership filings, deed images and individual service files behind the retained indexes and summaries. |
 
-```sh
-poetry run kinship --root . contracts check
-poetry run kinship --root . contracts schema --name person-record
-poetry run kinship --root . contracts schema --name relationship
-```
+The country-by-country review and question journal retain those gaps. Official record routes include all 50 U.S. state business registries, Canada and the referenced European countries; a cataloged repository is still a route to research, not a completed search.[^open]
 
-[The contract guide](docs/contracts.md) explains relationship types, evidence status, schema generation, JSON export and the reviewed format migration. These commands read local files and need no credentials.
+[Every person's research status](pkg/kinship-data/src/kinship_data/research/README.md) | [All studies](studies/README.md) | [Source register](pkg/kinship-data/src/kinship_data/sources/README.md)
 
-## Branches and sources
+## Contribute
 
-- [Maternal tree · Misso–Paolini and Fackler–Allis](pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/README.md) · [chart PNG](studies/households/households.png) · [chart SVG](studies/households/households.svg)
-- [Paternal tree · Doyle](pkg/kinship-data/src/kinship_data/trees/paternal-doyle/README.md) · [chart PNG](studies/households/households.png) · [chart SVG](studies/households/households.svg)
-
-[All studies](studies/README.md) · [World map](studies/world-map/README.md) · [Country birthplace study](studies/country-density/README.md) · [NetworkX kinship graph](studies/kinship-network/README.md) · [Press and land records](studies/press-and-land/README.md)
-
-[Source register](pkg/kinship-data/src/kinship_data/sources/README.md) | [Portraits](pkg/kinship-data/src/kinship_data/sources/photos.md) | [Historical addresses](pkg/kinship-data/src/kinship_data/sources/historical-addresses.csv) | [Evidence and research skill](SKILL.md) | [Directory index](docs/tree-index.md)
-
-## Maintain the archive
-
-The `kinship` package separates domain records, storage, graphs, research, analysis, presentation, validation and CLI composition. `kinship-questions` separates questionnaire models, persistence, workflow and commands. `kinship-data` owns the bundled evidence under `pkg/kinship-data/src/kinship_data/`. Generated figures stay under `studies/`. See the [package hierarchy](docs/architecture.md). Edit the data package in this checkout, then run the offline generators:
+Use Python 3.13 and Poetry. On macOS, `brew bundle` supplies native prerequisites. From this checkout:
 
 ```sh
+poetry sync
+poetry run kinship --root . inventory
 poetry run kinship-study all
 poetry run pytest
 ```
 
-[Research commands](docs/research.md) document inventory, query planning, bounded free searches, receipt recording and reviewed event updates. [The project skill](SKILL.md) preserves open questions, conflicting records and the recursive research workflow.
+The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. Python architecture, schema contracts and validation evidence live in the documentation.[^methods]
 
-Add stable IDs and cited relationships to `family.json`, events to `timelines.json`, and per-person obituary assessments to `research/people.json`. Regenerate navigation and charts. The folder tree groups households; the graph and research records keep people separate.
+## Sources and methods
 
-Historical addresses belong to dated records. Current contact information and private living-person details are excluded. Original newspaper pages and memorial images are linked when redistribution rights are unclear.
+Source notes below link the retained evidence and its limitations. An occupation does not establish ownership, a draft card does not establish service, and mention in a relative's obituary is not a person's own obituary. Current contact details and sensitive living-person history remain outside this archive.
+
+[^tree]: [Relationship statements](studies/kinship-network/statements.md), [coverage](studies/kinship-network/coverage.json) and [layout method](docs/studies.md#family-views).
+[^history]: [Event-history provenance](studies/event-history/receipt.json) and [lifetime coverage](studies/lifetimes/coverage.json).
+[^work]: [Every work and service observation](studies/work-and-service/README.md), [source register](pkg/kinship-data/src/kinship_data/research/work.json) and [research review](pkg/kinship-data/src/kinship_data/research/work-and-service.md).
+[^roger]: Roger's obituary, [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso).
+[^care]: Janet's and Bonnie's obituaries, [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge), [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich).
+[^dispatch]: James's obituary, [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler).
+[^fackler]: Census and business evidence, [S47](https://orleans.nygenweb.net/census/al1892f.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S34](https://upload.wikimedia.org/wikipedia/commons/3/3f/United_States_directory_of_cigar_manufacturers%2C_leaf_tobacco_importers%2C_packers_and_dealers_%28IA_unitedstatesdire00krou%29.pdf#page=83), [S54](https://www.libraryweb.org/businessdir/images/1875/1875_Rochester_city_and_Monroe_County_business_directory.pdf#page=76); [identity and ownership assessment](pkg/kinship-data/src/kinship_data/research/fackler-evidence.md).
+[^allis]: Thomas's memoir and Clark's reported work, [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up), [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5), [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/).
+[^panek]: John's obituary, [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+[^aber]: Official military publications, [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3).
+[^barry]: Official service entries, [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21), [S115](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11); [retained roster page](pkg/kinship-data/src/kinship_data/sources/ny-tenth-infantry-barry.png).
+[^lewis]: Individual service evidence, [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249).
+[^doyle]: VA-derived burial listing and separately recorded family recollection, [S07](https://interment.net/data/us/ny/orleans/mount-albion/index.htm), [S93](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/work-and-service.md#earl-doyles-record-and-family-recollection).
+[^other-service]: Otto's obituary and Anna Piazza's obituary, [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419).
+[^assignments]: [Individual assignments and unit context](pkg/kinship-data/src/kinship_data/research/service-assignments.md), with unresolved dates and postings.
+[^places]: [Geographic observations](pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [coordinate provenance](pkg/kinship-data/src/kinship_data/research/geography/coordinate-rows.json).
+[^travel]: [Crossing evidence](pkg/kinship-data/src/kinship_data/research/travel.json) and [port coverage](pkg/kinship-data/src/kinship_data/research/immigration.md).
+[^relatives]: [Descendant register and supporting notices](pkg/kinship-data/src/kinship_data/research/current-relatives.md).
+[^scope]: [Scope decisions](pkg/kinship-data/src/kinship_data/research/scope.md).
+[^open]: [International findings](pkg/kinship-data/src/kinship_data/research/international-records.md), [official repository catalog](pkg/kinship-data/src/kinship_data/research/repositories.md) and [questionnaire](docs/questions.md).
+[^methods]: [Architecture](docs/architecture.md), [data contracts](docs/contracts.md), [reviewed checks](docs/review.md) and [agent entrypoint](SKILL.md).

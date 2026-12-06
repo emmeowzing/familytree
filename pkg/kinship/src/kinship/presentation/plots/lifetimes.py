@@ -184,11 +184,11 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     readme = [
         "# Family lifetimes by calendar year",
         "",
-        f"[Large PNG](family-lifetimes.png) | [Zoomable SVG](family-lifetimes.svg) | [Dates and source IDs]({links}/studies/lifetimes/lifespans.json) | [Source register]({links}/sources/README.md)",
+        "[Open the full lifetime chart](family-lifetimes.svg) | [Download PNG](family-lifetimes.png)",
         "",
         "Which recorded lives and dated observations overlap in time?",
         "",
-        f"All {len(people)} independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.",
+        f"All {len(people)} people appear once, including identities without supported dates. Follow their lives left to right on a shared calendar, with separate groups for maternal, paternal, subject and unlinked records. An unlinked candidate remains a candidate.[^dates]",
         "",
         "- **Filled box:** birth to death where both years are supported. Hatching flags an approximate endpoint.",
         "- **Hatched end cap:** the inclusive range of supported years for that endpoint. Conflicting records are not silently reconciled.",
@@ -199,15 +199,11 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "Census-derived years are estimates. No box extends to the present by default, and being named as having predeceased someone does not establish a death year. Family-approved names do not authorize unpublished birth dates.",
         "",
-        "Regenerate from the data package: `poetry run kinship-study lifetimes`.",
-        "",
         f"Coverage: **{counts.get('both-endpoints', 0)} with both endpoints**, **{counts.get('partial', 0)} partial**, "
         f"**{counts.get('undated', 0)} undated** and **{counts.get('scope-limited', 0)} name-only**. "
         "Both endpoints can still be approximate, conflicting, or attached to a provisional family link.",
         "",
-        "Inspect or record reviewed dates with `poetry run kinship --root . lifetimes audit --gaps` and "
-        "`lifetimes record`; see [the research workflow](../../docs/research.md#lifetime-coverage). "
-        "[The coverage manifest](coverage.json) retains every person ID, source, qualification and next record.",
+        "The coverage record keeps every person's sources, qualifications and next record to pursue.[^coverage]",
         "",
         "## Every person's retained dates",
         "",
@@ -220,7 +216,18 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         death = endpoints[-1] if row.death else "Unknown"
         note = f"{', '.join(row.sources)}. {row.note}".strip(". ").replace("|", "\\|").replace("\n", " ")
         readme.append(f"| {row.name} | {birth} | {death} | {row.status} | {note} |")
-    readme.append("")
+    readme.extend(
+        [
+            "",
+            "## Maintain these dates",
+            "",
+            "Regenerate with `poetry run kinship-study lifetimes`. The [lifetime workflow](../../docs/research.md#lifetime-coverage) explains reviewing and recording new dates.",
+            "",
+            f"[^dates]: [Retained dates and source IDs]({links}/studies/lifetimes/lifespans.json) and [source register]({links}/sources/README.md).",
+            "[^coverage]: [Complete per-person coverage and next records](coverage.json).",
+            "",
+        ]
+    )
     (OUT / "README.md").write_text("\n".join(readme))
     logging.info("Rendered one lifetime plot with %d people and %d dated lanes", len(people), sum(v is not None for v in spans.values()))
 

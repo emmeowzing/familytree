@@ -1,122 +1,122 @@
 digraph households {
 	nodesep=0.6 pack=48 packmode=array3 rankdir=BT ranksep=1.2 splines=spline
-	node [fontname="DejaVu Sans" fontsize=11 margin="0.22,0.18" shape=box]
+	node [fontname="DejaVu Sans" fontsize=14 margin="0.22,0.18" shape=box]
 	edge [arrowsize=0.55 fontname="DejaVu Sans" fontsize=9]
 	"jillian-doyle" [label="Jillian Doyle
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"lindsey-doyle" [label="Lindsey Doyle
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"serena-doyle" [label="Serena Doyle
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"j-arthur-elson" [label="J. Arthur Elson
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"john-1903" [label="John Fackler (1903 directory)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"john-p-1903" [label="John P. Fackler (1903 directory)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.467013888888889]
 	"alan-miller" [label="Alan Miller
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"alan-panek" [label="Alan Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"albert-panek-brother" [label="Albert Panek (John's brother)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"albert-panek-sr" [label="Albert Panek (John's father)
 
 Recorded child / care links
-John Francis Panek"]
+John Francis Panek" height=1.2583333333333333 width=3.123263888888889]
 	"alice-panek" [label="Alice Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"amelia-misso" [label="Amelia Ruth Misso
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"andrew-jr-fackler-grandchild" [label="Andrew Jr. (James Fackler's grandson)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=4.109375]
 	"anna-richard-grandchild" [label="Anna (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.7465277777777777]
 	anna [label="Anna Bernice Misso Piazza
 
 Recorded child / care links
 Joseph Piazza Jr.
 Sandra Messina
-Stephen Piazza"]
+Stephen Piazza" height=1.7083333333333333 width=3.0277777777777777]
 	"anna-panek-sister" [label="Anna Panek (John's sister)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"anna-polak" [label="Anna Polak
 
 Recorded child / care links
-John Francis Panek"]
+John Francis Panek" height=1.2583333333333333 width=3.0086805555555554]
 	"augusta-lindke" [label="Augusta Lindke
 
 Recorded child / care links
-Mary A. Cook *"]
+Mary A. Cook *" height=1.2583333333333333 width=3.0086805555555554]
 	"barbara-shuler" [label="Barbara Ann Shuler
 
 Recorded child / care links
 James Panek
 Peter Panek
-Todd Panek"]
+Todd Panek" height=1.7083333333333333 width=3.0086805555555554]
 	"bernard-allen" [label="Bernard (Allen family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"bethany-bentivegna" [label="Bethany Bentivegna
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"beverly-fackler" [label="Beverly (Fackler family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	bonnie [label="Bonnie Fackler Stremich
 
 Recorded child / care links
 Jason Stremich
 Jennifer Ratajczak
-Scott Stremich"]
+Scott Stremich" height=1.7083333333333333 width=3.0086805555555554]
 	"bradley-klotzbach" [label="Bradley Klotzbach
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"carla-miller" [label="Carla (Miller family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"carson-gardner" [label="Carson James Gardner
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"cathleen-mastrodicasa" [label="Cathleen Mastrodicasa
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"charles-dayworker" [label="Charles Dayworker
 
 Recorded child / care links
 Elizabeth Dayworker *
   (reported father)
-Elizabeth Dayworker *"]
+Elizabeth Dayworker *" height=1.7083333333333333 width=3.0086805555555554]
 	"dayworker-household" [label="Charles Dayworker
 Hannah Fisher
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"charlie-bonnie-grandchild" [label="Charlie (Bonnie's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"christine-miller" [label="Christine (Miller family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"christopher-panek" [label="Christopher Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"christy-misso" [label="Christy (Misso family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"clement-allis-household" [label="Clement Coy Allis
 Ida Pearl Mead
 
@@ -129,109 +129,109 @@ Gordon Allis
 Irvin Allis
 Morris Allis
 Pearl Allis
-Viola Allis"]
+Viola Allis" height=3.2833333333333328 width=3.0086805555555554]
 	"collin-fackler-grandchild" [label="Collin (James Fackler's grandson)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.671875]
 	"colson-richard-grandchild" [label="Colson (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.8993055555555554]
 	"cora-bonnie-grandchild" [label="Cora (Bonnie's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"cory-will" [label="Cory Will
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"diane-fackler" [label="Diane (Fackler family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"dorothy-allen" [label="Dorothy Allen
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"dudley-panek" [label="Dudley Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"edward-fackler-later" [label="Edward Fackler
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"elijah-allis" [label="Elijah Allis
 
 Recorded child / care links
 Thomas W. Allis *
-  (possible parent of Thomas)"]
+  (possible parent of Thomas)" height=1.4833333333333334 width=3.3072916666666665]
 	"elizabeth-jayne-klotzbach" [label="Elizabeth Jayne Klotzbach
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"elizabeth-older" [label="Elizabeth Spies
 
 Recorded child / care links
 John Philip Fackler Jr. *
   (reported mother)
 Leonard Fackler *
-  (reported mother)"]
+  (reported mother)" height=1.9333333333333331 width=3.0086805555555554]
 	"ellie-panek" [label="Ellie Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"emma-bonnie-grandchild" [label="Emma (Bonnie's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"erica-gardner" [label="Erica Gardner
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"ethan-stremich" [label="Ethan Stremich
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"eulalie-panek" [label="Eulalie Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"florence-rodon" [label="Florence Rodon
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"frank-panek" [label="Frank Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"gary-will" [label="Gary Will
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"gina-yaskivich" [label="Gina Yaskivich
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"grace-richard-grandchild" [label="Grace (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.8211805555555554]
 	"grady-panek" [label="Grady Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"guinevere-panek" [label="Guinevere (Panek family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"hannah-richard-grandchild" [label="Hannah (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=4.001736111111111]
 	"hannah-fisher" [label="Hannah Fisher
 
 Recorded child / care links
 Elizabeth Dayworker *
   (reported mother)
-Elizabeth Dayworker *"]
+Elizabeth Dayworker *" height=1.7083333333333333 width=3.0086805555555554]
 	"henry-bonnie-grandchild" [label="Henry (Bonnie's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jack-coffey" [label="Jack (Coffey family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jack-maines" [label="Jack (Maines family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jackson-bonnie-grandchild" [label="Jackson (Bonnie's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jackson-lathrop" [label="Jackson Lathrop
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jaiden-richard-grandchild" [label="Jaiden (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.845486111111111]
 	"james-allis-household" [label="James C. Allis
 Sarah E. Wheeler
 
@@ -240,28 +240,28 @@ Clark Allis
 E. J. Allis
 Oliver J. Allis
 Ruth Allis
-Seth A. Allis"]
+Seth A. Allis" height=2.3833333333333333 width=3.0086805555555554]
 	"james-f" [label="James L. Fackler
 
 Recorded child / care links
 Andrew Fackler
-Tim Fackler"]
+Tim Fackler" height=1.4833333333333334 width=3.0086805555555554]
 	"jason-lathrop" [label="Jason (Lathrop family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jeff-rybicki" [label="Jeff (Rybicki family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jennifer-rose" [label="Jennifer Rose
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"jesse-miller" [label="Jesse Miller
 
 Recorded child / care links
-Richard S. Miller"]
+Richard S. Miller" height=1.2583333333333333 width=3.0086805555555554]
 	"jessica-panek" [label="Jessica (Panek family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"fackler-allis" [label="John Edward Fackler
 Pearl Allis
 
@@ -270,13 +270,13 @@ Bonnie Fackler Stremich
 James L. Fackler
 Marguerite Fackler Churchill
 Mariea Fackler Draper
-Phyllis Fackler Misso"]
+Phyllis Fackler Misso" height=2.3833333333333333 width=3.1770833333333335]
 	"john-francis-panek" [label="John Francis Panek
 
 Recorded child / care links
 James Panek
 Peter Panek
-Todd Panek"]
+Todd Panek" height=1.7083333333333333 width=3.0086805555555554]
 	"misso-paolini" [label="John Misso
 Antina Paolini
 
@@ -289,14 +289,14 @@ Mildred Misso Princiavelli
 Nelson C. Misso
 Norman Misso
 Otto Misso
-Roger L. Misso"]
+Roger L. Misso" height=3.2833333333333328 width=3.0277777777777777]
 	"fackler-jr-household" [label="John Philip Fackler Jr.
 Mary A. Cook
 
 Recorded child / care links
 Dorothy Elizabeth Fackler *
 Helen M. Fackler *
-Ruth W. Fackler *"]
+Ruth W. Fackler *" height=1.9333333333333331 width=3.092013888888889]
 	"jonathan-jr" [label="John Philip Fackler Jr.
 
 Recorded child / care links
@@ -304,7 +304,7 @@ Dorothy Elizabeth Fackler *
   (reported father)
 John Edward Fackler *
   (reported parent)
-John Edward Fackler *"]
+John Edward Fackler *" height=2.158333333333333 width=3.092013888888889]
 	"fackler-sr-household" [label="John Philip Fackler Sr.
 Elizabeth Spies
 
@@ -312,86 +312,86 @@ Recorded child / care links
 John Philip Fackler Jr. *
 Leonard Fackler *
 Lizzie Fackler *
-Robert P. Fackler *"]
+Robert P. Fackler *" height=2.158333333333333 width=3.0086805555555554]
 	"jonathan-sr" [label="John Philip Fackler Sr.
 
 Recorded child / care links
 John Philip Fackler Jr. *
   (reported father)
 Leonard Fackler *
-  (reported father)"]
+  (reported father)" height=1.9333333333333331 width=3.0086805555555554]
 	"joseph-anna-grandchild" [label="Joseph (Anna's grandson)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"joseph-piazza-sr" [label="Joseph Piazza
 
 Recorded child / care links
 Joseph Piazza Jr.
 Sandra Messina
-Stephen Piazza"]
+Stephen Piazza" height=1.7083333333333333 width=3.0086805555555554]
 	"josephine-panek" [label="Josephine Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"josh-misso" [label="Josh Misso
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"judy-maines" [label="Judy Maines
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"julia-gabriel" [label="Julia Gabriel
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"juliana-anna-greatgrandchild" [label="Juliana (Anna's great-grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.6493055555555554]
 	"karalyn-klotzbach" [label="Karalyn Klotzbach
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"kathryn-klotzbach" [label="Kathryn Klotzbach
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"kerry-panek" [label="Kerry (Panek family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"kevin-miller" [label="Kevin Miller
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"kim-panek" [label="Kim (Panek family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"kristin-will" [label="Kristin Will
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"lena-richard-grandchild" [label="Lena (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.7135416666666665]
 	"leonard-household" [label="Leonard Fackler
 Elizabeth Dayworker
 
 Recorded child / care links
 Carl Fackler *
 Helen Fackler *
-Herbert L. Fackler *"]
+Herbert L. Fackler *" height=1.9333333333333331 width=3.0086805555555554]
 	"lorijean-panek" [label="Lorijean (Panek family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"lydia-richard-grandchild" [label="Lydia (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.75]
 	"lydia-warren" [label="Lydia Warren
 
 Recorded child / care links
 Thomas W. Allis *
-  (possible parent of Thomas)"]
+  (possible parent of Thomas)" height=1.4833333333333334 width=3.3072916666666665]
 	"madelyn-richard-grandchild" [label="Madelyn (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=4.071180555555555]
 	"marilyn-fackler" [label="Marilyn (Fackler family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"marina-anna-grandchild" [label="Marina (Anna's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"mary-cook" [label="Mary A. Cook
 
 Recorded child / care links
@@ -399,59 +399,59 @@ Dorothy Elizabeth Fackler *
   (reported mother)
 John Edward Fackler *
   (reported parent)
-John Edward Fackler *"]
+John Edward Fackler *" height=2.158333333333333 width=3.092013888888889]
 	"mary-sumeriski" [label="Mary Sumeriski
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"matt-gardner" [label="Matt (Gardner family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"matthew-panek" [label="Matthew Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"megan-miller" [label="Megan (Miller family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"michele-panek" [label="Michele (Panek family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"mildred-robertson" [label="Mildred Robertson
 
 Recorded child / care links
-Richard S. Miller"]
+Richard S. Miller" height=1.2583333333333333 width=3.0086805555555554]
 	"nellie-panek" [label="Nellie Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"oliver-allis-household" [label="Oliver J. Allis
 Hettie E. Coy
 
 Recorded child / care links
 Clement Coy Allis
 Herbert Coy Allis
-May Coy Allis"]
+May Coy Allis" height=1.9333333333333331 width=3.0086805555555554]
 	"maternal-link" [label="Patricia Ann Doyle
 
 Recorded child / care links
-Emma Doyle *"]
+Emma Doyle *" height=1.2583333333333333 width=3.0086805555555554]
 	"philip-panek" [label="Philip Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"grandmother-link" [label="Phyllis Fackler Misso
 
 Recorded child / care links
-Patricia Ann Doyle *"]
+Patricia Ann Doyle *" height=1.2583333333333333 width=3.0086805555555554]
 	"preston-richard-grandchild" [label="Preston (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.9774305555555554]
 	"preston-panek" [label="Preston Alan Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"raymond-ratajczak" [label="Raymond (Ratajczak family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"richard-rodon" [label="Richard (Rodon family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"richard-miller" [label="Richard S. Miller
 
 Recorded child / care links
@@ -459,181 +459,181 @@ Kaitlyn Panek
 Paula Miller
 Rebecca Grillo
 Scott Miller
-Steven Miller"]
+Steven Miller" height=2.158333333333333 width=3.0086805555555554]
 	"roger-fackler" [label="Roger Fackler
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	roger [label="Roger L. Misso
 
 Recorded child / care links
 Colleen Lathrop
 Patricia Ann Doyle *
 Roger Misso II
-Sharon Miller"]
+Sharon Miller" height=1.9333333333333331 width=3.0086805555555554]
 	"roger-misso-ii" [label="Roger Misso II
 
 Recorded child / care links
-Roger Misso III *"]
+Roger Misso III *" height=1.2583333333333333 width=3.0086805555555554]
 	"ryan-klotzbach" [label="Ryan (Klotzbach family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"sabrina-goodyear" [label="Sabrina Goodyear
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"sadie-richard-grandchild" [label="Sadie (Richard Miller's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.7881944444444446]
 	"sandra-misso" [label="Sandra (Misso family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"sean-maher" [label="Sean Maher
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"sharon-miller" [label="Sharon Miller
 
 Recorded child / care links
 Kaitlyn Panek *
   (possible parent-child)
 Scott Miller *
-  (possible parent-child)"]
+  (possible parent-child)" height=1.9333333333333331 width=3.0086805555555554]
 	"shaun-panek" [label="Shaun Panek
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"sophia-anna-greatgrandchild" [label="Sophia (Anna's great-grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.65625]
 	"spence-stremich" [label="Spence (Stremich family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"stephen-anna-grandchild" [label="Stephen (Anna's grandson)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"susan-coffey" [label="Susan Coffey
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"susie-miller" [label="Susie (Miller family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"thomas-allis-household" [label="Thomas W. Allis
 Elizabeth Allis
 
 Recorded child / care links
-James C. Allis"]
+James C. Allis" height=1.4833333333333334 width=3.0086805555555554]
 	"valerie-anna-grandchild" [label="Valerie (Anna's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"william-cook" [label="William Cook
 
 Recorded child / care links
-Mary A. Cook *"]
+Mary A. Cook *" height=1.2583333333333333 width=3.0086805555555554]
 	"william-cook-household" [label="William Cook
 Augusta Lindke
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"abijah-lewis" [label="Abijah M. Lewis
 
 Recorded child / care links
-Pauline Lillian Lewis *"]
+Pauline Lillian Lewis *" height=1.2583333333333333 width=3.0086805555555554]
 	"lewis-blissett" [label="Abijah M. Lewis
 Harriet Emma Blissett
 
 Recorded child / care links
 Laverne A. Lewis *
-Marjorie Lewis *"]
+Marjorie Lewis *" height=1.7083333333333333 width=3.0086805555555554]
 	"amanda-cooper" [label="Amanda (Cooper family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"ann-hile" [label="Ann Elizabeth Hile
 
 Recorded child / care links
-Abijah M. Lewis *"]
+Abijah M. Lewis *" height=1.2583333333333333 width=3.0086805555555554]
 	"ben-cooper" [label="Ben Cooper
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"bethany-ricci" [label="Bethany Ricci
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"brandon-ricci" [label="Brandon (Ricci family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"breianna-fatta" [label="Breianna Fatta
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"catherine-lewis" [label="Catherine Lewis
 
 Recorded child / care links
-Walter M. Lewis *"]
+Walter M. Lewis *" height=1.2583333333333333 width=3.0086805555555554]
 	"blissett-talbot" [label="Charles C. Blissett *
 Elisabeth Hannah Talbot *
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"charles-blissett" [label="Charles C. Blissett *
 
 Recorded child / care links
-Harriet Emma Blissett *"]
+Harriet Emma Blissett *" height=1.2583333333333333 width=3.0086805555555554]
 	"courtney-kleinbach" [label="Courtney Kleinbach
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"david-g-pratt" [label="David G. Pratt
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"derek-kleinbach" [label="Derek (Kleinbach family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"earl-james-doyle" [label="Earl James Doyle
 
 Recorded child / care links
-James Earl Doyle *"]
+James Earl Doyle *" height=1.2583333333333333 width=3.0086805555555554]
 	"hannah-talbot" [label="Elisabeth Hannah Talbot *
 
 Recorded child / care links
-Harriet Emma Blissett *"]
+Harriet Emma Blissett *" height=1.2583333333333333 width=3.0086805555555554]
 	"emily-cooper" [label="Emily (Cooper family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"blissett-tilling" [label="Francis Blissett *
 Hannah Anne Tilling *
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"francis-blissett" [label="Francis Blissett *
 
 Recorded child / care links
 Charles C. Blissett * *
-Frederick Francis Blissett *"]
+Frederick Francis Blissett *" height=1.4833333333333334 width=3.0260416666666665]
 	"hannah-collier-mother" [label="Hannah (Sarah Collier's mother)
 
 Recorded child / care links
-Sarah Collier Blissett *"]
+Sarah Collier Blissett *" height=1.2583333333333333 width=3.5868055555555554]
 	"hannah-tilling" [label="Hannah Anne Tilling *
 
 Recorded child / care links
 Charles C. Blissett * *
-Frederick Francis Blissett *"]
+Frederick Francis Blissett *" height=1.4833333333333334 width=3.0260416666666665]
 	"harriet-blissett" [label="Harriet Emma Blissett
 
 Recorded child / care links
-Pauline Lillian Lewis *"]
+Pauline Lillian Lewis *" height=1.2583333333333333 width=3.0086805555555554]
 	"hezekiah-bullock" [label="Hezekiah Bullock
 
 Recorded child / care links
-Martha Bullock *"]
+Martha Bullock *" height=1.2583333333333333 width=3.0086805555555554]
 	"ishiah-lewis" [label="Ishiah Lewis
 
 Recorded child / care links
-Walter M. Lewis *"]
+Walter M. Lewis *" height=1.2583333333333333 width=3.0086805555555554]
 	"lewis-earlier" [label="Ishiah Lewis
 Catherine Lewis
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"barry-lewis" [label="Ivan Hugh Barry
 Pauline Lillian Lewis
 
 Recorded child / care links
-Janet Barry Doyle Wooldridge"]
+Janet Barry Doyle Wooldridge" height=1.4833333333333334 width=3.3090277777777777]
 	"arthur-barry" [label="James Arthur Barry
 
 Recorded child / care links
-Ivan Hugh Barry *"]
+Ivan Hugh Barry *" height=1.2583333333333333 width=3.0086805555555554]
 	"barry-plummer" [label="James Arthur Barry
 Lillian F. Plummer
 
@@ -643,42 +643,42 @@ David Laverne Barry *
 Floyd W. Barry *
 Jeanette S. Barry *
 Lola Barry *
-Margie Barry *"]
+Margie Barry *" height=2.608333333333333 width=3.0086805555555554]
 	"barry-bullock" [label="James Barry
 Martha Bullock
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"james-barry-1799" [label="James Barry
 
 Recorded child / care links
-Wesley F. Barry *"]
+Wesley F. Barry *" height=1.2583333333333333 width=3.0086805555555554]
 	"doyle-start" [label="James Earl Doyle
 
 Recorded child / care links
-Emma Doyle *"]
+Emma Doyle *" height=1.2583333333333333 width=3.0086805555555554]
 	"james-talbot" [label="James Talbot *
 
 Recorded child / care links
-Elisabeth Hannah Talbot * *"]
+Elisabeth Hannah Talbot * *" height=1.2583333333333333 width=3.1215277777777777]
 	"james-wooldridge-grandchild" [label="James Wooldridge (Janet's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=4.154513888888889]
 	"james-wooldridge-sr" [label="James Wooldridge (Janet's husband)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.9618055555555554]
 	"janet-barry" [label="Janet Barry Doyle Wooldridge
 
 Recorded child / care links
 James Earl Doyle
-John Doyle"]
+John Doyle" height=1.4833333333333334 width=3.3090277777777777]
 	"jeanette-aber" [label="Jeanette Aber
 
 Recorded child / care links
-James Arthur Barry *"]
+James Arthur Barry *" height=1.2583333333333333 width=3.0086805555555554]
 	"john-collier" [label="John Collier (Sarah's father)
 
 Recorded child / care links
-Sarah Collier Blissett *"]
+Sarah Collier Blissett *" height=1.2583333333333333 width=3.1354166666666665]
 	"doyle-parents" [label="John Martin Doyle
 Frances Ellen Pratt
 
@@ -692,97 +692,97 @@ Jerry Vernon Doyle *
 John F. Doyle *
 Stanley H. Doyle
 Thomas Doyle
-William M. Doyle"]
+William M. Doyle" height=3.5083333333333324 width=3.0086805555555554]
 	"hile-tucker" [label="Joseph Raver Hile
 Marriet Tucker
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.2583333333333333 width=3.3715277777777777]
 	"joseph-hile" [label="Joseph Raver Hile
 
 Recorded child / care links
-Ann Elizabeth Hile *"]
+Ann Elizabeth Hile *" height=1.2583333333333333 width=3.0086805555555554]
 	"kathy-gabby" [label="Kathy Gabby
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"kayla-janet-grandchild" [label="Kayla (Janet's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"lillian-plummer" [label="Lillian F. Plummer
 
 Recorded child / care links
-Ivan Hugh Barry *"]
+Ivan Hugh Barry *" height=1.2583333333333333 width=3.0086805555555554]
 	"aber-household" [label="Lorenzo C. Aber
 Lydia Ann Aber
 
 Recorded child / care links
-Walter Aber *"]
+Walter Aber *" height=1.4833333333333334 width=3.0086805555555554]
 	"lorenzo-aber" [label="Lorenzo C. Aber
 
 Recorded child / care links
 Daniel Ganson Aber * *
 George N. Aber * *
 Jeanette Aber *
-Wesley Alpheus Aber * *"]
+Wesley Alpheus Aber * *" height=1.9333333333333331 width=3.0086805555555554]
 	"lydia-ann-aber" [label="Lydia Ann Aber
 
 Recorded child / care links
 Daniel Ganson Aber * *
 George N. Aber * *
 Jeanette Aber *
-Wesley Alpheus Aber * *"]
+Wesley Alpheus Aber * *" height=1.9333333333333331 width=3.0086805555555554]
 	"marriet-tucker" [label="Marriet Tucker
 
 Recorded child / care links
-Ann Elizabeth Hile *"]
+Ann Elizabeth Hile *" height=1.2583333333333333 width=3.0086805555555554]
 	"martha-bullock" [label="Martha Bullock
 
 Recorded child / care links
-Wesley F. Barry *"]
+Wesley F. Barry *" height=1.2583333333333333 width=3.0086805555555554]
 	"mary-barry" [label="Mary (Barry family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"patience-irons" [label="Patience Irons *
 
 Recorded child / care links
-Martha Bullock *"]
+Martha Bullock *" height=1.2583333333333333 width=3.0086805555555554]
 	"ronnie-barry" [label="Ronnie Barry
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"shane-janet-grandchild" [label="Shane (Janet's grandchild)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"shane-cooper" [label="Shane Cooper
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"stephanie-doyle" [label="Stephanie (Doyle family)
 
-No child or ward link recorded"]
+No child or ward link recorded" height=1.0333333333333334 width=3.3715277777777777]
 	"frances-father" [label="Unnamed English-born father
 
 Recorded child / care links
 Frances Ellen Pratt *
-  (reported father)"]
+  (reported father)" height=1.4833333333333334 width=3.310763888888889]
 	"lewis-hile" [label="Walter M. Lewis
 Ann Elizabeth Hile
 
 Recorded child / care links
 Delphia Lewis *
-Sylvester S. Lewis *"]
+Sylvester S. Lewis *" height=1.7083333333333333 width=3.0086805555555554]
 	"walter-lewis" [label="Walter M. Lewis
 
 Recorded child / care links
-Abijah M. Lewis *"]
+Abijah M. Lewis *" height=1.2583333333333333 width=3.0086805555555554]
 	"barry-aber" [label="Wesley F. Barry
 Jeanette Aber
 
 Recorded child / care links
 Edward Barry *
 Louis Lorenzo Barry *
-Melvin F. Barry *"]
+Melvin F. Barry *" height=1.9333333333333331 width=3.0086805555555554]
 	"wesley-barry" [label="Wesley F. Barry
 
 Recorded child / care links
-James Arthur Barry *"]
+James Arthur Barry *" height=1.2583333333333333 width=3.0086805555555554]
 	"albert-panek-sr" -> "john-francis-panek" [label="John Francis Panek" id="continuation-0"]
 	"anna-polak" -> "john-francis-panek" [label="John Francis Panek" id="continuation-1"]
 	"augusta-lindke" -> "fackler-jr-household" [label="Mary A. Cook" id="continuation-2"]

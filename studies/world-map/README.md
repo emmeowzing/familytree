@@ -4,11 +4,11 @@ Where do the retained records place historical relatives, and which movements ar
 
 [![World map](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](world-map.svg)
 
-40 places and 247 observations cover 95 historical identities. 15 explicit movement statements are drawn. The [coverage receipt](coverage.json) classifies every one of the 269 active identities, including unknown and restricted records.
+Follow 95 historical identities through 40 places, 247 observations and 15 explicitly recorded movements. People without a reviewed location remain visible in the coverage record.[^coverage]
 
 Markers distinguish physical presence, property associations and document origins. A book publication office, a filing office or an employer headquarters never establishes that a person visited that place. Journeys use source-supported endpoints; connecting arcs are schematic, not reconstructed itineraries. Candidate passengers remain dashed and cannot establish family origins.
 
-Coordinates represent the named locality, county, region or country. [Coordinate provenance](../../pkg/kinship-data/src/kinship_data/research/geography/coordinate-rows.json), [full data](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json), and [pinned basemap assets](../../pkg/kinship-data/src/kinship_data/research/geography/assets.json) make offline regeneration possible. Natural Earth is public domain; the Bavaria regional coordinate is from GeoNames under CC BY 4.0.
+A coordinate represents the place at the precision stated below, from a locality to a whole country.[^coordinates]
 
 ## Places
 
@@ -328,3 +328,6 @@ Coordinates represent the named locality, county, region or country. [Coordinate
 | Walter M. Lewis | 1864-09-16 | Rochester, New York | presence; enlistment | matched; original; S90, S92: Both official publications place enlistment at Rochester; the roster identifies initial Battery K and later Battery H. |
 
 Regenerate with `poetry run kinship-study geography`. The command reads pinned local assets and performs no geocoding or network requests.
+
+[^coverage]: [Per-person coverage](coverage.json) accounts for all 269 identities, including unknown and restricted records.
+[^coordinates]: [Coordinate provenance](../../pkg/kinship-data/src/kinship_data/research/geography/coordinate-rows.json), [full evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [pinned basemap assets](../../pkg/kinship-data/src/kinship_data/research/geography/assets.json). Natural Earth is public domain; the Bavaria regional coordinate is from GeoNames under CC BY 4.0.

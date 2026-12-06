@@ -13,6 +13,8 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch, PathPatch
 from matplotlib.path import Path as PlotPath
 
+from kinship.presentation.labels import NODE_FONT_SIZE
+
 __all__ = ["_export_original_style", "SHADES"]
 
 
@@ -120,7 +122,7 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
             label,
             ha="center",
             va="center",
-            fontsize=11 if record["node_type"] == "generation-group" else 14,
+            fontsize=NODE_FONT_SIZE,
             color="white" if key == "tree-proband" else "#182C44",
             weight="semibold" if key == "tree-proband" else "normal",
             linespacing=1.1,

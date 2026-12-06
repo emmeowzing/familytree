@@ -112,9 +112,8 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         f"and {len(summary.restricted_people)} have restricted research scope. "
         "Source-supported service here includes obituaries and official publications; it does not imply a complete personnel file.",
         "",
-        "The [register](../../pkg/kinship-data/src/kinship_data/research/work.json) owns these observations. "
-        "[Assignment research](../../pkg/kinship-data/src/kinship_data/research/service-assignments.md) distinguishes unit history from individual presence. "
-        "[The research review](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md) retains business and employment questions.",
+        "Each entry below preserves its source and uncertainty. Individual postings remain separate from unit history, "
+        "and a named employer does not establish ownership.[^methods]",
         "",
     ]
     for kind, title in (
@@ -124,7 +123,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     ):
         lines.extend([f"## {title}", "", "| Person | Date | Role / organization | Evidence | Limits |", "| --- | --- | --- | --- | --- |"])
         for row in sorted((row for row in records if row.kind == kind), key=lambda row: (names[row.person_id], row.date, row.id)):
-            links = ", ".join(f"[{key}]({citations[key]})" if citations[key] else key for key in row.sources)
+            links = "".join(f"[^{key}]" for key in row.sources)
             role = row.role + (f"; {row.organization}" if row.organization else "")
             lines.append(
                 f"| {names[row.person_id]} | {row.date} | {role.replace('|', '/')} | {row.status}: {links} | {row.note.replace('|', '/')} |"
@@ -133,6 +132,17 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     lines.extend(["## Research coverage", "", "Historical identities without supported civilian work:", ""])
     lines.extend(f"- [{names[key]}](../family-tree/people.md#{key})" for key in summary.unrecorded_people)
     lines.extend(["", "Regenerate with `poetry run kinship-study work`. Query with `poetry run kinship --root . work list`.", ""])
+    lines.extend(["## Sources", ""])
+    lines.extend(f"[^{key}]: [{key}]({citations[key]})" for key in sorted({key for row in records for key in row.sources}))
+    lines.extend(
+        [
+            "",
+            "[^methods]: [Work register](../../pkg/kinship-data/src/kinship_data/research/work.json), "
+            "[assignment research](../../pkg/kinship-data/src/kinship_data/research/service-assignments.md) and "
+            "[employment and business review](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).",
+            "",
+        ]
+    )
     (destination / "README.md").write_text("\n".join(lines))
     logging.info("Wrote occupation pie and %d sourced service callouts", len(summary.military_people))
     return 0
