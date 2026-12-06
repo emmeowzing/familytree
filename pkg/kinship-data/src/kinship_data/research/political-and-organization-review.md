@@ -63,11 +63,11 @@ Oakfield nurse in a Japanese hospital. The underlying article, hospital identity
 service file and employment dates remain to obtain. These occupations and
 institutions do not establish political affiliation.
 
-All 269 people retain the shared political and organization questions. Clark's
+The initial 269-person cohort retains the shared political and organization questions. Clark's
 personal questions follow each institution and the new evidence. Local profile,
 timeline and work-register review supplies leads, not a completed external search.
 
-The December 6, 2026 political pass records both questions for every person:
+The initial December 6, 2026 political pass recorded both questions for that cohort:
 209 partial findings, 54 identity or life-status blockers, 262 existing scope
 restrictions, 12 nonapplicable dispositions for six children who died before age
 three, and one answered affiliation for Clark. These are 538 question responses,
@@ -75,6 +75,14 @@ not 538 people. The 144 search and inspection receipts cover 132 historical
 identities; the six short childhood lifespans were reviewed locally. A receipt
 may contain an identity search, a source inspection or several queries, so these
 counts do not imply equal coverage or exhaustive research.
+
+The subsequent [provisional-branch review](provisional-branches.md) adds 14
+independent candidates with all 84 shared questions. Their political questions
+remain pending. Twenty-four earlier responses for historical people now use
+`partial` instead of `blocked`: an uncertain family link does not stop research
+on separate candidate identities. Prior findings and search limits are preserved;
+this status correction adds no political attribution or new external search.
+Potentially living people retain their existing restrictions.
 
 The catalog now contains 84 shared and 22 person-specific definitions. Read the
 actual per-person findings, coverage, evidence and next record from the repository:

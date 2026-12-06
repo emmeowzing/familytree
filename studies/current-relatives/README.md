@@ -4,7 +4,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 
 [Family-confirmed names and open links](../../pkg/kinship-data/src/kinship_data/research/current-relatives.md) | [All research profiles](../../pkg/kinship-data/src/kinship_data/research/README.md) | [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
 
-269 registered identities and 304 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
+283 registered identities and 326 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
 
 <!-- toc:start -->
 - [Complete relationship plot](#complete-relationship-plot)
@@ -41,7 +41,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Anna Bernice Misso Piazza | grandparent-grandchild | Valerie (Anna's grandchild) | documented; S04 |
 | Anna Polak | parent-child | John Francis Panek | documented; S88 |
 | Anna Polak | parent-child | Nellie A. Panek | documented; S129 |
-| Antina Paolini | No recorded relationship | No recorded relationship | unresolved |
+| Antina Paolina Paolini (Lettomanoppello) | possible identity; conflicting date and place | Antina Paolini | unresolved; S53, S100 |
 | Arlene Allis | No recorded relationship | No recorded relationship | unresolved |
 | Augusta Lindke | parent-child | Mary A. Cook | transcription-supported; S51, S52 |
 | Barbara Ann Shuler | parent-child | James Panek | documented; S88 |
@@ -65,6 +65,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Byron A. Barry | No recorded relationship | No recorded relationship | unresolved |
 | Carl Fackler | No recorded relationship | No recorded relationship | unresolved |
 | Catherine Lewis | parent-child | Walter M. Lewis | transcription-supported; S66 |
+| Celeste D'Amato | mother in the Italian birth act | Antina Paolina Paolini (Lettomanoppello) | documented; S53 |
 | Celeste M. Misso Rossi | No recorded relationship | No recorded relationship | unresolved |
 | Charles C. Blissett * | parent-child | Harriet Emma Blissett | unresolved; S67, S73, S74 |
 | Charles Dayworker | reported father | Elizabeth Dayworker | transcription-supported; S33 |
@@ -74,10 +75,13 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Clement Coy Allis | No recorded relationship | No recorded relationship | unresolved |
 | Colleen Lathrop | listed companion | Jason (Lathrop family) | documented; S03 |
 | Courtney Kleinbach | listed companion | Derek (Kleinbach family) | documented; S38 |
+| Daniel Bale (reported husband of Lydia) | reported father | Daniel Bale (reported son of Lydia) | unresolved; S22 |
 | David G. Pratt | possible sibling | Frances Ellen Pratt | unresolved; S68 |
 | David G. Pratt | recorded brother-in-law | John Martin Doyle | transcription-supported; S68 |
 | David Laverne Barry | No recorded relationship | No recorded relationship | unresolved |
 | Delphia Lewis | No recorded relationship | No recorded relationship | unresolved |
+| Dimmis Allis Childs | mother in county-history sketch | Elijah A. Childs | transcription-supported; S28 |
+| Dimmis Allis Childs | spouses in compiled histories | Enos Childs | transcription-supported; S22, S28 |
 | Dorothy Allen | listed companion | Bernard (Allen family) | documented; S88 |
 | E. J. Allis | No recorded relationship | No recorded relationship | unresolved |
 | Earl James Doyle | spouse | Janet Barry Doyle Wooldridge | documented; S38 |
@@ -85,7 +89,11 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Edward A. Doyle | No recorded relationship | No recorded relationship | unresolved |
 | Edward Barry | No recorded relationship | No recorded relationship | unresolved |
 | Edward Fackler | listed companion | Diane (Fackler family) | documented; S09, S10 |
-| Elijah Allis | possible parent of Thomas | Thomas W. Allis | unresolved;  |
+| Elijah Allis | compiled father | Dimmis Allis Childs | unresolved; S22 |
+| Elijah Allis | compiled father | Elijah Allis (born 1802) | unresolved; S22 |
+| Elijah Allis | compiled spouses | Lydia Warren | unresolved; S22 |
+| Elijah Allis | compiled father | Oliver Graves Allis | unresolved; S22 |
+| Elijah Allis | possible parent of Thomas | Thomas W. Allis | unresolved; S22, S27, S28, S134 |
 | Elisabeth Hannah Talbot * | parent-child | Harriet Emma Blissett | unresolved; S67, S73, S74 |
 | Elizabeth Allis | No recorded relationship | No recorded relationship | unresolved |
 | Elizabeth Spies | reported mother | John Philip Fackler Jr. | transcription-supported; S32 |
@@ -97,6 +105,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Emma Doyle | cousin | Roger Misso III | family-reported; S86 |
 | Emma Doyle | sibling | Serena Doyle | family-reported; S86 |
 | Emma Doyle | niece-aunt | Sharon Miller | family-reported; S86 |
+| Enos Childs | father in county-history sketch | Elijah A. Childs | transcription-supported; S28 |
 | Erica Gardner | listed companion | Matt (Gardner family) | documented; S03 |
 | Erma Allis | No recorded relationship | No recorded relationship | unresolved |
 | Florence Rodon | listed companion | Richard (Rodon family) | documented; S88 |
@@ -226,11 +235,20 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Lorenzo C. Aber | parent-child | Jeanette Aber | transcription-supported; S65 |
 | Lorenzo C. Aber | parent-child | Wesley Alpheus Aber * | unresolved; S65, S80, S82 |
 | Louis Lorenzo Barry | No recorded relationship | No recorded relationship | unresolved |
+| Lucius Allis | grandfather in county-history sketch | Dimmis Allis Childs | transcription-supported; S28 |
+| Lucius Allis | compiled father | Elijah Allis | unresolved; S22 |
+| Lucius Allis | marriage documented in printed transcription; date conflict | Mary Wells (wife of Lucius Allis) | transcription-supported; S135, S22 |
 | Lydia Ann Aber | parent-child | Daniel Ganson Aber * | unresolved; S65, S80, S82 |
 | Lydia Ann Aber | parent-child | George N. Aber * | unresolved; S65, S80, S82 |
 | Lydia Ann Aber | parent-child | Jeanette Aber | transcription-supported; S65 |
 | Lydia Ann Aber | parent-child | Wesley Alpheus Aber * | unresolved; S65, S80, S82 |
-| Lydia Warren | possible parent of Thomas | Thomas W. Allis | unresolved;  |
+| Lydia Warren | reported later marriage | Daniel Bale (reported husband of Lydia) | unresolved; S22 |
+| Lydia Warren | reported mother | Daniel Bale (reported son of Lydia) | unresolved; S22 |
+| Lydia Warren | compiled mother | Dimmis Allis Childs | unresolved; S22 |
+| Lydia Warren | compiled mother | Elijah Allis (born 1802) | unresolved; S22 |
+| Lydia Warren | compiled mother | Oliver Graves Allis | unresolved; S22 |
+| Lydia Warren | possible parent of Thomas | Thomas W. Allis | unresolved; S22, S27, S28, S134 |
+| Lynde Ellis (1815 petitioner) | No recorded relationship | No recorded relationship | unresolved |
 | Margie Barry | No recorded relationship | No recorded relationship | unresolved |
 | Marguerite Fackler Churchill | No recorded relationship | No recorded relationship | unresolved |
 | Mariea Fackler Draper | No recorded relationship | No recorded relationship | unresolved |
@@ -240,6 +258,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Mary A. Cook | reported mother | Dorothy Elizabeth Fackler | transcription-supported; S50, S52 |
 | Mary A. Cook | parent-child | John Edward Fackler | transcription-supported; S50, S52 |
 | Mary A. Cook | reported parent | John Edward Fackler | transcription-supported; S50, S52 |
+| Mary Wells (wife of Lucius Allis) | compiled mother | Elijah Allis | unresolved; S22 |
 | Matthew Panek | listed companion | Jessica (Panek family) | documented; S88 |
 | May Coy Allis | No recorded relationship | No recorded relationship | unresolved |
 | Melvin F. Barry | No recorded relationship | No recorded relationship | unresolved |
@@ -248,6 +267,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Morris Allis | No recorded relationship | No recorded relationship | unresolved |
 | Nelson C. Misso | No recorded relationship | No recorded relationship | unresolved |
 | Norman Misso | No recorded relationship | No recorded relationship | unresolved |
+| Oliver Graves Allis | spouses in compiled genealogy | Mary Ann Beach Allis | transcription-supported; S22 |
 | Oliver J. Allis | No recorded relationship | No recorded relationship | unresolved |
 | Otto Misso | No recorded relationship | No recorded relationship | unresolved |
 | Patience Irons * | parent-child | Martha Bullock | unresolved; S83 |
@@ -304,6 +324,8 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Ruth Allis | No recorded relationship | No recorded relationship | unresolved |
 | Ruth W. Fackler | No recorded relationship | No recorded relationship | unresolved |
 | Sarah E. Wheeler | No recorded relationship | No recorded relationship | unresolved |
+| Saverio Paolini | father in the Italian birth act | Antina Paolina Paolini (Lettomanoppello) | documented; S53 |
+| Saverio Paolini | spouses in the Italian birth act | Celeste D'Amato | documented; S53 |
 | Scott Miller | listed companion | Megan (Miller family) | documented; S87 |
 | Seth A. Allis | No recorded relationship | No recorded relationship | unresolved |
 | Shane Cooper | listed companion | Emily (Cooper family) | documented; S38 |
@@ -345,6 +367,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `anna` | Anna Bernice Misso Piazza |
 | `anna-panek-sister` | Anna Panek (John's sister) |
 | `anna-polak` | Anna Polak |
+| `antina-paolina-lettomanoppello` | Antina Paolina Paolini (Lettomanoppello) |
 | `antina-paolini` | Antina Paolini |
 | `arlene-allis` | Arlene Allis |
 | `augusta-lindke` | Augusta Lindke |
@@ -364,6 +387,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `carson-gardner` | Carson James Gardner |
 | `catherine-lewis` | Catherine Lewis |
 | `cathleen-mastrodicasa` | Cathleen Mastrodicasa |
+| `celeste-damato` | Celeste D'Amato |
 | `celeste` | Celeste M. Misso Rossi |
 | `charles-blissett` | Charles C. Blissett * |
 | `charles-dayworker` | Charles Dayworker |
@@ -379,12 +403,15 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `cora-bonnie-grandchild` | Cora (Bonnie's grandchild) |
 | `cory-will` | Cory Will |
 | `courtney-kleinbach` | Courtney Kleinbach |
+| `daniel-bale` | Daniel Bale (reported husband of Lydia) |
+| `daniel-bale-son` | Daniel Bale (reported son of Lydia) |
 | `daniel-ganson-aber` | Daniel Ganson Aber * |
 | `david-g-pratt` | David G. Pratt |
 | `david-laverne-barry` | David Laverne Barry |
 | `delphia-lewis` | Delphia Lewis |
 | `derek-kleinbach` | Derek (Kleinbach family) |
 | `diane-fackler` | Diane (Fackler family) |
+| `dimmis-allis-childs` | Dimmis Allis Childs |
 | `dorothy-allen` | Dorothy Allen |
 | `dorothy` | Dorothy Elizabeth Fackler |
 | `dudley-panek` | Dudley Panek |
@@ -394,7 +421,9 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `edward-doyle` | Edward A. Doyle |
 | `edward-barry-infant` | Edward Barry |
 | `edward-fackler-later` | Edward Fackler |
+| `elijah-a-childs` | Elijah A. Childs |
 | `elijah-allis` | Elijah Allis |
+| `elijah-allis-1802` | Elijah Allis (born 1802) |
 | `hannah-talbot` | Elisabeth Hannah Talbot * |
 | `elizabeth-allis` | Elizabeth Allis |
 | `elizabeth-dayworker` | Elizabeth Dayworker |
@@ -404,6 +433,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `emily-cooper` | Emily (Cooper family) |
 | `emma-bonnie-grandchild` | Emma (Bonnie's grandchild) |
 | `tree-proband` | Emma Doyle |
+| `enos-childs` | Enos Childs |
 | `erica-gardner` | Erica Gardner |
 | `erma-allis` | Erma Allis |
 | `ethan-stremich` | Ethan Stremich |
@@ -508,9 +538,11 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `lorenzo-aber` | Lorenzo C. Aber |
 | `lorijean-panek` | Lorijean (Panek family) |
 | `louis-lorenzo-barry` | Louis Lorenzo Barry |
+| `lucius-allis-1737` | Lucius Allis |
 | `lydia-richard-grandchild` | Lydia (Richard Miller's grandchild) |
 | `lydia-ann-aber` | Lydia Ann Aber |
 | `lydia-warren` | Lydia Warren |
+| `lynde-ellis-1815` | Lynde Ellis (1815 petitioner) |
 | `madelyn-richard-grandchild` | Madelyn (Richard Miller's grandchild) |
 | `margie-barry` | Margie Barry |
 | `marguerite` | Marguerite Fackler Churchill |
@@ -522,7 +554,9 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `martha-bullock` | Martha Bullock |
 | `mary-barry` | Mary (Barry family) |
 | `mary-cook` | Mary A. Cook |
+| `mary-ann-beach` | Mary Ann Beach Allis |
 | `mary-sumeriski` | Mary Sumeriski |
+| `mary-wells-allis` | Mary Wells (wife of Lucius Allis) |
 | `matt-gardner` | Matt (Gardner family) |
 | `matthew-panek` | Matthew Panek |
 | `may-allis` | May Coy Allis |
@@ -535,6 +569,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `nellie-panek` | Nellie A. Panek |
 | `nelson` | Nelson C. Misso |
 | `norman` | Norman Misso |
+| `oliver-graves-allis` | Oliver Graves Allis |
 | `oliver-allis` | Oliver J. Allis |
 | `otto` | Otto Misso |
 | `patience-irons` | Patience Irons * |
@@ -566,6 +601,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `sandra-messina` | Sandra Messina |
 | `sarah-collier` | Sarah Collier Blissett |
 | `sarah-wheeler` | Sarah E. Wheeler |
+| `saverio-paolini` | Saverio Paolini |
 | `scott-miller` | Scott Miller |
 | `scott-stremich` | Scott Stremich |
 | `sean-maher` | Sean Maher |

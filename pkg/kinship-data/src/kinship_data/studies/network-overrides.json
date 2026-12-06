@@ -246,6 +246,76 @@
       "id": "lydia-warren",
       "label": "Lydia Warren",
       "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "antina-paolina-lettomanoppello",
+      "label": "Antina Paolina Paolini (Lettomanoppello)",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "saverio-paolini",
+      "label": "Saverio Paolini",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "celeste-damato",
+      "label": "Celeste D'Amato",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "lucius-allis-1737",
+      "label": "Lucius Allis",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "mary-wells-allis",
+      "label": "Mary Wells (wife of Lucius Allis)",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "dimmis-allis-childs",
+      "label": "Dimmis Allis Childs",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "enos-childs",
+      "label": "Enos Childs",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "elijah-a-childs",
+      "label": "Elijah A. Childs",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "oliver-graves-allis",
+      "label": "Oliver Graves Allis",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "mary-ann-beach",
+      "label": "Mary Ann Beach Allis",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "elijah-allis-1802",
+      "label": "Elijah Allis (born 1802)",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "daniel-bale",
+      "label": "Daniel Bale (reported husband of Lydia)",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "daniel-bale-son",
+      "label": "Daniel Bale (reported son of Lydia)",
+      "branch": "maternal-misso-paolini"
+    },
+    {
+      "id": "lynde-ellis-1815",
+      "label": "Lynde Ellis (1815 petitioner)",
+      "branch": "maternal-misso-paolini"
     }
   ],
   "extra_edges": [
@@ -358,14 +428,28 @@
       "b": "thomas-allis",
       "kind": "parent-child",
       "status": "unresolved",
-      "label": "possible parent of Thomas"
+      "label": "possible parent of Thomas",
+      "sources": [
+        "S22",
+        "S27",
+        "S28",
+        "S134"
+      ],
+      "basis": "Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected."
     },
     {
       "a": "lydia-warren",
       "b": "thomas-allis",
       "kind": "parent-child",
       "status": "unresolved",
-      "label": "possible parent of Thomas"
+      "label": "possible parent of Thomas",
+      "sources": [
+        "S22",
+        "S27",
+        "S28",
+        "S134"
+      ],
+      "basis": "Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected."
     },
     {
       "a": "maternal-link",
@@ -2373,6 +2457,229 @@
         "S75"
       ],
       "basis": "Only Hannah's given name is supplied; maiden name and marriage are not established."
+    },
+    {
+      "a": "saverio-paolini",
+      "b": "antina-paolina-lettomanoppello",
+      "kind": "parent-child",
+      "status": "documented",
+      "sources": [
+        "S53"
+      ],
+      "label": "father in the Italian birth act"
+    },
+    {
+      "a": "celeste-damato",
+      "b": "antina-paolina-lettomanoppello",
+      "kind": "parent-child",
+      "status": "documented",
+      "sources": [
+        "S53"
+      ],
+      "label": "mother in the Italian birth act"
+    },
+    {
+      "a": "saverio-paolini",
+      "b": "celeste-damato",
+      "kind": "spouse",
+      "status": "documented",
+      "sources": [
+        "S53"
+      ],
+      "label": "spouses in the Italian birth act"
+    },
+    {
+      "a": "antina-paolina-lettomanoppello",
+      "b": "antina-paolini",
+      "kind": "possible-same-person",
+      "status": "unresolved",
+      "sources": [
+        "S53",
+        "S100"
+      ],
+      "label": "possible identity; conflicting date and place"
+    },
+    {
+      "a": "lucius-allis-1737",
+      "b": "mary-wells-allis",
+      "kind": "spouse",
+      "status": "transcription-supported",
+      "sources": [
+        "S135",
+        "S22"
+      ],
+      "label": "marriage documented in printed transcription; date conflict"
+    },
+    {
+      "a": "lucius-allis-1737",
+      "b": "elijah-allis",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled father"
+    },
+    {
+      "a": "mary-wells-allis",
+      "b": "elijah-allis",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled mother"
+    },
+    {
+      "a": "elijah-allis",
+      "b": "lydia-warren",
+      "kind": "spouse",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled spouses"
+    },
+    {
+      "a": "elijah-allis",
+      "b": "dimmis-allis-childs",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled father"
+    },
+    {
+      "a": "lydia-warren",
+      "b": "dimmis-allis-childs",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled mother"
+    },
+    {
+      "a": "dimmis-allis-childs",
+      "b": "enos-childs",
+      "kind": "spouse",
+      "status": "transcription-supported",
+      "sources": [
+        "S22",
+        "S28"
+      ],
+      "label": "spouses in compiled histories"
+    },
+    {
+      "a": "dimmis-allis-childs",
+      "b": "elijah-a-childs",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S28"
+      ],
+      "label": "mother in county-history sketch"
+    },
+    {
+      "a": "enos-childs",
+      "b": "elijah-a-childs",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S28"
+      ],
+      "label": "father in county-history sketch"
+    },
+    {
+      "a": "lucius-allis-1737",
+      "b": "dimmis-allis-childs",
+      "kind": "grandparent-grandchild",
+      "status": "transcription-supported",
+      "sources": [
+        "S28"
+      ],
+      "label": "grandfather in county-history sketch"
+    },
+    {
+      "a": "elijah-allis",
+      "b": "oliver-graves-allis",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled father"
+    },
+    {
+      "a": "lydia-warren",
+      "b": "oliver-graves-allis",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled mother"
+    },
+    {
+      "a": "oliver-graves-allis",
+      "b": "mary-ann-beach",
+      "kind": "spouse",
+      "status": "transcription-supported",
+      "sources": [
+        "S22"
+      ],
+      "label": "spouses in compiled genealogy"
+    },
+    {
+      "a": "elijah-allis",
+      "b": "elijah-allis-1802",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled father"
+    },
+    {
+      "a": "lydia-warren",
+      "b": "elijah-allis-1802",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "compiled mother"
+    },
+    {
+      "a": "lydia-warren",
+      "b": "daniel-bale",
+      "kind": "spouse",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "reported later marriage"
+    },
+    {
+      "a": "lydia-warren",
+      "b": "daniel-bale-son",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "reported mother"
+    },
+    {
+      "a": "daniel-bale",
+      "b": "daniel-bale-son",
+      "kind": "parent-child",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "label": "reported father"
     }
   ],
   "relationship_nodes": [

@@ -321,7 +321,7 @@
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Continue Popoli 1900 December birth acts, supplements and adjacent-year/variant checks; the bounded annual-index review found no secure match. Retain the separate Lettomanoppello candidate until a U.S. bridge is found.",
+      "Continue Popoli civil registers and independently research the Lettomanoppello candidate, her parents and relatives; compare later records for a U.S. identity bridge. Weak linkage does not stop either branch.",
       "Search original Popoli civil birth records around December 12, 1900 and compare parents with a U.S. marriage or naturalization record. Popoli is a cemetery-compiler lead, not an established municipality.",
       "Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md.",
       "Search Medina papers May 8-22, 1953, using maiden and married names."
@@ -1312,21 +1312,23 @@
     "person_id": "elijah-allis",
     "aliases": [],
     "places": [
-      "Orleans County, New York"
+      "Conway, Massachusetts",
+      "Gorham, Ontario County, New York"
     ],
     "search_allowed": true,
     "reason": "",
     "summary": "Provisional father of Thomas. A compiled genealogy describes a farmer who moved from Conway to Gorham and died in 1805; conflicting lineage sources prevent promotion. Lifetime review: Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father.",
     "sources": [
       "S22",
-      "S27"
+      "S27",
+      "S134"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity.",
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
-    ],
-    "breadcrumb": "Provisional father of Thomas. A compiled genealogy describes a farmer who moved from Conway to Gorham and died in 1805; conflicting lineage sources prevent promotion. Lifetime review: Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+    ]
   },
   {
     "person_id": "elizabeth-allis",
@@ -1604,16 +1606,16 @@
     "places": [
       "Orleans County, New York"
     ],
-    "search_allowed": false,
-    "reason": "Name unknown: identify through Frances's marriage or death record before searching.",
+    "search_allowed": true,
+    "reason": "",
     "summary": "Frances's 1950 census supplement reports England as her father's birthplace; his name is not established.",
     "sources": [
       "S06"
     ],
-    "obituary_status": "restricted",
+    "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
-      "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+      "Use Frances's marriage, death, church and childhood household records to identify her English-born father. Follow qualified candidate families and their collateral records before the paternal link is proved; keep the unnamed identity separate."
     ]
   },
   {
@@ -2433,9 +2435,8 @@
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
-      "Identify Hannah's English birth or marriage record before following another James Talbot."
-    ],
-    "breadcrumb": "Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an editorial note. Earlier English identity is not established. Next: Identify Hannah's English birth or marriage record before following another James Talbot."
+      "Find Hannah's English birth or marriage record while independently investigating evidence-led James Talbot candidates and their families; preserve namesake distinctions and test the proposed connection."
+    ]
   },
   {
     "person_id": "james-wooldridge-grandchild",
@@ -3532,17 +3533,19 @@
     "person_id": "lydia-warren",
     "aliases": [],
     "places": [
-      "Orleans County, New York"
+      "Gorham, Ontario County, New York"
     ],
     "search_allowed": true,
     "reason": "",
     "summary": "Provisional mother of Thomas in the compiled Allis genealogy. A reported later marriage to Daniel Bale is a research lead, not an established event.",
     "sources": [
-      "S22"
+      "S22",
+      "S134"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity.",
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ]
   },
@@ -3704,9 +3707,8 @@
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
-      "Verify the name in an original Ohio record before searching an earlier Tucker lineage."
-    ],
-    "breadcrumb": "Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is retained as transcribed; no normalized given name is assumed. Next: Verify the name in an original Ohio record before searching an earlier Tucker lineage."
+      "Verify the transcribed name in Ohio originals while independently researching evidence-led Tucker candidates and collateral families; keep competing spellings and identities separate."
+    ]
   },
   {
     "person_id": "martha-bullock",
@@ -4931,11 +4933,13 @@
     "summary": "Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown.",
     "sources": [
       "S22",
-      "S27"
+      "S27",
+      "S134"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity.",
       "Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir."
     ]
   },
@@ -5096,9 +5100,8 @@
     "next_steps": [
       "Establish the transfer date from Battery K to H through individual muster or transfer records before assigning Washington/Petersburg stations.",
       "Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement.",
-      "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
-    ],
-    "breadcrumb": "Walter M. Lewis, farmer and Civil War veteran, served as a private in the 1st New York Artillery, Battery K then H, September 16, 1864 to May 30, 1865. Official reports, obituary and cemetery disagree on birth year within 1845-1847. The official report names Isaiah and Catherine Bartley as parents; the cemetery spells his father Ishiah. Death reported January 8, 1927. Next: Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement. Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
+      "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate while independently researching Ishiah/Isaiah and Catherine, their relatives and earlier records."
+    ]
   },
   {
     "person_id": "wesley-alpheus-aber",
@@ -5286,6 +5289,284 @@
     "obituaries": [],
     "next_steps": [
       "Use Sarah's original baptism and a securely matched parents' marriage to establish Hannah's identity; do not infer her maiden name."
+    ]
+  },
+  {
+    "person_id": "antina-paolina-lettomanoppello",
+    "aliases": [],
+    "places": [
+      "Lettomanoppello, Pescara, Italy"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Italian birth-act subject, born December 29, 1900 to Saverio Paolini and Celeste D'Amato. The Medina Antina has a different reported day and municipality; the possible identity is unresolved.",
+    "sources": [
+      "S53"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect later birth-register annotations, siblings, marriage and death records in Lettomanoppello; compare independent U.S. records without waiting for a transatlantic identity decision."
+    ]
+  },
+  {
+    "person_id": "saverio-paolini",
+    "aliases": [],
+    "places": [
+      "Lettomanoppello, Pescara, Italy"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Father in Antina Paolina's Italian birth act; reported age 27 and occupation shoemaker. His own birthplace and parents are not established. The family connection to Medina remains a separate question.",
+    "sources": [
+      "S53"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Search marriage acts and allegati with Celeste D'Amato before December 1900, birth registers around 1873 with adjacent years, and their children's civil records. Follow named relatives and military or emigration records independently."
+    ]
+  },
+  {
+    "person_id": "celeste-damato",
+    "aliases": [],
+    "places": [
+      "Lettomanoppello, Pescara, Italy"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Mother in Antina Paolina's Italian birth act and wife of Saverio Paolini, living with him in 1900. No birth date, parents or migration has been established.",
+    "sources": [
+      "S53"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Search her marriage and attached birth documentation, other children's births, death and parish records. Compare named relatives and places with the Medina and Popoli leads."
+    ]
+  },
+  {
+    "person_id": "lucius-allis-1737",
+    "aliases": [],
+    "places": [
+      "Somers, Connecticut",
+      "Conway, Massachusetts",
+      "Deerfield, Massachusetts"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Compiled father of Elijah Allis and grandfather who reportedly raised Dimmis. S22 describes farming, town activity and Revolutionary service. The Deerfield transcription and later books disagree on his marriage date to Mary Wells; the family link to Thomas remains provisional.",
+    "sources": [
+      "S22",
+      "S28",
+      "S31",
+      "S135",
+      "S137"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the original Deerfield marriage record, Conway births, the 1817 will and estate papers, military rolls, town records and the provenance of Mary's donated artifacts. Follow the named children and donors for collateral evidence."
+    ]
+  },
+  {
+    "person_id": "mary-wells-allis",
+    "aliases": [],
+    "places": [
+      "Deerfield, Massachusetts",
+      "Conway, Massachusetts"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Compiled second wife of Lucius Allis and mother of Elijah. S22 names her father as Thomas Wells and reports death July 2, 1776. S135 records their marriage April 14, 1766, conflicting with S22 and S137. No birth year is adopted from the competing online trees.",
+    "sources": [
+      "S22",
+      "S135",
+      "S137"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect Deerfield birth and marriage originals, Conway death and church records, the Wells family's probate and the Memorial Hall artifact accessions and donor records."
+    ]
+  },
+  {
+    "person_id": "dimmis-allis-childs",
+    "aliases": [],
+    "places": [
+      "Gorham, Ontario County, New York",
+      "Hopewell, Ontario County, New York",
+      "Conway, Massachusetts"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S22 places Dimmis among Elijah Allis and Lydia Warren's children and reports marriage to Enos Childs. S28 says her grandfather Lucius raised her after her father's death. S134 indexes Dimmis and Enos in the same 1815 partition file as Thomas Wells Ellis and other Ellis petitioners; the original file has not been read.",
+    "sources": [
+      "S22",
+      "S28",
+      "S134"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect Ontario County Common Pleas partition file 147 (1815), bin AM03-164, box 10702; compare her marriage, children's records and Lucius's estate. Test rather than assume the proposed sibling relationship to Thomas."
+    ]
+  },
+  {
+    "person_id": "enos-childs",
+    "aliases": [],
+    "places": [
+      "Conway, Massachusetts",
+      "Seneca, Ontario County, New York",
+      "Hopewell, Ontario County, New York",
+      "Gorham, Ontario County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S28 reports Conway birth in 1789, a move to Seneca and marriage to Dimmis Allis; it names his parents as Lebbeus and Sarah Childs. S134 indexes an Enos Childs in partition file 147 with Dimmis and the Ellis group.",
+    "sources": [
+      "S22",
+      "S28",
+      "S134"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect file 147 and the Childs family's probate, land and census records. Follow Lebbeus and Sarah and the children named in the county history without assuming that the index alone proves kinship."
+    ]
+  },
+  {
+    "person_id": "elijah-a-childs",
+    "aliases": [],
+    "places": [
+      "Hopewell, Ontario County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "The county-history sketch reports birth September 24, 1816 and identifies Enos and Dimmis as his parents. The middle initial is retained as printed; the Allis genealogy lists a child Elijah Allis in their family.",
+    "sources": [
+      "S22",
+      "S28"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect his census, marriage, obituary and probate records for parents and grandparents, then compare the siblings and the 1815 Ellis/Childs partition case."
+    ]
+  },
+  {
+    "person_id": "oliver-graves-allis",
+    "aliases": [],
+    "places": [
+      "Gorham, Ontario County, New York",
+      "Hopewell, Ontario County, New York",
+      "Hartland, New York",
+      "Kendall, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S22 lists Oliver among Elijah and Lydia's children and reports birth March 15, 1800, marriage to Mary Ann Beach in 1823, and death December 23, 1848. It describes a farmer, surveyor and town officer. Oliver Ellis in the 1815 partition index is a candidate match; Bible locators are not inspected Bible contents.",
+    "sources": [
+      "S22",
+      "S134",
+      "S136"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect partition file 147 and the Oliver Allis/Mary Ann Beach Bible transcriptions at DAR GRC NY:S2:V115 p.46, NY:S2:V108 p.58 and OK:S2:V104 p.50. Follow children's records, Kendall minutes, land and probate."
+    ]
+  },
+  {
+    "person_id": "mary-ann-beach",
+    "aliases": [],
+    "places": [
+      "Kendall, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S22 reports birth October 12, 1803, marriage to Oliver Graves Allis February 10, 1823 and death September 6, 1880. The Bible index names the couple, but its underlying entries and her parentage remain uninspected.",
+    "sources": [
+      "S22",
+      "S136"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the three located DAR transcriptions and identify whether they copy the same Bible. Follow the children's records and her own probate, census and death notices for earlier family links."
+    ]
+  },
+  {
+    "person_id": "elijah-allis-1802",
+    "aliases": [],
+    "places": [
+      "Albany, New York",
+      "Gorham, Ontario County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S22 lists a younger Elijah, born February 24, 1802, among Elijah and Lydia's children and reports disappearance from Albany at about age 20. This is a compiled account, not proof of death or of identity with another record.",
+    "sources": [
+      "S22"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Search Albany directories, newspapers, deeds and probate or guardianship papers using his sibling group. Inspect the 1815 partition file; do not equate its Lynde Ellis entry with this Elijah without evidence."
+    ]
+  },
+  {
+    "person_id": "daniel-bale",
+    "aliases": [],
+    "places": [
+      "Gorham, Ontario County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S22 reports that Lydia Warren married Daniel Bale after Elijah's death and had a son Daniel. His own dates, residence and identity are not established; Gorham is a search lead from Lydia's reported family, not his proven residence.",
+    "sources": [
+      "S22"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Find the marriage, probate, guardianship and land records that distinguish this Daniel Bale. Preserve the later-life-spouse scope and follow the reported son through Lydia's proposed blood relationship."
+    ]
+  },
+  {
+    "person_id": "daniel-bale-son",
+    "aliases": [],
+    "places": [
+      "Gorham, Ontario County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "S22 reports a son Daniel from Lydia Warren's later marriage to Daniel Bale. No date or independently matched record is established. The proposed half-sibling link to the Allis children remains qualified.",
+    "sources": [
+      "S22"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Search marriage, death, census, probate and land records that name his mother and siblings; use the Allis/Childs case as a comparison rather than an assumed identity."
+    ]
+  },
+  {
+    "person_id": "lynde-ellis-1815",
+    "aliases": [],
+    "places": [
+      "Gorham, Ontario County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named exactly as Lynde Ellis in the county index for 1815 Gorham partition file 147. Age, gender, kinship and identity are unstated. This person remains separate from Lydia Ellis and the younger Elijah Allis.",
+    "sources": [
+      "S134"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect the original petition and signatures to check the indexed name, legal capacity and relationship to the other parties. Search the spelling as printed and record tested variants separately."
     ]
   }
 ]

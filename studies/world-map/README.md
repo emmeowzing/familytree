@@ -335,5 +335,5 @@ A coordinate represents the place at the precision stated below, from a locality
 
 Regenerate with `poetry run kinship-study geography`. The command reads pinned local assets and performs no geocoding or network requests.
 
-[^coverage]: [Per-person coverage](coverage.json) accounts for all 269 identities, including unknown and restricted records.
+[^coverage]: [Per-person coverage](coverage.json) accounts for all 283 identities, including unknown and restricted records.
 [^coordinates]: [Coordinate provenance](../../pkg/kinship-data/src/kinship_data/research/geography/coordinate-rows.json), [full evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [pinned basemap assets](../../pkg/kinship-data/src/kinship_data/research/geography/assets.json). Natural Earth is public domain; the Bavaria regional coordinate is from GeoNames under CC BY 4.0.

@@ -1,5 +1,5 @@
 {
-  "statement_sha256": "c81992798073e704c89ddc22b0a60d5034ccba6b1970a05354755b17e11c4a73",
+  "statement_sha256": "1f27b31191633d6cd1020913bb4705e97997dbd98af2f1729d4b2817aa6d354c",
   "selected_people": [
     "abijah-lewis",
     "alan-miller",
@@ -17,6 +17,7 @@
     "anna-panek-sister",
     "anna-polak",
     "anna-richard-grandchild",
+    "antina-paolina-lettomanoppello",
     "antina-paolini",
     "arlene-allis",
     "arthur-barry",
@@ -38,6 +39,7 @@
     "catherine-lewis",
     "cathleen-mastrodicasa",
     "celeste",
+    "celeste-damato",
     "charles-blissett",
     "charles-dayworker",
     "charlie-bonnie-grandchild",
@@ -52,12 +54,15 @@
     "cora-bonnie-grandchild",
     "cory-will",
     "courtney-kleinbach",
+    "daniel-bale",
+    "daniel-bale-son",
     "daniel-ganson-aber",
     "david-g-pratt",
     "david-laverne-barry",
     "delphia-lewis",
     "derek-kleinbach",
     "diane-fackler",
+    "dimmis-allis-childs",
     "dorothy",
     "dorothy-allen",
     "doyle-start",
@@ -68,7 +73,9 @@
     "edward-doyle",
     "edward-fackler-later",
     "ej-allis",
+    "elijah-a-childs",
     "elijah-allis",
+    "elijah-allis-1802",
     "elizabeth-allis",
     "elizabeth-dayworker",
     "elizabeth-jayne-klotzbach",
@@ -76,6 +83,7 @@
     "ellie-panek",
     "emily-cooper",
     "emma-bonnie-grandchild",
+    "enos-childs",
     "erica-gardner",
     "erma-allis",
     "ethan-stremich",
@@ -181,9 +189,11 @@
     "lorenzo-aber",
     "lorijean-panek",
     "louis-lorenzo-barry",
+    "lucius-allis-1737",
     "lydia-ann-aber",
     "lydia-richard-grandchild",
     "lydia-warren",
+    "lynde-ellis-1815",
     "madelyn-richard-grandchild",
     "margie-barry",
     "marguerite",
@@ -193,9 +203,11 @@
     "marjorie-lewis",
     "marriet-tucker",
     "martha-bullock",
+    "mary-ann-beach",
     "mary-barry",
     "mary-cook",
     "mary-sumeriski",
+    "mary-wells-allis",
     "maternal-link",
     "matt-gardner",
     "matthew-panek",
@@ -210,6 +222,7 @@
     "nelson",
     "norman",
     "oliver-allis",
+    "oliver-graves-allis",
     "otto",
     "patience-irons",
     "paula-miller",
@@ -238,6 +251,7 @@
     "sandra-misso",
     "sarah-collier",
     "sarah-wheeler",
+    "saverio-paolini",
     "scott-miller",
     "scott-stremich",
     "sean-maher",
@@ -621,10 +635,22 @@
       "person_id": ""
     },
     {
-      "relation": null,
-      "left": "Antina Paolini",
-      "right": "No recorded relationship",
-      "person_id": "antina-paolini"
+      "relation": {
+        "a": "antina-paolina-lettomanoppello",
+        "b": "antina-paolini",
+        "kind": "possible-same-person",
+        "status": "unresolved",
+        "sources": [
+          "S53",
+          "S100"
+        ],
+        "label": "possible identity; conflicting date and place",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Antina Paolina Paolini (Lettomanoppello)",
+      "right": "Antina Paolini",
+      "person_id": ""
     },
     {
       "relation": null,
@@ -989,6 +1015,23 @@
       "person_id": ""
     },
     {
+      "relation": {
+        "a": "celeste-damato",
+        "b": "antina-paolina-lettomanoppello",
+        "kind": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S53"
+        ],
+        "label": "mother in the Italian birth act",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Celeste D'Amato",
+      "right": "Antina Paolina Paolini (Lettomanoppello)",
+      "person_id": ""
+    },
+    {
       "relation": null,
       "left": "Celeste M. Misso Rossi",
       "right": "No recorded relationship",
@@ -1113,6 +1156,23 @@
     },
     {
       "relation": {
+        "a": "daniel-bale",
+        "b": "daniel-bale-son",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "reported father",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Daniel Bale (reported husband of Lydia)",
+      "right": "Daniel Bale (reported son of Lydia)",
+      "person_id": ""
+    },
+    {
+      "relation": {
         "a": "david-g-pratt",
         "b": "frances-e-doyle",
         "kind": "sibling",
@@ -1156,6 +1216,41 @@
       "left": "Delphia Lewis",
       "right": "No recorded relationship",
       "person_id": "delphia-lewis"
+    },
+    {
+      "relation": {
+        "a": "dimmis-allis-childs",
+        "b": "elijah-a-childs",
+        "kind": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S28"
+        ],
+        "label": "mother in county-history sketch",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Dimmis Allis Childs",
+      "right": "Elijah A. Childs",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "dimmis-allis-childs",
+        "b": "enos-childs",
+        "kind": "spouse",
+        "status": "transcription-supported",
+        "sources": [
+          "S22",
+          "S28"
+        ],
+        "label": "spouses in compiled histories",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Dimmis Allis Childs",
+      "right": "Enos Childs",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1236,12 +1331,85 @@
     {
       "relation": {
         "a": "elijah-allis",
+        "b": "dimmis-allis-childs",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled father",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Elijah Allis",
+      "right": "Dimmis Allis Childs",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "elijah-allis",
+        "b": "elijah-allis-1802",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled father",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Elijah Allis",
+      "right": "Elijah Allis (born 1802)",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "elijah-allis",
+        "b": "lydia-warren",
+        "kind": "spouse",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled spouses",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Elijah Allis",
+      "right": "Lydia Warren",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "elijah-allis",
+        "b": "oliver-graves-allis",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled father",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Elijah Allis",
+      "right": "Oliver Graves Allis",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "elijah-allis",
         "b": "thomas-allis",
         "kind": "parent-child",
         "status": "unresolved",
-        "sources": [],
+        "sources": [
+          "S22",
+          "S27",
+          "S28",
+          "S134"
+        ],
         "label": "possible parent of Thomas",
-        "basis": "",
+        "basis": "Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.",
         "date": ""
       },
       "left": "Elijah Allis",
@@ -1424,6 +1592,23 @@
       },
       "left": "Emma Doyle",
       "right": "Sharon Miller",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "enos-childs",
+        "b": "elijah-a-childs",
+        "kind": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S28"
+        ],
+        "label": "father in county-history sketch",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Enos Childs",
+      "right": "Elijah A. Childs",
       "person_id": ""
     },
     {
@@ -3385,6 +3570,58 @@
     },
     {
       "relation": {
+        "a": "lucius-allis-1737",
+        "b": "dimmis-allis-childs",
+        "kind": "grandparent-grandchild",
+        "status": "transcription-supported",
+        "sources": [
+          "S28"
+        ],
+        "label": "grandfather in county-history sketch",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lucius Allis",
+      "right": "Dimmis Allis Childs",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lucius-allis-1737",
+        "b": "elijah-allis",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled father",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lucius Allis",
+      "right": "Elijah Allis",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lucius-allis-1737",
+        "b": "mary-wells-allis",
+        "kind": "spouse",
+        "status": "transcription-supported",
+        "sources": [
+          "S135",
+          "S22"
+        ],
+        "label": "marriage documented in printed transcription; date conflict",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lucius Allis",
+      "right": "Mary Wells (wife of Lucius Allis)",
+      "person_id": ""
+    },
+    {
+      "relation": {
         "a": "lydia-ann-aber",
         "b": "daniel-ganson-aber",
         "kind": "parent-child",
@@ -3460,17 +3697,113 @@
     {
       "relation": {
         "a": "lydia-warren",
+        "b": "daniel-bale",
+        "kind": "spouse",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "reported later marriage",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lydia Warren",
+      "right": "Daniel Bale (reported husband of Lydia)",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lydia-warren",
+        "b": "daniel-bale-son",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "reported mother",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lydia Warren",
+      "right": "Daniel Bale (reported son of Lydia)",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lydia-warren",
+        "b": "dimmis-allis-childs",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled mother",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lydia Warren",
+      "right": "Dimmis Allis Childs",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lydia-warren",
+        "b": "elijah-allis-1802",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled mother",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lydia Warren",
+      "right": "Elijah Allis (born 1802)",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lydia-warren",
+        "b": "oliver-graves-allis",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled mother",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Lydia Warren",
+      "right": "Oliver Graves Allis",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "lydia-warren",
         "b": "thomas-allis",
         "kind": "parent-child",
         "status": "unresolved",
-        "sources": [],
+        "sources": [
+          "S22",
+          "S27",
+          "S28",
+          "S134"
+        ],
         "label": "possible parent of Thomas",
-        "basis": "",
+        "basis": "Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.",
         "date": ""
       },
       "left": "Lydia Warren",
       "right": "Thomas W. Allis",
       "person_id": ""
+    },
+    {
+      "relation": null,
+      "left": "Lynde Ellis (1815 petitioner)",
+      "right": "No recorded relationship",
+      "person_id": "lynde-ellis-1815"
     },
     {
       "relation": null,
@@ -3586,6 +3919,23 @@
     },
     {
       "relation": {
+        "a": "mary-wells-allis",
+        "b": "elijah-allis",
+        "kind": "parent-child",
+        "status": "unresolved",
+        "sources": [
+          "S22"
+        ],
+        "label": "compiled mother",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Mary Wells (wife of Lucius Allis)",
+      "right": "Elijah Allis",
+      "person_id": ""
+    },
+    {
+      "relation": {
         "a": "matthew-panek",
         "b": "jessica-panek",
         "kind": "listed-companion",
@@ -3653,6 +4003,23 @@
       "left": "Norman Misso",
       "right": "No recorded relationship",
       "person_id": "norman"
+    },
+    {
+      "relation": {
+        "a": "oliver-graves-allis",
+        "b": "mary-ann-beach",
+        "kind": "spouse",
+        "status": "transcription-supported",
+        "sources": [
+          "S22"
+        ],
+        "label": "spouses in compiled genealogy",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Oliver Graves Allis",
+      "right": "Mary Ann Beach Allis",
+      "person_id": ""
     },
     {
       "relation": null,
@@ -4533,6 +4900,40 @@
     },
     {
       "relation": {
+        "a": "saverio-paolini",
+        "b": "antina-paolina-lettomanoppello",
+        "kind": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S53"
+        ],
+        "label": "father in the Italian birth act",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Saverio Paolini",
+      "right": "Antina Paolina Paolini (Lettomanoppello)",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "saverio-paolini",
+        "b": "celeste-damato",
+        "kind": "spouse",
+        "status": "documented",
+        "sources": [
+          "S53"
+        ],
+        "label": "spouses in the Italian birth act",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Saverio Paolini",
+      "right": "Celeste D'Amato",
+      "person_id": ""
+    },
+    {
+      "relation": {
         "a": "scott-miller",
         "b": "megan-miller",
         "kind": "listed-companion",
@@ -4801,6 +5202,6 @@
   ],
   "plot": {
     "stem": "relationships",
-    "count": 304
+    "count": 326
   }
 }

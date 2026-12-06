@@ -26,6 +26,7 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Anna Bernice Misso Piazza | Juliana (Anna's great-grandchild) | great-grandparent-great-grandchild | documented | S04 | studies/network-overrides.json#extra_edges/146 |
 | Anna Polak | John Francis Panek | parent-child | documented | S88 | studies/network-overrides.json#extra_edges/217 |
 | Anna Polak | Nellie A. Panek | parent-child | documented | S129 | studies/network-overrides.json#extra_edges/219 |
+| Antina Paolina Paolini (Lettomanoppello) | Antina Paolini | possible identity; conflicting date and place | unresolved | S53,S100 | studies/network-overrides.json#extra_edges/229 |
 | Antina Paolini | Household | Membership only | documented |  | studies/network-overrides.json#couples/misso-paolini/antina-paolini |
 | James Arthur Barry | Household | Membership only | documented |  | studies/network-overrides.json#couples/barry-plummer/arthur-barry |
 | James Arthur Barry | Ivan Hugh Barry | parent-child | transcription-supported | S63,S64 | studies/network-overrides.json#extra_edges/23 |
@@ -51,6 +52,7 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Bonnie Fackler Stremich | Spence (Stremich family) | listed companion | documented | S11 | studies/network-overrides.json#extra_edges/125 |
 | Catherine Lewis | Household | Membership only | documented |  | studies/network-overrides.json#couples/lewis-earlier/catherine-lewis |
 | Catherine Lewis | Walter M. Lewis | parent-child | transcription-supported | S66 | studies/network-overrides.json#extra_edges/36 |
+| Celeste D'Amato | Antina Paolina Paolini (Lettomanoppello) | mother in the Italian birth act | documented | S53 | studies/network-overrides.json#extra_edges/227 |
 | Charles C. Blissett * | Household | Membership only | documented |  | studies/network-overrides.json#couples/blissett-talbot/charles-blissett |
 | Charles C. Blissett * | Harriet Emma Blissett | parent-child | unresolved | S67,S73,S74 | studies/network-overrides.json#extra_edges/39 |
 | Charles Dayworker | Household | Membership only | documented |  | studies/network-overrides.json#couples/dayworker-household/charles-dayworker |
@@ -60,20 +62,28 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Clement Coy Allis | Household | Membership only | documented |  | studies/network-overrides.json#couples/clement-allis-household/clement-allis |
 | Colleen Lathrop | Jason (Lathrop family) | listed companion | documented | S03 | studies/network-overrides.json#extra_edges/64 |
 | Courtney Kleinbach | Derek (Kleinbach family) | listed companion | documented | S38 | studies/network-overrides.json#extra_edges/98 |
+| Daniel Bale (reported husband of Lydia) | Daniel Bale (reported son of Lydia) | reported father | unresolved | S22 | studies/network-overrides.json#extra_edges/247 |
 | David G. Pratt | John Martin Doyle | recorded brother-in-law | transcription-supported | S68 | studies/network-overrides.json#extra_edges/45 |
 | David G. Pratt | Frances Ellen Pratt | possible sibling | unresolved | S68 | studies/network-overrides.json#extra_edges/46 |
+| Dimmis Allis Childs | Enos Childs | spouses in compiled histories | transcription-supported | S22,S28 | studies/network-overrides.json#extra_edges/236 |
+| Dimmis Allis Childs | Elijah A. Childs | mother in county-history sketch | transcription-supported | S28 | studies/network-overrides.json#extra_edges/237 |
 | Dorothy Allen | Bernard (Allen family) | listed companion | documented | S88 | studies/network-overrides.json#extra_edges/186 |
 | James Earl Doyle | Emma Doyle | parent-child | family-reported |  | studies/network-overrides.json#extra_edges/14 |
 | James Earl Doyle | John Doyle | sibling | documented | S38 | studies/network-overrides.json#extra_edges/84 |
 | Earl James Doyle | James Earl Doyle | Ancestry layout | family-reported |  | family.json#branches/paternal-doyle/people/doyle-start |
 | Earl James Doyle | Janet Barry Doyle Wooldridge | spouse | documented | S38 | studies/network-overrides.json#extra_edges/15 |
 | Edward Fackler | Diane (Fackler family) | listed companion | documented | S09,S10 | studies/network-overrides.json#extra_edges/112 |
-| Elijah Allis | Thomas W. Allis | possible parent of Thomas | unresolved |  | studies/network-overrides.json#extra_edges/11 |
+| Elijah Allis | Thomas W. Allis | possible parent of Thomas | unresolved | S22,S27,S28,S134 | studies/network-overrides.json#extra_edges/11 |
+| Elijah Allis | Lydia Warren | compiled spouses | unresolved | S22 | studies/network-overrides.json#extra_edges/233 |
+| Elijah Allis | Dimmis Allis Childs | compiled father | unresolved | S22 | studies/network-overrides.json#extra_edges/234 |
+| Elijah Allis | Oliver Graves Allis | compiled father | unresolved | S22 | studies/network-overrides.json#extra_edges/240 |
+| Elijah Allis | Elijah Allis (born 1802) | compiled father | unresolved | S22 | studies/network-overrides.json#extra_edges/243 |
 | Elizabeth Allis | Household | Membership only | documented |  | studies/network-overrides.json#couples/thomas-allis-household/elizabeth-allis |
 | Elizabeth Dayworker | Household | Membership only | documented |  | studies/network-overrides.json#couples/leonard-household/elizabeth-dayworker |
 | Elizabeth Spies | Household | Membership only | documented |  | studies/network-overrides.json#couples/fackler-sr-household/elizabeth-older |
 | Elizabeth Spies | John Philip Fackler Jr. | reported mother | transcription-supported | S32 | studies/fackler-leads/relationships.json#edges/1 |
 | Elizabeth Spies | Leonard Fackler | reported mother | transcription-supported | S32 | studies/fackler-leads/relationships.json#edges/3 |
+| Enos Childs | Elijah A. Childs | father in county-history sketch | transcription-supported | S28 | studies/network-overrides.json#extra_edges/238 |
 | Erica Gardner | Matt (Gardner family) | listed companion | documented | S03 | studies/network-overrides.json#extra_edges/78 |
 | Florence Rodon | Richard (Rodon family) | listed companion | documented | S88 | studies/network-overrides.json#extra_edges/188 |
 | Frances Ellen Pratt | Household | Membership only | documented |  | studies/network-overrides.json#couples/doyle-parents/frances-e-doyle |
@@ -204,12 +214,20 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Lorenzo C. Aber | Daniel Ganson Aber * | parent-child | unresolved | S65,S80,S82 | studies/network-overrides.json#extra_edges/2 |
 | Lorenzo C. Aber | Wesley Alpheus Aber * | parent-child | unresolved | S65,S80,S82 | studies/network-overrides.json#extra_edges/4 |
 | Lorenzo C. Aber | Jeanette Aber | parent-child | transcription-supported | S65 | studies/network-overrides.json#extra_edges/29 |
+| Lucius Allis | Mary Wells (wife of Lucius Allis) | marriage documented in printed transcription; date conflict | transcription-supported | S135,S22 | studies/network-overrides.json#extra_edges/230 |
+| Lucius Allis | Elijah Allis | compiled father | unresolved | S22 | studies/network-overrides.json#extra_edges/231 |
+| Lucius Allis | Dimmis Allis Childs | grandfather in county-history sketch | transcription-supported | S28 | studies/network-overrides.json#extra_edges/239 |
 | Lydia Ann Aber | Household | Membership only | documented |  | studies/network-overrides.json#couples/aber-household/lydia-ann-aber |
 | Lydia Ann Aber | George N. Aber * | parent-child | unresolved | S65,S80,S82 | studies/network-overrides.json#extra_edges/1 |
 | Lydia Ann Aber | Daniel Ganson Aber * | parent-child | unresolved | S65,S80,S82 | studies/network-overrides.json#extra_edges/3 |
 | Lydia Ann Aber | Wesley Alpheus Aber * | parent-child | unresolved | S65,S80,S82 | studies/network-overrides.json#extra_edges/5 |
 | Lydia Ann Aber | Jeanette Aber | parent-child | transcription-supported | S65 | studies/network-overrides.json#extra_edges/30 |
-| Lydia Warren | Thomas W. Allis | possible parent of Thomas | unresolved |  | studies/network-overrides.json#extra_edges/12 |
+| Lydia Warren | Thomas W. Allis | possible parent of Thomas | unresolved | S22,S27,S28,S134 | studies/network-overrides.json#extra_edges/12 |
+| Lydia Warren | Dimmis Allis Childs | compiled mother | unresolved | S22 | studies/network-overrides.json#extra_edges/235 |
+| Lydia Warren | Oliver Graves Allis | compiled mother | unresolved | S22 | studies/network-overrides.json#extra_edges/241 |
+| Lydia Warren | Elijah Allis (born 1802) | compiled mother | unresolved | S22 | studies/network-overrides.json#extra_edges/244 |
+| Lydia Warren | Daniel Bale (reported husband of Lydia) | reported later marriage | unresolved | S22 | studies/network-overrides.json#extra_edges/245 |
+| Lydia Warren | Daniel Bale (reported son of Lydia) | reported mother | unresolved | S22 | studies/network-overrides.json#extra_edges/246 |
 | Marriet Tucker | Household | Membership only | documented |  | studies/network-overrides.json#couples/hile-tucker/marriet-tucker |
 | Marriet Tucker | Ann Elizabeth Hile | parent-child | transcription-supported | S66 | studies/network-overrides.json#extra_edges/38 |
 | Martha Bullock | Household | Membership only | documented |  | studies/network-overrides.json#couples/barry-bullock/martha-bullock |
@@ -218,6 +236,7 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Mary A. Cook | John Edward Fackler | parent-child | transcription-supported | S50,S52 | studies/network-overrides.json#extra_edges/18 |
 | Mary A. Cook | John Edward Fackler | reported parent | transcription-supported | S50,S52 | studies/fackler-leads/relationships.json#edges/11 |
 | Mary A. Cook | Dorothy Elizabeth Fackler | reported mother | transcription-supported | S50,S52 | studies/fackler-leads/relationships.json#edges/13 |
+| Mary Wells (wife of Lucius Allis) | Elijah Allis | compiled mother | unresolved | S22 | studies/network-overrides.json#extra_edges/232 |
 | Patricia Ann Doyle | Emma Doyle | parent-child | family-reported |  | studies/network-overrides.json#extra_edges/13 |
 | Patricia Ann Doyle | Sharon Miller | sibling | documented | S03,S86 | studies/network-overrides.json#extra_edges/57 |
 | Patricia Ann Doyle | Roger Misso II | sibling | documented | S03,S86 | studies/network-overrides.json#extra_edges/60 |
@@ -225,6 +244,7 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Matthew Panek | Jessica (Panek family) | listed companion | documented | S88 | studies/network-overrides.json#extra_edges/200 |
 | Mildred Robertson | Richard S. Miller | parent-child | documented | S87 | studies/network-overrides.json#extra_edges/215 |
 | Oliver J. Allis | Household | Membership only | documented |  | studies/network-overrides.json#couples/oliver-allis-household/oliver-allis |
+| Oliver Graves Allis | Mary Ann Beach Allis | spouses in compiled genealogy | transcription-supported | S22 | studies/network-overrides.json#extra_edges/242 |
 | Patience Irons * | Martha Bullock | parent-child | unresolved | S83 | studies/network-overrides.json#extra_edges/6 |
 | Pauline Lillian Lewis | Household | Membership only | documented |  | studies/network-overrides.json#couples/barry-lewis/pauline-lewis |
 | Pearl Allis | Household | Membership only | documented |  | studies/network-overrides.json#couples/fackler-allis/pearl-allis |
@@ -270,6 +290,8 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Roger Misso III | Christy (Misso family) | listed companion | documented | S03 | studies/network-overrides.json#extra_edges/77 |
 | Ronnie Barry | Mary (Barry family) | listed companion | documented | S38 | studies/network-overrides.json#extra_edges/101 |
 | Sarah E. Wheeler | Household | Membership only | documented |  | studies/network-overrides.json#couples/james-allis-household/sarah-wheeler |
+| Saverio Paolini | Antina Paolina Paolini (Lettomanoppello) | father in the Italian birth act | documented | S53 | studies/network-overrides.json#extra_edges/226 |
+| Saverio Paolini | Celeste D'Amato | spouses in the Italian birth act | documented | S53 | studies/network-overrides.json#extra_edges/228 |
 | Scott Miller | Megan (Miller family) | listed companion | documented | S87 | studies/network-overrides.json#extra_edges/151 |
 | Shane Cooper | Emily (Cooper family) | listed companion | documented | S38 | studies/network-overrides.json#extra_edges/96 |
 | Sharon Miller | Kaitlyn Panek | possible parent-child | unresolved | S03,S87 | studies/network-overrides.json#extra_edges/212 |

@@ -1,0 +1,7 @@
+{
+  "id": "research.recursive-foreign-search",
+  "topic": "research",
+  "prompt": "Have established and provisional ancestral and collateral branches been researched recursively across every relevant country and subsequent residence?",
+  "criteria": "For each evidence-led candidate, retain a stable independent ID, proposed relationship, source, confidence, locality and next record; apply the full question catalog before the earlier connection is proved. Follow books, newspapers, civil, parish, household, probate, land and institutional records across historical borders. Compare later relatives and associates for evidence that supports or contradicts an earlier link. Preserve original-language citations and English translations, keep namesakes and competing branches separate, deduplicate actual work, respect the later-life-spouse exception and living-person scope, and retain a resumable frontier. Weak relationship evidence alone does not justify a blocked response or a claim of exhausted research.",
+  "scope": "historical"
+}

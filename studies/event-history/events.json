@@ -9440,6 +9440,93 @@
     "input": "timelines.json#antina-paolini/0"
   },
   {
+    "id": "timeline:antina-paolina-lettomanoppello:0",
+    "person": {
+      "id": "antina-paolina-lettomanoppello",
+      "name": "Antina Paolina Paolini (Lettomanoppello)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "saverio-paolini",
+        "celeste-damato"
+      ]
+    },
+    "window": {
+      "start": 1900.9917808219177,
+      "end": 1900.9917808219177,
+      "kind": "exact"
+    },
+    "input": "timelines.json#antina-paolina-lettomanoppello/0"
+  },
+  {
+    "id": "timeline:celeste-damato:0",
+    "person": {
+      "id": "celeste-damato",
+      "name": "Celeste D'Amato",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "antina-paolina-lettomanoppello",
+        "saverio-paolini"
+      ]
+    },
+    "window": {
+      "start": 1900.9917808219177,
+      "end": 1900.9917808219177,
+      "kind": "exact"
+    },
+    "input": "timelines.json#celeste-damato/0"
+  },
+  {
+    "id": "timeline:saverio-paolini:0",
+    "person": {
+      "id": "saverio-paolini",
+      "name": "Saverio Paolini",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "antina-paolina-lettomanoppello",
+        "celeste-damato"
+      ]
+    },
+    "window": {
+      "start": 1900.9917808219177,
+      "end": 1900.9917808219177,
+      "kind": "exact"
+    },
+    "input": "timelines.json#saverio-paolini/0"
+  },
+  {
     "id": "timeline:antina-paolini:6",
     "person": {
       "id": "antina-paolini",
@@ -9492,6 +9579,58 @@
     "input": "timelines.json#leonard/1"
   },
   {
+    "id": "lifespan:antina-paolina-lettomanoppello:birth_year",
+    "person": {
+      "id": "antina-paolina-lettomanoppello",
+      "name": "Antina Paolina Paolini (Lettomanoppello)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Italian birth-act subject, born December 29, 1900 to Saverio Paolini and Celeste D'Amato. The Medina Antina has a different reported day and municipality; the possible identity is unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#antina-paolina-lettomanoppello/birth_year"
+  },
+  {
+    "id": "lifespan:antina-paolina-lettomanoppello:observed:1900",
+    "person": {
+      "id": "antina-paolina-lettomanoppello",
+      "name": "Antina Paolina Paolini (Lettomanoppello)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Italian birth-act subject, born December 29, 1900 to Saverio Paolini and Celeste D'Amato. The Medina Antina has a different reported day and municipality; the possible identity is unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#antina-paolina-lettomanoppello/observed_years"
+  },
+  {
     "id": "lifespan:antina-paolini:birth_year",
     "person": {
       "id": "antina-paolini",
@@ -9519,6 +9658,32 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#antina-paolini/birth_year"
+  },
+  {
+    "id": "lifespan:celeste-damato:observed:1900",
+    "person": {
+      "id": "celeste-damato",
+      "name": "Celeste D'Amato",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Mother in Antina Paolina's Italian birth act and wife of Saverio Paolini, living with him in 1900. No birth date, parents or migration has been established.",
+      "related": []
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#celeste-damato/observed_years"
   },
   {
     "id": "lifespan:clement-allis:observed:1900",
@@ -10077,6 +10242,32 @@
       "kind": "year"
     },
     "input": "timelines.json#sarah-collier/0"
+  },
+  {
+    "id": "lifespan:saverio-paolini:observed:1900",
+    "person": {
+      "id": "saverio-paolini",
+      "name": "Saverio Paolini",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Father in Antina Paolina's Italian birth act; reported age 27 and occupation shoemaker. His own birthplace and parents are not established. The family connection to Medina remains a separate question.",
+      "related": []
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#saverio-paolini/observed_years"
   },
   {
     "id": "lifespan:david-g-pratt:birth_year_range",
@@ -11214,6 +11405,33 @@
       "kind": "approximate"
     },
     "input": "studies/lifetimes/lifespans.json#j-arthur-elson/birth_year"
+  },
+  {
+    "id": "lifespan:mary-ann-beach:death_year",
+    "person": {
+      "id": "mary-ann-beach",
+      "name": "Mary Ann Beach Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1880",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S136"
+      ],
+      "basis": "S22 reports birth October 12, 1803, marriage to Oliver Graves Allis February 10, 1823 and death September 6, 1880. The Bible index names the couple, but its underlying entries and her parentage remain uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1880.0,
+      "end": 1881.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#mary-ann-beach/death_year"
   },
   {
     "id": "lifespan:sylvester-lewis:birth_year",
@@ -12927,6 +13145,34 @@
     "input": "studies/lifetimes/lifespans.json#seth-allis/birth_year"
   },
   {
+    "id": "lifespan:dimmis-allis-childs:death_year",
+    "person": {
+      "id": "dimmis-allis-childs",
+      "name": "Dimmis Allis Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1860",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28",
+        "S134"
+      ],
+      "basis": "S22 places Dimmis among Elijah Allis and Lydia Warren's children and reports marriage to Enos Childs. S28 says her grandfather Lucius raised her after her father's death. S134 indexes Dimmis and Enos in the same 1815 partition file as Thomas Wells Ellis and other Ellis petitioners; the original file has not been read.",
+      "related": []
+    },
+    "window": {
+      "start": 1860.0,
+      "end": 1861.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#dimmis-allis-childs/death_year"
+  },
+  {
     "id": "lifespan:jonathan-jr:birth_year_range",
     "person": {
       "id": "jonathan-jr",
@@ -13380,6 +13626,34 @@
       "kind": "exact"
     },
     "input": "timelines.json#frederick-francis-blissett/1"
+  },
+  {
+    "id": "lifespan:oliver-graves-allis:death_year",
+    "person": {
+      "id": "oliver-graves-allis",
+      "name": "Oliver Graves Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1848",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S134",
+        "S136"
+      ],
+      "basis": "S22 lists Oliver among Elijah and Lydia's children and reports birth March 15, 1800, marriage to Mary Ann Beach in 1823, and death December 23, 1848. It describes a farmer, surveyor and town officer. Oliver Ellis in the 1815 partition index is a candidate match; Bible locators are not inspected Bible contents.",
+      "related": []
+    },
+    "window": {
+      "start": 1848.0,
+      "end": 1849.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#oliver-graves-allis/death_year"
   },
   {
     "id": "lifespan:frederick-francis-blissett:birth_year_range",
@@ -14162,6 +14436,36 @@
     "input": "studies/lifetimes/lifespans.json#lorenzo-aber/birth_year"
   },
   {
+    "id": "lifespan:lucius-allis-1737:death_year",
+    "person": {
+      "id": "lucius-allis-1737",
+      "name": "Lucius Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1822",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28",
+        "S31",
+        "S135",
+        "S137"
+      ],
+      "basis": "Compiled father of Elijah Allis and grandfather who reportedly raised Dimmis. S22 describes farming, town activity and Revolutionary service. The Deerfield transcription and later books disagree on his marriage date to Mary Wells; the family link to Thomas remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1822.0,
+      "end": 1823.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#lucius-allis-1737/death_year"
+  },
+  {
     "id": "timeline:thomas-allis:2",
     "person": {
       "id": "thomas-allis",
@@ -14186,6 +14490,347 @@
       "kind": "month"
     },
     "input": "timelines.json#thomas-allis/2"
+  },
+  {
+    "id": "timeline:elijah-a-childs:0",
+    "person": {
+      "id": "elijah-a-childs",
+      "name": "Elijah A. Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1816-09-24",
+      "event": "The county-history sketch reports his birth and names Enos Childs and Dimmis Allis as his parents.",
+      "status": "recorded",
+      "sources": [
+        "S28"
+      ],
+      "basis": "Compiled county-history account, not an original birth register.",
+      "related": [
+        "enos-childs",
+        "dimmis-allis-childs"
+      ]
+    },
+    "window": {
+      "start": 1816.7295081967213,
+      "end": 1816.7295081967213,
+      "kind": "exact"
+    },
+    "input": "timelines.json#elijah-a-childs/0"
+  },
+  {
+    "id": "lifespan:elijah-a-childs:birth_year",
+    "person": {
+      "id": "elijah-a-childs",
+      "name": "Elijah A. Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1816",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28"
+      ],
+      "basis": "The county-history sketch reports birth September 24, 1816 and identifies Enos and Dimmis as his parents. The middle initial is retained as printed; the Allis genealogy lists a child Elijah Allis in their family.",
+      "related": []
+    },
+    "window": {
+      "start": 1816.0,
+      "end": 1817.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#elijah-a-childs/birth_year"
+  },
+  {
+    "id": "timeline:dimmis-allis-childs:0",
+    "person": {
+      "id": "dimmis-allis-childs",
+      "name": "Dimmis Allis Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#dimmis-allis-childs/0"
+  },
+  {
+    "id": "timeline:elijah-allis:2",
+    "person": {
+      "id": "elijah-allis",
+      "name": "Elijah Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#elijah-allis/2"
+  },
+  {
+    "id": "lifespan:enos-childs:observed:1815",
+    "person": {
+      "id": "enos-childs",
+      "name": "Enos Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28",
+        "S134"
+      ],
+      "basis": "S28 reports Conway birth in 1789, a move to Seneca and marriage to Dimmis Allis; it names his parents as Lebbeus and Sarah Childs. S134 indexes an Enos Childs in partition file 147 with Dimmis and the Ellis group.",
+      "related": []
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#enos-childs/observed_years"
+  },
+  {
+    "id": "timeline:enos-childs:0",
+    "person": {
+      "id": "enos-childs",
+      "name": "Enos Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#enos-childs/0"
+  },
+  {
+    "id": "timeline:lydia-warren:0",
+    "person": {
+      "id": "lydia-warren",
+      "name": "Lydia Warren",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#lydia-warren/0"
+  },
+  {
+    "id": "lifespan:lynde-ellis-1815:observed:1815",
+    "person": {
+      "id": "lynde-ellis-1815",
+      "name": "Lynde Ellis (1815 petitioner)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "Dated observation in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Named exactly as Lynde Ellis in the county index for 1815 Gorham partition file 147. Age, gender, kinship and identity are unstated. This person remains separate from Lydia Ellis and the younger Elijah Allis.",
+      "related": []
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#lynde-ellis-1815/observed_years"
+  },
+  {
+    "id": "timeline:lynde-ellis-1815:0",
+    "person": {
+      "id": "lynde-ellis-1815",
+      "name": "Lynde Ellis (1815 petitioner)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "recorded",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#lynde-ellis-1815/0"
+  },
+  {
+    "id": "timeline:oliver-graves-allis:0",
+    "person": {
+      "id": "oliver-graves-allis",
+      "name": "Oliver Graves Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "lynde-ellis-1815"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#oliver-graves-allis/0"
+  },
+  {
+    "id": "timeline:thomas-allis:12",
+    "person": {
+      "id": "thomas-allis",
+      "name": "Thomas W. Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    },
+    "window": {
+      "start": 1815.0,
+      "end": 1816.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#thomas-allis/12"
   },
   {
     "id": "lifespan:martha-bullock:birth_year",
@@ -14351,6 +14996,87 @@
     "input": "timelines.json#elizabeth-allis/0"
   },
   {
+    "id": "lifespan:mary-ann-beach:birth_year",
+    "person": {
+      "id": "mary-ann-beach",
+      "name": "Mary Ann Beach Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1803",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S136"
+      ],
+      "basis": "S22 reports birth October 12, 1803, marriage to Oliver Graves Allis February 10, 1823 and death September 6, 1880. The Bible index names the couple, but its underlying entries and her parentage remain uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1803.0,
+      "end": 1804.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#mary-ann-beach/birth_year"
+  },
+  {
+    "id": "lifespan:elijah-allis-1802:birth_year",
+    "person": {
+      "id": "elijah-allis-1802",
+      "name": "Elijah Allis (born 1802)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1802",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22"
+      ],
+      "basis": "S22 lists a younger Elijah, born February 24, 1802, among Elijah and Lydia's children and reports disappearance from Albany at about age 20. This is a compiled account, not proof of death or of identity with another record.",
+      "related": []
+    },
+    "window": {
+      "start": 1802.0,
+      "end": 1803.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#elijah-allis-1802/birth_year"
+  },
+  {
+    "id": "lifespan:oliver-graves-allis:birth_year",
+    "person": {
+      "id": "oliver-graves-allis",
+      "name": "Oliver Graves Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1800",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S134",
+        "S136"
+      ],
+      "basis": "S22 lists Oliver among Elijah and Lydia's children and reports birth March 15, 1800, marriage to Mary Ann Beach in 1823, and death December 23, 1848. It describes a farmer, surveyor and town officer. Oliver Ellis in the 1815 partition index is a candidate match; Bible locators are not inspected Bible contents.",
+      "related": []
+    },
+    "window": {
+      "start": 1800.0,
+      "end": 1801.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#oliver-graves-allis/birth_year"
+  },
+  {
     "id": "lifespan:james-barry-1799:birth_year",
     "person": {
       "id": "james-barry-1799",
@@ -14431,6 +15157,90 @@
     "input": "studies/lifetimes/lifespans.json#thomas-allis/birth_year"
   },
   {
+    "id": "lifespan:dimmis-allis-childs:birth_year",
+    "person": {
+      "id": "dimmis-allis-childs",
+      "name": "Dimmis Allis Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1796",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28",
+        "S134"
+      ],
+      "basis": "S22 places Dimmis among Elijah Allis and Lydia Warren's children and reports marriage to Enos Childs. S28 says her grandfather Lucius raised her after her father's death. S134 indexes Dimmis and Enos in the same 1815 partition file as Thomas Wells Ellis and other Ellis petitioners; the original file has not been read.",
+      "related": []
+    },
+    "window": {
+      "start": 1796.0,
+      "end": 1797.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#dimmis-allis-childs/birth_year"
+  },
+  {
+    "id": "lifespan:enos-childs:birth_year",
+    "person": {
+      "id": "enos-childs",
+      "name": "Enos Childs",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1789",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28",
+        "S134"
+      ],
+      "basis": "S28 reports Conway birth in 1789, a move to Seneca and marriage to Dimmis Allis; it names his parents as Lebbeus and Sarah Childs. S134 indexes an Enos Childs in partition file 147 with Dimmis and the Ellis group.",
+      "related": []
+    },
+    "window": {
+      "start": 1789.0,
+      "end": 1790.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#enos-childs/birth_year"
+  },
+  {
+    "id": "lifespan:mary-wells-allis:death_year",
+    "person": {
+      "id": "mary-wells-allis",
+      "name": "Mary Wells (wife of Lucius Allis)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1776",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S135",
+        "S137"
+      ],
+      "basis": "Compiled second wife of Lucius Allis and mother of Elijah. S22 names her father as Thomas Wells and reports death July 2, 1776. S135 records their marriage April 14, 1766, conflicting with S22 and S137. No birth year is adopted from the competing online trees.",
+      "related": []
+    },
+    "window": {
+      "start": 1776.0,
+      "end": 1777.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#mary-wells-allis/death_year"
+  },
+  {
     "id": "timeline:elijah-allis:0",
     "person": {
       "id": "elijah-allis",
@@ -14485,6 +15295,96 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#elijah-allis/birth_year"
+  },
+  {
+    "id": "timeline:lucius-allis-1737:0",
+    "person": {
+      "id": "lucius-allis-1737",
+      "name": "Lucius Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1765-1766",
+      "event": "Accounts of the Lucius Allis and Mary Wells marriage disagree: April 14, 1766 in the Deerfield transcription, August 14, 1766 in the genealogy, and April 14, 1765 in the Memorial Hall catalog.",
+      "status": "disputed",
+      "sources": [
+        "S135",
+        "S22",
+        "S137"
+      ],
+      "basis": "One marriage with conflicting reported dates. The original town register has not been inspected.",
+      "related": [
+        "mary-wells-allis"
+      ]
+    },
+    "window": {
+      "start": 1765.0,
+      "end": 1767.0,
+      "kind": "range"
+    },
+    "input": "timelines.json#lucius-allis-1737/0"
+  },
+  {
+    "id": "timeline:mary-wells-allis:0",
+    "person": {
+      "id": "mary-wells-allis",
+      "name": "Mary Wells (wife of Lucius Allis)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1765-1766",
+      "event": "Accounts of the Lucius Allis and Mary Wells marriage disagree: April 14, 1766 in the Deerfield transcription, August 14, 1766 in the genealogy, and April 14, 1765 in the Memorial Hall catalog.",
+      "status": "disputed",
+      "sources": [
+        "S135",
+        "S22",
+        "S137"
+      ],
+      "basis": "One marriage with conflicting reported dates. The original town register has not been inspected.",
+      "related": [
+        "lucius-allis-1737"
+      ]
+    },
+    "window": {
+      "start": 1765.0,
+      "end": 1767.0,
+      "kind": "range"
+    },
+    "input": "timelines.json#mary-wells-allis/0"
+  },
+  {
+    "id": "lifespan:lucius-allis-1737:birth_year",
+    "person": {
+      "id": "lucius-allis-1737",
+      "name": "Lucius Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "1737",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S22",
+        "S28",
+        "S31",
+        "S135",
+        "S137"
+      ],
+      "basis": "Compiled father of Elijah Allis and grandfather who reportedly raised Dimmis. S22 describes farming, town activity and Revolutionary service. The Deerfield transcription and later books disagree on his marriage date to Mary Wells; the family link to Thomas remains provisional.",
+      "related": []
+    },
+    "window": {
+      "start": 1737.0,
+      "end": 1738.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#lucius-allis-1737/birth_year"
   },
   {
     "id": "timeline:abijah-lewis:0",
@@ -15696,6 +16596,58 @@
       "kind": "undated"
     },
     "input": "timelines.json#courtney-kleinbach/0"
+  },
+  {
+    "id": "profile:daniel-bale",
+    "person": {
+      "id": "daniel-bale",
+      "name": "Daniel Bale (reported husband of Lydia)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "Undated",
+      "event": "S22 reports that Lydia Warren married Daniel Bale after Elijah's death and had a son Daniel. His own dates, residence and identity are not established; Gorham is a search lead from Lydia's reported family, not his proven residence.",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "research/people.json#daniel-bale"
+  },
+  {
+    "id": "profile:daniel-bale-son",
+    "person": {
+      "id": "daniel-bale-son",
+      "name": "Daniel Bale (reported son of Lydia)",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "unresolved"
+    },
+    "record": {
+      "date": "Undated",
+      "event": "S22 reports a son Daniel from Lydia Warren's later marriage to Daniel Bale. No date or independently matched record is established. The proposed half-sibling link to the Allis children remains qualified.",
+      "status": "unresolved",
+      "sources": [
+        "S22"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "research/people.json#daniel-bale-son"
   },
   {
     "id": "timeline:david-g-pratt:0",
@@ -18680,32 +19632,6 @@
       "kind": "undated"
     },
     "input": "timelines.json#lydia-ann-aber/0"
-  },
-  {
-    "id": "profile:lydia-warren",
-    "person": {
-      "id": "lydia-warren",
-      "name": "Lydia Warren",
-      "branch": "maternal-misso-paolini",
-      "folder": "",
-      "status": "unresolved"
-    },
-    "record": {
-      "date": "Undated",
-      "event": "Provisional mother of Thomas in the compiled Allis genealogy. A reported later marriage to Daniel Bale is a research lead, not an established event.",
-      "status": "unresolved",
-      "sources": [
-        "S22"
-      ],
-      "basis": "",
-      "related": []
-    },
-    "window": {
-      "start": null,
-      "end": null,
-      "kind": "undated"
-    },
-    "input": "research/people.json#lydia-warren"
   },
   {
     "id": "timeline:madelyn-richard-grandchild:0",

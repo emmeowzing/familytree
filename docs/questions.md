@@ -11,6 +11,14 @@ obligation for every person. Evidence can also create additional questions for
 one person. These supplement the shared catalog and remain part of the complete
 research gate.
 
+Candidates beyond an unproved relationship receive all the same questions.
+Research their independent lives and collateral families before the proposed
+connection is resolved; downstream records may supply the missing earlier
+evidence. Answers must distinguish candidate facts from the disputed link and
+record contradictions as well as support. Relationship uncertainty alone does
+not justify a blocked or scope-limited response. Actual access failures and the
+explicit living-person or later-life-spouse exclusions remain separate limits.
+
 ## Start and resume
 
 From the existing checkout, with Python 3.13 and Poetry:

@@ -1,11 +1,11 @@
 # Repository review
 
 Observed December 5-6, 2026. This records the checks actually performed and remaining
-work. It does not certify complete research, full standards compliance or hosted CI.
+work. It does not certify complete research, full standards compliance or a verified release.
 
 ## Verified locally
 
-- The active research inventory contains 269 independent identities. The five
+- The active research inventory contains 283 independent identities. The five
   excluded later-remarriage-only stepfamily records remain in repository history;
   the spouse and unallocated grandchildren retain their stated scope.
 - Twenty subjects have matched personal obituary/death-notice citations.
@@ -15,47 +15,46 @@ work. It does not certify complete research, full standards compliance or hosted
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
   the questionnaire's evidence, history, scope and completion contracts.
-- Fifteen generated JSON schemas validate 269 identities, 241 relationship
-  claims, 23 household connectors and 69 lineage links. Seven legacy claims lack
+- Fifteen generated JSON schemas validate 283 identities, 263 relationship
+  claims, 23 household connectors and 69 lineage links. Five legacy claims lack
   citation IDs; this remains explicit. The complete directed GraphML retains
-  all 356 source edges, including repeated claims and memberships.
-- The ancestry plot retains 55 identities with name-only current anchors. The
-  complete plot retains all 269 active identities. Both run top-down and use the
+  all 378 source edges, including repeated claims and memberships.
+- The ancestry plot retains 57 identities with name-only current anchors. The
+  complete plot retains all 283 active identities. Both run top-down and use the
   original Matplotlib evidence palette and person cards. SVG retains the complete
   geometry; PNG resolution adapts to the existing 70-million-pixel memory budget.
 - Partner junctions now sit between adjacent spouse cards; the full and ancestral
   views pass adjacency, node overlap and chronological-order checks.
 - Row lenience is configurable from zero through four. The current chronology
-  uses 49 display rows in the complete graph and 36 in the ancestry view, with
-  25-year bands and explicit undated placement. The layout preserves all people, claims
+  retains 25-year bands and explicit undated placement; each coverage receipt
+  records the current display-row counts. The layout preserves all people, claims
   and 14-point card labels. Current bounds are retained in each coverage receipt;
   they do not establish optimal crossings.
   Property tests check row bounds, ordering, input preservation and deterministic
   allocation; partner chains remain indivisible. Household and travel card space
   is measured before routing, and the final text-fit checks pass.
-- Pair captions now occur once per junction: 24 in the ancestry view and 31 in
-  the complete view. Twenty-one ancestry stems and 25 complete-view stems share
-  lower connections. Ann Hile's and Walter Lewis's branches use one stem while
+- Pair captions occur once per junction; current counts are retained in the
+  coverage receipts. Shared stems preserve lower connections. Ann Hile's and Walter Lewis's branches use one stem while
   retaining their distinct parent households. Regressions preserve branch ownership,
   source keys, household-only evidence and ambiguous multiple-partner assignments.
 - The root and study READMEs lead with family findings and figures, with source
   footnotes and maintenance details below. Every footnote has exactly one
   definition and all local citation targets pass link validation. The Fackler
   overview now reflects the retained transcription-supported parental bridge.
-- The complete Mermaid page retains all 269 people and all 356 source edges.
+- The complete Mermaid page retains all 283 people and all 378 source edges.
   Its linked register covers every person; the recursive directory covers all
-  54 recorded ancestors. The pinned local Mermaid render passes.
+  56 recorded ancestor identities. The pinned local Mermaid render passes.
 - Python modules are grouped recursively by domain, storage, graph, research,
   analysis, presentation, validation and CLI responsibility. Questionnaire
   models, persistence, workflow and command composition have separate owners.
 - Households, relationships and lifetimes each render on one complete plot.
-  The household hierarchy contains 194 panels and 87 recorded continuations,
-  with 62 repeated cards explicitly referring to the same person.
-  The relationship figure has 304 relationship or unlinked-person rows.
-- Forty-two lifetime records were reviewed and updated. The lifetime view now
-  retains 78 people with both endpoints, 32 with partial dates, 28 undated and
-  131 within the approved name-only scope. Conflicting years remain ranges.
-- All 54 ancestor identities have a military-review disposition. Fifty named
+  The coverage receipts retain the current panel, continuation and relationship
+  counts. Repeated cards explicitly refer to the same independent person.
+- The lifetime view includes the new candidates and their qualified dates. It
+  retains every identity, including incomplete and undated lifespans, with 130
+  within the approved name-only scope. Conflicting years remain ranges.
+- The earlier 54-ancestor cohort has military-review dispositions. New provisional
+  ancestors retain pending military questions. Fifty named
   historical identities received bounded searches; official Barry and Lewis
   service records, Earl's burial listing and Roger's obituary remain distinct
   evidence classes. Earl's unit and POW-duty recollection remain unresolved.
@@ -63,12 +62,17 @@ work. It does not certify complete research, full standards compliance or hosted
   append-only progress. Integrity validation passes; the separate full research
   completion gate remains incomplete, including responses reopened by changed
   person-context fingerprints. No historical answer is inferred from that gate.
-- Both political questions have a reviewed disposition for every person: 538
-  responses distinguish findings, identity blockers, scope restrictions and six
-  short childhood lifespans. The 144 new bounded search/inspection receipts cover
-  132 historical identities. The [political and organization review](../pkg/kinship-data/src/kinship_data/research/political-and-organization-review.md)
-  retains the actual findings and original-record gaps. The full gate still has
-  13,774 unresolved obligations, including 3,029 stale responses.
+- The initial political pass recorded both questions for its 269-person cohort.
+  Its 144 bounded search/inspection receipts covered 132 historical identities.
+  The [political and organization review](../pkg/kinship-data/src/kinship_data/research/political-and-organization-review.md)
+  retains those findings and the later scope corrections. New candidates have
+  pending political questions; no current whole-family completion is claimed.
+- The [provisional-branch review](../pkg/kinship-data/src/kinship_data/research/provisional-branches.md)
+  registers 14 independent candidates, 22 qualified relationships, four sources,
+  five bounded source-review receipts and 13 timeline observations. The shared
+  questionnaire now explicitly follows uncertain branches; it keeps candidate
+  facts separate from the earlier proposed connection. Frances's unnamed historical
+  father is open for research, while actual living-person restrictions remain.
 - Administrative revisit proposals preserve only unchanged restrictions or
   untouched pending rows. Tests reject changed questions, evidence and removed
   restrictions, preserve manual findings and require a separate explicit write.
@@ -93,11 +97,11 @@ work. It does not certify complete research, full standards compliance or hosted
   95 historical identities. Coverage receipts classify every active person.
   Physical presence, property, document origin and candidate identity remain
   distinct. The press/property figure contains 23 retained dated records.
-- The merged event history retains 760 observations: 527 dated and 233 unplaced.
+- The merged event history retains 792 observations: 558 dated and 234 unplaced.
   These are source observations, not unique life events. Affected studies were regenerated.
 - Node bounds, top-down generation order, text fit, plot-specific label collision,
   source checksums, local links and complete inventory checks passed. No new
-  visual inspection or hosted CI pass is claimed.
+  visual inspection is claimed. Hosted results below apply only to their named revisions.
 - A reconstructed card extended 0.3356 points beyond the layout engine's reported
   drawing box. The export now encloses both reported geometry and actual card
   rectangles, with stroke clearance, while retaining overlap and ordering checks.
@@ -111,8 +115,8 @@ work. It does not certify complete research, full standards compliance or hosted
 - All three local distributions build as wheels and source archives. New schemas and
   pinned geographic assets are included; tests and caches are excluded.
 - The parallel test command retains raw coverage and machine-readable reports.
-  The measured line-and-branch coverage is 60%; no unsupported coverage threshold
-  or hosted badge is claimed.
+  Measured line-and-branch coverage remains in the retained report; no unsupported
+  coverage threshold or hosted badge is claimed.
 - A common Markdown parser maintains shallow contents in all 112 READMEs and
   is shared by their generators. Markdown math and JavaScript checks pass.
 - Local event replay covers declared branch, tag, pull-request and manual routes.
@@ -123,20 +127,27 @@ work. It does not certify complete research, full standards compliance or hosted
   required CI, signed commits, resolved conversations, no force pushes or branch
   deletion, automated security fixes, and immutable future releases.
 
+## Observed hosted checks
+
+The approved monitoring completed successfully for both the
+[tooling run at `550b6ed`](https://github.com/emmeowzing/kinship/actions/runs/47663261075)
+and the [research run at `8a074fa`](https://github.com/emmeowzing/kinship/actions/runs/47669970586).
+These successful source pipelines do not establish a signed artifact release or
+validate later unpushed changes.
+
 ## Remaining work
 
 | Priority | Gap | Next action |
 | --- | --- | --- |
 | High | Most subjects still lack a verified personal obituary. | Continue the archive title/date searches and inspect original pages; use the retained receipts to avoid repeating completed scopes. |
 | High | General web results and OCR do not establish identities. | Match names, dates, relatives and localities before adding accepted events or relationships. |
-| Medium | The new CI workflow has not yet demonstrated a hosted pass in this review. | The tooling run was observed in progress; monitoring consent remains pending. Local validation is separate evidence. |
 | Medium | Complete source-intent graph custody and the full standards review remain unfinished. | Establish the approved project graph client, retain inspected source bindings, and finish the outstanding review coverage. |
 | Medium | Strict typing and complete function contracts cover new research modules, not every legacy renderer. | Extend checks as each legacy module is maintained, preserving rendering behavior. |
 | Medium | Signed release automation is configured but its repository signing secrets are absent. | Run the documented explicit signing setup, then exercise the next authorized release; the existing tag remains unchanged. |
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
 All three local distributions were rebuilt as wheels and source archives. The installed
-wheels validate all 269 identities, 241 relationship claims and fifteen archive schemas
+wheels validate all 283 identities, 263 relationship claims and fifteen archive schemas
 outside the checkout. The shared builder stages each package and uses its native
 build backend; contents checks exclude tests and caches. Tagged builds additionally
 require immutable clean source and a trusted signed tag. Registry publishing is not

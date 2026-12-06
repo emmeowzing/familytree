@@ -57,6 +57,20 @@ and the separate Fackler research cluster. `--start` returns only the connected
 component. Unlinked candidates remain visible in the full inventory. Namesakes
 are not automatically merged.
 
+An uncertain link does not stop research on the people beyond it. Register each
+evidence-led candidate separately and apply the same complete questionnaire.
+Follow parents, children, siblings, partners, witnesses and associates into the
+relevant books, newspapers, civil and parish registers, probate, land and other
+institutional records across all proposed jurisdictions. A later record from a
+collateral branch may identify the missing earlier connection.
+
+Keep two assessments separate: what a record establishes about a candidate, and
+whether that candidate belongs to the proposed family. Retain the supporting
+and conflicting identifiers, competing hypotheses, actual search coverage and
+next discriminating record. Weak evidence warrants a qualified hypothesis and
+continued investigation; it is not, by itself, a blocker or a completed negative
+search. Explicit living-person and later-life-spouse scope limits still apply.
+
 `frontier` follows the currently recorded relationships for at most 25 hops and
 returns one shortest route per person. Household, spouse, ancestry and research
 association links are navigation aids; a route does not prove descent. Cycles do

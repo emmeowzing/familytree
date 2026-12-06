@@ -103,7 +103,17 @@ def test_retained_directory_covers_the_entire_ancestor_set() -> None:
     topology = load_topology(Path(__file__).resolve().parents[1])
     entries = ancestor_directory(topology, "tree-proband")
     assert {entry.person_id for entry in entries} == ancestor_ids(topology, "tree-proband") | {"tree-proband"}
-    assert len({entry.person_id for entry in entries}) == 55
+    assert len({entry.person_id for entry in entries}) == 57
+
+    # The expanded branch remains navigable without promoting its proposed parentage.
+    provisional = [entry for entry in entries if entry.person_id in {"lucius-allis-1737", "mary-wells-allis"}]
+    assert {entry.person_id for entry in provisional} == {"lucius-allis-1737", "mary-wells-allis"}
+    expected_labels = {
+        "lucius-allis-1737": "compiled father; unresolved",
+        "mary-wells-allis": "compiled mother; unresolved",
+    }
+    assert all(expected_labels[entry.person_id] in entry.relationships for entry in provisional)
+
     source = mermaid_source(topology)
     assert source.count("  click p") == len(topology.people)
     assert len(source.encode()) < 50_000

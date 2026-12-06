@@ -37,9 +37,9 @@ Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is ret
 Own obituary: **not-searched**.
 
 
-Next records: Verify the name in an original Ohio record before searching an earlier Tucker lineage.
+Next records: Verify the transcribed name in Ohio originals while independently researching evidence-led Tucker candidates and collateral families; keep competing spellings and identities separate.
 
-Breadcrumb endpoint: Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is retained as transcribed; no normalized given name is assumed. Next: Verify the name in an original Ohio record before searching an earlier Tucker lineage.
+Breadcrumb endpoint: Named as Ann Elizabeth Hile's mother in the cemetery compilation. Marriet is retained as transcribed; no normalized given name is assumed.
 
 Research remains open; this is not an exhausted trail.
 

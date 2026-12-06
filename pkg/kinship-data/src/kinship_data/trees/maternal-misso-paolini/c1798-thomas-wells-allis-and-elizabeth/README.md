@@ -34,12 +34,12 @@ Research remains open; this is not an exhausted trail.
 
 ### Thomas W. Allis
 
-Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
+Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown. [S22](https://archive.org/details/genealogyofwilli00alli) [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up) [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas)
 
 Own obituary: **not-located**.
 
 
-Next records: Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir.
+Next records: Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity. Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir.
 
 Breadcrumb endpoint: Farmer and pioneer memoirist. Moved to Kendall in 1820, walked to Gaines for a plow, rebuilt after an 1826 fire, and moved to Albion in 1860. The county history also describes service as a justice of the peace; exact terms remain unknown.
 
@@ -68,6 +68,7 @@ Research remains open; this is not an exhausted trail.
 | 1837 | Reported purchasing a 48-acre timber lot. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); First-person account, printed p. 151; no original deed or price retained. |
 | 1840 | Reported building a frame house for $2,000. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); First-person account, printed p. 151. Historical construction cost, not property sale value. |
 | By 1871 | The county history describes service as a justice of the peace and in other Kendall town offices. | [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up); Editorial account following his memoir, printed p. 152; exact offices and terms are not stated. |
+| 1815 \* | The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702. | [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas); Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year. |
 
 ### Elizabeth Allis
 

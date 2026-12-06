@@ -27,6 +27,16 @@ name, dates, locality and relatives before merging records. Cite the original
 page where available; label indexes, transcriptions and family reports accurately.
 Never fill a lineage gap using an unrelated older namesake.
 
+Continue through evidence-led provisional branches without waiting for the
+earlier family link to be proved. Give each candidate a separate identity and
+the full shared questionnaire, and recursively inspect their relatives,
+associates and institutional records in every relevant state or country. Books,
+registries and collateral descendants can supply evidence for an earlier link.
+Keep candidate facts separate from the proposed connection, record contrary
+evidence, and preserve competing identities. Weak evidence is a reason to label
+the hypothesis, not to stop researching it. The explicit privacy and
+later-life-spouse exclusions below still govern their own scope.
+
 Use free archives. Reading this skill does not authorize purchases, subscriptions,
 accounts, messages to repositories, or publication of private family material.
 Maintain approved name-only living-person records; exclude current addresses,
@@ -54,7 +64,8 @@ retain conflicting years as explicit ranges with sources and a note. Do not
 exclude an identified candidate's documented lifespan merely because the family
 link is provisional. Respect the existing name-only scope for current relatives.
 The [military review](pkg/kinship-data/src/kinship_data/research/military-review.md)
-covers every recorded ancestor identity and retains unresolved unit searches.
+retains the earlier ancestor review and unresolved unit searches. New candidates
+receive the same military questions; unsearched records remain pending.
 
 Follow the [package hierarchy](docs/architecture.md) when changing code. Keep
 domain records, storage, graph operations, research, analysis, presentation and

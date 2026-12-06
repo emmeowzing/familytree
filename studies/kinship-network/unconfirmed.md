@@ -26,6 +26,7 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Anna Panek (John's sister) (`anna-panek-sister`) | record-named | Named in another record; One cited source | S88 |
 | Anna Polak (`anna-polak`) | record-named | Named in another record; One cited source | S88 |
 | Anna (Richard Miller's grandchild) (`anna-richard-grandchild`) | record-named | Named in another record; One cited source | S87 |
+| Antina Paolina Paolini (Lettomanoppello) (`antina-paolina-lettomanoppello`) | unresolved | Unresolved; One cited source | S53 |
 | Barbara Ann Shuler (`barbara-shuler`) | record-named | Named in another record | S88, S94 |
 | Ben Cooper (`ben-cooper`) | record-named | Named in another record; One cited source | S38 |
 | Bernard (Allen family) (`bernard-allen`) | record-named | Named in another record; One cited source | S88 |
@@ -40,6 +41,7 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Carla (Miller family) (`carla-miller`) | record-named | Named in another record; One cited source | S87 |
 | Carson James Gardner (`carson-gardner`) | record-named | Named in another record; One cited source | S03 |
 | Cathleen Mastrodicasa (`cathleen-mastrodicasa`) | record-named | Named in another record; One cited source | S03 |
+| Celeste D'Amato (`celeste-damato`) | unresolved | Unresolved; One cited source | S53 |
 | Charles C. Blissett * (`charles-blissett`) | unresolved | Unresolved | S113, S73, S74, S75, S76 |
 | Charlie (Bonnie's grandchild) (`charlie-bonnie-grandchild`) | record-named | Named in another record; One cited source | S09 |
 | Christine (Miller family) (`christine-miller`) | record-named | Named in another record; One cited source | S87 |
@@ -51,21 +53,27 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Cora (Bonnie's grandchild) (`cora-bonnie-grandchild`) | record-named | Named in another record; One cited source | S09 |
 | Cory Will (`cory-will`) | record-named | Named in another record; One cited source | S88 |
 | Courtney Kleinbach (`courtney-kleinbach`) | record-named | Named in another record; One cited source | S38 |
+| Daniel Bale (reported husband of Lydia) (`daniel-bale`) | unresolved | Unresolved; One cited source | S22 |
+| Daniel Bale (reported son of Lydia) (`daniel-bale-son`) | unresolved | Unresolved; One cited source | S22 |
 | Daniel Ganson Aber * (`daniel-ganson-aber`) | unresolved | Unresolved | S105, S80, S81 |
 | David G. Pratt (`david-g-pratt`) | unresolved | Unresolved; One cited source | S68 |
 | Delphia Lewis (`delphia-lewis`) | transcription-supported | One cited source | S77 |
 | Derek (Kleinbach family) (`derek-kleinbach`) | record-named | Named in another record; One cited source | S38 |
 | Diane (Fackler family) (`diane-fackler`) | record-named | Named in another record | S09, S10 |
+| Dimmis Allis Childs (`dimmis-allis-childs`) | unresolved | Unresolved | S134, S22, S28 |
 | Dorothy Allen (`dorothy-allen`) | record-named | Named in another record; One cited source | S88 |
 | James Earl Doyle (`doyle-start`) | family-reported | Family report; One cited source | S38 |
 | Dudley Panek (`dudley-panek`) | record-named | Named in another record; One cited source | S88 |
 | Edward Barry (`edward-barry-infant`) | transcription-supported | One cited source | S65 |
 | Edward Fackler (`edward-fackler-later`) | record-named | Named in another record | S09, S10 |
-| Elijah Allis (`elijah-allis`) | unresolved | Unresolved | S22, S27 |
+| Elijah A. Childs (`elijah-a-childs`) | unresolved | Unresolved | S22, S28 |
+| Elijah Allis (`elijah-allis`) | unresolved | Unresolved | S134, S22, S27 |
+| Elijah Allis (born 1802) (`elijah-allis-1802`) | unresolved | Unresolved; One cited source | S22 |
 | Elizabeth Jayne Klotzbach (`elizabeth-jayne-klotzbach`) | record-named | Named in another record; One cited source | S88 |
 | Ellie Panek (`ellie-panek`) | record-named | Named in another record; One cited source | S88 |
 | Emily (Cooper family) (`emily-cooper`) | record-named | Named in another record; One cited source | S38 |
 | Emma (Bonnie's grandchild) (`emma-bonnie-grandchild`) | record-named | Named in another record; One cited source | S09 |
+| Enos Childs (`enos-childs`) | unresolved | Unresolved | S134, S22, S28 |
 | Erica Gardner (`erica-gardner`) | family-reported | Family report | S03, S86 |
 | Ethan Stremich (`ethan-stremich`) | record-named | Named in another record; One cited source | S09 |
 | Eulalie Panek (`eulalie-panek`) | record-named | Named in another record; One cited source | S88 |
@@ -139,15 +147,19 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Lizzie Fackler (`lizzie-fackler`) | transcription-supported | One cited source | S52 |
 | Lola Barry (`lola-barry`) | transcription-supported | One cited source | S70 |
 | Lorijean (Panek family) (`lorijean-panek`) | record-named | Named in another record; One cited source | S88 |
+| Lucius Allis (`lucius-allis-1737`) | unresolved | Unresolved | S135, S137, S22, S28, S31 |
 | Lydia (Richard Miller's grandchild) (`lydia-richard-grandchild`) | record-named | Named in another record; One cited source | S87 |
-| Lydia Warren (`lydia-warren`) | unresolved | Unresolved; One cited source | S22 |
+| Lydia Warren (`lydia-warren`) | unresolved | Unresolved | S134, S22 |
+| Lynde Ellis (1815 petitioner) (`lynde-ellis-1815`) | unresolved | Unresolved; One cited source | S134 |
 | Madelyn (Richard Miller's grandchild) (`madelyn-richard-grandchild`) | record-named | Named in another record; One cited source | S87 |
 | Margie Barry (`margie-barry`) | transcription-supported | One cited source | S70 |
 | Marilyn (Fackler family) (`marilyn-fackler`) | record-named | Named in another record | S09, S10 |
 | Marina (Anna's grandchild) (`marina-anna-grandchild`) | record-named | Named in another record; One cited source | S04 |
 | Marriet Tucker (`marriet-tucker`) | transcription-supported | One cited source | S66 |
+| Mary Ann Beach Allis (`mary-ann-beach`) | unresolved | Unresolved | S136, S22 |
 | Mary (Barry family) (`mary-barry`) | record-named | Named in another record; One cited source | S38 |
 | Mary Sumeriski (`mary-sumeriski`) | record-named | Named in another record; One cited source | S88 |
+| Mary Wells (wife of Lucius Allis) (`mary-wells-allis`) | unresolved | Unresolved | S135, S137, S22 |
 | Patricia Ann Doyle (`maternal-link`) | family-reported | Family report; One cited source | S03 |
 | Matt (Gardner family) (`matt-gardner`) | record-named | Named in another record; One cited source | S03 |
 | Matthew Panek (`matthew-panek`) | record-named | Named in another record; One cited source | S88 |
@@ -157,6 +169,7 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Mildred Robertson (`mildred-robertson`) | record-named | Named in another record; One cited source | S87 |
 | Morris Allis (`morris-allis`) | documented | One cited source | S21 |
 | Nellie A. Panek (`nellie-panek`) | record-named | Named in another record | S129, S130, S131, S88 |
+| Oliver Graves Allis (`oliver-graves-allis`) | unresolved | Unresolved | S134, S136, S22 |
 | Patience Irons * (`patience-irons`) | unresolved | Unresolved | S83, S85 |
 | Paula Miller (`paula-miller`) | record-named | Named in another record; One cited source | S87 |
 | Peter Panek (`peter-panek`) | record-named | Named in another record; One cited source | S88 |
@@ -178,6 +191,7 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Sadie (Richard Miller's grandchild) (`sadie-richard-grandchild`) | record-named | Named in another record; One cited source | S87 |
 | Sandra Messina (`sandra-messina`) | record-named | Named in another record; One cited source | S04 |
 | Sandra (Misso family) (`sandra-misso`) | record-named | Named in another record; One cited source | S03 |
+| Saverio Paolini (`saverio-paolini`) | unresolved | Unresolved; One cited source | S53 |
 | Scott Miller (`scott-miller`) | record-named | Named in another record | S03, S87 |
 | Scott Stremich (`scott-stremich`) | record-named | Named in another record; One cited source | S09 |
 | Sean Maher (`sean-maher`) | record-named | Named in another record; One cited source | S88 |
@@ -227,6 +241,7 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Anna Bernice Misso Piazza | Juliana (Anna's great-grandchild) | great-grandparent-great-grandchild | documented | One cited source | S04 | studies/network-overrides.json#extra_edges/146 |
 | Anna Polak | John Francis Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/217 |
 | Anna Polak | Nellie A. Panek | parent-child | documented | One cited source | S129 | studies/network-overrides.json#extra_edges/219 |
+| Antina Paolina Paolini (Lettomanoppello) | Antina Paolini | possible identity; conflicting date and place | unresolved | Unresolved | S100, S53 | studies/network-overrides.json#extra_edges/229 |
 | Barbara Ann Shuler | Peter Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/168 |
 | Barbara Ann Shuler | James Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/170 |
 | Barbara Ann Shuler | Todd Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/172 |
@@ -243,21 +258,29 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Bonnie Fackler Stremich | Ethan Stremich | grandparent-grandchild | documented | One cited source | S09 | studies/network-overrides.json#extra_edges/124 |
 | Bonnie Fackler Stremich | Spence (Stremich family) | listed companion | documented | One cited source | S11 | studies/network-overrides.json#extra_edges/125 |
 | Catherine Lewis | Walter M. Lewis | parent-child | transcription-supported | One cited source | S66 | studies/network-overrides.json#extra_edges/36 |
+| Celeste D'Amato | Antina Paolina Paolini (Lettomanoppello) | mother in the Italian birth act | documented | One cited source | S53 | studies/network-overrides.json#extra_edges/227 |
 | Charles C. Blissett * | Harriet Emma Blissett | parent-child | unresolved | Unresolved | S67, S73, S74 | studies/network-overrides.json#extra_edges/39 |
 | Charles Dayworker | Elizabeth Dayworker | reported father | transcription-supported | One cited source | S33 | studies/fackler-leads/relationships.json#edges/6 |
 | Christopher Panek | Kim (Panek family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/197 |
 | Colleen Lathrop | Jason (Lathrop family) | listed companion | documented | One cited source | S03 | studies/network-overrides.json#extra_edges/64 |
 | Courtney Kleinbach | Derek (Kleinbach family) | listed companion | documented | One cited source | S38 | studies/network-overrides.json#extra_edges/98 |
+| Daniel Bale (reported husband of Lydia) | Daniel Bale (reported son of Lydia) | reported father | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/247 |
 | David G. Pratt | John Martin Doyle | recorded brother-in-law | transcription-supported | One cited source | S68 | studies/network-overrides.json#extra_edges/45 |
 | David G. Pratt | Frances Ellen Pratt | possible sibling | unresolved | Unresolved; One cited source | S68 | studies/network-overrides.json#extra_edges/46 |
+| Dimmis Allis Childs | Elijah A. Childs | mother in county-history sketch | transcription-supported | One cited source | S28 | studies/network-overrides.json#extra_edges/237 |
 | Dorothy Allen | Bernard (Allen family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/186 |
 | James Earl Doyle | Emma Doyle | parent-child | family-reported | Family report; No cited source | None | studies/network-overrides.json#extra_edges/14 |
 | James Earl Doyle | John Doyle | sibling | documented | One cited source | S38 | studies/network-overrides.json#extra_edges/84 |
 | Earl James Doyle | James Earl Doyle | Ancestry layout | family-reported | Family report; No cited source | None | family.json#branches/paternal-doyle/people/doyle-start |
 | Earl James Doyle | Janet Barry Doyle Wooldridge | spouse | documented | One cited source | S38 | studies/network-overrides.json#extra_edges/15 |
-| Elijah Allis | Thomas W. Allis | possible parent of Thomas | unresolved | Unresolved; No cited source | None | studies/network-overrides.json#extra_edges/11 |
+| Elijah Allis | Thomas W. Allis | possible parent of Thomas | unresolved | Unresolved | S134, S22, S27, S28 | studies/network-overrides.json#extra_edges/11 |
+| Elijah Allis | Lydia Warren | compiled spouses | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/233 |
+| Elijah Allis | Dimmis Allis Childs | compiled father | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/234 |
+| Elijah Allis | Oliver Graves Allis | compiled father | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/240 |
+| Elijah Allis | Elijah Allis (born 1802) | compiled father | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/243 |
 | Elizabeth Spies | John Philip Fackler Jr. | reported mother | transcription-supported | One cited source | S32 | studies/fackler-leads/relationships.json#edges/1 |
 | Elizabeth Spies | Leonard Fackler | reported mother | transcription-supported | One cited source | S32 | studies/fackler-leads/relationships.json#edges/3 |
+| Enos Childs | Elijah A. Childs | father in county-history sketch | transcription-supported | One cited source | S28 | studies/network-overrides.json#extra_edges/238 |
 | Erica Gardner | Matt (Gardner family) | listed companion | documented | One cited source | S03 | studies/network-overrides.json#extra_edges/78 |
 | Florence Rodon | Richard (Rodon family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/188 |
 | Unnamed English-born father | Frances Ellen Pratt | reported father | unresolved | Unresolved; No cited source | None | studies/network-overrides.json#extra_edges/10 |
@@ -350,17 +373,26 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Lorenzo C. Aber | Daniel Ganson Aber * | parent-child | unresolved | Unresolved | S65, S80, S82 | studies/network-overrides.json#extra_edges/2 |
 | Lorenzo C. Aber | Wesley Alpheus Aber * | parent-child | unresolved | Unresolved | S65, S80, S82 | studies/network-overrides.json#extra_edges/4 |
 | Lorenzo C. Aber | Jeanette Aber | parent-child | transcription-supported | One cited source | S65 | studies/network-overrides.json#extra_edges/29 |
+| Lucius Allis | Elijah Allis | compiled father | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/231 |
+| Lucius Allis | Dimmis Allis Childs | grandfather in county-history sketch | transcription-supported | One cited source | S28 | studies/network-overrides.json#extra_edges/239 |
 | Lydia Ann Aber | George N. Aber * | parent-child | unresolved | Unresolved | S65, S80, S82 | studies/network-overrides.json#extra_edges/1 |
 | Lydia Ann Aber | Daniel Ganson Aber * | parent-child | unresolved | Unresolved | S65, S80, S82 | studies/network-overrides.json#extra_edges/3 |
 | Lydia Ann Aber | Wesley Alpheus Aber * | parent-child | unresolved | Unresolved | S65, S80, S82 | studies/network-overrides.json#extra_edges/5 |
 | Lydia Ann Aber | Jeanette Aber | parent-child | transcription-supported | One cited source | S65 | studies/network-overrides.json#extra_edges/30 |
-| Lydia Warren | Thomas W. Allis | possible parent of Thomas | unresolved | Unresolved; No cited source | None | studies/network-overrides.json#extra_edges/12 |
+| Lydia Warren | Thomas W. Allis | possible parent of Thomas | unresolved | Unresolved | S134, S22, S27, S28 | studies/network-overrides.json#extra_edges/12 |
+| Lydia Warren | Dimmis Allis Childs | compiled mother | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/235 |
+| Lydia Warren | Oliver Graves Allis | compiled mother | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/241 |
+| Lydia Warren | Elijah Allis (born 1802) | compiled mother | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/244 |
+| Lydia Warren | Daniel Bale (reported husband of Lydia) | reported later marriage | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/245 |
+| Lydia Warren | Daniel Bale (reported son of Lydia) | reported mother | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/246 |
 | Marriet Tucker | Ann Elizabeth Hile | parent-child | transcription-supported | One cited source | S66 | studies/network-overrides.json#extra_edges/38 |
 | Martha Bullock | Wesley F. Barry | parent-child | transcription-supported | One cited source | S65 | studies/network-overrides.json#extra_edges/28 |
+| Mary Wells (wife of Lucius Allis) | Elijah Allis | compiled mother | unresolved | Unresolved; One cited source | S22 | studies/network-overrides.json#extra_edges/232 |
 | Patricia Ann Doyle | Emma Doyle | parent-child | family-reported | Family report; No cited source | None | studies/network-overrides.json#extra_edges/13 |
 | Patricia Ann Doyle | Colleen Lathrop | sibling | documented | One cited source | S03 | studies/network-overrides.json#extra_edges/63 |
 | Matthew Panek | Jessica (Panek family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/200 |
 | Mildred Robertson | Richard S. Miller | parent-child | documented | One cited source | S87 | studies/network-overrides.json#extra_edges/215 |
+| Oliver Graves Allis | Mary Ann Beach Allis | spouses in compiled genealogy | transcription-supported | One cited source | S22 | studies/network-overrides.json#extra_edges/242 |
 | Patience Irons * | Martha Bullock | parent-child | unresolved | Unresolved; One cited source | S83 | studies/network-overrides.json#extra_edges/6 |
 | Peter Panek | Lorijean (Panek family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/173 |
 | Richard S. Miller | Rebecca Grillo | parent-child | documented | One cited source | S87 | studies/network-overrides.json#extra_edges/147 |
@@ -400,6 +432,8 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Roger Misso II | Roger Misso III | parent-child | family-reported | Family report; One cited source | S86 | studies/network-overrides.json#extra_edges/65 |
 | Roger Misso III | Christy (Misso family) | listed companion | documented | One cited source | S03 | studies/network-overrides.json#extra_edges/77 |
 | Ronnie Barry | Mary (Barry family) | listed companion | documented | One cited source | S38 | studies/network-overrides.json#extra_edges/101 |
+| Saverio Paolini | Antina Paolina Paolini (Lettomanoppello) | father in the Italian birth act | documented | One cited source | S53 | studies/network-overrides.json#extra_edges/226 |
+| Saverio Paolini | Celeste D'Amato | spouses in the Italian birth act | documented | One cited source | S53 | studies/network-overrides.json#extra_edges/228 |
 | Scott Miller | Megan (Miller family) | listed companion | documented | One cited source | S87 | studies/network-overrides.json#extra_edges/151 |
 | Shane Cooper | Emily (Cooper family) | listed companion | documented | One cited source | S38 | studies/network-overrides.json#extra_edges/96 |
 | Sharon Miller | Kaitlyn Panek | possible parent-child | unresolved | Unresolved | S03, S87 | studies/network-overrides.json#extra_edges/212 |

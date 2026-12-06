@@ -1430,6 +1430,23 @@
       ],
       "basis": "Editorial account following his memoir, printed p. 152; exact offices and terms are not stated.",
       "related": []
+    },
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
     }
   ],
   "elizabeth-allis": [
@@ -3259,6 +3276,23 @@
       "related": [
         "thomas-allis"
       ]
+    },
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
     }
   ],
   "john-1903": [
@@ -4834,6 +4868,193 @@
       "status": "recorded",
       "sources": [
         "S88"
+      ]
+    }
+  ],
+  "lydia-warren": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "dimmis-allis-childs": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "enos-childs": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "oliver-graves-allis": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "lynde-ellis-1815": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "recorded",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis"
+      ]
+    }
+  ],
+  "antina-paolina-lettomanoppello": [
+    {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "saverio-paolini",
+        "celeste-damato"
+      ]
+    }
+  ],
+  "saverio-paolini": [
+    {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "antina-paolina-lettomanoppello",
+        "celeste-damato"
+      ]
+    }
+  ],
+  "celeste-damato": [
+    {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "antina-paolina-lettomanoppello",
+        "saverio-paolini"
+      ]
+    }
+  ],
+  "lucius-allis-1737": [
+    {
+      "date": "1765-1766",
+      "event": "Accounts of the Lucius Allis and Mary Wells marriage disagree: April 14, 1766 in the Deerfield transcription, August 14, 1766 in the genealogy, and April 14, 1765 in the Memorial Hall catalog.",
+      "status": "disputed",
+      "sources": [
+        "S135",
+        "S22",
+        "S137"
+      ],
+      "basis": "One marriage with conflicting reported dates. The original town register has not been inspected.",
+      "related": [
+        "mary-wells-allis"
+      ]
+    }
+  ],
+  "mary-wells-allis": [
+    {
+      "date": "1765-1766",
+      "event": "Accounts of the Lucius Allis and Mary Wells marriage disagree: April 14, 1766 in the Deerfield transcription, August 14, 1766 in the genealogy, and April 14, 1765 in the Memorial Hall catalog.",
+      "status": "disputed",
+      "sources": [
+        "S135",
+        "S22",
+        "S137"
+      ],
+      "basis": "One marriage with conflicting reported dates. The original town register has not been inspected.",
+      "related": [
+        "lucius-allis-1737"
+      ]
+    }
+  ],
+  "elijah-a-childs": [
+    {
+      "date": "1816-09-24",
+      "event": "The county-history sketch reports his birth and names Enos Childs and Dimmis Allis as his parents.",
+      "status": "recorded",
+      "sources": [
+        "S28"
+      ],
+      "basis": "Compiled county-history account, not an original birth register.",
+      "related": [
+        "enos-childs",
+        "dimmis-allis-childs"
       ]
     }
   ]

@@ -1,9 +1,18 @@
 {
   "stem": "family-lifetimes",
   "people": [
+    "lucius-allis-1737",
     "elijah-allis",
+    "mary-wells-allis",
+    "enos-childs",
+    "dimmis-allis-childs",
     "thomas-allis",
+    "oliver-graves-allis",
+    "elijah-allis-1802",
+    "mary-ann-beach",
     "elizabeth-allis",
+    "lynde-ellis-1815",
+    "elijah-a-childs",
     "elizabeth-older",
     "james-allis",
     "sarah-wheeler",
@@ -28,7 +37,10 @@
     "carl-fackler",
     "helen-infant-fackler",
     "herbert-fackler",
+    "antina-paolina-lettomanoppello",
     "antina-paolini",
+    "celeste-damato",
+    "saverio-paolini",
     "dorothy",
     "ruth-fackler",
     "morris-allis",
@@ -91,6 +103,8 @@
     "colson-richard-grandchild",
     "cora-bonnie-grandchild",
     "cory-will",
+    "daniel-bale",
+    "daniel-bale-son",
     "diane-fackler",
     "dorothy-allen",
     "dudley-panek",
@@ -275,9 +289,18 @@
     {
       "branch": "Maternal",
       "people": [
+        "lucius-allis-1737",
         "elijah-allis",
+        "mary-wells-allis",
+        "enos-childs",
+        "dimmis-allis-childs",
         "thomas-allis",
+        "oliver-graves-allis",
+        "elijah-allis-1802",
+        "mary-ann-beach",
         "elizabeth-allis",
+        "lynde-ellis-1815",
+        "elijah-a-childs",
         "elizabeth-older",
         "james-allis",
         "sarah-wheeler",
@@ -302,7 +325,10 @@
         "carl-fackler",
         "helen-infant-fackler",
         "herbert-fackler",
+        "antina-paolina-lettomanoppello",
         "antina-paolini",
+        "celeste-damato",
+        "saverio-paolini",
         "dorothy",
         "ruth-fackler",
         "morris-allis",
@@ -365,6 +391,8 @@
         "colson-richard-grandchild",
         "cora-bonnie-grandchild",
         "cory-will",
+        "daniel-bale",
+        "daniel-bale-son",
         "diane-fackler",
         "dorothy-allen",
         "dudley-panek",
@@ -544,7 +572,7 @@
         "stephanie-doyle",
         "frances-father"
       ],
-      "position": 66.51999999999991
+      "position": 71.5599999999999
     },
     {
       "branch": "Subject",
@@ -554,7 +582,7 @@
         "lindsey-doyle",
         "serena-doyle"
       ],
-      "position": 96.31999999999987
+      "position": 101.35999999999986
     },
     {
       "branch": "Unlinked research identities",
@@ -563,18 +591,18 @@
         "john-1903",
         "john-p-1903"
       ],
-      "position": 98.75999999999986
+      "position": 103.79999999999986
     }
   ],
   "year_bounds": [
-    1770,
+    1730,
     2030
   ],
   "counts": {
-    "both-endpoints": 78,
-    "partial": 32,
-    "scope-limited": 131,
-    "undated": 28
+    "both-endpoints": 82,
+    "partial": 40,
+    "scope-limited": 130,
+    "undated": 31
   },
   "records": [
     {
@@ -849,6 +877,26 @@
       ]
     },
     {
+      "person_id": "antina-paolina-lettomanoppello",
+      "name": "Antina Paolina Paolini (Lettomanoppello)",
+      "status": "partial",
+      "birth": [
+        1900,
+        1900
+      ],
+      "death": null,
+      "sources": [
+        "S53"
+      ],
+      "observed_years": [
+        1900
+      ],
+      "note": "Italian birth-act subject, born December 29, 1900 to Saverio Paolini and Celeste D'Amato. The Medina Antina has a different reported day and municipality; the possible identity is unresolved.",
+      "next_steps": [
+        "Inspect later birth-register annotations, siblings, marriage and death records in Lettomanoppello; compare independent U.S. records without waiting for a transatlantic identity decision."
+      ]
+    },
+    {
       "person_id": "antina-paolini",
       "name": "Antina Paolini",
       "status": "both-endpoints",
@@ -872,7 +920,7 @@
       ],
       "note": "Cemetery reports December 12, 1900 to May 8, 1953; death agrees with the state index. Popoli birthplace is a new compiler-reported lead requiring original corroboration.",
       "next_steps": [
-        "Continue Popoli 1900 December birth acts, supplements and adjacent-year/variant checks; the bounded annual-index review found no secure match. Retain the separate Lettomanoppello candidate until a U.S. bridge is found.",
+        "Continue Popoli civil registers and independently research the Lettomanoppello candidate, her parents and relatives; compare later records for a U.S. identity bridge. Weak linkage does not stop either branch.",
         "Search original Popoli civil birth records around December 12, 1900 and compare parents with a U.S. marriage or naturalization record. Popoli is a cemetery-compiler lead, not an established municipality.",
         "Test S53: Antina Paolina Paolini, born December 29, 1900 in Lettomanoppello to Saverio Paolini and Celeste D'Amato. A U.S. identity bridge is still missing; see research/italian-candidate.md.",
         "Search Medina papers May 8-22, 1953, using maiden and married names."
@@ -1231,6 +1279,23 @@
       ]
     },
     {
+      "person_id": "celeste-damato",
+      "name": "Celeste D'Amato",
+      "status": "partial",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S53"
+      ],
+      "observed_years": [
+        1900
+      ],
+      "note": "Mother in Antina Paolina's Italian birth act and wife of Saverio Paolini, living with him in 1900. No birth date, parents or migration has been established.",
+      "next_steps": [
+        "Search her marriage and attached birth documentation, other children's births, death and parish records. Compare named relatives and places with the Medina and Popoli leads."
+      ]
+    },
+    {
       "person_id": "charles-blissett",
       "name": "Charles C. Blissett *",
       "status": "both-endpoints",
@@ -1484,6 +1549,36 @@
       ]
     },
     {
+      "person_id": "daniel-bale",
+      "name": "Daniel Bale (reported husband of Lydia)",
+      "status": "undated",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S22"
+      ],
+      "observed_years": [],
+      "note": "S22 reports that Lydia Warren married Daniel Bale after Elijah's death and had a son Daniel. His own dates, residence and identity are not established; Gorham is a search lead from Lydia's reported family, not his proven residence.",
+      "next_steps": [
+        "Find the marriage, probate, guardianship and land records that distinguish this Daniel Bale. Preserve the later-life-spouse scope and follow the reported son through Lydia's proposed blood relationship."
+      ]
+    },
+    {
+      "person_id": "daniel-bale-son",
+      "name": "Daniel Bale (reported son of Lydia)",
+      "status": "undated",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S22"
+      ],
+      "observed_years": [],
+      "note": "S22 reports a son Daniel from Lydia Warren's later marriage to Daniel Bale. No date or independently matched record is established. The proposed half-sibling link to the Allis children remains qualified.",
+      "next_steps": [
+        "Search marriage, death, census, probate and land records that name his mother and siblings; use the Allis/Childs case as a comparison rather than an assumed identity."
+      ]
+    },
+    {
       "person_id": "daniel-ganson-aber",
       "name": "Daniel Ganson Aber *",
       "status": "partial",
@@ -1597,6 +1692,29 @@
       "note": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
       "next_steps": [
         "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      ]
+    },
+    {
+      "person_id": "dimmis-allis-childs",
+      "name": "Dimmis Allis Childs",
+      "status": "both-endpoints",
+      "birth": [
+        1796,
+        1796
+      ],
+      "death": [
+        1860,
+        1860
+      ],
+      "sources": [
+        "S22",
+        "S28",
+        "S134"
+      ],
+      "observed_years": [],
+      "note": "S22 places Dimmis among Elijah Allis and Lydia Warren's children and reports marriage to Enos Childs. S28 says her grandfather Lucius raised her after her father's death. S134 indexes Dimmis and Enos in the same 1815 partition file as Thomas Wells Ellis and other Ellis petitioners; the original file has not been read.",
+      "next_steps": [
+        "Inspect Ontario County Common Pleas partition file 147 (1815), bin AM03-164, box 10702; compare her marriage, children's records and Lucius's estate. Test rather than assume the proposed sibling relationship to Thomas."
       ]
     },
     {
@@ -1809,6 +1927,25 @@
       ]
     },
     {
+      "person_id": "elijah-a-childs",
+      "name": "Elijah A. Childs",
+      "status": "partial",
+      "birth": [
+        1816,
+        1816
+      ],
+      "death": null,
+      "sources": [
+        "S22",
+        "S28"
+      ],
+      "observed_years": [],
+      "note": "The county-history sketch reports birth September 24, 1816 and identifies Enos and Dimmis as his parents. The middle initial is retained as printed; the Allis genealogy lists a child Elijah Allis in their family.",
+      "next_steps": [
+        "Inspect his census, marriage, obituary and probate records for parents and grandparents, then compare the siblings and the 1815 Ellis/Childs partition case."
+      ]
+    },
+    {
       "person_id": "elijah-allis",
       "name": "Elijah Allis",
       "status": "both-endpoints",
@@ -1827,7 +1964,26 @@
       "observed_years": [],
       "note": "Compiled genealogy gives December 5, 1773 and death in 1805. The life of this candidate can be plotted without establishing that he was Thomas Wells Allis's father.",
       "next_steps": [
+        "Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity.",
         "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+      ]
+    },
+    {
+      "person_id": "elijah-allis-1802",
+      "name": "Elijah Allis (born 1802)",
+      "status": "partial",
+      "birth": [
+        1802,
+        1802
+      ],
+      "death": null,
+      "sources": [
+        "S22"
+      ],
+      "observed_years": [],
+      "note": "S22 lists a younger Elijah, born February 24, 1802, among Elijah and Lydia's children and reports disappearance from Albany at about age 20. This is a compiled account, not proof of death or of identity with another record.",
+      "next_steps": [
+        "Search Albany directories, newspapers, deeds and probate or guardianship papers using his sibling group. Inspect the 1815 partition file; do not equate its Lynde Ellis entry with this Elijah without evidence."
       ]
     },
     {
@@ -1965,6 +2121,28 @@
       "note": "Name-and-relationship scope for living or potentially living relatives; no private life details retained.",
       "next_steps": [
         "Find a family-approved birth announcement, marriage notice or obituary naming the missing parent-child links; names and shared properties alone do not establish parentage."
+      ]
+    },
+    {
+      "person_id": "enos-childs",
+      "name": "Enos Childs",
+      "status": "partial",
+      "birth": [
+        1789,
+        1789
+      ],
+      "death": null,
+      "sources": [
+        "S22",
+        "S28",
+        "S134"
+      ],
+      "observed_years": [
+        1815
+      ],
+      "note": "S28 reports Conway birth in 1789, a move to Seneca and marriage to Dimmis Allis; it names his parents as Lebbeus and Sarah Childs. S134 indexes an Enos Childs in partition file 147 with Dimmis and the Ellis group.",
+      "next_steps": [
+        "Inspect file 147 and the Childs family's probate, land and census records. Follow Lebbeus and Sarah and the children named in the county history without assuming that the index alone proves kinship."
       ]
     },
     {
@@ -2108,14 +2286,14 @@
     {
       "person_id": "frances-father",
       "name": "Unnamed English-born father",
-      "status": "scope-limited",
+      "status": "undated",
       "birth": null,
       "death": null,
       "sources": [],
       "observed_years": [],
       "note": "Reported father; no dates or identity established.",
       "next_steps": [
-        "Resolve identity or obtain family-approved historical evidence before expanding this profile."
+        "Use Frances's marriage, death, church and childhood household records to identify her English-born father. Follow qualified candidate families and their collateral records before the paternal link is proved; keep the unnamed identity separate."
       ]
     },
     {
@@ -2892,7 +3070,7 @@
       "observed_years": [],
       "note": "",
       "next_steps": [
-        "Identify Hannah's English birth or marriage record before following another James Talbot."
+        "Find Hannah's English birth or marriage record while independently investigating evidence-led James Talbot candidates and their families; preserve namesake distinctions and test the proposed connection."
       ]
     },
     {
@@ -3931,6 +4109,31 @@
       ]
     },
     {
+      "person_id": "lucius-allis-1737",
+      "name": "Lucius Allis",
+      "status": "both-endpoints",
+      "birth": [
+        1737,
+        1737
+      ],
+      "death": [
+        1822,
+        1822
+      ],
+      "sources": [
+        "S22",
+        "S28",
+        "S31",
+        "S135",
+        "S137"
+      ],
+      "observed_years": [],
+      "note": "Compiled father of Elijah Allis and grandfather who reportedly raised Dimmis. S22 describes farming, town activity and Revolutionary service. The Deerfield transcription and later books disagree on his marriage date to Mary Wells; the family link to Thomas remains provisional.",
+      "next_steps": [
+        "Inspect the original Deerfield marriage record, Conway births, the 1817 will and estate papers, military rolls, town records and the provenance of Mary's donated artifacts. Follow the named children and donors for collateral evidence."
+      ]
+    },
+    {
       "person_id": "lydia-ann-aber",
       "name": "Lydia Ann Aber",
       "status": "undated",
@@ -3971,7 +4174,25 @@
       "observed_years": [],
       "note": "Provisional parent candidate; not given a lifespan bar.",
       "next_steps": [
+        "Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity.",
         "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+      ]
+    },
+    {
+      "person_id": "lynde-ellis-1815",
+      "name": "Lynde Ellis (1815 petitioner)",
+      "status": "partial",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S134"
+      ],
+      "observed_years": [
+        1815
+      ],
+      "note": "Named exactly as Lynde Ellis in the county index for 1815 Gorham partition file 147. Age, gender, kinship and identity are unstated. This person remains separate from Lydia Ellis and the younger Elijah Allis.",
+      "next_steps": [
+        "Inspect the original petition and signatures to check the indexed name, legal capacity and relationship to the other parties. Search the spelling as printed and record tested variants separately."
       ]
     },
     {
@@ -4125,7 +4346,7 @@
       "observed_years": [],
       "note": "",
       "next_steps": [
-        "Verify the name in an original Ohio record before searching an earlier Tucker lineage."
+        "Verify the transcribed name in Ohio originals while independently researching evidence-led Tucker candidates and collateral families; keep competing spellings and identities separate."
       ]
     },
     {
@@ -4148,6 +4369,28 @@
       "note": "",
       "next_steps": [
         "Test Patience Irons (S83) in an original family Bible, marriage or probate; compare the White Oak Hezekiah claimant, A3352 claim 7318 (S84), without assuming identity."
+      ]
+    },
+    {
+      "person_id": "mary-ann-beach",
+      "name": "Mary Ann Beach Allis",
+      "status": "both-endpoints",
+      "birth": [
+        1803,
+        1803
+      ],
+      "death": [
+        1880,
+        1880
+      ],
+      "sources": [
+        "S22",
+        "S136"
+      ],
+      "observed_years": [],
+      "note": "S22 reports birth October 12, 1803, marriage to Oliver Graves Allis February 10, 1823 and death September 6, 1880. The Bible index names the couple, but its underlying entries and her parentage remain uninspected.",
+      "next_steps": [
+        "Inspect the three located DAR transcriptions and identify whether they copy the same Bible. Follow the children's records and her own probate, census and death notices for earlier family links."
       ]
     },
     {
@@ -4204,6 +4447,26 @@
       "note": "",
       "next_steps": [
         "Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
+      ]
+    },
+    {
+      "person_id": "mary-wells-allis",
+      "name": "Mary Wells (wife of Lucius Allis)",
+      "status": "partial",
+      "birth": null,
+      "death": [
+        1776,
+        1776
+      ],
+      "sources": [
+        "S22",
+        "S135",
+        "S137"
+      ],
+      "observed_years": [],
+      "note": "Compiled second wife of Lucius Allis and mother of Elijah. S22 names her father as Thomas Wells and reports death July 2, 1776. S135 records their marriage April 14, 1766, conflicting with S22 and S137. No birth year is adopted from the competing online trees.",
+      "next_steps": [
+        "Inspect Deerfield birth and marriage originals, Conway death and church records, the Wells family's probate and the Memorial Hall artifact accessions and donor records."
       ]
     },
     {
@@ -4474,6 +4737,29 @@
       "note": "Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856.",
       "next_steps": [
         "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+      ]
+    },
+    {
+      "person_id": "oliver-graves-allis",
+      "name": "Oliver Graves Allis",
+      "status": "both-endpoints",
+      "birth": [
+        1800,
+        1800
+      ],
+      "death": [
+        1848,
+        1848
+      ],
+      "sources": [
+        "S22",
+        "S134",
+        "S136"
+      ],
+      "observed_years": [],
+      "note": "S22 lists Oliver among Elijah and Lydia's children and reports birth March 15, 1800, marriage to Mary Ann Beach in 1823, and death December 23, 1848. It describes a farmer, surveyor and town officer. Oliver Ellis in the 1815 partition index is a candidate match; Bible locators are not inspected Bible contents.",
+      "next_steps": [
+        "Inspect partition file 147 and the Oliver Allis/Mary Ann Beach Bible transcriptions at DAR GRC NY:S2:V115 p.46, NY:S2:V108 p.58 and OK:S2:V104 p.50. Follow children's records, Kendall minutes, land and probate."
       ]
     },
     {
@@ -4987,6 +5273,23 @@
       ]
     },
     {
+      "person_id": "saverio-paolini",
+      "name": "Saverio Paolini",
+      "status": "partial",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S53"
+      ],
+      "observed_years": [
+        1900
+      ],
+      "note": "Father in Antina Paolina's Italian birth act; reported age 27 and occupation shoemaker. His own birthplace and parents are not established. The family connection to Medina remains a separate question.",
+      "next_steps": [
+        "Search marriage acts and allegati with Celeste D'Amato before December 1900, birth registers around 1873 with adjacent years, and their children's civil records. Follow named relatives and military or emigration records independently."
+      ]
+    },
+    {
       "person_id": "scott-miller",
       "name": "Scott Miller",
       "status": "scope-limited",
@@ -5325,6 +5628,7 @@
       ],
       "note": "Sources disagree on day in November, not the year.",
       "next_steps": [
+        "Inspect Ontario County Common Pleas partition file 147, Gorham, 1815, bin AM03-164, box 10702: the index groups Elijah, Lydia, Lynde, Oliver and Thomas Wells Ellis with Dimmis and Enos Childs. Test the original relationships and Allis/Ellis identity.",
         "Search Albion papers November-December 1875; preserve the Gorham birthplace from his own memoir."
       ]
     },
@@ -5475,7 +5779,7 @@
       "next_steps": [
         "Establish the transfer date from Battery K to H through individual muster or transfer records before assigning Washington/Petersburg stations.",
         "Obtain the original muster and pension records for Walter M. Lewis, 1st New York Artillery, Batteries K and H, and an original birth record to reconcile the birth-year disagreement.",
-        "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate before expanding Ishiah and Catherine."
+        "Inspect the Bath Soldiers and Sailors Home register, service record and death certificate while independently researching Ishiah/Isaiah and Catherine, their relatives and earlier records."
       ]
     },
     {

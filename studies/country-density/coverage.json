@@ -63,6 +63,10 @@
     "country": "",
     "status": "restricted"
   },
+  "antina-paolina-lettomanoppello": {
+    "country": "",
+    "status": "unknown"
+  },
   "antina-paolini": {
     "country": "Italy",
     "status": "matched"
@@ -147,6 +151,10 @@
     "country": "United States",
     "status": "matched"
   },
+  "celeste-damato": {
+    "country": "",
+    "status": "unknown"
+  },
   "charles-blissett": {
     "country": "United Kingdom",
     "status": "candidate"
@@ -203,6 +211,14 @@
     "country": "",
     "status": "restricted"
   },
+  "daniel-bale": {
+    "country": "",
+    "status": "unknown"
+  },
+  "daniel-bale-son": {
+    "country": "",
+    "status": "unknown"
+  },
   "daniel-ganson-aber": {
     "country": "United States",
     "status": "candidate"
@@ -226,6 +242,10 @@
   "diane-fackler": {
     "country": "",
     "status": "restricted"
+  },
+  "dimmis-allis-childs": {
+    "country": "",
+    "status": "unknown"
   },
   "dorothy": {
     "country": "",
@@ -267,9 +287,17 @@
     "country": "United States",
     "status": "matched"
   },
+  "elijah-a-childs": {
+    "country": "",
+    "status": "unknown"
+  },
   "elijah-allis": {
     "country": "United States",
     "status": "candidate"
+  },
+  "elijah-allis-1802": {
+    "country": "",
+    "status": "unknown"
   },
   "elizabeth-allis": {
     "country": "",
@@ -298,6 +326,10 @@
   "emma-bonnie-grandchild": {
     "country": "",
     "status": "restricted"
+  },
+  "enos-childs": {
+    "country": "",
+    "status": "unknown"
   },
   "erica-gardner": {
     "country": "",
@@ -329,7 +361,7 @@
   },
   "frances-father": {
     "country": "",
-    "status": "restricted"
+    "status": "unknown"
   },
   "francis-blissett": {
     "country": "",
@@ -719,6 +751,10 @@
     "country": "",
     "status": "unknown"
   },
+  "lucius-allis-1737": {
+    "country": "",
+    "status": "unknown"
+  },
   "lydia-ann-aber": {
     "country": "",
     "status": "unknown"
@@ -728,6 +764,10 @@
     "status": "restricted"
   },
   "lydia-warren": {
+    "country": "",
+    "status": "unknown"
+  },
+  "lynde-ellis-1815": {
     "country": "",
     "status": "unknown"
   },
@@ -767,6 +807,10 @@
     "country": "United States",
     "status": "matched"
   },
+  "mary-ann-beach": {
+    "country": "",
+    "status": "unknown"
+  },
   "mary-barry": {
     "country": "",
     "status": "restricted"
@@ -776,6 +820,10 @@
     "status": "matched"
   },
   "mary-sumeriski": {
+    "country": "",
+    "status": "unknown"
+  },
+  "mary-wells-allis": {
     "country": "",
     "status": "unknown"
   },
@@ -834,6 +882,10 @@
   "oliver-allis": {
     "country": "United States",
     "status": "matched"
+  },
+  "oliver-graves-allis": {
+    "country": "",
+    "status": "unknown"
   },
   "otto": {
     "country": "United States",
@@ -944,6 +996,10 @@
     "status": "matched"
   },
   "sarah-wheeler": {
+    "country": "",
+    "status": "unknown"
+  },
+  "saverio-paolini": {
     "country": "",
     "status": "unknown"
   },

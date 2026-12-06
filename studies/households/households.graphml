@@ -126,6 +126,13 @@
       <data key="d3" />
       <data key="d4">person</data>
     </node>
+    <node id="antina-paolina-lettomanoppello">
+      <data key="d0">Antina Paolina Paolini (Lettomanoppello)</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
     <node id="antina-paolini">
       <data key="d0">Antina Paolini</data>
       <data key="d1">documented</data>
@@ -273,6 +280,13 @@
       <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi</data>
       <data key="d4">person</data>
     </node>
+    <node id="celeste-damato">
+      <data key="d0">Celeste D'Amato</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
     <node id="charles-blissett">
       <data key="d0">Charles C. Blissett *</data>
       <data key="d1">unresolved</data>
@@ -371,6 +385,20 @@
       <data key="d3" />
       <data key="d4">person</data>
     </node>
+    <node id="daniel-bale">
+      <data key="d0">Daniel Bale (reported husband of Lydia)</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="daniel-bale-son">
+      <data key="d0">Daniel Bale (reported son of Lydia)</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
     <node id="daniel-ganson-aber">
       <data key="d0">Daniel Ganson Aber *</data>
       <data key="d1">unresolved</data>
@@ -409,6 +437,13 @@
     <node id="diane-fackler">
       <data key="d0">Diane (Fackler family)</data>
       <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="dimmis-allis-childs">
+      <data key="d0">Dimmis Allis Childs</data>
+      <data key="d1">unresolved</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
       <data key="d4">person</data>
@@ -483,8 +518,22 @@
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/ej-allis</data>
       <data key="d4">person</data>
     </node>
+    <node id="elijah-a-childs">
+      <data key="d0">Elijah A. Childs</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
     <node id="elijah-allis">
       <data key="d0">Elijah Allis</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="elijah-allis-1802">
+      <data key="d0">Elijah Allis (born 1802)</data>
       <data key="d1">unresolved</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
@@ -535,6 +584,13 @@
     <node id="emma-bonnie-grandchild">
       <data key="d0">Emma (Bonnie's grandchild)</data>
       <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="enos-childs">
+      <data key="d0">Enos Childs</data>
+      <data key="d1">unresolved</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
       <data key="d4">person</data>
@@ -1274,6 +1330,13 @@
       <data key="d3">trees/paternal-doyle/barry-aber/louis-lorenzo-barry</data>
       <data key="d4">person</data>
     </node>
+    <node id="lucius-allis-1737">
+      <data key="d0">Lucius Allis</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
     <node id="lydia-ann-aber">
       <data key="d0">Lydia Ann Aber</data>
       <data key="d1">transcription-supported</data>
@@ -1290,6 +1353,13 @@
     </node>
     <node id="lydia-warren">
       <data key="d0">Lydia Warren</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="lynde-ellis-1815">
+      <data key="d0">Lynde Ellis (1815 petitioner)</data>
       <data key="d1">unresolved</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
@@ -1358,6 +1428,13 @@
       <data key="d3">trees/paternal-doyle/barry-bullock</data>
       <data key="d4">person</data>
     </node>
+    <node id="mary-ann-beach">
+      <data key="d0">Mary Ann Beach Allis</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
     <node id="mary-barry">
       <data key="d0">Mary (Barry family)</data>
       <data key="d1">record-named</data>
@@ -1375,6 +1452,13 @@
     <node id="mary-sumeriski">
       <data key="d0">Mary Sumeriski</data>
       <data key="d1">record-named</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
+      <data key="d4">person</data>
+    </node>
+    <node id="mary-wells-allis">
+      <data key="d0">Mary Wells (wife of Lucius Allis)</data>
+      <data key="d1">unresolved</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
       <data key="d4">person</data>
@@ -1475,6 +1559,13 @@
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="oliver-graves-allis">
+      <data key="d0">Oliver Graves Allis</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
       <data key="d4">person</data>
     </node>
     <node id="otto">
@@ -1671,6 +1762,13 @@
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3">trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler</data>
+      <data key="d4">person</data>
+    </node>
+    <node id="saverio-paolini">
+      <data key="d0">Saverio Paolini</data>
+      <data key="d1">unresolved</data>
+      <data key="d2">maternal-misso-paolini</data>
+      <data key="d3" />
       <data key="d4">person</data>
     </node>
     <node id="scott-miller">
@@ -2438,6 +2536,16 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
+    <edge source="celeste-damato" target="antina-paolina-lettomanoppello" id="studies/network-overrides.json#extra_edges/227">
+      <data key="d5">parent-child</data>
+      <data key="d6">documented</data>
+      <data key="d7">S53</data>
+      <data key="d8">mother in the Italian birth act</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/227</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
     <edge source="charles-blissett" target="blissett-talbot" id="studies/network-overrides.json#couples/blissett-talbot/charles-blissett">
       <data key="d5">household</data>
       <data key="d6">documented</data>
@@ -2498,6 +2606,36 @@
       <data key="d11">Layout membership, not an inferred marriage</data>
       <data key="d12" />
     </edge>
+    <edge source="daniel-bale" target="daniel-bale-son" id="studies/network-overrides.json#extra_edges/247">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">reported father</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/247</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="dimmis-allis-childs" target="enos-childs" id="studies/network-overrides.json#extra_edges/236">
+      <data key="d5">spouse</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S22,S28</data>
+      <data key="d8">spouses in compiled histories</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/236</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="dimmis-allis-childs" target="elijah-a-childs" id="studies/network-overrides.json#extra_edges/237">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S28</data>
+      <data key="d8">mother in county-history sketch</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/237</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
     <edge source="doyle-start" target="tree-proband" id="studies/network-overrides.json#extra_edges/14">
       <data key="d5">parent-child</data>
       <data key="d6">family-reported</data>
@@ -2531,9 +2669,49 @@
     <edge source="elijah-allis" target="thomas-allis" id="studies/network-overrides.json#extra_edges/11">
       <data key="d5">parent-child</data>
       <data key="d6">unresolved</data>
-      <data key="d7" />
+      <data key="d7">S22,S27,S28,S134</data>
       <data key="d8">possible parent of Thomas</data>
       <data key="d9">studies/network-overrides.json#extra_edges/11</data>
+      <data key="d10">claim</data>
+      <data key="d11">Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.</data>
+      <data key="d12" />
+    </edge>
+    <edge source="elijah-allis" target="lydia-warren" id="studies/network-overrides.json#extra_edges/233">
+      <data key="d5">spouse</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled spouses</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/233</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="elijah-allis" target="dimmis-allis-childs" id="studies/network-overrides.json#extra_edges/234">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled father</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/234</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="elijah-allis" target="oliver-graves-allis" id="studies/network-overrides.json#extra_edges/240">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled father</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/240</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="elijah-allis" target="elijah-allis-1802" id="studies/network-overrides.json#extra_edges/243">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled father</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/243</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -2584,6 +2762,16 @@
       <data key="d7">S32</data>
       <data key="d8">reported mother</data>
       <data key="d9">studies/fackler-leads/relationships.json#edges/3</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="enos-childs" target="elijah-a-childs" id="studies/network-overrides.json#extra_edges/238">
+      <data key="d5">parent-child</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S28</data>
+      <data key="d8">father in county-history sketch</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/238</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -3558,6 +3746,36 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
+    <edge source="lucius-allis-1737" target="mary-wells-allis" id="studies/network-overrides.json#extra_edges/230">
+      <data key="d5">spouse</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S135,S22</data>
+      <data key="d8">marriage documented in printed transcription; date conflict</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/230</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lucius-allis-1737" target="elijah-allis" id="studies/network-overrides.json#extra_edges/231">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled father</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/231</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lucius-allis-1737" target="dimmis-allis-childs" id="studies/network-overrides.json#extra_edges/239">
+      <data key="d5">grandparent-grandchild</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S28</data>
+      <data key="d8">grandfather in county-history sketch</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/239</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
     <edge source="lydia-ann-aber" target="aber-household" id="studies/network-overrides.json#couples/aber-household/lydia-ann-aber">
       <data key="d5">household</data>
       <data key="d6">documented</data>
@@ -3611,9 +3829,59 @@
     <edge source="lydia-warren" target="thomas-allis" id="studies/network-overrides.json#extra_edges/12">
       <data key="d5">parent-child</data>
       <data key="d6">unresolved</data>
-      <data key="d7" />
+      <data key="d7">S22,S27,S28,S134</data>
       <data key="d8">possible parent of Thomas</data>
       <data key="d9">studies/network-overrides.json#extra_edges/12</data>
+      <data key="d10">claim</data>
+      <data key="d11">Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.</data>
+      <data key="d12" />
+    </edge>
+    <edge source="lydia-warren" target="dimmis-allis-childs" id="studies/network-overrides.json#extra_edges/235">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled mother</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/235</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lydia-warren" target="oliver-graves-allis" id="studies/network-overrides.json#extra_edges/241">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled mother</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/241</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lydia-warren" target="elijah-allis-1802" id="studies/network-overrides.json#extra_edges/244">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled mother</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/244</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lydia-warren" target="daniel-bale" id="studies/network-overrides.json#extra_edges/245">
+      <data key="d5">spouse</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">reported later marriage</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/245</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="lydia-warren" target="daniel-bale-son" id="studies/network-overrides.json#extra_edges/246">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">reported mother</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/246</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -3698,6 +3966,16 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
+    <edge source="mary-wells-allis" target="elijah-allis" id="studies/network-overrides.json#extra_edges/232">
+      <data key="d5">parent-child</data>
+      <data key="d6">unresolved</data>
+      <data key="d7">S22</data>
+      <data key="d8">compiled mother</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/232</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
     <edge source="maternal-link" target="tree-proband" id="studies/network-overrides.json#extra_edges/13">
       <data key="d5">parent-child</data>
       <data key="d6">family-reported</data>
@@ -3726,6 +4004,16 @@
       <data key="d9">studies/network-overrides.json#couples/oliver-allis-household</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="oliver-graves-allis" target="mary-ann-beach" id="studies/network-overrides.json#extra_edges/242">
+      <data key="d5">spouse</data>
+      <data key="d6">transcription-supported</data>
+      <data key="d7">S22</data>
+      <data key="d8">spouses in compiled genealogy</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/242</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
       <data key="d12" />
     </edge>
     <edge source="patience-irons" target="martha-bullock" id="studies/network-overrides.json#extra_edges/6">
@@ -4106,6 +4394,26 @@
       <data key="d9">studies/network-overrides.json#couples/james-allis-household</data>
       <data key="d10">membership</data>
       <data key="d11">Layout membership, not an inferred marriage</data>
+      <data key="d12" />
+    </edge>
+    <edge source="saverio-paolini" target="antina-paolina-lettomanoppello" id="studies/network-overrides.json#extra_edges/226">
+      <data key="d5">parent-child</data>
+      <data key="d6">documented</data>
+      <data key="d7">S53</data>
+      <data key="d8">father in the Italian birth act</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/226</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="saverio-paolini" target="celeste-damato" id="studies/network-overrides.json#extra_edges/228">
+      <data key="d5">spouse</data>
+      <data key="d6">documented</data>
+      <data key="d7">S53</data>
+      <data key="d8">spouses in the Italian birth act</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/228</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
       <data key="d12" />
     </edge>
     <edge source="sharon-miller" target="kaitlyn-panek" id="studies/network-overrides.json#extra_edges/212">
