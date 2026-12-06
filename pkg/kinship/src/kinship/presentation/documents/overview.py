@@ -54,8 +54,7 @@ def render_overview(evidence: Overview) -> str:
     lines = [
         "# Kinship",
         "",
-        "The lives, work and journeys of the Misso-Paolini, Fackler-Allis, Doyle and Barry families, connected through Emma Doyle. "
-        "Each person has an independent record. Original documents, transcriptions and family recollections retain their own evidence status.",
+        "My family tree.",
         "",
         "- [Family tree](#family-tree)",
         "- [Life and work](#life-and-work)",
