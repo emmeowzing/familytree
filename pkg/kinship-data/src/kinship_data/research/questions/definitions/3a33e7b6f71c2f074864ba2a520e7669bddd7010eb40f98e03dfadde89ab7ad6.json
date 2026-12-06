@@ -1,0 +1,7 @@
+{
+  "id": "janet-barry.nursing-home",
+  "topic": "Named institutional records",
+  "prompt": "Which county records or contemporary notices document Janet Barry Doyle's nursing-home work?",
+  "criteria": "Start with S38's nurse's-aide statement. Confirm the historical institution name, dates and duties through Orleans County reports and named newspaper notices. Exclude patient records and do not infer qualifications or party affiliation from county employment.",
+  "scope": "historical"
+}

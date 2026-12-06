@@ -462,7 +462,7 @@ documented</data>
       <data key="d5">Celeste M. Misso Rossi</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S01,S13,S45</data>
+      <data key="d8">S01,S04,S13,S45</data>
     </node>
     <node id="charles-blissett">
       <data key="d0">Charles C. Blissett *
@@ -546,7 +546,7 @@ documented</data>
       <data key="d5">Clark Allis</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S18,S40,S43,S44,S97</data>
+      <data key="d8">S119,S120,S121,S122,S123,S124,S125,S126,S18,S22,S40,S43,S44,S97</data>
     </node>
     <node id="clement-allis">
       <data key="d0">Clement Coy Allis
@@ -1326,7 +1326,7 @@ documented</data>
       <data key="d5">Irene Misso</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S13,S45</data>
+      <data key="d8">S04,S13,S45</data>
     </node>
     <node id="irene-doyle">
       <data key="d0">Irene Doyle Brown
@@ -1782,7 +1782,7 @@ documented</data>
       <data key="d5">John Misso Jr.</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S01,S13</data>
+      <data key="d8">S01,S04,S13</data>
     </node>
     <node id="john-m-doyle">
       <data key="d0">John Martin Doyle
@@ -2262,7 +2262,7 @@ documented</data>
       <data key="d5">Mariea Fackler Draper</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S10,S12</data>
+      <data key="d8">S10,S12,S127,S128</data>
     </node>
     <node id="marilyn-fackler">
       <data key="d0">Marilyn (Fackler family)
@@ -2454,7 +2454,7 @@ documented</data>
       <data key="d5">Mildred Misso Princiavelli</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S01,S13,S45</data>
+      <data key="d8">S01,S04,S13,S45</data>
     </node>
     <node id="mildred-robertson">
       <data key="d0">Mildred Robertson
@@ -2481,16 +2481,16 @@ One cited source</data>
       <data key="d8">S21</data>
     </node>
     <node id="nellie-panek">
-      <data key="d0">Nellie Panek
-Named in another record / One cited source</data>
+      <data key="d0">Nellie A. Panek
+Named in another record</data>
       <data key="d1">record-named</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
       <data key="d4">person</data>
-      <data key="d5">Nellie Panek</data>
+      <data key="d5">Nellie A. Panek</data>
       <data key="d6">True</data>
-      <data key="d7">Named in another record; One cited source</data>
-      <data key="d8">S88</data>
+      <data key="d7">Named in another record</data>
+      <data key="d8">S129,S130,S131,S88</data>
     </node>
     <node id="nelson">
       <data key="d0">Nelson C. Misso
@@ -2502,19 +2502,19 @@ documented</data>
       <data key="d5">Nelson C. Misso</data>
       <data key="d6">False</data>
       <data key="d7" />
-      <data key="d8">S01,S13</data>
+      <data key="d8">S01,S04,S13</data>
     </node>
     <node id="norman">
       <data key="d0">Norman Misso
-One cited source</data>
+documented</data>
       <data key="d1">documented</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3">trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso</data>
       <data key="d4">person</data>
       <data key="d5">Norman Misso</data>
-      <data key="d6">True</data>
-      <data key="d7">One cited source</data>
-      <data key="d8">S13</data>
+      <data key="d6">False</data>
+      <data key="d7" />
+      <data key="d8">S04,S13</data>
     </node>
     <node id="oliver-allis">
       <data key="d0">Oliver J. Allis
@@ -3469,6 +3469,18 @@ documented</data>
       <data key="d17">True</data>
       <data key="d18">One cited source</data>
     </edge>
+    <edge source="albert-panek-sr" target="nellie-panek" id="studies/network-overrides.json#extra_edges/218">
+      <data key="d9">parent-child</data>
+      <data key="d10">documented</data>
+      <data key="d11">S129</data>
+      <data key="d12" />
+      <data key="d13">studies/network-overrides.json#extra_edges/218</data>
+      <data key="d14">claim</data>
+      <data key="d15" />
+      <data key="d16" />
+      <data key="d17">True</data>
+      <data key="d18">One cited source</data>
+    </edge>
     <edge source="andrew-fackler" target="gina-yaskivich" id="studies/network-overrides.json#extra_edges/130">
       <data key="d9">listed-companion</data>
       <data key="d10">documented</data>
@@ -3643,6 +3655,18 @@ documented</data>
       <data key="d11">S88</data>
       <data key="d12" />
       <data key="d13">studies/network-overrides.json#extra_edges/217</data>
+      <data key="d14">claim</data>
+      <data key="d15" />
+      <data key="d16" />
+      <data key="d17">True</data>
+      <data key="d18">One cited source</data>
+    </edge>
+    <edge source="anna-polak" target="nellie-panek" id="studies/network-overrides.json#extra_edges/219">
+      <data key="d9">parent-child</data>
+      <data key="d10">documented</data>
+      <data key="d11">S129</data>
+      <data key="d12" />
+      <data key="d13">studies/network-overrides.json#extra_edges/219</data>
       <data key="d14">claim</data>
       <data key="d15" />
       <data key="d16" />
@@ -4297,24 +4321,24 @@ documented</data>
       <data key="d17">True</data>
       <data key="d18">Unresolved</data>
     </edge>
-    <edge source="francis-blissett" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/219">
+    <edge source="francis-blissett" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/221">
       <data key="d9">parent-child</data>
       <data key="d10">transcription-supported</data>
       <data key="d11">S75</data>
       <data key="d12" />
-      <data key="d13">studies/network-overrides.json#extra_edges/219</data>
+      <data key="d13">studies/network-overrides.json#extra_edges/221</data>
       <data key="d14">claim</data>
       <data key="d15">Carlton cemetery compilation; original English parentage record remains uninspected.</data>
       <data key="d16" />
       <data key="d17">True</data>
       <data key="d18">One cited source</data>
     </edge>
-    <edge source="frederick-francis-blissett" target="sarah-collier" id="studies/network-overrides.json#extra_edges/221">
+    <edge source="frederick-francis-blissett" target="sarah-collier" id="studies/network-overrides.json#extra_edges/223">
       <data key="d9">spouse</data>
       <data key="d10">transcription-supported</data>
       <data key="d11">S75</data>
       <data key="d12" />
-      <data key="d13">studies/network-overrides.json#extra_edges/221</data>
+      <data key="d13">studies/network-overrides.json#extra_edges/223</data>
       <data key="d14">claim</data>
       <data key="d15" />
       <data key="d16" />
@@ -4369,12 +4393,12 @@ documented</data>
       <data key="d17">False</data>
       <data key="d18" />
     </edge>
-    <edge source="hannah-collier-mother" target="sarah-collier" id="studies/network-overrides.json#extra_edges/223">
+    <edge source="hannah-collier-mother" target="sarah-collier" id="studies/network-overrides.json#extra_edges/225">
       <data key="d9">parent-child</data>
       <data key="d10">transcription-supported</data>
       <data key="d11">S75</data>
       <data key="d12" />
-      <data key="d13">studies/network-overrides.json#extra_edges/223</data>
+      <data key="d13">studies/network-overrides.json#extra_edges/225</data>
       <data key="d14">claim</data>
       <data key="d15">Only Hannah's given name is supplied; maiden name and marriage are not established.</data>
       <data key="d16" />
@@ -4465,12 +4489,12 @@ documented</data>
       <data key="d17">True</data>
       <data key="d18">Unresolved</data>
     </edge>
-    <edge source="hannah-tilling" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/220">
+    <edge source="hannah-tilling" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/222">
       <data key="d9">parent-child</data>
       <data key="d10">transcription-supported</data>
       <data key="d11">S75</data>
       <data key="d12" />
-      <data key="d13">studies/network-overrides.json#extra_edges/220</data>
+      <data key="d13">studies/network-overrides.json#extra_edges/222</data>
       <data key="d14">claim</data>
       <data key="d15" />
       <data key="d16" />
@@ -5005,12 +5029,12 @@ documented</data>
       <data key="d17">True</data>
       <data key="d18">One cited source</data>
     </edge>
-    <edge source="john-collier" target="sarah-collier" id="studies/network-overrides.json#extra_edges/222">
+    <edge source="john-collier" target="sarah-collier" id="studies/network-overrides.json#extra_edges/224">
       <data key="d9">parent-child</data>
       <data key="d10">transcription-supported</data>
       <data key="d11">S75</data>
       <data key="d12" />
-      <data key="d13">studies/network-overrides.json#extra_edges/222</data>
+      <data key="d13">studies/network-overrides.json#extra_edges/224</data>
       <data key="d14">claim</data>
       <data key="d15" />
       <data key="d16" />
@@ -5389,12 +5413,12 @@ documented</data>
       <data key="d17">True</data>
       <data key="d18">One cited source</data>
     </edge>
-    <edge source="john-francis-panek" target="philip-panek" id="studies/network-overrides.json#extra_edges/218">
+    <edge source="john-francis-panek" target="philip-panek" id="studies/network-overrides.json#extra_edges/220">
       <data key="d9">grandparent-grandchild</data>
       <data key="d10">documented</data>
       <data key="d11">S88</data>
       <data key="d12" />
-      <data key="d13">studies/network-overrides.json#extra_edges/218</data>
+      <data key="d13">studies/network-overrides.json#extra_edges/220</data>
       <data key="d14">claim</data>
       <data key="d15" />
       <data key="d16" />

@@ -63,6 +63,15 @@ with its SHA-256 digest. Evidence can name a registered source such as `S07`,
 an archive-relative file such as `research/military-review.md`, or a JSON Pointer
 such as `research/people.json#/0`. Inspect the selected record before citing it.
 
+Read a bounded batch of complete packets from one source snapshot with `list
+--details`. Filters and pagination only select the displayed packets; each packet
+and the outer report retain full-graph progress. The command does not search or
+write the journal:
+
+```sh
+poetry run kinship-questions --root . list --question politics.activity --details --limit 300 > .cache/research/political-packets.json
+```
+
 For batch entry, save an array of completed response objects in the ignored
 `.cache/research/reviewed-answers.json` file, then run:
 

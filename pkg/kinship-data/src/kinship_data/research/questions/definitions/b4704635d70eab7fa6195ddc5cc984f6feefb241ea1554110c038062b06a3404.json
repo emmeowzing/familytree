@@ -1,0 +1,7 @@
+{
+  "id": "nellie-panek.nursing-institutions",
+  "topic": "Nellie Panek: institutional records",
+  "prompt": "When did Nellie Panek study and work at the named nursing institutions and the New York State Department of Health?",
+  "criteria": "Follow S129 through Deaconess School and Hospital, University of Buffalo, Boston University and state-health records. Check commencement lists, alumni notices, annual reports and newspapers for exact qualifications, employment dates and duties. Preserve historical institutional names and distinguish obituary claims from independently inspected records.",
+  "scope": "historical"
+}

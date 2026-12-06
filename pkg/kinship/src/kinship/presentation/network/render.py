@@ -26,6 +26,7 @@ from kinship.graph.topology import Topology
 from kinship.presentation.labels import NODE_FONT_SIZE, label_dimensions
 from kinship.presentation.network.chronological import chronological_projection
 from kinship.presentation.network.drawing import _export_original_style
+from kinship.presentation.network.geometry import enclosing_bounds
 from kinship.presentation.network.partners import connect_partners
 from kinship.presentation.network.projection import evidence_graph, presentation_graph
 from kinship.presentation.network.research import mark_research_lines, research_graph, research_register
@@ -288,13 +289,19 @@ def _render_view(
     assert set(nodes) == set(display), "Graphviz omitted a displayed node"
     layout["edges"] = [edge for edge in layout["edges"] if edge.get("id") not in ordering_edges]
     assert len(layout["edges"]) == display.number_of_edges(), "Graphviz dropped a drawn bundle"
-    x0, y0, x1, y1 = map(float, layout["bb"].split(","))
+    reported_bounds = tuple(map(float, layout["bb"].split(",")))
     bounds = {}
     for name, record in nodes.items():
         x, y = map(float, record["pos"].split(","))
         w, h = float(record["width"]) * 36, float(record["height"]) * 36
         bounds[name] = (x - w, y - h, x + w, y + h)
-        assert x0 - 0.1 <= x - w <= x + w <= x1 + 0.1 and y0 - 0.1 <= y - h <= y + h <= y1 + 0.1, (name, bounds[name], (x0, y0, x1, y1))
+
+    # Matplotlib draws the reconstructed cards, which may extend past Graphviz's
+    # separately serialized bounding box. Use their union for export and receipts.
+    x0, y0, x1, y1 = enclosing_bounds(reported_bounds, bounds.values())
+    layout["bb"] = f"{x0},{y0},{x1},{y1}"
+    for name, (left, bottom, right, top) in bounds.items():
+        assert x0 <= left <= right <= x1 and y0 <= bottom <= top <= y1, (name, bounds[name], (x0, y0, x1, y1))
     for (left, a), (right, b) in combinations(bounds.items(), 2):
         assert not (a[0] < b[2] - 0.1 and b[0] < a[2] - 0.1 and a[1] < b[3] - 0.1 and b[1] < a[3] - 0.1), (left, right)
     for left, right in display.edges():
@@ -345,6 +352,7 @@ def _render_view(
         "statement_accounting": accounting,
         "dot_sha256": hashlib.sha256((destination / f"{stem}.dot").read_bytes()).hexdigest(),
         "layout_bounds_points": [x0, y0, x1, y1],
+        "graphviz_bounds_points": list(reported_bounds),
         "node_bounds_points": bounds,
         "png_dpi": raster_dpi,
         "presentation": "original Matplotlib evidence palette and rounded cards; Graphviz geometry only",

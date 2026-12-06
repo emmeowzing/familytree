@@ -214,7 +214,7 @@ All identities remain available here, including collateral relatives and disconn
 - [Mildred Misso Princiavelli](people.md#person-mildred)
 - [Mildred Robertson](people.md#person-mildred-robertson)
 - [Morris Allis](people.md#person-morris-allis)
-- [Nellie Panek](people.md#person-nellie-panek)
+- [Nellie A. Panek](people.md#person-nellie-panek)
 - [Nelson C. Misso](people.md#person-nelson)
 - [Norman Misso](people.md#person-norman)
 - [Oliver J. Allis](people.md#person-oliver-allis)

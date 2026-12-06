@@ -1,0 +1,7 @@
+{
+  "id": "john-francis-panek.kodak-records",
+  "topic": "Named institutional records",
+  "prompt": "Which Eastman Kodak records establish John Francis Panek's reported thirty years of employment?",
+  "criteria": "Start with S88 and search employee newsletters, anniversary and retirement notices. Match family and dates, identify department/job and boundaries, and distinguish thirty reported years from an invented continuous date range.",
+  "scope": "historical"
+}

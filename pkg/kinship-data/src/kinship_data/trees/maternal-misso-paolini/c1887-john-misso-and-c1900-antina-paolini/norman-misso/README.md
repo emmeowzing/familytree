@@ -19,14 +19,14 @@ S13 places this child in John and Antina’s household in 1940, age 9, born in N
 
 ### Norman Misso
 
-1940: Age 9 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established. [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+1940: Age 9 in the John and Antina Misso household in Medina. Anna's obituary reports that Norman died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified. [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg) [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: 1940: Age 9 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1940: Age 9 in the John and Antina Misso household in Medina. Anna's obituary reports that Norman died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.
 
 Research remains open; this is not an exhausted trail.
 
@@ -42,6 +42,7 @@ Research remains open; this is not an exhausted trail.
 | Date | Event | Evidence and related lives |
 | --- | --- | --- |
 | 1940 | Age 9 in the John and Antina Misso household in Medina. | [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg); [John Misso](../README.md), [Antina Paolini](../README.md) |
+| Before 2020-11-07 \* | Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death. | [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419); The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.; [Anna Bernice Misso Piazza](../anna-bernice-misso-piazza/README.md) |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

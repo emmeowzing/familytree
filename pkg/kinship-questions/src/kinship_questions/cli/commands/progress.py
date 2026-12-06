@@ -73,7 +73,7 @@ def list_command(options: Options) -> int:
     Page through obligations without allowing filters to narrow the completion gate.
 
     Args:
-        options (Options): Person, question, status and pagination filters.
+        options (Options): Person, question, status, pagination and detail selection.
 
     Returns:
         int: Zero after emitting the selected page and full progress.
@@ -102,13 +102,15 @@ def list_command(options: Options) -> int:
             and (options.status is None or status == options.status)
         ):
             rows.append({"person_id": key[0], "question_id": key[1], "status": status})
-    emit(
-        {
-            "progress": CONVERTER.unstructure(state.progress()),
-            "matches": len(rows),
-            "items": rows[options.offset : options.offset + options.limit],
-        }
+    # Reuse one source snapshot and full-graph count for every selected review packet.
+    progress = state.progress()
+    page = rows[options.offset : options.offset + options.limit]
+    items: list[dict[str, object]] = (
+        [question_view(state, (row["person_id"], row["question_id"]), progress=progress) for row in page]
+        if options.details
+        else [dict(row) for row in page]
     )
+    emit({"progress": CONVERTER.unstructure(progress), "matches": len(rows), "items": items})
     return 0
 
 

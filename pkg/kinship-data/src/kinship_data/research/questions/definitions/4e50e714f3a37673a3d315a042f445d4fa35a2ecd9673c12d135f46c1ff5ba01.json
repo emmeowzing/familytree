@@ -1,0 +1,7 @@
+{
+  "id": "roger.knights-records",
+  "topic": "Named institutional records",
+  "prompt": "Which council or assembly and dated offices document Roger Misso's Knights of Columbus work?",
+  "criteria": "S03 calls him a past Grand Knight and mentions St. Joan of Arc Assembly, fourth degree. Resolve council office versus assembly membership in officer lists, parish bulletins and local newspapers; do not silently treat those as the same organizational unit. Establish dates and activities from named records.",
+  "scope": "historical"
+}

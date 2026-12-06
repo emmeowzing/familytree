@@ -156,8 +156,7 @@ Person citation counts below use the reviewed profile's sources only, not citati
 | Michele (Panek family) (`michele-panek`) | record-named | Named in another record; One cited source | S88 |
 | Mildred Robertson (`mildred-robertson`) | record-named | Named in another record; One cited source | S87 |
 | Morris Allis (`morris-allis`) | documented | One cited source | S21 |
-| Nellie Panek (`nellie-panek`) | record-named | Named in another record; One cited source | S88 |
-| Norman Misso (`norman`) | documented | One cited source | S13 |
+| Nellie A. Panek (`nellie-panek`) | record-named | Named in another record | S129, S130, S131, S88 |
 | Patience Irons * (`patience-irons`) | unresolved | Unresolved | S83, S85 |
 | Paula Miller (`paula-miller`) | record-named | Named in another record; One cited source | S87 |
 | Peter Panek (`peter-panek`) | record-named | Named in another record; One cited source | S88 |
@@ -212,6 +211,7 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Alan Miller | Susie (Miller family) | listed companion | documented | One cited source | S87 | studies/network-overrides.json#extra_edges/152 |
 | Alan Panek | Guinevere (Panek family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/198 |
 | Albert Panek (John's father) | John Francis Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/216 |
+| Albert Panek (John's father) | Nellie A. Panek | parent-child | documented | One cited source | S129 | studies/network-overrides.json#extra_edges/218 |
 | Andrew Fackler | Gina Yaskivich | listed companion | documented | One cited source | S10 | studies/network-overrides.json#extra_edges/130 |
 | Ann Elizabeth Hile | Abijah M. Lewis | parent-child | transcription-supported | One cited source | S66 | studies/network-overrides.json#extra_edges/34 |
 | Anna Bernice Misso Piazza | Joseph Piazza | spouse | documented | One cited source | S04 | studies/network-overrides.json#extra_edges/133 |
@@ -226,6 +226,7 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Anna Bernice Misso Piazza | Sophia (Anna's great-grandchild) | great-grandparent-great-grandchild | documented | One cited source | S04 | studies/network-overrides.json#extra_edges/145 |
 | Anna Bernice Misso Piazza | Juliana (Anna's great-grandchild) | great-grandparent-great-grandchild | documented | One cited source | S04 | studies/network-overrides.json#extra_edges/146 |
 | Anna Polak | John Francis Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/217 |
+| Anna Polak | Nellie A. Panek | parent-child | documented | One cited source | S129 | studies/network-overrides.json#extra_edges/219 |
 | Barbara Ann Shuler | Peter Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/168 |
 | Barbara Ann Shuler | James Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/170 |
 | Barbara Ann Shuler | Todd Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/172 |
@@ -261,14 +262,14 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Florence Rodon | Richard (Rodon family) | listed companion | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/188 |
 | Unnamed English-born father | Frances Ellen Pratt | reported father | unresolved | Unresolved; No cited source | None | studies/network-overrides.json#extra_edges/10 |
 | Francis Blissett * | Charles C. Blissett * | parent-child | unresolved | Unresolved | S75, S76 | studies/network-overrides.json#extra_edges/41 |
-| Francis Blissett * | Frederick Francis Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/219 |
-| Frederick Francis Blissett | Sarah Collier Blissett | spouse | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/221 |
+| Francis Blissett * | Frederick Francis Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/221 |
+| Frederick Francis Blissett | Sarah Collier Blissett | spouse | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/223 |
 | Phyllis Fackler Misso | Patricia Ann Doyle | parent-child | family-reported | Family report; No cited source | None | studies/network-overrides.json#extra_edges/9 |
-| Hannah (Sarah Collier's mother) | Sarah Collier Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/223 |
+| Hannah (Sarah Collier's mother) | Sarah Collier Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/225 |
 | Hannah Fisher | Elizabeth Dayworker | reported mother | transcription-supported | One cited source | S33 | studies/fackler-leads/relationships.json#edges/7 |
 | Elisabeth Hannah Talbot * | Harriet Emma Blissett | parent-child | unresolved | Unresolved | S67, S73, S74 | studies/network-overrides.json#extra_edges/40 |
 | Hannah Anne Tilling * | Charles C. Blissett * | parent-child | unresolved | Unresolved | S75, S76 | studies/network-overrides.json#extra_edges/42 |
-| Hannah Anne Tilling * | Frederick Francis Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/220 |
+| Hannah Anne Tilling * | Frederick Francis Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/222 |
 | Hezekiah Bullock | Patience Irons * | spouse | unresolved | Unresolved | S83, S85 | studies/network-overrides.json#extra_edges/7 |
 | Hezekiah Bullock | Martha Bullock | parent-child | transcription-supported | One cited source | S65 | studies/network-overrides.json#extra_edges/43 |
 | Ishiah Lewis | Walter M. Lewis | parent-child | transcription-supported | One cited source | S66 | studies/network-overrides.json#extra_edges/35 |
@@ -300,7 +301,7 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | Jennifer Ratajczak | Raymond (Ratajczak family) | listed companion | documented | One cited source | S09 | studies/network-overrides.json#extra_edges/118 |
 | Jesse Miller | Richard S. Miller | parent-child | documented | One cited source | S87 | studies/network-overrides.json#extra_edges/214 |
 | John Fackler (1903 directory) | John P. Fackler (1903 directory) | shared address 1903 | documented | One cited source | S30 | studies/fackler-leads/relationships.json#edges/8 |
-| John Collier (Sarah's father) | Sarah Collier Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/222 |
+| John Collier (Sarah's father) | Sarah Collier Blissett | parent-child | transcription-supported | One cited source | S75 | studies/network-overrides.json#extra_edges/224 |
 | John Doyle | Stephanie (Doyle family) | listed companion | documented | One cited source | S38 | studies/network-overrides.json#extra_edges/85 |
 | John Francis Panek | Barbara Ann Shuler | spouse | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/166 |
 | John Francis Panek | Peter Panek | parent-child | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/167 |
@@ -310,7 +311,7 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | John Francis Panek | Albert Panek (John's brother) | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/177 |
 | John Francis Panek | Josephine Panek | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/178 |
 | John Francis Panek | Anna Panek (John's sister) | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/179 |
-| John Francis Panek | Nellie Panek | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/180 |
+| John Francis Panek | Nellie A. Panek | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/180 |
 | John Francis Panek | Mary Sumeriski | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/181 |
 | John Francis Panek | Julia Gabriel | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/182 |
 | John Francis Panek | Dorothy Allen | sibling | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/183 |
@@ -331,7 +332,7 @@ Each row keeps its own evidence status even when the drawing shares a line with 
 | John Francis Panek | Dudley Panek | great-grandparent-great-grandchild | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/207 |
 | John Francis Panek | Grady Panek | great-grandparent-great-grandchild | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/208 |
 | John Francis Panek | Eulalie Panek | great-grandparent-great-grandchild | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/209 |
-| John Francis Panek | Philip Panek | grandparent-grandchild | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/218 |
+| John Francis Panek | Philip Panek | grandparent-grandchild | documented | One cited source | S88 | studies/network-overrides.json#extra_edges/220 |
 | John P. Fackler (1903 directory) | John Philip Fackler Jr. | possible same person | unresolved | Unresolved | S30, S32 | studies/fackler-leads/relationships.json#edges/9 |
 | John Philip Fackler Jr. | Mary A. Cook | marriage 1903 | transcription-supported | One cited source | S32 | studies/fackler-leads/relationships.json#edges/4 |
 | John Philip Fackler Sr. | John Philip Fackler Jr. | reported father | transcription-supported | One cited source | S32 | studies/fackler-leads/relationships.json#edges/0 |

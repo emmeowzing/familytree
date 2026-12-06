@@ -257,7 +257,10 @@ The local hooks cover all Python formatting and lint, strict typing and docstrin
 contracts for the new research module, synthetic archive-boundary tests, local
 links, graph integrity, and generated research freshness. Legacy plotting and
 timeline modules do not yet have complete strict typing or docstring contracts.
-Hosted CI and complete nested README contents automation remain audit findings.
+GitHub Actions runs the same checks alongside independent package builds and
+dependency security checks. Root and nested README contents have a freshness
+hook. See [the current review](review.md) for observed validation and remaining
+gaps; configured checks alone do not establish a successful hosted run.
 
 ## Travel observations
 
@@ -331,6 +334,10 @@ These limits do not change the Library of Congress JSON-response cap of 8,000,00
 bytes. Listing the acquisition catalog remains offline.
 
 ## Work, occupations and service
+
+The [political and organization review](../pkg/kinship-data/src/kinship_data/research/political-and-organization-review.md)
+separates public actions, explicit affiliations and institutional roles, with
+source-specific limits and the next records needed for each organization.
 
 `kinship --root . work list --kind military` lists retained observations with
 citations and evidence status. Use `--person`, `--category`, `--prefix`, `--offset`

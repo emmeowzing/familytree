@@ -17,14 +17,14 @@ S01 lists John Jr., age 18, born in New York. Do not confuse this entry with his
 
 ### John Misso Jr.
 
-1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
+1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Anna's obituary reports that her brother John died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified. [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg) [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg) [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419)
 
 Own obituary: **not-located**.
 
 
 Next records: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match.
 
-Breadcrumb endpoint: 1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.
+Breadcrumb endpoint: 1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Anna's obituary reports that her brother John died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.
 
 Research remains open; this is not an exhausted trail.
 
@@ -41,6 +41,7 @@ Research remains open; this is not an exhausted trail.
 | --- | --- | --- |
 | 1940 | Age 8 in the John and Antina Misso household in Medina. | [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg); [John Misso](../README.md), [Antina Paolini](../README.md) |
 | 1950 | Recorded in the same family household in Medina. | [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg); [Roger L. Misso](../roger-l-misso/README.md) |
+| Before 2020-11-07 \* | Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death. | [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419); The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.; [Anna Bernice Misso Piazza](../anna-bernice-misso-piazza/README.md) |
 <!-- LIFE_TIMELINES_END -->
 
 <!-- Generated navigation follows -->

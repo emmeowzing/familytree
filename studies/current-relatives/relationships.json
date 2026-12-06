@@ -1,5 +1,5 @@
 {
-  "statement_sha256": "4bffae56a09eb2698d592b856bc5f283db55653f32201f06bb9df5865ae4117a",
+  "statement_sha256": "c81992798073e704c89ddc22b0a60d5034ccba6b1970a05354755b17e11c4a73",
   "selected_people": [
     "abijah-lewis",
     "alan-miller",
@@ -350,6 +350,23 @@
     },
     {
       "relation": {
+        "a": "albert-panek-sr",
+        "b": "nellie-panek",
+        "kind": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S129"
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Albert Panek (John's father)",
+      "right": "Nellie A. Panek",
+      "person_id": ""
+    },
+    {
+      "relation": {
         "a": "andrew-fackler",
         "b": "gina-yaskivich",
         "kind": "listed-companion",
@@ -584,6 +601,23 @@
       },
       "left": "Anna Polak",
       "right": "John Francis Panek",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "anna-polak",
+        "b": "nellie-panek",
+        "kind": "parent-child",
+        "status": "documented",
+        "sources": [
+          "S129"
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Anna Polak",
+      "right": "Nellie A. Panek",
       "person_id": ""
     },
     {
@@ -2800,7 +2834,7 @@
         "date": ""
       },
       "left": "John Francis Panek",
-      "right": "Nellie Panek",
+      "right": "Nellie A. Panek",
       "person_id": ""
     },
     {
@@ -4767,6 +4801,6 @@
   ],
   "plot": {
     "stem": "relationships",
-    "count": 302
+    "count": 304
   }
 }

@@ -27,6 +27,7 @@ class Options(argparse.Namespace):
     person: str | None
     question: str | None
     status: str | None
+    details: bool
     limit: int
     offset: int
     input: Path

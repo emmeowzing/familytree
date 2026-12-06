@@ -161,6 +161,33 @@ def test_sync_resume_and_readonly_views_are_idempotent(questionnaire: Path, caps
     assert (questionnaire / "research/questions/progress.jsonl").read_bytes() == before
 
 
+def test_detailed_list_preserves_packet_freshness_and_full_scope(questionnaire: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """
+    Return a paged review batch with the same revision bindings as individual inspection.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire with six pending pairs.
+        capsys (pytest.CaptureFixture[str]): Captured machine-readable command output.
+
+    Returns:
+        None: Verifies exact packets, complete progress and an unchanged journal.
+    """
+    journal = questionnaire / "research/questions/progress.jsonl"
+    before = journal.read_bytes()
+    args = ["--root", str(questionnaire)]
+    assert main([*args, "list", "--question", "history.test", "--details", "--offset", "1", "--limit", "1"]) == 0
+    batch = json.loads(capsys.readouterr().out)
+    assert batch["matches"] == 3
+    assert batch["progress"]["total"] == batch["progress"]["remaining"] == 6
+    assert len(batch["items"]) == 1
+    packet = batch["items"][0]
+    person_id = packet["response_template"]["person_id"]
+    assert main([*args, "show", "--person", person_id, "--question", "history.test"]) == 0
+    assert json.loads(capsys.readouterr().out) == packet
+    assert packet["response_template"]["expected_revision"] > 0
+    assert journal.read_bytes() == before
+
+
 @pytest.mark.parametrize("status", ["partial", "blocked", "dead-end", "not-applicable"])
 def test_outcomes_and_dead_end_policy(questionnaire: Path, status: str) -> None:
     """

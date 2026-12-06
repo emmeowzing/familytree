@@ -1450,7 +1450,7 @@
       <data key="d4">person</data>
     </node>
     <node id="nellie-panek">
-      <data key="d0">Nellie Panek</data>
+      <data key="d0">Nellie A. Panek</data>
       <data key="d1">record-named</data>
       <data key="d2">maternal-misso-paolini</data>
       <data key="d3" />
@@ -2108,6 +2108,16 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
+    <edge source="albert-panek-sr" target="nellie-panek" id="studies/network-overrides.json#extra_edges/218">
+      <data key="d5">parent-child</data>
+      <data key="d6">documented</data>
+      <data key="d7">S129</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/218</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
     <edge source="andrew-fackler" target="gina-yaskivich" id="studies/network-overrides.json#extra_edges/130">
       <data key="d5">listed-companion</data>
       <data key="d6">documented</data>
@@ -2254,6 +2264,16 @@
       <data key="d7">S88</data>
       <data key="d8" />
       <data key="d9">studies/network-overrides.json#extra_edges/217</data>
+      <data key="d10">claim</data>
+      <data key="d11" />
+      <data key="d12" />
+    </edge>
+    <edge source="anna-polak" target="nellie-panek" id="studies/network-overrides.json#extra_edges/219">
+      <data key="d5">parent-child</data>
+      <data key="d6">documented</data>
+      <data key="d7">S129</data>
+      <data key="d8" />
+      <data key="d9">studies/network-overrides.json#extra_edges/219</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -2798,22 +2818,22 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="francis-blissett" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/219">
+    <edge source="francis-blissett" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/221">
       <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
       <data key="d7">S75</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/219</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/221</data>
       <data key="d10">claim</data>
       <data key="d11">Carlton cemetery compilation; original English parentage record remains uninspected.</data>
       <data key="d12" />
     </edge>
-    <edge source="frederick-francis-blissett" target="sarah-collier" id="studies/network-overrides.json#extra_edges/221">
+    <edge source="frederick-francis-blissett" target="sarah-collier" id="studies/network-overrides.json#extra_edges/223">
       <data key="d5">spouse</data>
       <data key="d6">transcription-supported</data>
       <data key="d7">S75</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/221</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/223</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -2858,12 +2878,12 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="hannah-collier-mother" target="sarah-collier" id="studies/network-overrides.json#extra_edges/223">
+    <edge source="hannah-collier-mother" target="sarah-collier" id="studies/network-overrides.json#extra_edges/225">
       <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
       <data key="d7">S75</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/223</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/225</data>
       <data key="d10">claim</data>
       <data key="d11">Only Hannah's given name is supplied; maiden name and marriage are not established.</data>
       <data key="d12" />
@@ -2938,12 +2958,12 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="hannah-tilling" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/220">
+    <edge source="hannah-tilling" target="frederick-francis-blissett" id="studies/network-overrides.json#extra_edges/222">
       <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
       <data key="d7">S75</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/220</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/222</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -3388,12 +3408,12 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="john-collier" target="sarah-collier" id="studies/network-overrides.json#extra_edges/222">
+    <edge source="john-collier" target="sarah-collier" id="studies/network-overrides.json#extra_edges/224">
       <data key="d5">parent-child</data>
       <data key="d6">transcription-supported</data>
       <data key="d7">S75</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/222</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/224</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />
@@ -3708,12 +3728,12 @@
       <data key="d11" />
       <data key="d12" />
     </edge>
-    <edge source="john-francis-panek" target="philip-panek" id="studies/network-overrides.json#extra_edges/218">
+    <edge source="john-francis-panek" target="philip-panek" id="studies/network-overrides.json#extra_edges/220">
       <data key="d5">grandparent-grandchild</data>
       <data key="d6">documented</data>
       <data key="d7">S88</data>
       <data key="d8" />
-      <data key="d9">studies/network-overrides.json#extra_edges/218</data>
+      <data key="d9">studies/network-overrides.json#extra_edges/220</data>
       <data key="d10">claim</data>
       <data key="d11" />
       <data key="d12" />

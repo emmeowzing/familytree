@@ -4,7 +4,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 
 [Family-confirmed names and open links](../../pkg/kinship-data/src/kinship_data/research/current-relatives.md) | [All research profiles](../../pkg/kinship-data/src/kinship_data/research/README.md) | [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
 
-269 registered identities and 302 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
+269 registered identities and 304 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
 
 <!-- toc:start -->
 - [Complete relationship plot](#complete-relationship-plot)
@@ -25,6 +25,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Alan Panek | listed companion | Guinevere (Panek family) | documented; S88 |
 | Albert Allis | No recorded relationship | No recorded relationship | unresolved |
 | Albert Panek (John's father) | parent-child | John Francis Panek | documented; S88 |
+| Albert Panek (John's father) | parent-child | Nellie A. Panek | documented; S129 |
 | Andrew Fackler | listed companion | Gina Yaskivich | documented; S10 |
 | Ann Elizabeth Hile | parent-child | Abijah M. Lewis | transcription-supported; S66 |
 | Anna Bernice Misso Piazza | grandparent-grandchild | Joseph (Anna's grandson) | documented; S04 |
@@ -39,6 +40,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Anna Bernice Misso Piazza | parent-child | Stephen Piazza | documented; S04 |
 | Anna Bernice Misso Piazza | grandparent-grandchild | Valerie (Anna's grandchild) | documented; S04 |
 | Anna Polak | parent-child | John Francis Panek | documented; S88 |
+| Anna Polak | parent-child | Nellie A. Panek | documented; S129 |
 | Antina Paolini | No recorded relationship | No recorded relationship | unresolved |
 | Arlene Allis | No recorded relationship | No recorded relationship | unresolved |
 | Augusta Lindke | parent-child | Mary A. Cook | transcription-supported; S51, S52 |
@@ -188,7 +190,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | John Francis Panek | grandparent-grandchild | Kristin Will | documented; S88 |
 | John Francis Panek | sibling | Mary Sumeriski | documented; S88 |
 | John Francis Panek | grandparent-grandchild | Matthew Panek | documented; S88 |
-| John Francis Panek | sibling | Nellie Panek | documented; S88 |
+| John Francis Panek | sibling | Nellie A. Panek | documented; S88 |
 | John Francis Panek | parent-child | Peter Panek | documented; S88 |
 | John Francis Panek | grandparent-grandchild | Philip Panek | documented; S88 |
 | John Francis Panek | grandparent-grandchild | Shaun Panek | documented; S88 |
@@ -530,7 +532,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `mildred` | Mildred Misso Princiavelli |
 | `mildred-robertson` | Mildred Robertson |
 | `morris-allis` | Morris Allis |
-| `nellie-panek` | Nellie Panek |
+| `nellie-panek` | Nellie A. Panek |
 | `nelson` | Nelson C. Misso |
 | `norman` | Norman Misso |
 | `oliver-allis` | Oliver J. Allis |

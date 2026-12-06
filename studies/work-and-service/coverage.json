@@ -21,6 +21,14 @@
       2
     ],
     [
+      "Banking",
+      1
+    ],
+    [
+      "Cold storage",
+      1
+    ],
+    [
       "Dispatch",
       1
     ],
@@ -29,7 +37,19 @@
       1
     ],
     [
+      "Manufacturing",
+      1
+    ],
+    [
       "Mechanical work",
+      1
+    ],
+    [
+      "Nursing",
+      1
+    ],
+    [
+      "Public health",
       1
     ]
   ],
@@ -54,6 +74,7 @@
     "jonathan-jr",
     "jonathan-sr",
     "leonard",
+    "nellie-panek",
     "oliver-allis",
     "otto",
     "richard-miller",
@@ -70,6 +91,7 @@
     "george-n-aber",
     "john-francis-panek",
     "joseph-piazza-sr",
+    "nellie-panek",
     "otto",
     "roger",
     "walter-lewis",
@@ -168,7 +190,6 @@
     "mildred",
     "mildred-robertson",
     "morris-allis",
-    "nellie-panek",
     "nelson",
     "norman",
     "patience-irons",
@@ -327,7 +348,12 @@
     "bonnie-civilian-care-work",
     "charles-blissett-civilian-agriculture",
     "clark-allis-civic-association-leadership",
+    "clark-allis-civic-county-agriculture",
+    "clark-allis-civic-prohibition-candidacies",
     "clark-allis-civilian-agriculture",
+    "clark-allis-civilian-banking",
+    "clark-allis-civilian-cold-storage",
+    "clark-allis-civilian-manufacturing",
     "clement-allis-civilian-agriculture",
     "daniel-ganson-aber-military-military-service",
     "david-g-pratt-civilian-carpentry",
@@ -358,6 +384,9 @@
     "leonard-civilian-agriculture",
     "leonard-civilian-cigar-making",
     "martha-bullock-civic-community-service",
+    "nellie-panek-civilian-health-inspection",
+    "nellie-panek-civilian-hospital-nursing",
+    "nellie-panek-military-army-nursing",
     "oliver-allis-civilian-agriculture",
     "otto-civilian-employer-known---role-unknown",
     "otto-military-military-service",
@@ -376,5 +405,5 @@
     "wesley-barry-civilian-mechanical-work",
     "wesley-barry-military-military-service"
   ],
-  "source_sha256": "a5268b9594831a952f9d28b21c38076ead555e303899e56d81b6687258e76fd5"
+  "source_sha256": "526c9b676e8d30ab2ef2ab2a8bab6c0ac30540a8fceb6b580037884f1428cea1"
 }

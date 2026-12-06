@@ -4,9 +4,9 @@ Which kinds of work and service are supported by the retained evidence?
 
 [![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](occupations.svg)
 
-The pie counts **36 unique person-category pairs across 29 people**, not all people or a single occupation per life. Repeated census observations do not add slices. A person with several careers contributes once to each supported category. Household work does not imply paid employment; a named employer without a job title remains in the unknown-role category.
+The pie counts **41 unique person-category pairs across 30 people**, not all people or a single occupation per life. Repeated census observations do not add slices. A person with several careers contributes once to each supported category. Household work does not imply paid employment; a named employer without a job title remains in the unknown-role category.
 
-The full inventory contains 269 people: 109 historical identities have no supported civilian-work entry and 131 have restricted research scope. Source-supported service here includes obituaries and official publications; it does not imply a complete personnel file.
+The full inventory contains 269 people: 108 historical identities have no supported civilian-work entry and 131 have restricted research scope. Source-supported service here includes obituaries and official publications; it does not imply a complete personnel file.
 
 Each entry below preserves its source and uncertainty. Individual postings remain separate from unit history, and a named employer does not establish ownership.[^methods]
 
@@ -30,6 +30,7 @@ Each entry below preserves its source and uncertainty. Individual postings remai
 | Irvin Allis | Undated | Cemetery-listed veteran lead | candidate: [^S97] | Cemetery compilation is a lead; individual military record and branch remain unverified. |
 | John Francis Panek | Undated | Army service for two years; U.S. Army | supported: [^S88] | Obituary reports service duration; rank, dates and unit unknown. |
 | Joseph Piazza | Undated | Veteran | supported: [^S04] | Spouse obituary reports veteran status; branch, dates and unit unknown. |
+| Nellie A. Panek | Korean conflict era and later Reserve service; exact dates unknown | Army nurse; Reserve colonel at retirement; United States Army and Army Reserve | supported: [^S129] | Matched obituary only; units, postings, commission and retirement dates await service records. Era does not establish deployment in Korea. |
 | Otto Misso | World War II | World War II veteran | supported: [^S45] | Obituary reports service; branch, unit and dates unknown. |
 | Roger L. Misso | 1959-1963 | Marine; U.S. Marine Corps | supported: [^S03] | Obituary supports service; rank, unit and individual postings unknown. |
 | Walter M. Lewis | 1864-1865 | Private, Battery K then H; 1st New York Artillery | supported: [^S90][^S92] | Transfer date unknown; individual discharge May 30, 1865 differs from later unit muster-out dates. |
@@ -44,7 +45,10 @@ Each entry below preserves its source and uncertainty. Individual postings remai
 | Antina Paolini | 1940 | Housework at home | supported: [^S13] | Census household-work category; no paid employment is inferred. |
 | Bonnie Fackler Stremich | 2026 obituary | Certified nursing assistant for 46 years | supported: [^S09] | Brockport and Spencerport workplaces are stated; a personnel file was not obtained. |
 | Charles C. Blissett * | 1900 | Farmer | supported: [^S74][^S76] | Retained source observation; fuller employment dates and personnel records remain unverified. |
-| Clark Allis | 1912 | Fruit grower | supported: [^S43][^S44] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Clark Allis | 1910-01 directory | Vice-president; Central Bank, Medina | supported: [^S120][^S40] | Orleans is the county heading. Term boundaries, compensation and share ownership remain unknown. |
+| Clark Allis | 1912-1917 observations | Fruit grower and sheep raiser | supported: [^S43][^S121][^S125] | Contemporary reports and his printed testimony. Acreage, storage volume and livestock-loss figures are reported claims, not independently audited accounts. |
+| Clark Allis | By 1919 | Vice-president; Van Aervaur Manufacturing Company | supported: [^S22] | Compiled biography names a Medina milk-pasteurizer manufacturer. Printed spelling retained; original corporate records and term dates remain uninspected. |
+| Clark Allis | December 1-3, 1914 meeting, report published 1915; 1919 biography | Operator and proprietor; Medina cold-storage enterprise; formal name unresolved | supported: [^S121][^S22] | Printed first-person operational account and later biography; exact incorporation, startup, ownership and sale terms remain open. |
 | Clement Coy Allis | 1915; 1930 | Farm laborer | supported: [^S16][^S21][^S25] | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | David G. Pratt | 1930 | Carpenter | supported: [^S68] | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Earl James Doyle | 1950 | Probable farm helper | candidate: [^S05] | Probable census entry; excluded from supported occupation counts. |
@@ -67,6 +71,8 @@ Each entry below preserves its source and uncertainty. Individual postings remai
 | John Philip Fackler Sr. | 1900 | Farmer | supported: [^S49] | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Leonard Fackler | 1892 | Cigar maker | supported: [^S47] | Occupation does not establish company ownership; the Aber ancestry link remains provisional. |
 | Leonard Fackler | 1900; 1903 | Farm laborer, later farmer | supported: [^S49][^S30] | Retained source observation; fuller employment dates and personnel records remain unverified. |
+| Nellie A. Panek | Before Army service; exact dates unknown | Nurse; Deaconess Hospital, Buffalo | supported: [^S129] | Obituary-supported employment; personnel and institutional records remain uninspected. |
+| Nellie A. Panek | Reported in 2014 obituary; employment dates unknown | Inspector; New York State Department of Health, Buffalo | supported: [^S129] | No appointment date, title grade or employment records inspected. Government employment is not evidence of party affiliation. |
 | Oliver J. Allis | 1900 | Farmer | supported: [^S17] | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Otto Misso | 1974 obituary | Employee, job title unspecified; Harrison Radiator | supported: [^S45] | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Richard S. Miller | 2025 obituary | Dairy farmer | supported: [^S87] | Retained source observation; fuller employment dates and personnel records remain unverified. |
@@ -82,10 +88,12 @@ Each entry below preserves its source and uncertainty. Individual postings remai
 
 | Person | Date | Role / organization | Evidence | Limits |
 | --- | --- | --- | --- | --- |
-| Clark Allis | County history | Fruit growers' association leadership | supported: [^S44] | Association role distinct from farming employment; exact terms require minutes. |
+| Clark Allis | 1912-1913 observations; full term unknown | President; New York State Fruitgrowers' Association | supported: [^S22][^S44][^S124] | Contemporary March 1913 trade report and later county history support the title. The genealogy says two years but does not allocate exact years. Advertising pledge is distinct from proven implementation. |
+| Clark Allis | 1912; 1922 | Candidate for lieutenant governor and Congress; Prohibition Party | supported: [^S22][^S40][^S119][^S123] | 1912 candidacy depends on secondary sources; 1922 official return gives NY39 and 2,100 votes. Candidacy is not public-office tenure or lifelong affiliation. |
+| Clark Allis | By 1919 | Director; Orleans County Agricultural Society | supported: [^S22] | Compiled biography only; dated officer lists, minutes and exact term remain to obtain. |
 | Martha Bullock | Personal obituary | Methodist church involvement | supported: [^S63] | Church involvement does not establish paid work or military service. |
 | Roger L. Misso | 2018 obituary | Parish usher/greeter and former Grand Knight; Knights of Columbus | supported: [^S03] | Community roles; no paid employment inferred. |
-| Thomas W. Allis | 1863 account | Justice of the peace; town offices | supported: [^S27] | Reported civilian public offices; exact terms require town records. |
+| Thomas W. Allis | Reported by 1871; terms unspecified | Justice of the peace; other town offices; Town of Kendall, New York | supported: [^S27] | The editorial paragraph follows Thomas's signed January 1863 memoir. It is not his first-person claim and gives no party, term dates or names of the other offices. |
 
 ## Research coverage
 
@@ -182,7 +190,6 @@ Historical identities without supported civilian work:
 - [Mildred Misso Princiavelli](../family-tree/people.md#mildred)
 - [Mildred Robertson](../family-tree/people.md#mildred-robertson)
 - [Morris Allis](../family-tree/people.md#morris-allis)
-- [Nellie Panek](../family-tree/people.md#nellie-panek)
 - [Nelson C. Misso](../family-tree/people.md#nelson)
 - [Norman Misso](../family-tree/people.md#norman)
 - [Patience Irons *](../family-tree/people.md#patience-irons)
@@ -212,16 +219,25 @@ Regenerate with `poetry run kinship-study work`. Query with `poetry run kinship 
 [^S09]: [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich)
 [^S10]: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler)
 [^S115]: [S115](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11)
+[^S119]: [S119](https://clerk.house.gov/member_info/electionInfo/1922election.pdf#page=11)
 [^S12]: [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg)
+[^S120]: [S120](https://fraser.stlouisfed.org/files/docs/publications/rmbd/rmbd_191001_06_newyork.pdf#page=18)
+[^S121]: [S121](https://file.iflora.cn/fastdfs/group2/M00/64/C9/wKhno12BMoiAVjENATROCXfsBbY023.pdf)
+[^S123]: [S123](https://www.prohibitionists.org/History/votes/NY_can.html)
+[^S124]: [S124](https://upload.wikimedia.org/wikipedia/commons/f/fa/Better_fruit_%28IA_CAT30991733081%29.pdf#page=25)
+[^S125]: [S125](https://upload.wikimedia.org/wikipedia/commons/d/da/Preliminary_report_of_the_Joint_legislative_committee_on_dairy_products%2C_live_stock_and_poultry._Transmitted_to_the_Legislature_February_15%2C_1917_%28IA_cu31924013852722%29.pdf#page=39)
+[^S129]: [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704)
 [^S13]: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg)
 [^S16]: [S16](https://orleans.nygenweb.net/census/ba1930a.htm)
 [^S17]: [S17](https://orleans.nygenweb.net/census/cl1900a.htm)
 [^S18]: [S18](https://orleans.nygenweb.net/census/cl1875a.htm)
 [^S21]: [S21](https://orleans.nygenweb.net/census/cl1915a.htm)
+[^S22]: [S22](https://archive.org/details/genealogyofwilli00alli)
 [^S25]: [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up)
 [^S27]: [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up)
 [^S30]: [S30](https://www.libraryweb.org/~digitized/miscdir/Directory_of_Orleans_County_1903.pdf#page=37)
 [^S38]: [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge)
+[^S40]: [S40](https://politicalgraveyard.com/bio/allensworth-allis.html)
 [^S43]: [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5)
 [^S44]: [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/)
 [^S45]: [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3)

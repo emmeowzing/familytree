@@ -75,6 +75,7 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
 - [Albert Panek (John's father)](people.md#person-albert-panek-sr) -> [John Francis Panek](people.md#person-john-francis-panek): parent-child; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Albert Panek (John's father)](people.md#person-albert-panek-sr) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
 
 <a id="person-alice-panek"></a>
 
@@ -197,6 +198,7 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
 - [Anna Polak](people.md#person-anna-polak) -> [John Francis Panek](people.md#person-john-francis-panek): parent-child; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Anna Polak](people.md#person-anna-polak) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
 
 <a id="person-antina-paolini"></a>
 
@@ -440,7 +442,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Celeste M. Misso Rossi](people.md#person-celeste): ancestry layout; documented. No registered source ID on this statement.
 
@@ -522,7 +524,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis/README.md)
 
-Sources: [S18](https://orleans.nygenweb.net/census/cl1875a.htm), [S40](https://politicalgraveyard.com/bio/allensworth-allis.html), [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5), [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/), [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm).
+Sources: [S119](https://clerk.house.gov/member_info/electionInfo/1922election.pdf#page=11), [S120](https://fraser.stlouisfed.org/files/docs/publications/rmbd/rmbd_191001_06_newyork.pdf#page=18), [S121](https://file.iflora.cn/fastdfs/group2/M00/64/C9/wKhno12BMoiAVjENATROCXfsBbY023.pdf), [S122](https://www.congress.gov/58/crecb/1904/01/30/GPO-CRECB-1904-pt2-v38-9.pdf#page=25), [S123](https://www.prohibitionists.org/History/votes/NY_can.html), [S124](https://upload.wikimedia.org/wikipedia/commons/f/fa/Better_fruit_%28IA_CAT30991733081%29.pdf#page=25), [S125](https://upload.wikimedia.org/wikipedia/commons/d/da/Preliminary_report_of_the_Joint_legislative_committee_on_dairy_products%2C_live_stock_and_poultry._Transmitted_to_the_Legislature_February_15%2C_1917_%28IA_cu31924013852722%29.pdf#page=39), [S126](https://www.gutenberg.org/cache/epub/9308/pg9308-images.html), [S18](https://orleans.nygenweb.net/census/cl1875a.htm), [S22](https://archive.org/details/genealogyofwilli00alli), [S40](https://politicalgraveyard.com/bio/allensworth-allis.html), [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5), [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/), [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm).
 
 - [James C. Allis](people.md#person-james-allis) / [Sarah E. Wheeler](people.md#person-sarah-wheeler) -> [Clark Allis](people.md#person-clark-allis): ancestry layout; documented. No registered source ID on this statement.
 
@@ -1312,7 +1314,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso/README.md)
 
-Sources: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
+Sources: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Irene Misso](people.md#person-irene): ancestry layout; documented. No registered source ID on this statement.
 
@@ -1812,7 +1814,7 @@ Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek)
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Albert Panek (John's brother)](people.md#person-albert-panek-brother): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Josephine Panek](people.md#person-josephine-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Anna Panek (John's sister)](people.md#person-anna-panek-sister): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
-- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie A. Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Mary Sumeriski](people.md#person-mary-sumeriski): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Julia Gabriel](people.md#person-julia-gabriel): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Dorothy Allen](people.md#person-dorothy-allen): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
@@ -1887,7 +1889,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [John Misso Jr.](people.md#person-john-jr): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2349,7 +2351,9 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper/README.md)
 
-Sources: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler), [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg).
+Sources: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler), [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg), [S127](https://westsidenewsny.com/obituaries/2013-08-04/obituaries-week-of-august-4-2013/), [S128](https://www.nycourts.gov/legacyPDFs/courts/7jd/courts/surrogates/county/monroe/calendars/2017_decedent.pdf#page=23).
+
+- [Mariea J. Draper, 2013 newspaper death notice](https://westsidenewsny.com/obituaries/2013-08-04/obituaries-week-of-august-4-2013/): matched; The notice names Marguerite Churchill, Phyllis Misso, Edward, Roger and James Fackler, Judy Maines and Bonnie Stremich as siblings, matching the retained family notices. Age 72 in July 2013 agrees with the approximate 1941 census birth.
 
 - [John Edward Fackler](people.md#person-john-fackler) / [Pearl Allis](people.md#person-pearl-allis) -> [Mariea Fackler Draper](people.md#person-mariea): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2526,7 +2530,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Mildred Misso Princiavelli](people.md#person-mildred): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2554,13 +2558,17 @@ Sources: [S21](https://orleans.nygenweb.net/census/cl1915a.htm).
 
 <a id="person-nellie-panek"></a>
 
-## Nellie Panek
+## Nellie A. Panek
 
 Identity evidence: record-named. Branch: maternal-misso-paolini.
 
-Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+Sources: [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704), [S130](https://www.geneseeny.gov/files/sharedassets/county/v/1/history/military-records/koreanwar1952.pdf#page=35), [S131](https://www.bu.edu/bostonia/wpassets/issues/summer14/faculty-obituaries.pdf#page=2), [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
-- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Nellie A. Panek, 2014 personal obituary](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704): matched; Parents Albert and Anna Polak and the sibling list agree with John Francis Panek's notice, which reports Nellie predeceased him.
+
+- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie A. Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Albert Panek (John's father)](people.md#person-albert-panek-sr) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
+- [Anna Polak](people.md#person-anna-polak) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
 
 <a id="person-nelson"></a>
 
@@ -2570,7 +2578,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Nelson C. Misso](people.md#person-nelson): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2582,7 +2590,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso/README.md)
 
-Sources: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Norman Misso](people.md#person-norman): ancestry layout; documented. No registered source ID on this statement.
 

@@ -2301,6 +2301,24 @@
       ]
     },
     {
+      "a": "albert-panek-sr",
+      "b": "nellie-panek",
+      "kind": "parent-child",
+      "status": "documented",
+      "sources": [
+        "S129"
+      ]
+    },
+    {
+      "a": "anna-polak",
+      "b": "nellie-panek",
+      "kind": "parent-child",
+      "status": "documented",
+      "sources": [
+        "S129"
+      ]
+    },
+    {
       "a": "john-francis-panek",
       "b": "philip-panek",
       "kind": "grandparent-grandchild",
@@ -3038,7 +3056,7 @@
     },
     {
       "id": "nellie-panek",
-      "label": "Nellie Panek",
+      "label": "Nellie A. Panek",
       "branch": "maternal-misso-paolini",
       "status": "record-named"
     },

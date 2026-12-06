@@ -15,7 +15,7 @@ All 269 people appear once, including identities without supported dates. Follow
 
 Census-derived years are estimates. No box extends to the present by default, and being named as having predeceased someone does not establish a death year. Family-approved names do not authorize unpublished birth dates.
 
-Coverage: **76 with both endpoints**, **33 partial**, **29 undated** and **131 name-only**. Both endpoints can still be approximate, conflicting, or attached to a provisional family link.
+Coverage: **78 with both endpoints**, **32 partial**, **28 undated** and **131 name-only**. Both endpoints can still be approximate, conflicting, or attached to a provisional family link.
 
 The coverage record keeps every person's sources, qualifications and next record to pursue.[^coverage]
 
@@ -214,7 +214,7 @@ The coverage record keeps every person's sources, qualifications and next record
 | Madelyn (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Margie Barry | 1908-1909 | Unknown | partial | S70. Age six in the 1915 Yates transcription implies 1908-1909. Married name and death are unresolved |
 | Marguerite Fackler Churchill | 1939 | Unknown | partial | S12, S11, S09. Reported to have died before Bonnie in 2026; death year unknown |
-| Mariea Fackler Draper | 1941 | Unknown | partial | S12, S11, S10. Reported to have died before James in 2020; death year unknown |
+| Mariea Fackler Draper | 1941 | 2013 | both-endpoints | S12, S11, S10, S127, S128. Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected |
 | Marilyn (Fackler family) | Unknown | Unknown | scope-limited | S09, S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Marina (Anna's grandchild) | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Marjorie Lewis | 1909-1910 | Unknown | partial | S67, S71. Margie, age five in 1915, aligns with Marjorie Hutchison in her mother's 1942 notice. Exact birth and death remain unresolved |
@@ -233,7 +233,7 @@ The coverage record keeps every person's sources, qualifications and next record
 | Mildred Misso Princiavelli | 1928 | Unknown | partial | S13, S01 |
 | Mildred Robertson | Unknown | Unknown | undated | S87 |
 | Morris Allis | 1908 | Unknown | partial | S21. Birth year estimated from reported age |
-| Nellie Panek | Unknown | Unknown | undated | S88 |
+| Nellie A. Panek | 1924 | 2014 | both-endpoints | S88, S129. Matched personal obituary reports July 3, 1924 to January 14, 2014. Original vital certificates remain uninspected |
 | Nelson C. Misso | 1935 | Unknown | partial | S13, S01 |
 | Norman Misso | 1931 | Unknown | partial | S13 |
 | Oliver J. Allis | 1855-1856 | 1944 | both-endpoints | S17, S18, S19. Cemetery gives October 1855 and September 12, 1944, spouse Hettie Coy; retained census-age estimate was 1856 |

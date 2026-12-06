@@ -82,10 +82,10 @@
   ],
   "inputs": {
     "family.json": "767f0490f5c9cc8bb18b6b9c80eb6f3a0f534f85db1afefcb08f1fa192cecd2a",
-    "research/people.json": "3215c61260f49248036a8c257131be585eed4531cb412a7990eec95367ddf721",
-    "sources/README.md": "24382243e28af53846e249ae2ee8c9bb825b4ed65dce2ffc377561e6c3581ddb",
+    "research/people.json": "f4c38c09c84d4d80a9ea6bc64edba33d2cab87b7cd6d8afbb180351d71defa30",
+    "sources/README.md": "c525ad124b26f0147e9ad1ca34c0e1d4b2866b4d111aa606429960f41fd162d6",
     "studies/fackler-leads/relationships.json": "7c0e7230640a83516401146cc8580ac74269c8ab8cdb236a077f7729ba3d7a55",
-    "studies/network-overrides.json": "2ee538220a0fe80d28620dbf166528e6a11f5d3a2734b8544765411e87f7a901"
+    "studies/network-overrides.json": "55ed0a33e6c798768b2bf62a33330cdf85424fbd492ab8112e91648da97fa691"
   },
   "lineage": [
     "family.json#branches/maternal-misso-paolini/people/celeste",
@@ -159,10 +159,10 @@
     "family.json#branches/paternal-doyle/people/john-f-doyle"
   ],
   "outputs": {
-    "README.md": "22453bac64997bfc26e1056c3455767b2c0defecc481d903e98b6bbcc160e641",
-    "directory.md": "3f23ea2253b8689aba7a99d9ca77dc3738e92a6df6e2be54d084a805dcd9f58e",
-    "family-tree.mmd": "9734af18b1a7c693d817db8d75d6d0127618af150a7d69ecb79dd3efd4160ef0",
-    "people.md": "f3c9ff59792483371eeb7a4c06c9e1a391714d72bdac48b29404b8eaa0b25bed"
+    "README.md": "68a975fe8324ac80a66b27b5ee4d121cda6c55949ec656a8d5f0207936b59fe0",
+    "directory.md": "30f67fbd5ed4c56f5f2200f0354467f105680b937e9f2c067e3cd379c2d79c1a",
+    "family-tree.mmd": "7c98749dccfc7359b56707b0f4a1dfec4fae3963c309e84669f4efa13ac0f215",
+    "people.md": "2e434ec7ce25c7a31c59439c5ea9c06278cdfe096b07802c24caee588444ae95"
   },
   "people": [
     "abijah-lewis",
@@ -660,6 +660,8 @@
     "studies/network-overrides.json#extra_edges/221",
     "studies/network-overrides.json#extra_edges/222",
     "studies/network-overrides.json#extra_edges/223",
+    "studies/network-overrides.json#extra_edges/224",
+    "studies/network-overrides.json#extra_edges/225",
     "studies/fackler-leads/relationships.json#edges/0",
     "studies/fackler-leads/relationships.json#edges/1",
     "studies/fackler-leads/relationships.json#edges/2",

@@ -23,7 +23,7 @@ Follow dated households from earlier records above to later records below. Child
 
 [![Complete family network](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/kinship-network/kinship-network.png)](kinship-network.svg)
 
-The complete view keeps all 269 independent people and 354 source statements, including current relatives and disconnected research leads, across 49 display rows.[^complete]
+The complete view keeps all 269 independent people and 356 source statements, including current relatives and disconnected research leads, across 49 display rows.[^complete]
 
 [Open the full network](kinship-network.svg) | [Explore the linked family tree](../family-tree/README.md)
 
@@ -33,7 +33,7 @@ Repeated claims can share a line. Groups marked Parents not assigned identify a 
 
 [![Expanded research tree with unconfirmed leads](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/kinship-network/kinship-unconfirmed.png)](kinship-unconfirmed.svg)
 
-The third view retains all 269 people and highlights 188 identities and 256 relationship or lineage statements for further review. Amber dashed cards and lines mark explicit uncertainty or limited citations. Other records remain visible for context; their presence does not certify independent corroboration.[^unconfirmed]
+The third view retains all 269 people and highlights 187 identities and 258 relationship or lineage statements for further review. Amber dashed cards and lines mark explicit uncertainty or limited citations. Other records remain visible for context; their presence does not certify independent corroboration.[^unconfirmed]
 
 [Open the expanded research tree](kinship-unconfirmed.svg) | [Read each highlight's evidence and reason](unconfirmed.md)
 

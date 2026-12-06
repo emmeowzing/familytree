@@ -1,0 +1,7 @@
+{
+  "id": "james-f.county-dispatch",
+  "topic": "Named institutional records",
+  "prompt": "Which records document James L. Fackler's Orleans County dispatcher career?",
+  "criteria": "Start with S10's employment statement. Inspect public county reports, retirement/service notices and local press for dates, title and agency. Distinguish emergency dispatch, any other county dispatch function, and farming; do not infer an agency or political affiliation.",
+  "scope": "historical"
+}

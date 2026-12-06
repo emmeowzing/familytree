@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.exposition",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "Which records document Clark Allis's 1904 St. Louis apple exhibit, and do any establish a personal visit or award?",
+  "criteria": "Start with Group 107 Pomology in the New York state commission's 1907 report. Inspect the original exhibitor register, shipment records, award lists and contemporary local newspapers. An exhibit alone establishes neither personal travel nor a medal.",
+  "scope": "historical"
+}

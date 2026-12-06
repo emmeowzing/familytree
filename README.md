@@ -21,13 +21,13 @@ The archive follows **269 people**. This ancestry view shows 55 people, includin
 
 [Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | [Open the complete network](studies/kinship-network/kinship-network.svg) | [Full tree with unconfirmed leads highlighted](studies/kinship-network/kinship-unconfirmed.svg)
 
-The [merged life history](studies/event-history/README.md) brings together **734 source observations**. A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]
+The [merged life history](studies/event-history/README.md) brings together **760 source observations**. A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]
 
 ## Life and work
 
 [![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
 
-Retained records describe civilian work for **29 people** and affirmative military service for **10 people**. The chart allows several careers in one life, counting each person once per category.[^work]
+Retained records describe civilian work for **30 people** and affirmative military service for **11 people**. The chart allows several careers in one life, counting each person once per category.[^work]
 
 | Relative | Work and contributions |
 | --- | --- |
@@ -67,7 +67,7 @@ The world map brings together **40 reviewed places**. Birthplaces, residences, p
 
 The descendant register includes Emma's sisters Lindsey, Serena and Jillian Doyle, confirmed cousins, both parents' named siblings, and wider families identified in the cited notices. Some first-name-only relatives remain unresolved identities.[^relatives]
 
-[The complete relationship chart](studies/current-relatives/README.md) keeps 302 relationship or unlinked-person rows. [The household hierarchy](studies/households/README.md) follows children into their later households while preserving each parent's stated role. Later spouses remain in the archive; their separate families need an independent blood connection before expansion.[^scope]
+[The complete relationship chart](studies/current-relatives/README.md) keeps 304 relationship or unlinked-person rows. [The household hierarchy](studies/households/README.md) follows children into their later households while preserving each parent's stated role. Later spouses remain in the archive; their separate families need an independent blood connection before expansion.[^scope]
 
 ## Research in progress
 

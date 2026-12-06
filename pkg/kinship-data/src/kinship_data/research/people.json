@@ -695,10 +695,11 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 17 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 17 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Anna's obituary reports that Celeste died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.",
     "sources": [
       "S01",
       "S13",
+      "S04",
       "S45"
     ],
     "obituary_status": "not-located",
@@ -837,20 +838,32 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence. Lifetime review: Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
+    "summary": "Medina fruit grower, cold-storage operator and Central Bank vice-president in the January 1910 directory. Contemporary proceedings describe his orchard and storage operations, a 1913 advertising initiative and legislative testimony about sheep losses. Prohibition candidacies are documented for lieutenant governor in 1912 by secondary accounts and Congress in NY39 in 1922 by the official return, which gives 2,100 votes. A 1904 petition is a qualified name/place match. The 1919 genealogy explicitly describes party membership and several society roles. Parentage remains dependent on secondary evidence. Cemetery dates August 15, 1865 to November 20, 1935 align with the named spouses; the 1875 census-age estimate differs by a year. Clarendon in the genealogy and Holley in the biography remain differing birthplace descriptions.",
     "sources": [
       "S18",
       "S40",
       "S43",
       "S44",
-      "S97"
+      "S97",
+      "S22",
+      "S119",
+      "S120",
+      "S121",
+      "S122",
+      "S123",
+      "S124",
+      "S125",
+      "S126"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
-      "Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records."
+      "Obtain the original 1912 canvass, nomination and campaign reports; inspect the signed 1904 petition to resolve the printed Medicina locality.",
+      "Trace each exact society and company through dated officer lists, minutes, corporate records and newspapers; verify bank terms and the Van Aervaur spelling.",
+      "Identify the exact presentation days within the December 1-3, 1914 Kalamazoo meeting, storage ownership and sale records, advertising-stamp implementation, and the 1916-1917 hearing and Ridgway compensation claims.",
+      "Check Medina and Rochester papers around November 20, 1935, and seek primary parentage corroboration."
     ],
-    "breadcrumb": "A secondary biography matches his parents to James and Sarah. A March 1912 newspaper reports Clark Allis assessing peach-crop damage near Medina; county history identifies him as a fruit-growers' association president. The parentage match remains dependent on secondary evidence. Lifetime review: Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision. Next: Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records."
+    "breadcrumb": "Medina grower, bank vice-president and Prohibition candidate; contemporary operations and advocacy records now retained. Next: original 1912 canvass, dated organization terms, corporate records, signed petition, hearing files and primary parentage."
   },
   {
     "person_id": "clement-allis",
@@ -2100,9 +2113,10 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 15 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 15 in the John and Antina Misso household in Medina. Anna's obituary reports that Irene died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.",
     "sources": [
       "S13",
+      "S04",
       "S45"
     ],
     "obituary_status": "not-located",
@@ -2834,10 +2848,11 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 8 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Anna's obituary reports that her brother John died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.",
     "sources": [
       "S01",
-      "S13"
+      "S13",
+      "S04"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
@@ -3026,7 +3041,7 @@
     "places": [],
     "search_allowed": true,
     "reason": "",
-    "summary": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children. Lifetime review: Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date.",
+    "summary": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children. Her obituary places his death before November 7, 2020, without a birth date or exact death date.",
     "sources": [
       "S04"
     ],
@@ -3035,7 +3050,7 @@
     "next_steps": [
       "Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
     ],
-    "breadcrumb": "Anna's husband, described as a veteran in her notice; they married in 1946 and raised three named children. Lifetime review: Anna's obituary reports their 1946 marriage. It does not supply Joseph's birth or death date. Next: Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
+    "breadcrumb": "Anna's husband died before her November 7, 2020 death; exact life dates remain unresolved. Next: an individual obituary and original marriage or birth record."
   },
   {
     "person_id": "josephine-panek",
@@ -3598,15 +3613,25 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1950: Age 9 in the Fackler household. Before 2020: Named as a sister who predeceased James. Adult work and an individual obituary remain to be established.",
+    "summary": "Mariea J. Draper's August 4, 2013 newspaper death notice reports death July 28 at age 72 and names the same Fackler siblings as the family notices. It reports burial in Garland Cemetery and that husband Donald, son Eric and daughter Valarie predeceased her. The Monroe County court index records the same death date; the underlying estate file remains uninspected. No occupation or political affiliation is stated.",
     "sources": [
       "S10",
-      "S12"
+      "S12",
+      "S127",
+      "S128"
     ],
-    "obituary_status": "not-located",
-    "obituaries": [],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://westsidenewsny.com/obituaries/2013-08-04/obituaries-week-of-august-4-2013/",
+        "source_id": "S127",
+        "title": "Mariea J. Draper, 2013 newspaper death notice",
+        "match": "The notice names Marguerite Churchill, Phyllis Misso, Edward, Roger and James Fackler, Judy Maines and Bonnie Stremich as siblings, matching the retained family notices. Age 72 in July 2013 agrees with the approximate 1941 census birth.",
+        "status": "matched"
+      }
+    ],
     "next_steps": [
-      "Compare the candidate Monroe County probate index for Mariea J. Draper (death July 28, 2013) with her family and the original probate file; then search Rochester papers around that date."
+      "Inspect Monroe County estate file 2017-509 and Garland burial records; follow the named husband and children through original records without assuming Donald fathered every child. Retain living relatives within name-and-relationship scope."
     ]
   },
   {
@@ -3903,10 +3928,11 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 12 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 12 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Anna's obituary reports that Mildred died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.",
     "sources": [
       "S01",
       "S13",
+      "S04",
       "S45"
     ],
     "obituary_status": "not-located",
@@ -3951,18 +3977,36 @@
   },
   {
     "person_id": "nellie-panek",
-    "aliases": [],
-    "places": [],
+    "aliases": [
+      "Nellie A. Panek"
+    ],
+    "places": [
+      "Albion, New York",
+      "Oakfield, New York",
+      "Buffalo, New York"
+    ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Named as John Francis Panek's sibling. A shared sibling relationship is recorded without independently assigning both parents.",
+    "summary": "Nellie A. Panek, July 3, 1924 to January 14, 2014, has a matched personal obituary naming parents Albert and Anna Polak and brother John. It reports nursing education at Deaconess, the University of Buffalo and Boston University; hospital nursing, Army nursing during the Korean conflict, Reserve retirement as colonel and New York State Department of Health inspection. Boston University's memorial independently identifies her as School of Nursing class of 1969. A county index points to a July 1952 article about an Oakfield nurse at a hospital in Japan; the article and service records remain uninspected. No political affiliation is stated.",
     "sources": [
-      "S88"
+      "S88",
+      "S129",
+      "S130",
+      "S131"
     ],
-    "obituary_status": "not-located",
-    "obituaries": [],
+    "obituary_status": "matched",
+    "obituaries": [
+      {
+        "url": "https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704",
+        "source_id": "S129",
+        "title": "Nellie A. Panek, 2014 personal obituary",
+        "match": "Parents Albert and Anna Polak and the sibling list agree with John Francis Panek's notice, which reports Nellie predeceased him.",
+        "status": "matched"
+      }
+    ],
     "next_steps": [
-      "Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
+      "Retrieve the July 22, 1952 article, page 7 column 6, indexed in the Genesee County notebook on page 817; confirm newspaper title and the Japanese hospital before asserting a posting. Verify Army and Reserve dates, units and rank through service records.",
+      "Check the 1969 Boston University commencement list for the exact nursing degree, plus Deaconess, University of Buffalo and state-health records for qualifications, employment dates and duties."
     ]
   },
   {
@@ -3973,10 +4017,11 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 5 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 5 in the John and Antina Misso household in Medina. 1950: Recorded in the same family household in Medina. Anna's obituary reports that Nelson died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.",
     "sources": [
       "S01",
-      "S13"
+      "S13",
+      "S04"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
@@ -3992,9 +4037,10 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "1940: Age 9 in the John and Antina Misso household in Medina. Adult work and an individual obituary remain to be established.",
+    "summary": "1940: Age 9 in the John and Antina Misso household in Medina. Anna's obituary reports that Norman died before November 7, 2020; the exact death date, adult work and individual obituary remain unverified.",
     "sources": [
-      "S13"
+      "S13",
+      "S04"
     ],
     "obituary_status": "not-located",
     "obituaries": [],

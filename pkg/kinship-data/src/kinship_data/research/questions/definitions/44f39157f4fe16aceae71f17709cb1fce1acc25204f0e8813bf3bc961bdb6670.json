@@ -1,0 +1,7 @@
+{
+  "id": "roger.kodak-records",
+  "topic": "Named institutional records",
+  "prompt": "Which Eastman Kodak records identify Roger L. Misso's job, department and employment dates?",
+  "criteria": "Start with S03. Search the employee version of Kodakery, Eastman News, service-anniversary and retirement notices using Roger's 1940-2018 identity. Distinguish the earlier amateur-photography magazine, Canadian Kodak and modern namesakes; an employer name alone does not establish a role or term.",
+  "scope": "historical"
+}

@@ -61,6 +61,7 @@ def build_parser() -> argparse.ArgumentParser:
     listing = commands.add_parser("list", help="Page or filter obligations without changing the full completion gate")
     listing.set_defaults(handler=list_command)
     add_filters(listing)
+    listing.add_argument("--details", action="store_true", help="Include review context and current response templates for this page")
     listing.add_argument(
         "--status", choices=["missing", "stale", "pending", "partial", "blocked", "answered", "dead-end", "not-applicable", "scope-limited"]
     )

@@ -612,6 +612,86 @@
     "input": "studies/lifetimes/lifespans.json#john-francis-panek/death_year"
   },
   {
+    "id": "lifespan:nellie-panek:death_year",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "2014",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S88",
+        "S129"
+      ],
+      "basis": "Matched personal obituary reports July 3, 1924 to January 14, 2014. Original vital certificates remain uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 2014.0,
+      "end": 2015.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#nellie-panek/death_year"
+  },
+  {
+    "id": "timeline:nellie-panek:4",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "2014-01-14",
+      "event": "Nellie A. Panek died at age 89 according to her matched personal obituary; burial was planned at St. Cecilia's Cemetery.",
+      "status": "recorded",
+      "sources": [
+        "S129"
+      ],
+      "basis": "",
+      "related": []
+    },
+    "window": {
+      "start": 2014.035616438356,
+      "end": 2014.035616438356,
+      "kind": "exact"
+    },
+    "input": "timelines.json#nellie-panek/4"
+  },
+  {
+    "id": "timeline:mariea:2",
+    "person": {
+      "id": "mariea",
+      "name": "Mariea Fackler Draper",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2013-07-28",
+      "event": "Mariea J. Draper's personal newspaper death notice reports her death at age 72 and names the Fackler siblings; the Monroe County court index records the same date.",
+      "status": "recorded",
+      "sources": [
+        "S127",
+        "S128"
+      ],
+      "basis": "The matching sibling list connects the personal notice to the family member; the court index agrees on name and date. No underlying death certificate or estate file has been inspected.",
+      "related": []
+    },
+    "window": {
+      "start": 2013.5698630136985,
+      "end": 2013.5698630136985,
+      "kind": "exact"
+    },
+    "input": "timelines.json#mariea/2"
+  },
+  {
     "id": "lifespan:barbara-shuler:death_year",
     "person": {
       "id": "barbara-shuler",
@@ -637,6 +717,36 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#barbara-shuler/death_year"
+  },
+  {
+    "id": "lifespan:mariea:death_year",
+    "person": {
+      "id": "mariea",
+      "name": "Mariea Fackler Draper",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper",
+      "status": "documented"
+    },
+    "record": {
+      "date": "2013",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S12",
+        "S11",
+        "S10",
+        "S127",
+        "S128"
+      ],
+      "basis": "Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected.",
+      "related": []
+    },
+    "window": {
+      "start": 2013.0,
+      "end": 2014.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#mariea/death_year"
   },
   {
     "id": "timeline:barbara-shuler:2",
@@ -1151,9 +1261,11 @@
       "sources": [
         "S12",
         "S11",
-        "S10"
+        "S10",
+        "S127",
+        "S128"
       ],
-      "basis": "Reported to have died before James in 2020; death year unknown.",
+      "basis": "Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected.",
       "related": []
     },
     "window": {
@@ -1679,6 +1791,33 @@
       "kind": "year"
     },
     "input": "timelines.json#may-allis/2"
+  },
+  {
+    "id": "timeline:nellie-panek:5",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1969",
+      "event": "Boston University's later memorial identifies Nellie A. Panek of Oakfield as School of Nursing class of 1969.",
+      "status": "inferred",
+      "sources": [
+        "S131",
+        "S129"
+      ],
+      "basis": "University memorial independently corroborates the institution and class year. Degree level and exact conferral date are not given; the obituary's master's qualification remains a separate claim.",
+      "related": []
+    },
+    "window": {
+      "start": 1969.0,
+      "end": 1970.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#nellie-panek/5"
   },
   {
     "id": "lifespan:floyd-barry:death_year",
@@ -3057,9 +3196,11 @@
       "sources": [
         "S12",
         "S11",
-        "S10"
+        "S10",
+        "S127",
+        "S128"
       ],
-      "basis": "Reported to have died before James in 2020; death year unknown.",
+      "basis": "Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected.",
       "related": []
     },
     "window": {
@@ -3993,9 +4134,11 @@
       "sources": [
         "S12",
         "S11",
-        "S10"
+        "S10",
+        "S127",
+        "S128"
       ],
-      "basis": "Reported to have died before James in 2020; death year unknown.",
+      "basis": "Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected.",
       "related": []
     },
     "window": {
@@ -6815,6 +6958,35 @@
     "input": "timelines.json#sarah-collier/3"
   },
   {
+    "id": "timeline:nellie-panek:1",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1924-07-03",
+      "event": "Nellie A. Panek's personal obituary reports birth in Albion to Albert and Anna Polak Panek.",
+      "status": "recorded",
+      "sources": [
+        "S129"
+      ],
+      "basis": "",
+      "related": [
+        "albert-panek-sr",
+        "anna-polak"
+      ]
+    },
+    "window": {
+      "start": 1924.5027322404371,
+      "end": 1924.5027322404371,
+      "kind": "exact"
+    },
+    "input": "timelines.json#nellie-panek/1"
+  },
+  {
     "id": "lifespan:hettie-coy:death_year",
     "person": {
       "id": "hettie-coy",
@@ -6840,6 +7012,33 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#hettie-coy/death_year"
+  },
+  {
+    "id": "lifespan:nellie-panek:birth_year",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "1924",
+      "event": "Birth year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S88",
+        "S129"
+      ],
+      "basis": "Matched personal obituary reports July 3, 1924 to January 14, 2014. Original vital certificates remain uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1924.0,
+      "end": 1925.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#nellie-panek/birth_year"
   },
   {
     "id": "lifespan:sarah-collier:death_year",
@@ -7063,6 +7262,33 @@
     "input": "studies/lifetimes/lifespans.json#otto/birth_year"
   },
   {
+    "id": "timeline:clark-allis:13",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1922",
+      "event": "The official congressional election return records Clark Allis, Prohibition, receiving 2,100 votes in New York's 39th district; Archie D. Sanders received 37,852 and David A. White 22,585.",
+      "status": "inferred",
+      "sources": [
+        "S119",
+        "S40"
+      ],
+      "basis": "Original return establishes candidacy and votes. Identification with the family member uses the matching secondary biography; it does not imply election, lifelong membership or a private voting choice.",
+      "related": []
+    },
+    "window": {
+      "start": 1922.0,
+      "end": 1923.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#clark-allis/13"
+  },
+  {
     "id": "lifespan:ruth-fackler:death_year",
     "person": {
       "id": "ruth-fackler",
@@ -7202,6 +7428,58 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#wesley-barry/death_year"
+  },
+  {
+    "id": "timeline:clark-allis:11",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "By 1919",
+      "event": "The Allis genealogy identifies Clark as a Prohibition Party member, a former two-year fruit-growers association president, Orleans County Agricultural Society director, and member of the Niagara County Farmers Club and Western New York Horticultural Society.",
+      "status": "inferred",
+      "sources": [
+        "S22"
+      ],
+      "basis": "Compiled biography, p. 221, entry 1012. No exact membership or office terms; different organizations remain distinct.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": 1920.0,
+      "kind": "by"
+    },
+    "input": "timelines.json#clark-allis/11"
+  },
+  {
+    "id": "timeline:clark-allis:12",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "By 1919",
+      "event": "The Allis genealogy calls Clark vice-president of the Van Aervaur Manufacturing Company of Medina, a milk-pasteurizer manufacturer, and proprietor of a cold-storage enterprise.",
+      "status": "inferred",
+      "sources": [
+        "S22"
+      ],
+      "basis": "Printed company spelling retained. Corporate registration, title dates, share ownership and later transfer remain unverified.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": 1920.0,
+      "kind": "by"
+    },
+    "input": "timelines.json#clark-allis/12"
   },
   {
     "id": "lifespan:pearl-allis:birth_year",
@@ -7898,6 +8176,33 @@
     "input": "timelines.json#viola-allis/0"
   },
   {
+    "id": "timeline:clark-allis:9",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1914-12",
+      "event": "Michigan horticultural proceedings publish Clark Allis of Medina on fruit-farm planning and cold storage, describing roughly 300 acres, about 150 in fruit, worker housing, railway access and approximately 15,000-barrel storage capacity.",
+      "status": "inferred",
+      "sources": [
+        "S121",
+        "S22"
+      ],
+      "basis": "Contemporary first-person presentations, printed pp. 71-74 and 106-111, follow the Kalamazoo annual-meeting opening on p. 55. The introduction and secretary's report place that meeting December 1-3, 1914, at the Knights of Pythias Temple auditorium. Exact presentation days remain unstated; operational figures are his account, not independently checked books or deeds.",
+      "related": []
+    },
+    "window": {
+      "start": 1914.9150684931508,
+      "end": 1915.0,
+      "kind": "month"
+    },
+    "input": "timelines.json#clark-allis/9"
+  },
+  {
     "id": "lifespan:elizabeth-older:death_year",
     "person": {
       "id": "elizabeth-older",
@@ -8121,6 +8426,34 @@
     "input": "studies/lifetimes/lifespans.json#clark-allis/observed_years"
   },
   {
+    "id": "timeline:clark-allis:7",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1912",
+      "event": "Secondary electoral and biographical accounts identify Clark Allis as the Prohibition candidate for New York lieutenant governor; the party historical compilation gives 19,764 votes.",
+      "status": "inferred",
+      "sources": [
+        "S40",
+        "S123",
+        "S22"
+      ],
+      "basis": "Original 1912 nomination and canvass are not yet retained. This count belongs to lieutenant governor, not the gubernatorial candidate.",
+      "related": []
+    },
+    "window": {
+      "start": 1912.0,
+      "end": 1913.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#clark-allis/7"
+  },
+  {
     "id": "lifespan:laverne-lewis:birth_year",
     "person": {
       "id": "laverne-lewis",
@@ -8334,6 +8667,33 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#jonathan-sr/death_year"
+  },
+  {
+    "id": "timeline:clark-allis:6",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1910-01",
+      "event": "The Bankers Directory lists Clark Allis as vice-president of Central Bank in Medina, Orleans County.",
+      "status": "inferred",
+      "sources": [
+        "S120",
+        "S40"
+      ],
+      "basis": "Original directory column headings and row inspected; contemporary name/place and secondary banking biography support the match. Term boundaries and ownership are unknown.",
+      "related": []
+    },
+    "window": {
+      "start": 1910.0,
+      "end": 1910.0849315068492,
+      "kind": "month"
+    },
+    "input": "timelines.json#clark-allis/6"
   },
   {
     "id": "lifespan:irvin-allis:birth_year_range",
@@ -8749,6 +9109,33 @@
     "input": "studies/lifetimes/lifespans.json#ruth-fackler/birth_year"
   },
   {
+    "id": "timeline:clark-allis:5",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1904",
+      "event": "The New York exposition report lists Clark Allis of Medina exhibiting Stump apples in Group 107, Pomology, at the Louisiana Purchase Exposition.",
+      "status": "inferred",
+      "sources": [
+        "S126",
+        "S40"
+      ],
+      "basis": "Transcription of the 1907 state commission report. Exhibit does not prove personal travel or an award; original entry remains to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": 1904.0,
+      "end": 1905.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#clark-allis/5"
+  },
+  {
     "id": "lifespan:dorothy:birth_year",
     "person": {
       "id": "dorothy",
@@ -8775,6 +9162,33 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#dorothy/birth_year"
+  },
+  {
+    "id": "timeline:clark-allis:4",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "1904-01-30",
+      "event": "Wadsworth presented a petition of Clark Allis and 47 others in favor of the Hepburn-Dolliver bill, referred to the House Judiciary Committee.",
+      "status": "inferred",
+      "sources": [
+        "S122",
+        "S40"
+      ],
+      "basis": "Original Congressional Record, p. 1431. Place printed Medicina, N.Y.; Medina identification is a qualified name/locality match, not a signature comparison. The House date is January 30, before the February 1 Senate heading.",
+      "related": []
+    },
+    "window": {
+      "start": 1904.0792349726776,
+      "end": 1904.0792349726776,
+      "kind": "exact"
+    },
+    "input": "timelines.json#clark-allis/4"
   },
   {
     "id": "lifespan:john-1903:observed:1903",
@@ -14886,6 +15300,34 @@
     "input": "timelines.json#cathleen-mastrodicasa/0"
   },
   {
+    "id": "timeline:celeste:2",
+    "person": {
+      "id": "celeste",
+      "name": "Celeste M. Misso Rossi",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#celeste/2"
+  },
+  {
     "id": "timeline:charles-blissett:0",
     "person": {
       "id": "charles-blissett",
@@ -15044,6 +15486,60 @@
       "kind": "undated"
     },
     "input": "timelines.json#christy-misso/0"
+  },
+  {
+    "id": "timeline:clark-allis:10",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "By 1917-02-15",
+      "event": "A New York legislative committee report prints Clark Allis's testimony about sheep losses, dog licensing and unpaid Ridgway compensation claims, including reported losses in October 1916.",
+      "status": "inferred",
+      "sources": [
+        "S125",
+        "S22"
+      ],
+      "basis": "Original report, pp. 19-20, explicitly identifies Clark Allis of Medina. February 15 is the report-transmission date, not an established hearing date. The figures and claims are the witness's account.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#clark-allis/10"
+  },
+  {
+    "id": "timeline:clark-allis:8",
+    "person": {
+      "id": "clark-allis",
+      "name": "Clark Allis",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis",
+      "status": "documented"
+    },
+    "record": {
+      "date": "By 1913-03",
+      "event": "Better Fruit names Clark Allis president of the New York State Fruitgrowers' Association and reports his support for U. Grant Border's cooperative apple-advertising stamp proposal.",
+      "status": "inferred",
+      "sources": [
+        "S124",
+        "S44"
+      ],
+      "basis": "Contemporary trade report, pp. 24-25. His reported pledge to stamp shipments does not establish that he bought or used stamps, or belonged to the International Apple Shippers' Association.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#clark-allis/8"
   },
   {
     "id": "timeline:colleen-lathrop:0",
@@ -16375,6 +16871,34 @@
     "input": "timelines.json#hezekiah-bullock/0"
   },
   {
+    "id": "timeline:irene:1",
+    "person": {
+      "id": "irene",
+      "name": "Irene Misso",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#irene/1"
+  },
+  {
     "id": "timeline:ishiah-lewis:0",
     "person": {
       "id": "ishiah-lewis",
@@ -17248,6 +17772,34 @@
     "input": "timelines.json#john-francis-panek/0"
   },
   {
+    "id": "timeline:john-jr:2",
+    "person": {
+      "id": "john-jr",
+      "name": "John Misso Jr.",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#john-jr/2"
+  },
+  {
     "id": "timeline:jonathan-jr:0",
     "person": {
       "id": "jonathan-jr",
@@ -17355,6 +17907,34 @@
       "kind": "undated"
     },
     "input": "timelines.json#joseph-piazza-sr/0"
+  },
+  {
+    "id": "timeline:joseph-piazza-sr:1",
+    "person": {
+      "id": "joseph-piazza-sr",
+      "name": "Joseph Piazza",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#joseph-piazza-sr/1"
   },
   {
     "id": "timeline:joseph-piazza-jr:0",
@@ -18523,6 +19103,34 @@
     "input": "timelines.json#michele-panek/0"
   },
   {
+    "id": "timeline:mildred:2",
+    "person": {
+      "id": "mildred",
+      "name": "Mildred Misso Princiavelli",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#mildred/2"
+  },
+  {
     "id": "timeline:mildred-robertson:0",
     "person": {
       "id": "mildred-robertson",
@@ -18552,7 +19160,7 @@
     "id": "timeline:nellie-panek:0",
     "person": {
       "id": "nellie-panek",
-      "name": "Nellie Panek",
+      "name": "Nellie A. Panek",
       "branch": "maternal-misso-paolini",
       "folder": "",
       "status": "record-named"
@@ -18573,6 +19181,114 @@
       "kind": "undated"
     },
     "input": "timelines.json#nellie-panek/0"
+  },
+  {
+    "id": "timeline:nellie-panek:2",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Korean conflict era; exact service dates unknown",
+      "event": "Her obituary reports Army nursing during the Korean conflict and continued Reserve service, retiring as a colonel.",
+      "status": "inferred",
+      "sources": [
+        "S129"
+      ],
+      "basis": "Obituary-supported service and rank; no personnel record, unit, posting in Korea, commission date or retirement date inspected.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#nellie-panek/2"
+  },
+  {
+    "id": "timeline:nellie-panek:3",
+    "person": {
+      "id": "nellie-panek",
+      "name": "Nellie A. Panek",
+      "branch": "maternal-misso-paolini",
+      "folder": "",
+      "status": "record-named"
+    },
+    "record": {
+      "date": "Before 2014; dates unknown",
+      "event": "Her obituary reports study at Deaconess School of Nursing, the University of Buffalo and Boston University, followed by hospital and state-health work.",
+      "status": "inferred",
+      "sources": [
+        "S129"
+      ],
+      "basis": "Nursing qualifications and institutional employment are reported in the notice; graduation and appointment records remain to inspect.",
+      "related": []
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#nellie-panek/3"
+  },
+  {
+    "id": "timeline:nelson:2",
+    "person": {
+      "id": "nelson",
+      "name": "Nelson C. Misso",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#nelson/2"
+  },
+  {
+    "id": "timeline:norman:1",
+    "person": {
+      "id": "norman",
+      "name": "Norman Misso",
+      "branch": "maternal-misso-paolini",
+      "folder": "trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso",
+      "status": "documented"
+    },
+    "record": {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#norman/1"
   },
   {
     "id": "timeline:patience-irons:0",

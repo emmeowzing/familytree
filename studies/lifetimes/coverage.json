@@ -43,6 +43,7 @@
     "arlene-allis",
     "celeste",
     "otto",
+    "nellie-panek",
     "edna-allis",
     "irene",
     "anna",
@@ -150,7 +151,6 @@
     "megan-miller",
     "michele-panek",
     "mildred-robertson",
-    "nellie-panek",
     "paula-miller",
     "peter-panek",
     "philip-panek",
@@ -317,6 +317,7 @@
         "arlene-allis",
         "celeste",
         "otto",
+        "nellie-panek",
         "edna-allis",
         "irene",
         "anna",
@@ -424,7 +425,6 @@
         "megan-miller",
         "michele-panek",
         "mildred-robertson",
-        "nellie-panek",
         "paula-miller",
         "peter-panek",
         "philip-panek",
@@ -571,10 +571,10 @@
     2030
   ],
   "counts": {
-    "both-endpoints": 76,
-    "partial": 33,
+    "both-endpoints": 78,
+    "partial": 32,
     "scope-limited": 131,
-    "undated": 29
+    "undated": 28
   },
   "records": [
     {
@@ -1356,7 +1356,10 @@
       ],
       "note": "Cemetery gives August 15, 1865 to November 20, 1935 and the same two spouses as the biography naming his parents. The census-age estimate was 1866; the envelope retains its lower precision.",
       "next_steps": [
-        "Check Medina and Rochester papers around November 20, 1935, and official 1912/1922 candidate records."
+        "Obtain the original 1912 canvass, nomination and campaign reports; inspect the signed 1904 petition to resolve the printed Medicina locality.",
+        "Trace each exact society and company through dated officer lists, minutes, corporate records and newspapers; verify bank terms and the Van Aervaur spelling.",
+        "Identify the exact presentation days within the December 1-3, 1914 Kalamazoo meeting, storage ownership and sale records, advertising-stamp implementation, and the 1916-1917 hearing and Ridgway compensation claims.",
+        "Check Medina and Rochester papers around November 20, 1935, and seek primary parentage corroboration."
       ]
     },
     {
@@ -4032,24 +4035,29 @@
     {
       "person_id": "mariea",
       "name": "Mariea Fackler Draper",
-      "status": "partial",
+      "status": "both-endpoints",
       "birth": [
         1941,
         1941
       ],
-      "death": null,
+      "death": [
+        2013,
+        2013
+      ],
       "sources": [
         "S12",
         "S11",
-        "S10"
+        "S10",
+        "S127",
+        "S128"
       ],
       "observed_years": [
         1950,
         2001
       ],
-      "note": "Reported to have died before James in 2020; death year unknown.",
+      "note": "Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected.",
       "next_steps": [
-        "Compare the candidate Monroe County probate index for Mariea J. Draper (death July 28, 2013) with her family and the original probate file; then search Rochester papers around that date."
+        "Inspect Monroe County estate file 2017-509 and Garland burial records; follow the named husband and children through original records without assuming Donald fathered every child. Retain living relatives within name-and-relationship scope."
       ]
     },
     {
@@ -4379,17 +4387,25 @@
     },
     {
       "person_id": "nellie-panek",
-      "name": "Nellie Panek",
-      "status": "undated",
-      "birth": null,
-      "death": null,
+      "name": "Nellie A. Panek",
+      "status": "both-endpoints",
+      "birth": [
+        1924,
+        1924
+      ],
+      "death": [
+        2014,
+        2014
+      ],
       "sources": [
-        "S88"
+        "S88",
+        "S129"
       ],
       "observed_years": [],
-      "note": "",
+      "note": "Matched personal obituary reports July 3, 1924 to January 14, 2014. Original vital certificates remain uninspected.",
       "next_steps": [
-        "Find an individual obituary and original marriage or birth record; a mention as predeceased in a relative's notice is not a personal obituary."
+        "Retrieve the July 22, 1952 article, page 7 column 6, indexed in the Genesee County notebook on page 817; confirm newspaper title and the Japanese hospital before asserting a posting. Verify Army and Reserve dates, units and rank through service records.",
+        "Check the 1969 Boston University commencement list for the exact nursing degree, plus Deaconess, University of Buffalo and state-health records for qualifications, employment dates and duties."
       ]
     },
     {
