@@ -671,7 +671,7 @@ referencing = ">=0.31.0"
 
 [[package]]
 name = "kinship"
-version = "0.1.0"
+version = "0.0.1"
 description = "Research and render sourced family-history archives"
 optional = false
 python-versions = ">=3.13,<3.14"
@@ -685,7 +685,7 @@ cartopy = "0.26.0"
 cattrs = "26.2.1"
 graphviz = "0.21"
 jsonschema = "4.26.0"
-kinship-data = "0.1.0"
+kinship-data = "0.0.1"
 matplotlib = "3.10.8"
 networkx = "3.5"
 
@@ -695,7 +695,7 @@ url = "pkg/kinship"
 
 [[package]]
 name = "kinship-data"
-version = "0.1.0"
+version = "0.0.1"
 description = "Sourced records and evidence for the Kinship family-history archive"
 optional = false
 python-versions = ">=3.13,<3.14"
@@ -709,7 +709,7 @@ url = "pkg/kinship-data"
 
 [[package]]
 name = "kinship-questions"
-version = "0.1.0"
+version = "0.0.1"
 description = "Resume evidence-backed questions across every person in a Kinship archive"
 optional = false
 python-versions = ">=3.13,<3.14"
@@ -720,7 +720,7 @@ develop = true
 [package.dependencies]
 attrs = "26.1.0"
 cattrs = "26.2.1"
-kinship = "0.1.0"
+kinship = "0.0.1"
 
 [package.source]
 type = "directory"

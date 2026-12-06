@@ -115,7 +115,7 @@ outside the checkout, using the locked development environment's dependencies.
 Contents checks exclude tests and caches. Builds ran from each package directory;
 the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no
 successful `-C` build is claimed.
-No registry upload, container, hosted service or release was created.
+Registry publishing and hosted release automation are not configured.
 The archive uses public citations and short paraphrases. Selected original page images are retained with citations and checksums;
 working downloads remain outside the repository. Living-person profiles retain
 the existing name/relationship limits. The Italian birth-image download remains
