@@ -18,7 +18,7 @@ if TYPE_CHECKING:
     pass
 
 from kinship.research.inventory import inventory, profiles
-from kinship.research.journal import append_attempt
+from kinship.research.journal import append_attempt, validate_attempt
 from kinship.research.models import Attempt, Hit
 from kinship.research.search import search_loc
 from kinship.storage.json import array, object_map, read_json, text
@@ -182,8 +182,16 @@ def command_record(args: argparse.Namespace) -> int:
 
     Returns:
         int: Zero after appending validated receipts.
+
+    Conversion and semantic validation failures propagate before any receipt is
+    appended. Storage failures propagate from the ordinary journal writer.
     """
     attempts = CONVERTER.structure(read_json(args.input), list[Attempt])
+    known = {person.id for person in inventory(args.root)}
+
+    # Reject the complete reviewed batch before the first durable journal write.
+    for attempt in attempts:
+        validate_attempt(known, attempt)
     for attempt in attempts:
         append_attempt(args.root, attempt)
     return 0

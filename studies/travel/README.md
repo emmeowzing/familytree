@@ -12,6 +12,8 @@ Observations are not unique journey counts. In particular, the two John Fackler 
 
 | Traveller | Date | Evidence and identity | Departure | Arrival | Vessel | Original or source |
 | --- | --- | --- | --- | --- | --- | --- |
+| Frederick Francis Blissett | 1873 (reported in 1900) | reported-migration; matched | Unknown | Unknown | Unknown | S74 (transcription; original pending) |
+| Sarah (Collier) Blissett | 1873 (reported in 1900) | reported-migration; matched | Unknown | Unknown | Unknown | S74 (transcription; original pending) |
 | Fackler Johann | 1854-03-31 (declaration) | manifest; candidate | Havre | New York | Mary Elizabeth | S58; [image 1](../../pkg/kinship-data/src/kinship_data/sources/fackler-1854-m237-136-593.jpg), [image 2](../../pkg/kinship-data/src/kinship_data/sources/fackler-1854-m237-136-595.jpg) |
 | Giovanni Misso | 1911-08-29 | manifest; candidate | Naples (original); Genoa (index) | New York | Duca di Genova | S57; [image 1](../../pkg/kinship-data/src/kinship_data/sources/misso-1911-1738-107.jpg), [image 2](../../pkg/kinship-data/src/kinship_data/sources/misso-1911-1738-109.jpg) |
 | John Fackler | 1854 (reported in 1900) | reported-migration; matched | Unknown | Unknown | Unknown | S49 (transcription; original pending) |

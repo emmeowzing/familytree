@@ -86,6 +86,7 @@
     "frances-father",
     "francis-blissett",
     "frank-panek",
+    "frederick-francis-blissett",
     "gary-will",
     "george-n-aber",
     "gina-yaskivich",
@@ -94,6 +95,7 @@
     "grady-panek",
     "grandmother-link",
     "guinevere-panek",
+    "hannah-collier-mother",
     "hannah-fisher",
     "hannah-richard-grandchild",
     "hannah-talbot",
@@ -140,6 +142,7 @@
     "jessica-panek",
     "jillian-doyle",
     "john-1903",
+    "john-collier",
     "john-doyle-uncle",
     "john-f-doyle",
     "john-fackler",
@@ -233,6 +236,7 @@
     "sadie-richard-grandchild",
     "sandra-messina",
     "sandra-misso",
+    "sarah-collier",
     "sarah-wheeler",
     "scott-miller",
     "scott-stremich",
@@ -2487,6 +2491,33 @@
             "S76"
           ],
           "input": "studies/network-overrides.json#extra_edges/41"
+        },
+        {
+          "person_id": "frederick-francis-blissett",
+          "wording": "parent-child",
+          "status": "transcription-supported",
+          "sources": [
+            "S75"
+          ],
+          "input": "studies/network-overrides.json#extra_edges/219"
+        }
+      ],
+      "branch": "paternal-doyle"
+    },
+    {
+      "id": "hannah-collier-mother",
+      "members": [
+        "hannah-collier-mother"
+      ],
+      "children": [
+        {
+          "person_id": "sarah-collier",
+          "wording": "parent-child",
+          "status": "transcription-supported",
+          "sources": [
+            "S75"
+          ],
+          "input": "studies/network-overrides.json#extra_edges/223"
         }
       ],
       "branch": "paternal-doyle"
@@ -2506,6 +2537,15 @@
             "S76"
           ],
           "input": "studies/network-overrides.json#extra_edges/42"
+        },
+        {
+          "person_id": "frederick-francis-blissett",
+          "wording": "parent-child",
+          "status": "transcription-supported",
+          "sources": [
+            "S75"
+          ],
+          "input": "studies/network-overrides.json#extra_edges/220"
         }
       ],
       "branch": "paternal-doyle"
@@ -2802,6 +2842,24 @@
             "S72"
           ],
           "input": "studies/network-overrides.json#extra_edges/26"
+        }
+      ],
+      "branch": "paternal-doyle"
+    },
+    {
+      "id": "john-collier",
+      "members": [
+        "john-collier"
+      ],
+      "children": [
+        {
+          "person_id": "sarah-collier",
+          "wording": "parent-child",
+          "status": "transcription-supported",
+          "sources": [
+            "S75"
+          ],
+          "input": "studies/network-overrides.json#extra_edges/222"
         }
       ],
       "branch": "paternal-doyle"
@@ -4451,6 +4509,6 @@
   ],
   "cycles": [],
   "layout": "earlier households below descendants; disconnected components packed independently",
-  "raster_dpi": 115.7850658644326,
-  "source_sha256": "6c5c3d00bd3f22eb220c27240a15b80670fb9861c7762d045cdb131a35d48ef3"
+  "raster_dpi": 114.65746455456016,
+  "source_sha256": "1b54e6b66cb7281a704ddd8cc56d4d8edd07b034a43a11e6a1d6a29209ef7230"
 }

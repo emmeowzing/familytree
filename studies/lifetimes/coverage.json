@@ -194,6 +194,8 @@
     "walter-lewis",
     "wesley-alpheus-aber",
     "ann-hile",
+    "sarah-collier",
+    "frederick-francis-blissett",
     "hannah-talbot",
     "walter-aber-infant",
     "melvin-barry",
@@ -239,6 +241,7 @@
     "derek-kleinbach",
     "emily-cooper",
     "francis-blissett",
+    "hannah-collier-mother",
     "hannah-tilling",
     "hezekiah-bullock",
     "ishiah-lewis",
@@ -246,6 +249,7 @@
     "james-talbot",
     "james-wooldridge-grandchild",
     "james-wooldridge-sr",
+    "john-collier",
     "john-doyle-uncle",
     "joseph-hile",
     "kathy-gabby",
@@ -470,6 +474,8 @@
         "walter-lewis",
         "wesley-alpheus-aber",
         "ann-hile",
+        "sarah-collier",
+        "frederick-francis-blissett",
         "hannah-talbot",
         "walter-aber-infant",
         "melvin-barry",
@@ -515,6 +521,7 @@
         "derek-kleinbach",
         "emily-cooper",
         "francis-blissett",
+        "hannah-collier-mother",
         "hannah-tilling",
         "hezekiah-bullock",
         "ishiah-lewis",
@@ -522,6 +529,7 @@
         "james-talbot",
         "james-wooldridge-grandchild",
         "james-wooldridge-sr",
+        "john-collier",
         "john-doyle-uncle",
         "joseph-hile",
         "kathy-gabby",
@@ -546,7 +554,7 @@
         "lindsey-doyle",
         "serena-doyle"
       ],
-      "position": 94.87999999999987
+      "position": 96.31999999999987
     },
     {
       "branch": "Unlinked research identities",
@@ -555,7 +563,7 @@
         "john-1903",
         "john-p-1903"
       ],
-      "position": 97.31999999999987
+      "position": 98.75999999999986
     }
   ],
   "year_bounds": [
@@ -563,10 +571,10 @@
     2030
   ],
   "counts": {
-    "both-endpoints": 74,
+    "both-endpoints": 76,
     "partial": 33,
     "scope-limited": 131,
-    "undated": 27
+    "undated": 29
   },
   "records": [
     {
@@ -2139,6 +2147,28 @@
       ]
     },
     {
+      "person_id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "status": "both-endpoints",
+      "birth": [
+        1847,
+        1848
+      ],
+      "death": [
+        1935,
+        1935
+      ],
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "observed_years": [],
+      "note": "Cemetery gives September 10, 1848; 1900 census transcription gives September 1847 and age 53, an internally inconsistent combination. Death January 7, 1935 is compiled; originals uninspected.",
+      "next_steps": [
+        "Find his January 1935 obituary and original English baptism; compare his household with Charles before strengthening the provisional family route."
+      ]
+    },
+    {
       "person_id": "gary-will",
       "name": "Gary Will",
       "status": "scope-limited",
@@ -2276,6 +2306,21 @@
       ]
     },
     {
+      "person_id": "hannah-collier-mother",
+      "name": "Hannah (Sarah Collier's mother)",
+      "status": "undated",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S75"
+      ],
+      "observed_years": [],
+      "note": "",
+      "next_steps": [
+        "Use Sarah's original baptism and a securely matched parents' marriage to establish Hannah's identity; do not infer her maiden name."
+      ]
+    },
+    {
       "person_id": "hannah-fisher",
       "name": "Hannah Fisher",
       "status": "undated",
@@ -2288,6 +2333,7 @@
       "observed_years": [],
       "note": "",
       "next_steps": [
+        "Test the 1901 Grantham Hannah Dayworker candidate, a widowed Germany-born servant, against marriage and family records. Her maiden name and relationship to this family remain unproved.",
         "Test whether the Pelham Johanah is Hannah Fisher through marriage/church evidence; preserve the candidate and do not merge from a similar given name.",
         "Find the Canadian family household and the Charles-Hannah marriage."
       ]
@@ -3145,6 +3191,21 @@
       "note": "Independent directory identity; not merged with John Philip Sr.",
       "next_steps": [
         "Test identity with Jonathan P. Sr. using a census household, not a shared address."
+      ]
+    },
+    {
+      "person_id": "john-collier",
+      "name": "John Collier (Sarah's father)",
+      "status": "undated",
+      "birth": null,
+      "death": null,
+      "sources": [
+        "S75"
+      ],
+      "observed_years": [],
+      "note": "",
+      "next_steps": [
+        "Read Sarah's original 1847 baptism and the relevant census household before identifying John with another same-name record."
       ]
     },
     {
@@ -4863,6 +4924,29 @@
       ]
     },
     {
+      "person_id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "status": "both-endpoints",
+      "birth": [
+        1846,
+        1847
+      ],
+      "death": [
+        1924,
+        1924
+      ],
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "observed_years": [],
+      "note": "Cemetery gives April 3, 1847; 1900 census transcription gives April 1846 and age 54. Death October 11, 1924 is compiled; originals uninspected.",
+      "next_steps": [
+        "Inspect Wroughton's original 1846-1847 baptism register and the Frederick-Sarah marriage. FreeREG's searched index did not cover Wroughton; the History Centre's free Ancestry collection requires a guest account to see full results.",
+        "Find the October 1924 obituary, preserving any date or parentage disagreements."
+      ]
+    },
+    {
       "person_id": "sarah-wheeler",
       "name": "Sarah E. Wheeler",
       "status": "both-endpoints",
@@ -5423,7 +5507,7 @@
       "observed_years": [],
       "note": "Birth year 1839 agrees, but S89 gives January 24 and cemetery gives June. Death May 31, 1920. Official military dates and printed anomalies remain qualified in the timeline.",
       "next_steps": [
-        "Compare company muster rolls and original transfer orders with the unit chronology in research/service-assignments.md; personal presence and June 5/7 transfer disagreement remain open.",
+        "Compare S115's June 30, 1865 Munson's Hill muster-out with S89's July 3 discharge and the June 5/7 transfer disagreement; obtain the original muster-out roll and discharge paper.",
         "Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."
       ]
     },

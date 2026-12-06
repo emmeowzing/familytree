@@ -29,71 +29,71 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 269.234352 375.464588
-C 286.594765 377.027053 304.093121 375.055465 320.670591 369.669119
-C 337.248062 364.282773 352.563398 355.592557 365.68987 344.124303
-C 378.816341 332.65605 389.483759 318.645833 397.046605 302.941422
-C 404.60945 287.23701 408.912061 270.161673 409.694078 252.748642
-C 410.476102 235.335612 407.721437 217.943317 401.596763 201.624198
-C 395.472089 185.305079 386.103508 170.395066 374.05788 157.796328
-C 362.012253 145.197589 347.537564 135.169507 331.509663 128.318849
-C 315.481758 121.468191 298.230576 117.936 280.799994 117.936
+    <path d="M 258.395202 374.023833
+C 276.014459 377.130582 294.08883 376.538895 311.467173 372.286441
+C 328.845513 368.033988 345.150893 360.213013 359.344827 349.321626
+C 373.538761 338.43024 385.313393 324.704676 393.918792 309.019099
+C 402.52419 293.333526 407.773716 276.028163 409.333028 258.20518
+C 410.892339 240.382198 408.727606 222.428177 402.976711 205.486589
+C 397.225815 188.545003 388.013495 172.983311 375.926462 159.79264
+C 363.839429 146.601969 349.139873 136.068411 332.763976 128.862847
+C 316.388079 121.657284 298.691058 117.936 280.799994 117.936
 L 280.8 246.96
 z
 " style="fill: #227d6a; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 173.119995 318.038904
-C 183.797796 334.215092 197.984693 347.779149 214.623637 357.720468
-C 231.262582 367.661786 249.929804 373.727143 269.234352 375.464588
+    <path d="M 169.06194 311.472008
+C 178.481886 327.787831 191.362133 341.844152 206.794864 352.650267
+C 222.2276 363.456382 239.841533 370.752316 258.395202 374.023833
 L 280.8 246.96
 z
 " style="fill: #4668a2; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 152.943699 229.640668
-C 150.865376 244.983447 151.565621 260.575796 155.010895 275.670512
-C 158.456161 290.765226 164.590517 305.117283 173.119995 318.038904
+    <path d="M 153.736167 224.55521
+C 151.122652 239.377189 151.122652 254.542817 153.736167 269.364796
+C 156.349683 284.186775 161.536624 298.437779 169.06194 311.472008
 L 280.8 246.96
 z
 " style="fill: #665987; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 179.924964 166.514868
-C 172.693338 175.583046 166.717397 185.585076 162.158849 196.250337
-C 157.600301 206.915598 154.500619 218.147009 152.943699 229.640668
+    <path d="M 181.961875 164.024976
+C 174.714114 172.662528 168.629792 182.213011 163.864548 192.4321
+C 159.099304 202.651189 155.694143 213.450991 153.736167 224.55521
 L 280.8 246.96
 z
 " style="fill: #ad7952; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
-    <path d="M 214.62366 136.199517
-C 207.991326 140.162157 201.728279 144.71253 195.910084 149.795735
-C 190.091889 154.87894 184.742019 160.474474 179.924964 166.514868
+    <path d="M 216.288012 135.221933
+C 209.783227 138.977469 203.618802 143.293838 197.864984 148.121867
+C 192.111166 152.949896 186.789903 158.271158 181.961875 164.024976
 L 280.8 246.96
 z
 " style="fill: #986623; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
-    <path d="M 235.464198 126.163237
-C 231.849361 127.519906 228.297237 129.038158 224.818563 130.713403
-C 221.339889 132.388648 217.938162 134.219193 214.62366 136.199517
+    <path d="M 236.671203 125.7171
+C 233.143834 127.000956 229.674166 128.438135 226.272112 130.02454
+C 222.870058 131.610945 219.538856 133.34506 216.288012 135.221933
 L 280.8 246.96
 z
 " style="fill: #73879b; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
-    <path d="M 257.761868 120.009471
-C 253.962879 120.698887 250.196744 121.558477 246.474848 122.585657
-C 242.752949 123.612837 239.079034 124.806568 235.464198 126.163237
+    <path d="M 258.395285 119.896152
+C 254.698553 120.547985 251.032052 121.360825 247.406197 122.332365
+C 243.780344 123.303905 240.198584 124.433236 236.671203 125.7171
 L 280.8 246.96
 z
 " style="fill: #ad5276; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 280.800002 117.936
-C 276.938963 117.936 273.07987 118.109312 269.234375 118.455412
-C 265.388881 118.801512 261.560858 119.320054 257.761868 120.009471
+    <path d="M 280.800063 117.936
+C 277.046313 117.936 273.294348 118.099814 269.554883 118.426972
+C 265.815417 118.754131 262.092007 119.244319 258.395285 119.896152
 L 280.8 246.96
 z
 " style="fill: #477f89; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
@@ -101,19 +101,19 @@ z
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2"/>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="374.892679" y="254.221028" transform="rotate(-0 374.892679 254.221028)">51.4%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="374.629108" y="258.2043" transform="rotate(-0 374.629108 258.2043)">52.8%</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="232.491277" y="330.850468" transform="rotate(-0 232.491277 330.850468)">14.3%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="226.776236" y="327.149197" transform="rotate(-0 226.776236 327.149197)">13.9%</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="188.973953" y="270.953986" transform="rotate(-0 188.973953 270.953986)">11.4%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="188.043398" y="266.350792" transform="rotate(-0 188.043398 266.350792)">11.1%</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="194.191969" y="212.977238" transform="rotate(-0 194.191969 212.977238)">8.6%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="195.437117" y="210.189947" transform="rotate(-0 195.437117 210.189947)">8.3%</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="218.830397" y="179.065367" transform="rotate(-0 218.830397 179.065367)">5.7%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="220.25744" y="177.843477" transform="rotate(-0 220.25744 177.843477)">5.6%</text>
    </g>
   </g>
   <g id="text_6">
@@ -123,8 +123,8 @@ z
    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #41546a" x="42.12" y="50.4" transform="rotate(-0 42.12 50.4)">Which kinds of civilian work are supported by the retained evidence?</text>
   </g>
   <g id="text_8">
-   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(42.12 436.725312)">35 unique person-category pairs across 28 people. Multiple careers can count in multiple slices.</text>
-   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(42.12 450.202656)">106 historical people have no supported civilian-work entry; 131 identities remain outside historical research scope.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(42.12 436.725312)">36 unique person-category pairs across 29 people. Multiple careers can count in multiple slices.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(42.12 450.202656)">109 historical people have no supported civilian-work entry; 131 identities remain outside historical research scope.</text>
    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #41546a" transform="translate(42.12 463.68)">Military and civic contributions are listed separately. Missing evidence does not mean a person did no work.</text>
   </g>
   <g id="legend_1">
@@ -137,7 +137,7 @@ z
 " style="fill: #227d6a; stroke: #f7f9fc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="text_9">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="583.58" y="203.564531" transform="rotate(-0 583.58 203.564531)">Agriculture: 18</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="583.58" y="203.564531" transform="rotate(-0 583.58 203.564531)">Agriculture: 19</text>
    </g>
    <g id="patch_11">
     <path d="M 552.78 219.710469

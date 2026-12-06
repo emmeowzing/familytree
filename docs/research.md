@@ -3,14 +3,15 @@
 ## Packages and archive ownership
 
 The code distribution is `pkg/kinship`, including every renderer under
-`src/kinship/tools`. The independent `pkg/kinship-data` distribution contains
+`src/kinship/presentation`. The independent `pkg/kinship-data` distribution contains
 reviewed records, person pages, retained sources and study inputs beneath
 `src/kinship_data`. Paths inside those records remain relative to that data root.
 Generated diagrams and study reports live in the repository's `studies/` directory.
 
 The sibling `pkg/kinship-questions` distribution owns the
-[resumable common questionnaire](questions.md). Its catalog and progress journal
-live with the data package. `kinship-questions --root . check` is the full-graph
+[resumable common questionnaire](questions.md) and the active question catalog.
+The data package owns progress and historical question snapshots.
+`kinship-questions --root . check` is the full-graph
 research completion gate; `validate` checks stored integrity while work remains.
 
 From this checkout, run `poetry sync` with Python 3.13. The lockfile installs all three

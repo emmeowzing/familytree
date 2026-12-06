@@ -339,6 +339,10 @@
     "country": "",
     "status": "unknown"
   },
+  "frederick-francis-blissett": {
+    "country": "",
+    "status": "unknown"
+  },
   "gary-will": {
     "country": "",
     "status": "restricted"
@@ -370,6 +374,10 @@
   "guinevere-panek": {
     "country": "",
     "status": "restricted"
+  },
+  "hannah-collier-mother": {
+    "country": "",
+    "status": "unknown"
   },
   "hannah-fisher": {
     "country": "",
@@ -552,6 +560,10 @@
     "status": "restricted"
   },
   "john-1903": {
+    "country": "",
+    "status": "unknown"
+  },
+  "john-collier": {
     "country": "",
     "status": "unknown"
   },
@@ -926,6 +938,10 @@
   "sandra-misso": {
     "country": "",
     "status": "restricted"
+  },
+  "sarah-collier": {
+    "country": "United Kingdom",
+    "status": "matched"
   },
   "sarah-wheeler": {
     "country": "",

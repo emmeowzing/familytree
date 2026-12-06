@@ -2,7 +2,7 @@
   "categories": [
     [
       "Agriculture",
-      18
+      19
     ],
     [
       "Carpentry",
@@ -42,6 +42,7 @@
     "clark-allis",
     "clement-allis",
     "david-g-pratt",
+    "frederick-francis-blissett",
     "george-n-aber",
     "ivan-barry",
     "james-allis",
@@ -110,6 +111,7 @@
     "francis-blissett",
     "frank-panek",
     "gordon-allis",
+    "hannah-collier-mother",
     "hannah-fisher",
     "hannah-talbot",
     "hannah-tilling",
@@ -136,6 +138,7 @@
     "jerry-vernon-doyle",
     "jesse-miller",
     "john-1903",
+    "john-collier",
     "john-f-doyle",
     "john-jr",
     "john-misso",
@@ -173,6 +176,7 @@
     "pearl-allis",
     "ruth-allis",
     "ruth-fackler",
+    "sarah-collier",
     "sarah-wheeler",
     "seth-allis",
     "stanley-doyle",
@@ -330,6 +334,7 @@
     "earl-james-doyle-civilian-agriculture",
     "earl-james-doyle-military-assignment-claim",
     "earl-james-doyle-military-military-service",
+    "frederick-francis-blissett-civilian-agriculture",
     "george-n-aber-civilian-agriculture",
     "george-n-aber-military-military-service",
     "hezekiah-bullock-military-service-lead",
@@ -371,5 +376,5 @@
     "wesley-barry-civilian-mechanical-work",
     "wesley-barry-military-military-service"
   ],
-  "source_sha256": "a6d6474fed7fe8a1fdbdd91d09f2f0f9d9e59b3aa73e3f763c94f97f0bb89b37"
+  "source_sha256": "a5268b9594831a952f9d28b21c38076ead555e303899e56d81b6687258e76fd5"
 }

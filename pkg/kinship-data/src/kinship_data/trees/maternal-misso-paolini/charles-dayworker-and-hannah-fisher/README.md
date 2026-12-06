@@ -8,7 +8,7 @@ Parents named in Elizabeth Dayworker marriage transcription. Relationships here 
 
 ### Charles Dayworker
 
-Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked. [S33](https://orleans.nygenweb.net/marriages/marrd.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm) [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149)
+Named as Elizabeth Dayworker's father in her marriage and cemetery transcriptions. The Canadian household and German-origin clue need an original record; an Ontario directory namesake is not yet linked. [S33](https://orleans.nygenweb.net/marriages/marrd.htm) [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm) [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149) [S116](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=35457240)
 
 Own obituary: **not-located**.
 
@@ -26,7 +26,7 @@ Named as Elizabeth Dayworker's mother in her marriage and cemetery transcription
 Own obituary: **not-located**.
 
 
-Next records: Test whether the Pelham Johanah is Hannah Fisher through marriage/church evidence; preserve the candidate and do not merge from a similar given name. Find the Canadian family household and the Charles-Hannah marriage.
+Next records: Test the 1901 Grantham Hannah Dayworker candidate, a widowed Germany-born servant, against marriage and family records. Her maiden name and relationship to this family remain unproved. Test whether the Pelham Johanah is Hannah Fisher through marriage/church evidence; preserve the candidate and do not merge from a similar given name. Find the Canadian family household and the Charles-Hannah marriage.
 
 Breadcrumb endpoint: Named as Elizabeth Dayworker's mother in her marriage and cemetery transcriptions. Birthplace and parents remain unidentified.
 

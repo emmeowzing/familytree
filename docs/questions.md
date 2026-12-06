@@ -75,6 +75,33 @@ still be updated concurrently.
 Use `history --person PERSON_ID --question QUESTION_ID --limit 25` to retrieve it.
 There is no command that blindly marks every pending question complete.
 
+## Revisit stale work
+
+Inspect the earlier disposition and why it needs review before counting stale
+rows as unanswered research:
+
+```sh
+poetry run kinship-questions --root . revisit --limit 25
+poetry run kinship-questions --root . revisit --person roger
+poetry run kinship-questions --root . revisit --output .cache/research/revisit-proposals.json
+poetry run kinship-questions --root . record --actor researcher --input .cache/research/revisit-proposals.json
+```
+
+The preview is read-only. The optional export creates a new file and refuses to
+overwrite an earlier review. It includes all eligible pairs matching the person
+and question selectors; `--limit` and `--offset` only page the displayed assessment.
+Review the exported batch before the separate `record` command. Recording retains
+the previous revisions and rejects changed context, evidence or concurrent replies.
+
+Only two administrative cases qualify: untouched initialization rows remain
+`pending`, and an existing historical `scope-limited` response can retain its
+restriction when the exact question, cited evidence, selected person profile and
+restriction reason still agree. No historical answer, dead end or manual finding
+is approved automatically. A changed question, changed or unavailable source, or
+removed restriction requires a new review. Renewed restrictions count as policy
+dispositions, not newly discovered historical facts. Other stale answers use
+`show`, their current evidence and the ordinary reviewed `record` workflow.
+
 Answers are question-specific research records. Accepted genealogical changes
 still use the existing [reviewed event workflow](research.md#update-reviewed-timelines)
 and relationship contracts; a question response never invents a parent link or

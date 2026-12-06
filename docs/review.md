@@ -1,65 +1,74 @@
 # Repository review
 
-Observed December 5, 2026. This records the checks actually performed and remaining
+Observed December 5-6, 2026. This records the checks actually performed and remaining
 work. It does not certify complete research, full standards compliance or hosted CI.
 
 ## Verified locally
 
-- The active research inventory contains 265 independent identities. The five
+- The active research inventory contains 269 independent identities. The five
   excluded later-remarriage-only stepfamily records remain in repository history;
   the spouse and unallocated grandchildren retain their stated scope.
 - Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- One hundred forty-one tests pass, covering existing research boundaries plus generation
+- One hundred forty-six tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
   the questionnaire's evidence, history, scope and completion contracts.
-- Fifteen generated JSON schemas validate 265 identities, 234 relationship
+- Fifteen generated JSON schemas validate 269 identities, 239 relationship
   claims, 23 household connectors and 69 lineage links. Seven legacy claims lack
   citation IDs; this remains explicit. The complete directed GraphML retains
-  all 349 source edges, including repeated claims and memberships.
+  all 354 source edges, including repeated claims and memberships.
 - The ancestry plot retains 55 identities with name-only current anchors. The
-  complete plot retains all 265 active identities. Both run top-down and use the
+  complete plot retains all 269 active identities. Both run top-down and use the
   original Matplotlib evidence palette and person cards, with 240-dpi PNG and SVG.
 - Partner junctions now sit between adjacent spouse cards; the full and ancestral
   views pass adjacency, node overlap and generation-order checks.
-- The complete Mermaid page retains all 265 people and all 349 source edges.
+- The complete Mermaid page retains all 269 people and all 354 source edges.
   Its linked register covers every person; the recursive directory covers all
   54 recorded ancestors. The pinned local Mermaid render passes.
 - Python modules are grouped recursively by domain, storage, graph, research,
   analysis, presentation, validation and CLI responsibility. Questionnaire
   models, persistence, workflow and command composition have separate owners.
 - Households, relationships and lifetimes each render on one complete plot.
-  The household hierarchy contains 193 panels and 87 recorded continuations.
-  The relationship figure has 297 relationship or unlinked-person rows.
+  The household hierarchy contains 195 panels and 87 recorded continuations.
+  The relationship figure has 302 relationship or unlinked-person rows.
 - Forty-two lifetime records were reviewed and updated. The lifetime view now
-  retains 74 people with both endpoints, 33 with partial dates, 27 undated and
+  retains 76 people with both endpoints, 33 with partial dates, 29 undated and
   131 within the approved name-only scope. Conflicting years remain ranges.
 - All 54 ancestor identities have a military-review disposition. Fifty named
   historical identities received bounded searches; official Barry and Lewis
   service records, Earl's burial listing and Roger's obituary remain distinct
   evidence classes. Earl's unit and POW-duty recollection remain unresolved.
-- The questionnaire retains 78 common questions for all 265 identities and
+- The questionnaire retains 78 common questions for all 269 identities and
   append-only progress. Integrity validation passes; the separate full research
   completion gate remains incomplete, including responses reopened by changed
   person-context fingerprints. No historical answer is inferred from that gate.
+- Administrative revisit proposals preserve only unchanged restrictions or
+  untouched pending rows. Tests reject changed questions, evidence and removed
+  restrictions, preserve manual findings and require a separate explicit write.
+  Twenty-five additional question-specific findings retain the new military,
+  Canadian candidate and Blissett/Collier research; unresolved findings stay partial.
+- Receipt batches now validate every row before appending the first. A regression
+  confirms that a later invalid subject leaves the existing journal unchanged and
+  that corrected retries do not duplicate receipts. This does not promise an
+  all-or-nothing transaction for storage failures during the subsequent appends.
 - The question package exclusively owns the active catalog. The data package
   retains response history and immutable earlier question definitions.
 - The repository catalog covers all 50 U.S. states, Canadian federal and all 13
-  subdivision registries, and referenced European countries. Its 101 sources and
-  44 locality routes distinguish discovery from actual person-level searches.
-- The work register retains 53 observations, with supported civilian work for
-  28 people and affirmative military-service evidence for ten. Candidate identities
+  subdivision registries, and referenced European countries. Its 104 sources and
+  47 locality routes distinguish discovery from actual person-level searches.
+- The work register retains 54 observations, with supported civilian work for
+  29 people and affirmative military-service evidence for ten. Candidate identities
   and general unit itineraries are not promoted into personal work or postings.
 - Archive acquisition and scanning accept files through 5 GiB with bounded reads;
   search JSON retains its smaller limit. Sparse-file and interrupted-write tests
   exercise size enforcement without downloading a multi-gigabyte archive.
-- The world map covers 38 places, 243 observations and 13 explicit movements for
-  93 historical identities. Coverage receipts classify every active person.
+- The world map covers 40 places, 247 observations and 15 explicit movements for
+  95 historical identities. Coverage receipts classify every active person.
   Physical presence, property, document origin and candidate identity remain
   distinct. The press/property figure contains 23 retained dated records.
-- The merged event history retains 717 observations: 499 dated and 218 unplaced.
+- The merged event history retains 734 observations: 512 dated and 222 unplaced.
   These are source observations, not unique life events. Affected studies were regenerated.
 - Node bounds, top-down generation order, text fit, plot-specific label collision,
   source checksums, local links and complete inventory checks passed. No new
@@ -84,7 +93,7 @@ work. It does not certify complete research, full standards compliance or hosted
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
 All three local distributions were rebuilt as wheels and source archives. The installed
-wheels validate all 265 identities, 234 relationship claims and fifteen archive schemas
+wheels validate all 269 identities, 239 relationship claims and fifteen archive schemas
 outside the checkout, using the locked development environment's dependencies.
 Contents checks exclude tests and caches. Builds ran from each package directory;
 the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no

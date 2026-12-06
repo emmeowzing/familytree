@@ -1,4 +1,22 @@
 {
+  "frederick-francis-blissett": [
+    {"date": "1900", "event": "Carlton census transcription lists an England-born farmer with wife Sarah, immigration in 1873 and birth September 1847; printed age 53 does not agree with that month/year.", "status": "inferred", "sources": ["S74"], "basis": "Transcription, not the original census; conflicts with S75 birth in 1848. Immigration year does not identify a port or vessel.", "related": ["sarah-collier"]},
+    {"date": "1848-09-10", "event": "Birth date in the Carlton cemetery compilation; parents Francis Blissett and Hannah Anne Tilling.", "status": "inferred", "sources": ["S75"], "basis": "Compiled transcription; original birth or baptism uninspected.", "related": ["francis-blissett", "hannah-tilling"]},
+    {"date": "Date not stated", "event": "Husband of Sarah Collier in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "related": ["sarah-collier"]},
+    {"date": "1935-01-07", "event": "Death at Carlton, New York, recorded in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "basis": "Original death certificate and obituary uninspected."}
+  ],
+  "sarah-collier": [
+    {"date": "1900", "event": "Carlton census transcription lists England-born wife of Frederick, age 54, birth April 1846, married 27 years, two children born and living, and immigration in 1873.", "status": "inferred", "sources": ["S74"], "basis": "Transcription, not the original census; birth differs from S75's April 3, 1847. The children are not named in this household.", "related": ["frederick-francis-blissett"]},
+    {"date": "1847-04-03", "event": "Reported birth at Wroughton, Wiltshire, England, daughter of John Collier and Hannah.", "status": "inferred", "sources": ["S75"], "basis": "Compiled cemetery record, not an original English baptism.", "related": ["john-collier", "hannah-collier-mother"]},
+    {"date": "Date not stated", "event": "Wife of Frederick Francis Blissett in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "related": ["frederick-francis-blissett"]},
+    {"date": "1924-10-11", "event": "Death at Carlton, New York, recorded in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "basis": "Original death certificate and obituary uninspected."}
+  ],
+  "john-collier": [
+    {"date": "Date not stated", "event": "Named as Sarah Collier Blissett's father in the Carlton cemetery compilation.", "status": "inferred", "sources": ["S75"], "related": ["sarah-collier"]}
+  ],
+  "hannah-collier-mother": [
+    {"date": "Date not stated", "event": "Named as Sarah Collier Blissett's mother; maiden name and dates not supplied.", "status": "inferred", "sources": ["S75"], "related": ["sarah-collier"]}
+  ],
   "john-misso": [
     {
       "date": "c. 1886–1887",
@@ -2546,6 +2564,16 @@
         "S89"
       ],
       "basis": "Date from the printed 1867 report; original discharge record remains to obtain."
+    },
+    {
+      "date": "1865-06-30",
+      "event": "The 10th New York Infantry register reports Wesley F. Barry mustered out with Company K at Munson's Hill, Virginia.",
+      "status": "recorded",
+      "sources": [
+        "S115"
+      ],
+      "basis": "Original published register, printed p. 791, visually inspected. Its June 5 transfer from Company A, 8th Artillery matches S91. S89 separately gives July 3 discharge; the administrative distinction or error remains unresolved.",
+      "related": []
     }
   ],
   "jeanette-aber": [

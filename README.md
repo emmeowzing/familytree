@@ -32,7 +32,7 @@ The ancestry view follows the recorded ancestral line with approved name-only cu
 
 [![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
 
-The [work and service study](studies/work-and-service/README.md) records civilian work for 28 people and affirmative military-service evidence for 10. Its pie counts each supported person-category pair once, allowing several careers per person. It lists every retained service observation, including candidates, and keeps missing work histories visible.
+The [work and service study](studies/work-and-service/README.md) records civilian work for 29 people and affirmative military-service evidence for 10. Its pie counts each supported person-category pair once, allowing several careers per person. It lists every retained service observation, including candidates, and keeps missing work histories visible.
 
 | Relative | Work and contributions supported by retained evidence |
 | --- | --- |
@@ -65,7 +65,7 @@ The [military review of all 54 ancestor identities](pkg/kinship-data/src/kinship
 
 ## Current relatives
 
-[The descendant register](pkg/kinship-data/src/kinship_data/research/current-relatives.md) includes Emma's sisters Lindsey, Serena and Jillian Doyle; confirmed cousins; both parents' named siblings; and the wider families reached through the cited notices. [One relationship chart](studies/current-relatives/README.md) retains 265 active identities and 297 relationship or unlinked-person rows, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.
+[The descendant register](pkg/kinship-data/src/kinship_data/research/current-relatives.md) includes Emma's sisters Lindsey, Serena and Jillian Doyle; confirmed cousins; both parents' named siblings; and the wider families reached through the cited notices. [One relationship chart](studies/current-relatives/README.md) retains 269 active identities and 302 relationship or unlinked-person rows, with the source and exact relationship type beside each link. Some relatives have only a first name in a source and remain unresolved identities.
 
 The complete network plot and GraphML include these relationships. The historical ancestry view follows only the recorded ancestral line. Later-life spouses remain, but their separate families are not expanded without an independent blood connection; [scope decisions](pkg/kinship-data/src/kinship_data/research/scope.md) preserve the uncertainty. Missing parents, step relationships and named companions remain explicit; a shared surname or property does not supply a parent-child link.
 

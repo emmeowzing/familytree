@@ -27,6 +27,7 @@ Routes preserve country-only, municipal and candidate observations. A national d
 | genoa | Italy | [archives-it-antenati](#archives-it-antenati), [business-it](#business-it), [medical-it-access](#medical-it-access) | Distinguish embarkation port, broad birthplace report and actual municipality. No ancestry or residence inferred from travel. |
 | germany | Germany | [archives-de-bavaria](#archives-de-bavaria), [archives-de-bundesarchiv](#archives-de-bundesarchiv), [business-de](#business-de) | Bavaria/Germany is a broad origin. Municipality and confession remain unresolved; surname alone does not identify a parish. |
 | gorham | United States | [business-us-ny](#business-us-ny), [military-us-ompf](#military-us-ompf), [archives-us-ny](#archives-us-ny), [medical-us-ny](#medical-us-ny), [archives-us-states](#archives-us-states) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
+| grantham-candidate | Canada | [archives-ca-lac](#archives-ca-lac), [business-ca-on](#business-ca-on) | Ontario 1901 Hannah Dayworker candidate; no accepted identity match to Hannah Fisher or the Dayworker family. |
 | hampshire | United States | [business-us-ma](#business-us-ma), [military-us-ompf](#military-us-ompf), [archives-us-ma](#archives-us-ma), [archives-us-states](#archives-us-states), [business-us-ma-cards](#business-us-ma-cards) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
 | holley | United States | [business-us-ny](#business-us-ny), [military-us-ompf](#military-us-ompf), [archives-us-ny](#archives-us-ny), [medical-us-ny](#medical-us-ny), [archives-us-states](#archives-us-states), [business-us-ny-orleans](#business-us-ny-orleans) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
 | indiana | United States | [business-us-in](#business-us-in), [military-us-ompf](#military-us-ompf), [archives-us-states](#archives-us-states) | State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed. |
@@ -38,6 +39,7 @@ Routes preserve country-only, municipal and candidate observations. A national d
 | louth-candidate | Canada | [archives-ca-lac](#archives-ca-lac), [business-ca-on](#business-ca-on) | Ontario 1881 census candidate only; no accepted family identity or occupation is inferred. |
 | medina | United States | [business-us-ny](#business-us-ny), [military-us-ompf](#military-us-ompf), [archives-us-ny](#archives-us-ny), [medical-us-ny](#medical-us-ny), [archives-us-states](#archives-us-states), [business-us-ny-orleans](#business-us-ny-orleans) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
 | michigan | United States | [business-us-mi](#business-us-mi), [military-us-ompf](#military-us-ompf), [archives-us-states](#archives-us-states) | State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed. |
+| munsons-hill | United States | [military-us-ny10](#military-us-ny10), [military-us-ompf](#military-us-ompf), [business-us-va](#business-us-va) | S115 explicitly names Wesley Barry's muster-out site. It does not establish prior duty postings or a private reason for assignment. |
 | naples | Italy | [archives-it-antenati](#archives-it-antenati), [business-it](#business-it), [medical-it-access](#medical-it-access) | Distinguish embarkation port, broad birthplace report and actual municipality. No ancestry or residence inferred from travel. |
 | new-hampshire-parent-lead | United States | [business-us-nh](#business-us-nh), [military-us-ompf](#military-us-ompf), [archives-us-states](#archives-us-states) | S25 reports Ida Mead's unnamed mother born in New Hampshire. Identify the parent and town before person-specific research. |
 | new-york-city | United States | [business-us-ny](#business-us-ny), [military-us-ompf](#military-us-ompf), [archives-us-ny](#archives-us-ny), [medical-us-ny](#medical-us-ny), [archives-us-states](#archives-us-states) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
@@ -53,6 +55,7 @@ Routes preserve country-only, municipal and candidate observations. A national d
 | spencerport | United States | [business-us-ny](#business-us-ny), [military-us-ompf](#military-us-ompf), [archives-us-ny](#archives-us-ny), [medical-us-ny](#medical-us-ny), [archives-us-states](#archives-us-states), [business-us-ny-monroe](#business-us-ny-monroe) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
 | united-states | United States | [military-us-ompf](#military-us-ompf), [archives-us-states](#archives-us-states) | Country-level observation only. Resolve state/county before selecting civil, probate, business or medical records. |
 | vermont-parent-lead | United States | [business-us-vt](#business-us-vt), [military-us-ompf](#military-us-ompf), [archives-us-states](#archives-us-states) | S25 reports Ida Mead's unnamed father born in Vermont. Identify the parent and town before person-specific research. |
+| wroughton | United Kingdom | [archives-gb-wiltshire](#archives-gb-wiltshire), [archives-gb-civil](#archives-gb-civil), [church-gb-freereg](#church-gb-freereg) | Sarah Collier's compiled birthplace, not yet confirmed by an original. FreeREG does not cover this parish in the inspected selector. |
 | yates | United States | [business-us-ny](#business-us-ny), [military-us-ompf](#military-us-ompf), [archives-us-ny](#archives-us-ny), [medical-us-ny](#medical-us-ny), [archives-us-states](#archives-us-states), [business-us-ny-orleans](#business-us-ny-orleans) | Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied. |
 
 ## Canada
@@ -63,11 +66,11 @@ Routes preserve country-only, municipal and candidate observations. A national d
 
 National census, immigration, naturalization and military discovery; provincial vital and local institutional custody varies.
 
-Access: Native census browser reviewed: Dayw* all years/provinces returned 64, first 25 screened; two 1881 Ontario originals inspected as unlinked candidates. Other series unsearched.
+Access: Native census review: Dayw* all years/provinces returned 64, first 25 screened previously; two 1881 originals and the 1901 Grantham Hannah Dayworker original inspected as unlinked candidates. S116 download returned 403 on the attempted HTTP surface.
 
-Review: record-reviewed, 2026-12-05. [Authority](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history.html).
+Review: record-reviewed, 2026-12-06. [Authority](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history.html).
 
-Next: Compare Louth and Pelham candidates with U.S. marriage and Canadian census/church originals before assigning a province to the family.
+Next: Test Louth, Pelham and Grantham candidates with marriage/church originals before assigning a province or birth date to the family.
 
 ### archives-ca-vital
 
@@ -468,6 +471,18 @@ Review: guide-reviewed, 2026-12-05. [Authority](https://www.nationalarchives.gov
 
 Next: Anchor the Blissett/Talbot/Tilling and Pratt identities in originals before selecting same-name English parents.
 
+### archives-gb-wiltshire
+
+[Wiltshire and Swindon History Centre](https://wshc.org.uk/our-services/archives/) | GB-WIL | church, civil, census, probate, land, institutional | English
+
+Wiltshire parish, probate and local records; the linked collection includes 1813-1924 births and baptisms. Exact Wroughton series remains to identify.
+
+Access: Official page reviewed. Free designated Ancestry collection requires a guest account for full results; no account created. CalmView and legacy parish list could not be read by the attempted web-reader surface.
+
+Review: guide-reviewed, 2026-12-06. [Authority](https://wshc.org.uk/our-services/archives/researching-family-history/).
+
+Next: Inspect Wroughton 1846-1847 baptisms for Sarah Collier and compare John/Hannah before identifying parents in other records.
+
 ### business-gb
 
 [UK Companies House company search guidance](https://www.gov.uk/get-information-about-a-company) | GB | business | English
@@ -479,6 +494,18 @@ Access: Official public-search guidance reviewed; no entity query performed.
 Review: guide-reviewed, 2026-12-05. [Authority](https://www.gov.uk/get-information-about-a-company).
 
 Next: Identify a company number/name and investigate dissolved-company records where needed.
+
+### church-gb-freereg
+
+[FreeREG parish-register transcription search](https://www.freereg.org.uk/) | GB | church | English
+
+Volunteer parish transcriptions with explicit place coverage; incomplete index and not the official register custodian.
+
+Access: Native searches reviewed for Charles/Francis Blissett and Sarah Collier. Wroughton absent from Wiltshire covered places; no secure match. Search receipts S117 retain exact bounds.
+
+Review: record-reviewed, 2026-12-06. [Authority](https://www.freereg.org.uk/).
+
+Next: Use custodian originals for Wroughton; widen Blissett variants only with a source-supported parish or household anchor.
 
 ### medical-gb
 
@@ -1250,6 +1277,18 @@ Access: Officially hosted history inspected; individual attendance is not suppli
 Review: guide-reviewed, 2026-12-05. [Authority](https://museum.dmna.ny.gov/unit-history/artillery/1st-artillery-regiment-light/battery-k-1st-artillery-regiment-light).
 
 Next: Obtain individual muster rolls and Walter's transfer date to Battery H.
+
+### military-us-ny10
+
+[New York Military Museum 10th Infantry roster](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11) | US-NY | military | English
+
+Published official individual roster; PDF page 11, printed 791, Wesley F. Barry entry.
+
+Access: Original published page inspected and retained as S115 image. Individual entry gives June 30, 1865 muster-out at Munson's Hill; handwritten muster-out roll not obtained.
+
+Review: record-reviewed, 2026-12-06. [Authority](https://museum.dmna.ny.gov/unit-history/infantry/10th-infantry-regiment).
+
+Next: Compare June 30 with S89's July 3 discharge and June 5/7 transfer dates using original rolls or discharge paper.
 
 ### military-us-ny8
 

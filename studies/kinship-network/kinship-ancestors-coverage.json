@@ -1,140 +1,140 @@
 {
   "people": [
-    "martha-bullock",
-    "tree-proband",
-    "doyle-start",
-    "roger",
-    "john-fackler",
-    "walter-lewis",
-    "pearl-allis",
-    "augusta-lindke",
-    "frances-father",
-    "john-m-doyle",
-    "catherine-lewis",
-    "maternal-link",
-    "ida-mead",
-    "janet-barry",
-    "charles-blissett",
-    "mary-cook",
-    "thomas-allis",
-    "lydia-warren",
-    "wesley-barry",
-    "hettie-coy",
-    "john-misso",
-    "pauline-lewis",
-    "elizabeth-allis",
-    "grandmother-link",
-    "hannah-tilling",
-    "earl-james-doyle",
-    "joseph-hile",
-    "abijah-lewis",
-    "james-barry-1799",
-    "lorenzo-aber",
-    "ishiah-lewis",
-    "james-allis",
-    "harriet-blissett",
     "ann-hile",
-    "hannah-talbot",
-    "lydia-ann-aber",
-    "hezekiah-bullock",
-    "ivan-barry",
-    "arthur-barry",
-    "marriet-tucker",
-    "jonathan-jr",
-    "francis-blissett",
-    "jonathan-sr",
-    "elijah-allis",
+    "elizabeth-allis",
+    "lydia-warren",
+    "pauline-lewis",
+    "wesley-barry",
+    "pearl-allis",
+    "james-allis",
     "frances-e-doyle",
-    "clement-allis",
+    "arthur-barry",
     "lillian-plummer",
-    "james-talbot",
-    "oliver-allis",
-    "patience-irons",
-    "elizabeth-older",
-    "william-cook",
-    "sarah-wheeler",
+    "jeanette-aber",
+    "john-fackler",
+    "martha-bullock",
+    "grandmother-link",
+    "hezekiah-bullock",
+    "thomas-allis",
+    "elijah-allis",
     "antina-paolini",
-    "jeanette-aber"
+    "hettie-coy",
+    "patience-irons",
+    "ivan-barry",
+    "maternal-link",
+    "jonathan-jr",
+    "elizabeth-older",
+    "mary-cook",
+    "charles-blissett",
+    "frances-father",
+    "jonathan-sr",
+    "walter-lewis",
+    "william-cook",
+    "augusta-lindke",
+    "john-misso",
+    "lydia-ann-aber",
+    "roger",
+    "james-talbot",
+    "ida-mead",
+    "earl-james-doyle",
+    "marriet-tucker",
+    "ishiah-lewis",
+    "janet-barry",
+    "james-barry-1799",
+    "john-m-doyle",
+    "hannah-talbot",
+    "tree-proband",
+    "francis-blissett",
+    "sarah-wheeler",
+    "oliver-allis",
+    "harriet-blissett",
+    "lorenzo-aber",
+    "catherine-lewis",
+    "abijah-lewis",
+    "joseph-hile",
+    "doyle-start",
+    "hannah-tilling",
+    "clement-allis"
   ],
   "households": [
-    "fackler-jr-household",
-    "barry-bullock",
+    "william-cook-household",
     "blissett-talbot",
-    "lewis-hile",
-    "barry-lewis",
-    "hile-tucker",
+    "aber-household",
+    "james-allis-household",
     "thomas-allis-household",
-    "lewis-earlier",
-    "misso-paolini",
+    "hile-tucker",
+    "oliver-allis-household",
+    "fackler-sr-household",
+    "blissett-tilling",
     "clement-allis-household",
     "doyle-parents",
-    "blissett-tilling",
-    "aber-household",
-    "william-cook-household",
+    "lewis-earlier",
+    "misso-paolini",
+    "lewis-hile",
+    "barry-bullock",
+    "barry-plummer",
     "lewis-blissett",
     "barry-aber",
-    "barry-plummer",
-    "james-allis-household",
-    "oliver-allis-household",
-    "fackler-allis",
-    "fackler-sr-household"
+    "barry-lewis",
+    "fackler-jr-household",
+    "fackler-allis"
   ],
   "claims": [
-    "studies/network-overrides.json#extra_edges/28",
-    "studies/network-overrides.json#extra_edges/14",
-    "studies/network-overrides.json#extra_edges/8",
-    "studies/network-overrides.json#extra_edges/33",
-    "studies/network-overrides.json#extra_edges/20",
-    "studies/network-overrides.json#extra_edges/10",
-    "studies/network-overrides.json#extra_edges/36",
-    "studies/network-overrides.json#extra_edges/13",
-    "studies/network-overrides.json#extra_edges/16",
-    "studies/network-overrides.json#extra_edges/39",
-    "studies/network-overrides.json#extra_edges/18",
-    "studies/fackler-leads/relationships.json#edges/11",
+    "studies/network-overrides.json#extra_edges/34",
     "studies/network-overrides.json#extra_edges/12",
     "studies/network-overrides.json#extra_edges/25",
+    "studies/network-overrides.json#extra_edges/23",
+    "studies/network-overrides.json#extra_edges/24",
+    "studies/network-overrides.json#extra_edges/26",
+    "studies/network-overrides.json#extra_edges/28",
     "studies/network-overrides.json#extra_edges/9",
-    "studies/network-overrides.json#extra_edges/42",
-    "studies/network-overrides.json#extra_edges/15",
-    "studies/network-overrides.json#extra_edges/37",
-    "studies/network-overrides.json#extra_edges/31",
-    "studies/network-overrides.json#extra_edges/27",
-    "studies/network-overrides.json#extra_edges/29",
-    "studies/network-overrides.json#extra_edges/35",
-    "studies/network-overrides.json#extra_edges/32",
-    "studies/network-overrides.json#extra_edges/34",
-    "studies/network-overrides.json#extra_edges/40",
-    "studies/network-overrides.json#extra_edges/30",
     "studies/network-overrides.json#extra_edges/7",
     "studies/network-overrides.json#extra_edges/43",
-    "studies/network-overrides.json#extra_edges/23",
-    "studies/network-overrides.json#extra_edges/38",
+    "studies/network-overrides.json#extra_edges/11",
+    "studies/network-overrides.json#extra_edges/6",
+    "studies/network-overrides.json#extra_edges/13",
     "studies/network-overrides.json#extra_edges/17",
     "studies/fackler-leads/relationships.json#edges/10",
     "studies/fackler-leads/relationships.json#edges/4",
-    "studies/network-overrides.json#extra_edges/41",
-    "studies/fackler-leads/relationships.json#edges/0",
-    "studies/network-overrides.json#extra_edges/11",
-    "studies/network-overrides.json#extra_edges/24",
-    "studies/network-overrides.json#extra_edges/44",
-    "studies/network-overrides.json#extra_edges/6",
     "studies/fackler-leads/relationships.json#edges/1",
+    "studies/network-overrides.json#extra_edges/18",
+    "studies/fackler-leads/relationships.json#edges/11",
+    "studies/network-overrides.json#extra_edges/39",
+    "studies/network-overrides.json#extra_edges/10",
+    "studies/fackler-leads/relationships.json#edges/0",
+    "studies/network-overrides.json#extra_edges/33",
     "studies/network-overrides.json#extra_edges/19",
-    "studies/network-overrides.json#extra_edges/26"
+    "studies/network-overrides.json#extra_edges/20",
+    "studies/network-overrides.json#extra_edges/30",
+    "studies/network-overrides.json#extra_edges/8",
+    "studies/network-overrides.json#extra_edges/44",
+    "studies/network-overrides.json#extra_edges/15",
+    "studies/network-overrides.json#extra_edges/38",
+    "studies/network-overrides.json#extra_edges/35",
+    "studies/network-overrides.json#extra_edges/16",
+    "studies/network-overrides.json#extra_edges/27",
+    "studies/network-overrides.json#extra_edges/40",
+    "studies/network-overrides.json#extra_edges/41",
+    "studies/network-overrides.json#extra_edges/32",
+    "studies/network-overrides.json#extra_edges/29",
+    "studies/network-overrides.json#extra_edges/36",
+    "studies/network-overrides.json#extra_edges/31",
+    "studies/network-overrides.json#extra_edges/37",
+    "studies/network-overrides.json#extra_edges/14",
+    "studies/network-overrides.json#extra_edges/42"
   ],
   "lineage": [
-    "family.json#branches/maternal-misso-paolini/people/maternal-link",
-    "family.json#branches/paternal-doyle/people/janet-barry",
+    "family.json#branches/maternal-misso-paolini/people/oliver-allis-household",
     "family.json#branches/maternal-misso-paolini/people/james-allis-household",
-    "family.json#branches/maternal-misso-paolini/people/roger",
+    "family.json#branches/maternal-misso-paolini/people/clement-allis-household",
+    "family.json#branches/maternal-misso-paolini/people/fackler-jr-household",
     "family.json#branches/maternal-misso-paolini/people/fackler-allis",
     "family.json#branches/paternal-doyle/people/earl-james-doyle",
+    "family.json#branches/maternal-misso-paolini/people/roger",
+    "family.json#branches/maternal-misso-paolini/people/maternal-link",
     "family.json#branches/paternal-doyle/people/doyle-start",
-    "family.json#branches/maternal-misso-paolini/people/oliver-allis-household",
-    "family.json#branches/maternal-misso-paolini/people/clement-allis-household",
-    "family.json#branches/maternal-misso-paolini/people/grandmother-link",
-    "family.json#branches/maternal-misso-paolini/people/fackler-jr-household"
+    "family.json#branches/paternal-doyle/people/janet-barry",
+    "family.json#branches/maternal-misso-paolini/people/grandmother-link"
   ],
   "memberships": 42,
   "nodes": 76,
@@ -142,13 +142,6 @@
   "display_nodes": 79,
   "display_edges": 81,
   "statement_accounting": {
-    "studies/fackler-leads/relationships.json#edges/0": {
-      "mode": "shared household ancestry path",
-      "source_path": [
-        "studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr",
-        "family.json#branches/maternal-misso-paolini/people/fackler-jr-household"
-      ]
-    },
     "studies/fackler-leads/relationships.json#edges/1": {
       "mode": "shared household ancestry path",
       "source_path": [
@@ -156,336 +149,17 @@
         "family.json#branches/maternal-misso-paolini/people/fackler-jr-household"
       ]
     },
-    "studies/network-overrides.json#couples/barry-bullock/martha-bullock": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-0"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/28": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-barry-bullock-wesley-barry-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/14": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-2"
-      ]
-    },
-    "family.json#branches/maternal-misso-paolini/people/maternal-link": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-3"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/8": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "partners-layout-partners-567f4f99c7dd19f0-roger",
-        "partners-layout-partners-567f4f99c7dd19f0-grandmother-link"
-      ]
-    },
-    "studies/network-overrides.json#couples/fackler-allis/john-fackler": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-5"
-      ]
-    },
-    "studies/network-overrides.json#couples/lewis-hile/walter-lewis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-6"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/33": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-lewis-hile-abijah-lewis-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/fackler-allis/pearl-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-8"
-      ]
-    },
-    "family.json#branches/paternal-doyle/people/janet-barry": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-9"
-      ]
-    },
-    "family.json#branches/maternal-misso-paolini/people/james-allis-household": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-10"
-      ]
-    },
-    "studies/network-overrides.json#couples/william-cook-household/augusta-lindke": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-11"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/20": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-william-cook-household-mary-cook-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/10": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-13"
-      ]
-    },
-    "studies/network-overrides.json#couples/doyle-parents/john-m-doyle": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-14"
-      ]
-    },
-    "studies/network-overrides.json#couples/lewis-earlier/catherine-lewis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-15"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/36": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-lewis-earlier-walter-lewis-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/13": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-17"
-      ]
-    },
-    "studies/network-overrides.json#couples/clement-allis-household/ida-mead": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-18"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/16": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-19"
-      ]
-    },
-    "studies/network-overrides.json#couples/blissett-talbot/charles-blissett": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-20"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/39": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-blissett-talbot-harriet-blissett-parent-child-unresolved"
-      ]
-    },
-    "studies/network-overrides.json#couples/fackler-jr-household/mary-cook": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-22"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/18": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-fackler-jr-household-john-fackler-parent-child-transcription-supported"
-      ]
-    },
-    "studies/fackler-leads/relationships.json#edges/11": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-fackler-jr-household-john-fackler-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/thomas-allis-household/thomas-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-24"
-      ]
-    },
-    "family.json#branches/maternal-misso-paolini/people/roger": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-25"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/12": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-26"
-      ]
-    },
-    "studies/network-overrides.json#couples/barry-aber/wesley-barry": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-27"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/25": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-barry-aber-arthur-barry-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/oliver-allis-household/hettie-coy": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-29"
-      ]
-    },
-    "studies/network-overrides.json#couples/misso-paolini/john-misso": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-30"
-      ]
-    },
-    "studies/network-overrides.json#couples/barry-lewis/pauline-lewis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-31"
-      ]
-    },
-    "studies/network-overrides.json#couples/thomas-allis-household/elizabeth-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-32"
-      ]
-    },
-    "family.json#branches/maternal-misso-paolini/people/fackler-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-33"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/9": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-34"
-      ]
-    },
-    "family.json#branches/paternal-doyle/people/earl-james-doyle": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-35"
-      ]
-    },
-    "studies/network-overrides.json#couples/blissett-tilling/hannah-tilling": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-36"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/42": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-blissett-tilling-charles-blissett-parent-child-unresolved"
-      ]
-    },
-    "family.json#branches/paternal-doyle/people/doyle-start": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-38"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/15": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "partners-layout-partners-4c3949ca1130ab7b-janet-barry",
-        "partners-layout-partners-4c3949ca1130ab7b-earl-james-doyle"
-      ]
-    },
-    "studies/network-overrides.json#couples/hile-tucker/joseph-hile": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-40"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/37": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-hile-tucker-ann-hile-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/lewis-blissett/abijah-lewis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-42"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/31": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-lewis-blissett-pauline-lewis-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/barry-bullock/james-barry-1799": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-44"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/27": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-barry-bullock-wesley-barry-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/aber-household/lorenzo-aber": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-46"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/29": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-aber-household-jeanette-aber-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/lewis-earlier/ishiah-lewis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-48"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/35": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-lewis-earlier-walter-lewis-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/james-allis-household/james-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-50"
-      ]
-    },
-    "studies/network-overrides.json#couples/lewis-blissett/harriet-blissett": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-51"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/32": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-lewis-blissett-pauline-lewis-parent-child-transcription-supported"
+    "studies/fackler-leads/relationships.json#edges/0": {
+      "mode": "shared household ancestry path",
+      "source_path": [
+        "studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr",
+        "family.json#branches/maternal-misso-paolini/people/fackler-jr-household"
       ]
     },
     "studies/network-overrides.json#couples/lewis-hile/ann-hile": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-53"
+        "line-0"
       ]
     },
     "studies/network-overrides.json#extra_edges/34": {
@@ -494,28 +168,130 @@
         "parents-lewis-hile-abijah-lewis-parent-child-transcription-supported"
       ]
     },
-    "studies/network-overrides.json#couples/blissett-talbot/hannah-talbot": {
+    "studies/network-overrides.json#couples/thomas-allis-household/elizabeth-allis": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-55"
+        "line-2"
       ]
     },
-    "studies/network-overrides.json#extra_edges/40": {
+    "studies/network-overrides.json#extra_edges/12": {
       "mode": "drawn bundle",
       "display_edges": [
-        "parents-blissett-talbot-harriet-blissett-parent-child-unresolved"
+        "line-3"
       ]
     },
-    "studies/network-overrides.json#couples/aber-household/lydia-ann-aber": {
+    "studies/network-overrides.json#couples/barry-lewis/pauline-lewis": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-57"
+        "line-4"
       ]
     },
-    "studies/network-overrides.json#extra_edges/30": {
+    "studies/network-overrides.json#couples/barry-aber/wesley-barry": {
       "mode": "drawn bundle",
       "display_edges": [
-        "parents-aber-household-jeanette-aber-parent-child-transcription-supported"
+        "line-5"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/25": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-barry-aber-arthur-barry-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/fackler-allis/pearl-allis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-7"
+      ]
+    },
+    "family.json#branches/maternal-misso-paolini/people/oliver-allis-household": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-8"
+      ]
+    },
+    "studies/network-overrides.json#couples/james-allis-household/james-allis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-9"
+      ]
+    },
+    "studies/network-overrides.json#couples/doyle-parents/frances-e-doyle": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-10"
+      ]
+    },
+    "family.json#branches/maternal-misso-paolini/people/james-allis-household": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-11"
+      ]
+    },
+    "studies/network-overrides.json#couples/barry-plummer/arthur-barry": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-12"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/23": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-barry-plummer-ivan-barry-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/barry-plummer/lillian-plummer": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-14"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/24": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-barry-plummer-ivan-barry-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/barry-aber/jeanette-aber": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-16"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/26": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-barry-aber-arthur-barry-parent-child-transcription-supported"
+      ]
+    },
+    "family.json#branches/maternal-misso-paolini/people/clement-allis-household": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-18"
+      ]
+    },
+    "studies/network-overrides.json#couples/fackler-allis/john-fackler": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-19"
+      ]
+    },
+    "studies/network-overrides.json#couples/barry-bullock/martha-bullock": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-20"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/28": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-barry-bullock-wesley-barry-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/9": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-22"
       ]
     },
     "studies/network-overrides.json#extra_edges/7": {
@@ -528,49 +304,73 @@
     "studies/network-overrides.json#extra_edges/43": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-60"
+        "line-24"
+      ]
+    },
+    "studies/network-overrides.json#couples/thomas-allis-household/thomas-allis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-25"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/11": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-26"
+      ]
+    },
+    "studies/network-overrides.json#couples/misso-paolini/antina-paolini": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-27"
+      ]
+    },
+    "family.json#branches/maternal-misso-paolini/people/fackler-jr-household": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-28"
+      ]
+    },
+    "studies/network-overrides.json#couples/oliver-allis-household/hettie-coy": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-29"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/6": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-30"
       ]
     },
     "studies/network-overrides.json#couples/barry-lewis/ivan-barry": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-61"
+        "line-31"
       ]
     },
-    "family.json#branches/maternal-misso-paolini/people/oliver-allis-household": {
+    "family.json#branches/maternal-misso-paolini/people/fackler-allis": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-62"
+        "line-32"
       ]
     },
-    "studies/network-overrides.json#couples/barry-plummer/arthur-barry": {
+    "family.json#branches/paternal-doyle/people/earl-james-doyle": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-63"
+        "line-33"
       ]
     },
-    "studies/network-overrides.json#extra_edges/23": {
+    "studies/network-overrides.json#extra_edges/13": {
       "mode": "drawn bundle",
       "display_edges": [
-        "parents-barry-plummer-ivan-barry-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#couples/hile-tucker/marriet-tucker": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-65"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/38": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-hile-tucker-ann-hile-parent-child-transcription-supported"
+        "line-34"
       ]
     },
     "studies/network-overrides.json#couples/fackler-jr-household/jonathan-jr": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-67"
+        "line-35"
       ]
     },
     "studies/network-overrides.json#extra_edges/17": {
@@ -588,98 +388,80 @@
     "studies/fackler-leads/relationships.json#edges/4": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-22",
-        "line-67"
-      ]
-    },
-    "studies/network-overrides.json#couples/blissett-tilling/francis-blissett": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-70"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/41": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-blissett-tilling-charles-blissett-parent-child-unresolved"
-      ]
-    },
-    "studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-72"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/11": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-73"
-      ]
-    },
-    "family.json#branches/maternal-misso-paolini/people/clement-allis-household": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-74"
-      ]
-    },
-    "studies/network-overrides.json#couples/doyle-parents/frances-e-doyle": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-75"
-      ]
-    },
-    "studies/network-overrides.json#couples/clement-allis-household/clement-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-76"
-      ]
-    },
-    "studies/network-overrides.json#couples/barry-plummer/lillian-plummer": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-77"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/24": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "parents-barry-plummer-ivan-barry-parent-child-transcription-supported"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/44": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-79"
-      ]
-    },
-    "family.json#branches/maternal-misso-paolini/people/grandmother-link": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-80"
-      ]
-    },
-    "studies/network-overrides.json#couples/oliver-allis-household/oliver-allis": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-81"
-      ]
-    },
-    "studies/network-overrides.json#extra_edges/6": {
-      "mode": "drawn bundle",
-      "display_edges": [
-        "line-82"
+        "line-35",
+        "line-40"
       ]
     },
     "studies/network-overrides.json#couples/fackler-sr-household/elizabeth-older": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-83"
+        "line-38"
+      ]
+    },
+    "family.json#branches/maternal-misso-paolini/people/roger": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-39"
+      ]
+    },
+    "studies/network-overrides.json#couples/fackler-jr-household/mary-cook": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-40"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/18": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-fackler-jr-household-john-fackler-parent-child-transcription-supported"
+      ]
+    },
+    "studies/fackler-leads/relationships.json#edges/11": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-fackler-jr-household-john-fackler-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/blissett-talbot/charles-blissett": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-42"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/39": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-blissett-talbot-harriet-blissett-parent-child-unresolved"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/10": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-44"
+      ]
+    },
+    "studies/network-overrides.json#couples/fackler-sr-household/jonathan-sr": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-45"
+      ]
+    },
+    "studies/network-overrides.json#couples/lewis-hile/walter-lewis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-46"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/33": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-lewis-hile-abijah-lewis-parent-child-transcription-supported"
       ]
     },
     "studies/network-overrides.json#couples/william-cook-household/william-cook": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-84"
+        "line-48"
       ]
     },
     "studies/network-overrides.json#extra_edges/19": {
@@ -688,517 +470,735 @@
         "parents-william-cook-household-mary-cook-parent-child-transcription-supported"
       ]
     },
+    "studies/network-overrides.json#couples/william-cook-household/augusta-lindke": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-50"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/20": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-william-cook-household-mary-cook-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/misso-paolini/john-misso": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-52"
+      ]
+    },
+    "studies/network-overrides.json#couples/aber-household/lydia-ann-aber": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-53"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/30": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-aber-household-jeanette-aber-parent-child-transcription-supported"
+      ]
+    },
+    "family.json#branches/maternal-misso-paolini/people/maternal-link": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-55"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/8": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "partners-layout-partners-567f4f99c7dd19f0-grandmother-link",
+        "partners-layout-partners-567f4f99c7dd19f0-roger"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/44": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-57"
+      ]
+    },
+    "studies/network-overrides.json#couples/clement-allis-household/ida-mead": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-58"
+      ]
+    },
+    "family.json#branches/paternal-doyle/people/doyle-start": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-59"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/15": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "partners-layout-partners-4c3949ca1130ab7b-earl-james-doyle",
+        "partners-layout-partners-4c3949ca1130ab7b-janet-barry"
+      ]
+    },
+    "studies/network-overrides.json#couples/hile-tucker/marriet-tucker": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-61"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/38": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-hile-tucker-ann-hile-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/lewis-earlier/ishiah-lewis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-63"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/35": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-lewis-earlier-walter-lewis-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/16": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-65"
+      ]
+    },
+    "studies/network-overrides.json#couples/barry-bullock/james-barry-1799": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-66"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/27": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-barry-bullock-wesley-barry-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/doyle-parents/john-m-doyle": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-68"
+      ]
+    },
+    "studies/network-overrides.json#couples/blissett-talbot/hannah-talbot": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-69"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/40": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-blissett-talbot-harriet-blissett-parent-child-unresolved"
+      ]
+    },
+    "studies/network-overrides.json#couples/blissett-tilling/francis-blissett": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-71"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/41": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-blissett-tilling-charles-blissett-parent-child-unresolved"
+      ]
+    },
     "studies/network-overrides.json#couples/james-allis-household/sarah-wheeler": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-73"
+      ]
+    },
+    "family.json#branches/paternal-doyle/people/janet-barry": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-74"
+      ]
+    },
+    "studies/network-overrides.json#couples/oliver-allis-household/oliver-allis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-75"
+      ]
+    },
+    "studies/network-overrides.json#couples/lewis-blissett/harriet-blissett": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-76"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/32": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-lewis-blissett-pauline-lewis-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/aber-household/lorenzo-aber": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-78"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/29": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-aber-household-jeanette-aber-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/lewis-earlier/catherine-lewis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-80"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/36": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-lewis-earlier-walter-lewis-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/lewis-blissett/abijah-lewis": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-82"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/31": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-lewis-blissett-pauline-lewis-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#couples/hile-tucker/joseph-hile": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "line-84"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/37": {
+      "mode": "drawn bundle",
+      "display_edges": [
+        "parents-hile-tucker-ann-hile-parent-child-transcription-supported"
+      ]
+    },
+    "studies/network-overrides.json#extra_edges/14": {
       "mode": "drawn bundle",
       "display_edges": [
         "line-86"
       ]
     },
-    "studies/network-overrides.json#couples/misso-paolini/antina-paolini": {
+    "studies/network-overrides.json#couples/blissett-tilling/hannah-tilling": {
       "mode": "drawn bundle",
       "display_edges": [
         "line-87"
       ]
     },
-    "family.json#branches/maternal-misso-paolini/people/fackler-jr-household": {
+    "studies/network-overrides.json#extra_edges/42": {
       "mode": "drawn bundle",
       "display_edges": [
-        "line-88"
+        "parents-blissett-tilling-charles-blissett-parent-child-unresolved"
       ]
     },
-    "studies/network-overrides.json#couples/barry-aber/jeanette-aber": {
+    "family.json#branches/maternal-misso-paolini/people/grandmother-link": {
       "mode": "drawn bundle",
       "display_edges": [
         "line-89"
       ]
     },
-    "studies/network-overrides.json#extra_edges/26": {
+    "studies/network-overrides.json#couples/clement-allis-household/clement-allis": {
       "mode": "drawn bundle",
       "display_edges": [
-        "parents-barry-aber-arthur-barry-parent-child-transcription-supported"
+        "line-90"
       ]
     }
   },
-  "dot_sha256": "13c6cbb1c548d140f9ce6bd26dc6cca9d17d3b70be5f50019b5316f767f5eb47",
+  "dot_sha256": "d8624bc85de6f86eebaf7521e409ba98827b5fae3154689a067b519bc46a3002",
   "layout_bounds_points": [
     0.0,
     0.0,
-    2686.7,
+    2552.9,
     980.36
   ],
   "node_bounds_points": {
-    "martha-bullock": [
-      2570.74,
-      228.08012,
-      2686.66,
-      266.11987999999997
-    ],
-    "tree-proband": [
-      958.1632,
-      942.3201200000001,
-      1062.8368,
-      980.35988
-    ],
-    "doyle-start": [
-      1093.2888,
-      828.2801199999999,
-      1225.7112,
-      866.31988
-    ],
-    "roger": [
-      847.6412,
-      706.7401199999999,
-      965.0588,
-      744.77988
-    ],
-    "fackler-jr-household": [
-      496.84999999999997,
-      479.08,
-      504.05,
-      486.28000000000003
-    ],
-    "john-fackler": [
-      579.1256000000001,
-      585.20012,
-      731.7944,
-      623.2398800000001
-    ],
-    "barry-bullock": [
-      2543.2000000000003,
-      243.5,
-      2550.4,
-      250.7
-    ],
-    "blissett-talbot": [
-      1286.2,
-      357.53999999999996,
-      1293.3999999999999,
-      364.74
-    ],
-    "walter-lewis": [
-      1699.1632,
+    "ann-hile": [
+      1926.5167999999999,
       342.12012,
-      1821.8368,
+      2062.6832,
       380.15988
-    ],
-    "lewis-hile": [
-      1671.7,
-      357.53999999999996,
-      1678.8999999999999,
-      364.74
-    ],
-    "pearl-allis": [
-      779.1412,
-      585.20012,
-      865.0588,
-      623.2398800000001
-    ],
-    "barry-lewis": [
-      1774.9,
-      600.62,
-      1782.1,
-      607.82
-    ],
-    "hile-tucker": [
-      1660.2,
-      243.5,
-      1667.3999999999999,
-      250.7
-    ],
-    "thomas-allis-household": [
-      887.92,
-      129.46,
-      895.12,
-      136.66
-    ],
-    "lewis-earlier": [
-      1963.4,
-      243.5,
-      1970.6,
-      250.7
-    ],
-    "augusta-lindke": [
-      -0.00019999999999953388,
-      342.12012,
-      118.9222,
-      380.15988
-    ],
-    "frances-father": [
-      1171.1644000000001,
-      456.15988,
-      1335.8355999999999,
-      509.20012
-    ],
-    "john-m-doyle": [
-      1188.3912,
-      585.20012,
-      1323.8087999999998,
-      623.2398800000001
-    ],
-    "catherine-lewis": [
-      1820.8632,
-      228.08012,
-      1943.5368,
-      266.11987999999997
-    ],
-    "maternal-link": [
-      792.9988000000001,
-      828.2801199999999,
-      929.9212,
-      866.31988
-    ],
-    "ida-mead": [
-      832.8732,
-      463.66012,
-      951.0468000000001,
-      501.69988
-    ],
-    "janet-barry": [
-      1272.9144000000001,
-      699.23988,
-      1406.0855999999999,
-      752.28012
-    ],
-    "charles-blissett": [
-      1119.8388,
-      342.12012,
-      1265.7612,
-      380.15988
-    ],
-    "mary-cook": [
-      524.3812,
-      463.66012,
-      632.7988,
-      501.69988
-    ],
-    "thomas-allis": [
-      915.2544,
-      114.04012,
-      1039.4256,
-      152.07988
-    ],
-    "misso-paolini": [
-      436.41999999999996,
-      600.62,
-      443.62,
-      607.82
-    ],
-    "lydia-warren": [
-      735.3744,
-      0.00011999999999900979,
-      841.5456,
-      38.03988
-    ],
-    "wesley-barry": [
-      2217.29,
-      342.12012,
-      2337.71,
-      380.15988
-    ],
-    "hettie-coy": [
-      728.7488000000001,
-      342.12012,
-      834.1712,
-      380.15988
-    ],
-    "john-misso": [
-      463.7512,
-      585.20012,
-      558.6688,
-      623.2398800000001
-    ],
-    "pauline-lewis": [
-      1801.79,
-      585.20012,
-      1949.21,
-      623.2398800000001
     ],
     "elizabeth-allis": [
-      757.8588000000001,
+      190.6388,
       114.04012,
-      867.7812,
+      300.5612,
       152.07988
     ],
-    "clement-allis-household": [
-      805.61,
-      479.08,
-      812.8100000000001,
-      486.28000000000003
-    ],
-    "grandmother-link": [
-      647.7556000000001,
-      706.7401199999999,
-      800.4244,
-      744.77988
-    ],
-    "doyle-parents": [
-      1161.3000000000002,
-      600.62,
-      1168.5,
-      607.82
-    ],
-    "hannah-tilling": [
-      1192.29,
-      228.08012,
-      1348.71,
-      266.11987999999997
-    ],
-    "earl-james-doyle": [
-      1093.2888,
-      706.7401199999999,
-      1225.7112,
-      744.77988
-    ],
-    "blissett-tilling": [
-      1164.9,
-      243.5,
-      1172.1,
-      250.7
-    ],
-    "joseph-hile": [
-      1503.8168,
-      228.08012,
-      1639.9832000000001,
-      266.11987999999997
-    ],
-    "aber-household": [
-      2255.1,
-      243.5,
-      2262.2999999999997,
-      250.7
-    ],
-    "abijah-lewis": [
-      1409.5156,
-      463.66012,
-      1530.6843999999999,
-      501.69988
-    ],
-    "james-barry-1799": [
-      2420.49,
-      228.08012,
-      2522.91,
-      266.11987999999997
-    ],
-    "william-cook-household": [
-      139.05,
-      357.53999999999996,
-      146.25,
-      364.74
-    ],
-    "lorenzo-aber": [
-      2110.8144,
-      228.08012,
-      2234.9856,
-      266.11987999999997
-    ],
-    "ishiah-lewis": [
-      1990.4132,
-      228.08012,
-      2090.5868,
-      266.11987999999997
-    ],
-    "james-allis": [
-      705.3756000000001,
-      228.08012,
-      817.5444,
-      266.11987999999997
-    ],
-    "harriet-blissett": [
-      1578.1412,
-      463.66012,
-      1736.0587999999998,
-      501.69988
-    ],
-    "lewis-blissett": [
-      1550.8000000000002,
-      479.08,
-      1558.0,
-      486.28000000000003
-    ],
-    "ann-hile": [
-      1515.4168,
-      342.12012,
-      1651.5832,
-      380.15988
-    ],
-    "hannah-talbot": [
-      1313.9168,
-      342.12012,
-      1495.0832,
-      380.15988
-    ],
-    "lydia-ann-aber": [
-      2282.4132,
-      228.08012,
-      2400.5868,
-      266.11987999999997
-    ],
-    "barry-aber": [
-      2189.7000000000003,
-      357.53999999999996,
-      2196.9,
-      364.74
-    ],
-    "hezekiah-bullock": [
-      2328.79,
-      114.04012,
-      2458.21,
-      152.07988
-    ],
-    "ivan-barry": [
-      1631.8888,
-      585.20012,
-      1755.3111999999999,
-      623.2398800000001
-    ],
-    "barry-plummer": [
-      2178.5,
-      479.08,
-      2185.7,
-      486.28000000000003
-    ],
-    "james-allis-household": [
-      837.61,
-      243.5,
-      844.8100000000001,
-      250.7
-    ],
-    "arthur-barry": [
-      2015.8400000000001,
-      463.66012,
-      2158.76,
-      501.69988
-    ],
-    "marriet-tucker": [
-      1687.6632,
-      228.08012,
-      1801.3368,
-      266.11987999999997
-    ],
-    "jonathan-jr": [
-      317.8568,
-      463.66012,
-      476.5232,
-      501.69988
-    ],
-    "francis-blissett": [
-      1018.2912,
-      228.08012,
-      1144.7088,
-      266.11987999999997
-    ],
-    "jonathan-sr": [
-      459.14000000000004,
-      342.12012,
-      620.0600000000001,
-      380.15988
-    ],
-    "elijah-allis": [
-      861.7488000000001,
+    "lydia-warren": [
+      298.5144,
       0.00011999999999900979,
-      949.1712,
+      404.6856,
       38.03988
     ],
-    "oliver-allis-household": [
-      854.05,
+    "william-cook-household": [
+      456.31,
       357.53999999999996,
-      861.25,
+      463.51000000000005,
       364.74
     ],
-    "frances-e-doyle": [
-      1000.7667999999999,
+    "pauline-lewis": [
+      1403.79,
       585.20012,
-      1141.4332,
+      1551.21,
       623.2398800000001
     ],
-    "clement-allis": [
-      652.3744,
+    "wesley-barry": [
+      1113.79,
+      342.12012,
+      1234.21,
+      380.15988
+    ],
+    "pearl-allis": [
+      659.2812,
+      585.20012,
+      745.1988,
+      623.2398800000001
+    ],
+    "blissett-talbot": [
+      1697.4,
+      357.53999999999996,
+      1704.6,
+      364.74
+    ],
+    "aber-household": [
+      910.24,
+      243.5,
+      917.44,
+      250.7
+    ],
+    "james-allis-household": [
+      373.48999999999995,
+      243.5,
+      380.69,
+      250.7
+    ],
+    "james-allis": [
+      240.99559999999997,
+      228.08012,
+      353.1644,
+      266.11987999999997
+    ],
+    "frances-e-doyle": [
+      816.2668,
+      585.20012,
+      956.9332,
+      623.2398800000001
+    ],
+    "thomas-allis-household": [
+      320.94,
+      129.46,
+      328.14000000000004,
+      136.66
+    ],
+    "arthur-barry": [
+      1046.1399999999999,
       463.66012,
-      785.5456,
+      1189.06,
       501.69988
+    ],
+    "hile-tucker": [
+      2122.0,
+      243.5,
+      2129.2,
+      250.7
     ],
     "lillian-plummer": [
-      2205.54,
+      1236.24,
       463.66012,
-      2339.46,
+      1370.16,
       501.69988
     ],
-    "james-talbot": [
-      1368.9144000000001,
-      228.08012,
-      1484.0855999999999,
-      266.11987999999997
-    ],
-    "fackler-allis": [
-      751.87,
-      600.62,
-      759.07,
-      607.82
-    ],
-    "oliver-allis": [
-      881.1232,
+    "jeanette-aber": [
+      956.6388000000001,
       342.12012,
-      985.7968000000001,
+      1066.5612,
       380.15988
     ],
-    "patience-irons": [
-      2504.9156,
+    "oliver-allis-household": [
+      165.24,
+      357.53999999999996,
+      172.44,
+      364.74
+    ],
+    "john-fackler": [
+      459.6456,
+      585.20012,
+      612.3144,
+      623.2398800000001
+    ],
+    "martha-bullock": [
+      1225.94,
+      228.08012,
+      1341.8600000000001,
+      266.11987999999997
+    ],
+    "grandmother-link": [
+      527.8956000000001,
+      706.7401199999999,
+      680.5644,
+      744.77988
+    ],
+    "hezekiah-bullock": [
+      995.8899999999999,
       114.04012,
-      2626.0844,
+      1125.31,
       152.07988
     ],
-    "elizabeth-older": [
-      292.99879999999996,
-      342.12012,
-      411.9212,
-      380.15988
+    "thomas-allis": [
+      348.5144,
+      114.04012,
+      472.6856,
+      152.07988
     ],
-    "william-cook": [
-      166.3744,
-      342.12012,
-      272.54560000000004,
-      380.15988
-    ],
-    "sarah-wheeler": [
-      864.8744,
-      228.08012,
-      998.0456,
-      266.11987999999997
+    "elijah-allis": [
+      424.8888,
+      0.00011999999999900979,
+      512.3112,
+      38.03988
     ],
     "antina-paolini": [
-      307.8612,
+      189.3912,
       585.20012,
-      416.2788,
+      297.8088,
       623.2398800000001
     ],
     "fackler-sr-household": [
-      431.92999999999995,
+      748.93,
       357.53999999999996,
-      439.13,
+      756.13,
       364.74
     ],
-    "jeanette-aber": [
-      2059.5388,
+    "hettie-coy": [
+      39.9998,
       342.12012,
-      2169.4612,
+      145.4222,
       380.15988
     ],
+    "patience-irons": [
+      1172.0156,
+      114.04012,
+      1293.1843999999999,
+      152.07988
+    ],
+    "ivan-barry": [
+      1233.8888,
+      585.20012,
+      1357.3111999999999,
+      623.2398800000001
+    ],
+    "blissett-tilling": [
+      1578.3000000000002,
+      243.5,
+      1585.5,
+      250.7
+    ],
+    "clement-allis-household": [
+      153.49,
+      479.08,
+      160.69,
+      486.28000000000003
+    ],
+    "doyle-parents": [
+      976.81,
+      600.62,
+      984.01,
+      607.82
+    ],
+    "lewis-earlier": [
+      2425.6,
+      243.5,
+      2432.7999999999997,
+      250.7
+    ],
+    "maternal-link": [
+      673.1388000000001,
+      828.2801199999999,
+      810.0612,
+      866.31988
+    ],
+    "jonathan-jr": [
+      330.3868,
+      463.66012,
+      489.05320000000006,
+      501.69988
+    ],
+    "elizabeth-older": [
+      609.9988000000001,
+      342.12012,
+      728.9212,
+      380.15988
+    ],
+    "misso-paolini": [
+      317.87,
+      600.62,
+      325.07000000000005,
+      607.82
+    ],
+    "mary-cook": [
+      536.7812,
+      463.66012,
+      645.1988,
+      501.69988
+    ],
+    "charles-blissett": [
+      1531.0388,
+      342.12012,
+      1676.9612,
+      380.15988
+    ],
+    "frances-father": [
+      804.2644,
+      456.15988,
+      968.9356,
+      509.20012
+    ],
+    "jonathan-sr": [
+      776.14,
+      342.12012,
+      937.0600000000001,
+      380.15988
+    ],
+    "walter-lewis": [
+      2109.5632,
+      342.12012,
+      2232.2368,
+      380.15988
+    ],
+    "william-cook": [
+      483.8944,
+      342.12012,
+      590.0656,
+      380.15988
+    ],
+    "augusta-lindke": [
+      316.99879999999996,
+      342.12012,
+      435.9212,
+      380.15988
+    ],
+    "john-misso": [
+      345.1412,
+      585.20012,
+      440.0588,
+      623.2398800000001
+    ],
+    "lydia-ann-aber": [
+      937.5132,
+      228.08012,
+      1055.6868,
+      266.11987999999997
+    ],
+    "lewis-hile": [
+      2082.5,
+      357.53999999999996,
+      2089.7,
+      364.74
+    ],
+    "roger": [
+      727.7812,
+      706.7401199999999,
+      845.1988,
+      744.77988
+    ],
+    "barry-bullock": [
+      1198.4,
+      243.5,
+      1205.6,
+      250.7
+    ],
+    "james-talbot": [
+      1782.0144,
+      228.08012,
+      1897.1855999999998,
+      266.11987999999997
+    ],
+    "ida-mead": [
+      181.01319999999998,
+      463.66012,
+      299.1868,
+      501.69988
+    ],
+    "earl-james-doyle": [
+      914.3888000000001,
+      706.7401199999999,
+      1046.8112,
+      744.77988
+    ],
+    "marriet-tucker": [
+      2148.9632,
+      228.08012,
+      2262.6368,
+      266.11987999999997
+    ],
+    "ishiah-lewis": [
+      2452.7132,
+      228.08012,
+      2552.8868,
+      266.11987999999997
+    ],
+    "janet-barry": [
+      1094.0144,
+      699.23988,
+      1227.1855999999998,
+      752.28012
+    ],
+    "james-barry-1799": [
+      1075.59,
+      228.08012,
+      1178.01,
+      266.11987999999997
+    ],
+    "john-m-doyle": [
+      1003.8911999999999,
+      585.20012,
+      1139.3087999999998,
+      623.2398800000001
+    ],
+    "barry-plummer": [
+      1209.1000000000001,
+      479.08,
+      1216.3,
+      486.28000000000003
+    ],
+    "lewis-blissett": [
+      1588.6000000000001,
+      479.08,
+      1595.8,
+      486.28000000000003
+    ],
+    "hannah-talbot": [
+      1725.0167999999999,
+      342.12012,
+      1906.1832,
+      380.15988
+    ],
+    "tree-proband": [
+      808.2632,
+      942.3201200000001,
+      912.9368000000001,
+      980.35988
+    ],
+    "francis-blissett": [
+      1431.9912,
+      228.08012,
+      1558.4088000000002,
+      266.11987999999997
+    ],
+    "sarah-wheeler": [
+      401.0144,
+      228.08012,
+      534.1856,
+      266.11987999999997
+    ],
+    "barry-aber": [
+      1086.6000000000001,
+      357.53999999999996,
+      1093.8,
+      364.74
+    ],
+    "barry-lewis": [
+      1376.9,
+      600.62,
+      1384.1,
+      607.82
+    ],
+    "oliver-allis": [
+      192.26319999999998,
+      342.12012,
+      296.9368,
+      380.15988
+    ],
+    "harriet-blissett": [
+      1616.2412,
+      463.66012,
+      1774.1588000000002,
+      501.69988
+    ],
+    "lorenzo-aber": [
+      766.0044,
+      228.08012,
+      890.1756,
+      266.11987999999997
+    ],
+    "catherine-lewis": [
+      2282.9632,
+      228.08012,
+      2405.6368,
+      266.11987999999997
+    ],
+    "fackler-jr-household": [
+      509.31999999999994,
+      479.08,
+      516.52,
+      486.28000000000003
+    ],
+    "abijah-lewis": [
+      1447.0156,
+      463.66012,
+      1568.1843999999999,
+      501.69988
+    ],
+    "joseph-hile": [
+      1966.0167999999999,
+      228.08012,
+      2102.1832,
+      266.11987999999997
+    ],
+    "doyle-start": [
+      914.3888000000001,
+      828.2801199999999,
+      1046.8112,
+      866.31988
+    ],
+    "hannah-tilling": [
+      1605.3899999999999,
+      228.08012,
+      1761.81,
+      266.11987999999997
+    ],
+    "fackler-allis": [
+      632.1999999999999,
+      600.62,
+      639.4,
+      607.82
+    ],
+    "clement-allis": [
+      0.00039999999999906777,
+      463.66012,
+      133.1716,
+      501.69988
+    ],
     "layout-partners-4c3949ca1130ab7b": [
-      1245.7,
+      1066.8000000000002,
       722.16,
-      1252.8999999999999,
+      1074.0,
       729.36
     ],
     "layout-partners-567f4f99c7dd19f0": [
-      820.43,
+      700.5699999999999,
       722.16,
-      827.63,
+      707.77,
       729.36
     ],
     "layout-partners-855cd5b799606ba6": [
-      2477.9,
+      1145.1000000000001,
       129.46,
-      2485.1,
+      1152.3,
       136.66
     ]
   },
@@ -1206,82 +1206,82 @@
   "presentation": "original Matplotlib evidence palette and rounded cards; Graphviz geometry only",
   "rank_direction": "current-to-earliest-top-down",
   "layout_levels": {
-    "martha-bullock": -6,
-    "tree-proband": 0,
-    "doyle-start": -1,
-    "roger": -2,
-    "fackler-jr-household": -4,
-    "john-fackler": -3,
-    "barry-bullock": -6,
-    "blissett-talbot": -5,
-    "walter-lewis": -5,
-    "lewis-hile": -5,
-    "pearl-allis": -3,
-    "barry-lewis": -3,
-    "hile-tucker": -6,
-    "thomas-allis-household": -7,
-    "lewis-earlier": -6,
-    "augusta-lindke": -5,
-    "frances-father": -4,
-    "john-m-doyle": -3,
-    "catherine-lewis": -6,
-    "maternal-link": -1,
-    "ida-mead": -4,
-    "janet-barry": -2,
-    "charles-blissett": -5,
-    "mary-cook": -4,
-    "thomas-allis": -7,
-    "misso-paolini": -3,
-    "lydia-warren": -8,
-    "wesley-barry": -5,
-    "hettie-coy": -5,
-    "john-misso": -3,
-    "pauline-lewis": -3,
-    "elizabeth-allis": -7,
-    "clement-allis-household": -4,
-    "grandmother-link": -2,
-    "doyle-parents": -3,
-    "hannah-tilling": -6,
-    "earl-james-doyle": -2,
-    "blissett-tilling": -6,
-    "joseph-hile": -6,
-    "aber-household": -6,
-    "abijah-lewis": -4,
-    "james-barry-1799": -6,
-    "william-cook-household": -5,
-    "lorenzo-aber": -6,
-    "ishiah-lewis": -6,
-    "james-allis": -6,
-    "harriet-blissett": -4,
-    "lewis-blissett": -4,
     "ann-hile": -5,
-    "hannah-talbot": -5,
-    "lydia-ann-aber": -6,
-    "barry-aber": -5,
-    "hezekiah-bullock": -7,
-    "ivan-barry": -3,
-    "barry-plummer": -4,
+    "elizabeth-allis": -7,
+    "lydia-warren": -8,
+    "william-cook-household": -5,
+    "pauline-lewis": -3,
+    "wesley-barry": -5,
+    "pearl-allis": -3,
+    "blissett-talbot": -5,
+    "aber-household": -6,
     "james-allis-household": -6,
-    "arthur-barry": -4,
-    "marriet-tucker": -6,
-    "jonathan-jr": -4,
-    "francis-blissett": -6,
-    "jonathan-sr": -5,
-    "elijah-allis": -8,
-    "oliver-allis-household": -5,
+    "james-allis": -6,
     "frances-e-doyle": -3,
-    "clement-allis": -4,
+    "thomas-allis-household": -7,
+    "arthur-barry": -4,
+    "hile-tucker": -6,
     "lillian-plummer": -4,
-    "james-talbot": -6,
-    "fackler-allis": -3,
-    "oliver-allis": -5,
-    "patience-irons": -7,
-    "elizabeth-older": -5,
-    "william-cook": -5,
-    "sarah-wheeler": -6,
+    "jeanette-aber": -5,
+    "oliver-allis-household": -5,
+    "john-fackler": -3,
+    "martha-bullock": -6,
+    "grandmother-link": -2,
+    "hezekiah-bullock": -7,
+    "thomas-allis": -7,
+    "elijah-allis": -8,
     "antina-paolini": -3,
     "fackler-sr-household": -5,
-    "jeanette-aber": -5,
+    "hettie-coy": -5,
+    "patience-irons": -7,
+    "ivan-barry": -3,
+    "blissett-tilling": -6,
+    "clement-allis-household": -4,
+    "doyle-parents": -3,
+    "lewis-earlier": -6,
+    "maternal-link": -1,
+    "jonathan-jr": -4,
+    "elizabeth-older": -5,
+    "misso-paolini": -3,
+    "mary-cook": -4,
+    "charles-blissett": -5,
+    "frances-father": -4,
+    "jonathan-sr": -5,
+    "walter-lewis": -5,
+    "william-cook": -5,
+    "augusta-lindke": -5,
+    "john-misso": -3,
+    "lydia-ann-aber": -6,
+    "lewis-hile": -5,
+    "roger": -2,
+    "barry-bullock": -6,
+    "james-talbot": -6,
+    "ida-mead": -4,
+    "earl-james-doyle": -2,
+    "marriet-tucker": -6,
+    "ishiah-lewis": -6,
+    "janet-barry": -2,
+    "james-barry-1799": -6,
+    "john-m-doyle": -3,
+    "barry-plummer": -4,
+    "lewis-blissett": -4,
+    "hannah-talbot": -5,
+    "tree-proband": 0,
+    "francis-blissett": -6,
+    "sarah-wheeler": -6,
+    "barry-aber": -5,
+    "barry-lewis": -3,
+    "oliver-allis": -5,
+    "harriet-blissett": -4,
+    "lorenzo-aber": -6,
+    "catherine-lewis": -6,
+    "fackler-jr-household": -4,
+    "abijah-lewis": -4,
+    "joseph-hile": -6,
+    "doyle-start": -1,
+    "hannah-tilling": -6,
+    "fackler-allis": -3,
+    "clement-allis": -4,
     "layout-partners-4c3949ca1130ab7b": -2,
     "layout-partners-567f4f99c7dd19f0": -2,
     "layout-partners-855cd5b799606ba6": -7

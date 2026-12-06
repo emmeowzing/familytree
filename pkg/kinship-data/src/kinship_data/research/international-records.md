@@ -92,6 +92,24 @@ FreeBMD's index supplies a **Charles Blissett** birth registered January-March
 1845 birth, but chronology alone cannot identify the person. No certificate or
 parentage was obtained; the index does not establish Francis and Hannah as parents.
 
+A further FreeREG check (S117) found no indexed Charles Blissett baptism in
+1843-1849 across all counties. A Soundex search for Francis Blissett marriages in
+1820-1848 returned 13 rows; none paired Francis with Hannah Tilling. For Sarah
+Collier, the Wiltshire baptism search for 1845-1849 returned no result, but
+Wroughton was absent from the covered-place selector. These searches do not
+exclude records in untranscribed parishes, other years or alternate names.
+The next check is the actual parish coverage and original register, not another
+unchanged broad web query.
+
+The 1901 Canadian original supplies a further **Hannah Dayworker** candidate,
+aged 69, widowed, working as a servant in the William G. Reynolds household at
+Grantham, Lincoln and Niagara, Ontario. Row 17 reports August 26, 1831, Germany,
+and immigration in 1853 (S116). This could be compared with the 1881 Johanah,
+but age and name similarity do not establish identity or Fisher as her maiden
+name. Neither the reported birth nor immigration has been assigned to the
+archived Hannah Fisher. A Canadian marriage, death or church record linking
+the family is still required.
+
 Bounded German-name web searches did not identify an original linked to the
 Albion Facklers. Nationally indexed same-name records are not a substitute for
 the missing municipality and denomination. No German parent or occupational
@@ -117,7 +135,28 @@ spouses and relevant associates through cited records. Record the historical
 jurisdiction, current custodian, original-language locator and English summary.
 Retain uncertain identity and closed or missing holdings. The established limits
 on living people and expansion through later-life remarriages still apply.
-No new European parent-child relationship was established in this pass.
+The retained Carlton cemetery compilation now supplies separate profiles for
+Frederick Francis Blissett, Sarah Collier and her parents John and Hannah. These
+are transcription-supported claims; no new original European parentage record
+has been inspected. Hannah's maiden name is unknown. The already provisional
+connection from the Blissett family through Harriet remains provisional.
+
+S74's Carlton household 111-D2 calls Frederick a farmer and reports immigration
+in 1873 for both spouses. It gives September 1847 for Frederick and April 1846
+for Sarah, compared with S75's September 10, 1848 and April 3, 1847. The
+transcription's age 53 for Frederick is also inconsistent with September 1847.
+Both source claims remain visible; none was silently selected as correct.
+Sarah's reported two living children are unnamed in that household.
+
+Sarah's Wroughton birthplace gives a specific English research route. The
+[Wiltshire and Swindon History Centre](https://wshc.org.uk/our-services/archives/)
+provides free home access to its designated Ancestry collections, including
+1813-1924 births and baptisms, but requires a guest account for full results
+(S118). No account was created or baptism inspected. The earlier FreeREG search
+does not test the Wroughton register, because Wroughton was absent from its
+covered-place selector. Next, inspect the 1846-1847 originals and compare parents,
+then the couple's marriage and migration evidence. A birthplace is not a baptism
+date, and the reported 1873 immigration year establishes no port or ship.
 
 ## Historical medical and institutional records
 

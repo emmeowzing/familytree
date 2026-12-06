@@ -29,6 +29,7 @@ from kinship_questions.storage.catalog import CATALOG_DIRECTORY, CATALOG_RESOURC
 from kinship_questions.storage.journal import atomic_write, read_journal
 from kinship_questions.workflow.context import digest, evidence_digest, traversal
 from kinship_questions.workflow.mutations import put_questions, record_responses, synchronize
+from kinship_questions.workflow.revisit import plan_revisit
 from kinship_questions.workflow.seed import seed_retained
 from kinship_questions.workflow.state import load_state
 
@@ -481,6 +482,92 @@ def test_seed_imports_supported_fields_without_filling_history(archive: Path) ->
     assert state.latest[("child", "military.service")].response.status == "pending"
     assert state.progress().remaining == 3 * len(state.questions) - 6
     assert seed_retained(archive) == 0
+
+
+def test_revisit_preserves_unknowns_and_manual_findings(archive: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """
+    Rebind explicit restrictions and untouched pending rows without reviewing history.
+
+    Args:
+        archive (Path): Synthetic archive with independent historical and restricted identities.
+        capsys (pytest.CaptureFixture[str]): Structured command output.
+
+    Returns:
+        None: Verifies preview isolation, explicit recording, preserved history and strict completeness.
+    """
+    profiles = json.loads((archive / "research/people.json").read_text())
+    profiles[2].update(search_allowed=False, reason="Approved names and relationships only.")
+    write_json(archive / "research/people.json", profiles)
+    seed_retained(archive)
+    manual = answer(archive, "parent-a", "military.service")
+    record_responses(archive, [manual], "example-researcher")
+    original = read_journal(archive)
+    write_json(archive / "research/work.json", [{"person_id": identity, "role": "Example"} for identity in ("child", "parent-a")])
+
+    plan = plan_revisit(archive)
+    assert read_journal(archive) == original
+    assert plan.by_reason["unchanged-restriction"] > 0
+    assert plan.by_reason["untouched-pending"] > 0
+    assert all(response.status in {"pending", "scope-limited"} for response in plan.responses)
+    assert all((response.person_id, response.question_id) != ("parent-a", "military.service") for response in plan.responses)
+    for response in plan.responses:
+        previous = load_state(archive).latest[(response.person_id, response.question_id)].response
+        assert evolve(response, context_digest=previous.context_digest, expected_revision=previous.expected_revision) == previous
+
+    output = archive / "reviewed-batch.json"
+    assert main(["--root", str(archive), "revisit", "--limit", "1", "--output", str(output)]) == 0
+    view = json.loads(capsys.readouterr().out)
+    assert len(view["items"]) == 1
+    assert view["eligible"] == len(plan.responses)
+    assert read_journal(archive) == original
+    assert main(["--root", str(archive), "revisit", "--output", str(output)]) == 2
+    assert Codec(tuple[Response, ...]).read(output) == plan.responses
+    assert record_responses(archive, plan.responses, "administrative-revisit") == len(plan.responses)
+    current = load_state(archive)
+    assert current.history[: len(original)] == original
+    assert ("parent-a", "military.service") not in current.current
+    assert not current.progress().complete
+    assert not plan_revisit(archive).responses
+
+
+@pytest.mark.parametrize("change", ["question", "profile", "source"])
+def test_revisit_rejects_changed_restriction_evidence(questionnaire: Path, change: str) -> None:
+    """
+    Require a fresh review when a question, policy profile or cited evidence changes.
+
+    Args:
+        questionnaire (Path): Synthetic two-question archive.
+        change (str): Independent input changed after a supported restriction was recorded.
+
+    Returns:
+        None: Confirms each counterexample remains stale without an administrative proposal.
+    """
+    profiles = json.loads((questionnaire / "research/people.json").read_text())
+    profiles[2].update(search_allowed=False, reason="Approved names and relationships only.")
+    write_json(questionnaire / "research/people.json", profiles)
+    restriction = evolve(
+        answer(questionnaire, "child", "history.test"),
+        status="scope-limited",
+        rationale=profiles[2]["reason"],
+        evidence=(
+            Evidence("research/people.json#/2", "Exact recorded restriction.", evidence_digest(questionnaire, "research/people.json#/2")),
+            Evidence("S01", "Additional retained scope evidence.", evidence_digest(questionnaire, "S01")),
+        ),
+    )
+    record_responses(questionnaire, [restriction], "example-researcher")
+    if change == "question":
+        put_questions(questionnaire, [evolve(QUESTIONS[1], criteria="Revised evidence contract.")])
+    elif change == "profile":
+        profiles[2].update(search_allowed=True, reason="")
+        write_json(questionnaire / "research/people.json", profiles)
+    else:
+        (questionnaire / "sources/README.md").write_text("| S01 | Changed source evidence |\n")
+    plan = plan_revisit(questionnaire, "child", "history.test")
+    assert len(plan.items) == 1
+    assert not plan.responses
+    assert not plan.items[0].eligible
+    with pytest.raises(QuestionError, match="Unknown person"):
+        plan_revisit(questionnaire, "not-a-person")
 
 
 def test_catalog_removal_is_rejected_and_schemas_are_current(questionnaire: Path) -> None:

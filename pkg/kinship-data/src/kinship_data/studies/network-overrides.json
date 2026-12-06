@@ -2308,6 +2308,53 @@
       "sources": [
         "S88"
       ]
+    },
+    {
+      "a": "francis-blissett",
+      "b": "frederick-francis-blissett",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Carlton cemetery compilation; original English parentage record remains uninspected."
+    },
+    {
+      "a": "hannah-tilling",
+      "b": "frederick-francis-blissett",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "a": "frederick-francis-blissett",
+      "b": "sarah-collier",
+      "kind": "spouse",
+      "status": "transcription-supported",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "a": "john-collier",
+      "b": "sarah-collier",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "a": "hannah-collier-mother",
+      "b": "sarah-collier",
+      "kind": "parent-child",
+      "status": "transcription-supported",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Only Hannah's given name is supplied; maiden name and marriage are not established."
     }
   ],
   "relationship_nodes": [
@@ -3168,6 +3215,30 @@
       "label": "Eulalie Panek",
       "branch": "maternal-misso-paolini",
       "status": "record-named"
+    },
+    {
+      "id": "frederick-francis-blissett",
+      "label": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "status": "transcription-supported"
+    },
+    {
+      "id": "sarah-collier",
+      "label": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "status": "transcription-supported"
+    },
+    {
+      "id": "john-collier",
+      "label": "John Collier (Sarah's father)",
+      "branch": "paternal-doyle",
+      "status": "transcription-supported"
+    },
+    {
+      "id": "hannah-collier-mother",
+      "label": "Hannah (Sarah Collier's mother)",
+      "branch": "paternal-doyle",
+      "status": "transcription-supported"
     }
   ],
   "lineage_person": {

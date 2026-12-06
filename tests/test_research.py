@@ -16,6 +16,7 @@ import pytest
 from kinship.analysis.travel import load_records
 from kinship.cli.commands.documents import command_render as research_command_render
 from kinship.cli.commands.events import command_event as research_command_event
+from kinship.cli.commands.search import command_record
 from kinship.cli.research import main as research_main
 from kinship.domain.people import Person as research_Person
 from kinship.exceptions import ContractError
@@ -28,6 +29,49 @@ from kinship.research.scan import extract_pages, matching_pages
 from kinship.research.search import query_url as research_query_url
 from kinship.research.search import search_loc as research_search_loc
 from kinship.storage.json import write_json as research_write_json
+
+
+def test_receipt_batch_rejects_late_invalid_row_without_writes(archive: Path) -> None:
+    """
+    Prevent a later unknown subject from partially importing a reviewed batch.
+
+    Args:
+        archive (Path): Synthetic family archive with known person identifiers.
+
+    Returns:
+        None: Checks unchanged existing bytes and idempotent corrected retries.
+    """
+    receipt = {
+        "person_ids": ["child"],
+        "provider": "synthetic-index",
+        "queries": ["Casey Example"],
+        "observed_at": "2026-12-05T12:00:00+00:00",
+        "outcome": "no-match",
+        "scope": "One synthetic index query",
+        "notes": "No historical claim.",
+        "hits": [],
+        "pages": 1,
+    }
+    input_path = archive / "receipts.json"
+    research_write_json(input_path, [receipt])
+    args = argparse.Namespace(root=archive, input=input_path)
+    assert command_record(args) == 0
+    journal = archive / "research/searches.jsonl"
+    before = journal.read_bytes()
+
+    second = dict(receipt, queries=["Another reviewed query"])
+    invalid = dict(receipt, person_ids=["not-registered"])
+    research_write_json(input_path, [second, invalid])
+    with pytest.raises(ValueError, match="known people"):
+        command_record(args)
+    assert journal.read_bytes() == before
+
+    research_write_json(input_path, [second, receipt])
+    assert command_record(args) == 0
+    accepted = journal.read_bytes()
+    assert len(research_load_attempts(archive)) == 2
+    assert command_record(args) == 0
+    assert journal.read_bytes() == accepted
 
 
 def test_every_couple_member_is_separate_and_traversal_terminates(archive: Path) -> None:

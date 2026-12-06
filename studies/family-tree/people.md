@@ -468,7 +468,7 @@ Identity evidence: transcription-supported. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/charles-dayworker-and-hannah-fisher/README.md)
 
-Sources: [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149), [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
+Sources: [S112](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&idNumber=19809503&ecopy=e008188149), [S116](https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=35457240), [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
 - [Charles Dayworker](people.md#person-charles-dayworker) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): parent-child; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 - [Charles Dayworker](people.md#person-charles-dayworker) -> [Elizabeth Dayworker](people.md#person-elizabeth-dayworker): reported father; transcription-supported. [S33](https://orleans.nygenweb.net/marriages/marrd.htm).
@@ -1022,6 +1022,7 @@ Identity evidence: unresolved. Branch: paternal-doyle.
 Sources: [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT).
 
 - [Francis Blissett *](people.md#person-francis-blissett) -> [Charles C. Blissett *](people.md#person-charles-blissett): parent-child; unresolved. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT).
+- [Francis Blissett *](people.md#person-francis-blissett) -> [Frederick Francis Blissett](people.md#person-frederick-francis-blissett): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm). Carlton cemetery compilation; original English parentage record remains uninspected.
 
 <a id="person-frank-panek"></a>
 
@@ -1032,6 +1033,18 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Frank Panek](people.md#person-frank-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+
+<a id="person-frederick-francis-blissett"></a>
+
+## Frederick Francis Blissett
+
+Identity evidence: transcription-supported. Branch: paternal-doyle.
+
+Sources: [S74](https://orleans.nygenweb.net/census/ca1900b.htm), [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+
+- [Francis Blissett *](people.md#person-francis-blissett) -> [Frederick Francis Blissett](people.md#person-frederick-francis-blissett): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm). Carlton cemetery compilation; original English parentage record remains uninspected.
+- [Hannah Anne Tilling *](people.md#person-hannah-tilling) -> [Frederick Francis Blissett](people.md#person-frederick-francis-blissett): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+- [Frederick Francis Blissett](people.md#person-frederick-francis-blissett) -> [Sarah Collier Blissett](people.md#person-sarah-collier): spouse; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
 
 <a id="person-gary-will"></a>
 
@@ -1118,6 +1131,16 @@ Sources: [S87](https://www.mitchellfamilyfuneralhomes.com/obituaries/richard-dic
 
 - [Richard S. Miller](people.md#person-richard-miller) -> [Hannah (Richard Miller's grandchild)](people.md#person-hannah-richard-grandchild): grandparent-grandchild; documented. [S87](https://www.mitchellfamilyfuneralhomes.com/obituaries/richard-dick-miller).
 
+<a id="person-hannah-collier-mother"></a>
+
+## Hannah (Sarah Collier's mother)
+
+Identity evidence: transcription-supported. Branch: paternal-doyle.
+
+Sources: [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+
+- [Hannah (Sarah Collier's mother)](people.md#person-hannah-collier-mother) -> [Sarah Collier Blissett](people.md#person-sarah-collier): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm). Only Hannah's given name is supplied; maiden name and marriage are not established.
+
 <a id="person-hannah-tilling"></a>
 
 ## Hannah Anne Tilling *
@@ -1129,6 +1152,7 @@ Identity evidence: unresolved. Branch: paternal-doyle.
 Sources: [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT).
 
 - [Hannah Anne Tilling *](people.md#person-hannah-tilling) -> [Charles C. Blissett *](people.md#person-charles-blissett): parent-child; unresolved. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm), [S76](https://orleans.nygenweb.net/obits/obitb3.htm#BLISSETT).
+- [Hannah Anne Tilling *](people.md#person-hannah-tilling) -> [Frederick Francis Blissett](people.md#person-frederick-francis-blissett): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
 
 <a id="person-hannah-fisher"></a>
 
@@ -1705,6 +1729,16 @@ Sources: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso
 - [Emma Doyle](people.md#person-tree-proband) -> [Jillian Doyle](people.md#person-jillian-doyle): sibling; family-reported. [S86](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/current-relatives.md).
 - [Roger L. Misso](people.md#person-roger) -> [Jillian Doyle](people.md#person-jillian-doyle): grandparent-grandchild; documented. [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso).
 - [Janet Barry Doyle Wooldridge](people.md#person-janet-barry) -> [Jillian Doyle](people.md#person-jillian-doyle): grandparent-grandchild; documented. [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge).
+
+<a id="person-john-collier"></a>
+
+## John Collier (Sarah's father)
+
+Identity evidence: transcription-supported. Branch: paternal-doyle.
+
+Sources: [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+
+- [John Collier (Sarah's father)](people.md#person-john-collier) -> [Sarah Collier Blissett](people.md#person-sarah-collier): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
 
 <a id="person-john-doyle-uncle"></a>
 
@@ -2943,6 +2977,18 @@ Sources: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-pia
 - [Anna Bernice Misso Piazza](people.md#person-anna) -> [Sandra Messina](people.md#person-sandra-messina): parent-child; documented. [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419).
 - [Joseph Piazza](people.md#person-joseph-piazza-sr) -> [Sandra Messina](people.md#person-sandra-messina): parent-child; documented. [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419).
 
+<a id="person-sarah-collier"></a>
+
+## Sarah Collier Blissett
+
+Identity evidence: transcription-supported. Branch: paternal-doyle.
+
+Sources: [S117](https://www.freereg.org.uk/), [S118](https://wshc.org.uk/our-services/archives/), [S74](https://orleans.nygenweb.net/census/ca1900b.htm), [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+
+- [Frederick Francis Blissett](people.md#person-frederick-francis-blissett) -> [Sarah Collier Blissett](people.md#person-sarah-collier): spouse; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+- [John Collier (Sarah's father)](people.md#person-john-collier) -> [Sarah Collier Blissett](people.md#person-sarah-collier): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm).
+- [Hannah (Sarah Collier's mother)](people.md#person-hannah-collier-mother) -> [Sarah Collier Blissett](people.md#person-sarah-collier): parent-child; transcription-supported. [S75](https://orleans.nygenweb.net/cemeteries/cemcarl.htm). Only Hannah's given name is supplied; maiden name and marriage are not established.
+
 <a id="person-sarah-wheeler"></a>
 
 ## Sarah E. Wheeler
@@ -3301,7 +3347,7 @@ Identity evidence: transcription-supported. Branch: paternal-doyle.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/paternal-doyle/barry-aber/README.md)
 
-Sources: [S104](https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment), [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm), [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21).
+Sources: [S104](https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment), [S115](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11), [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm), [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21).
 
 - [Wesley F. Barry](people.md#person-wesley-barry) -> [James Arthur Barry](people.md#person-arthur-barry): parent-child; transcription-supported. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm).
 - [James Barry](people.md#person-james-barry-1799) -> [Wesley F. Barry](people.md#person-wesley-barry): parent-child; transcription-supported. [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm).

@@ -4,7 +4,7 @@
 
 Which recorded lives and dated observations overlap in time?
 
-All 265 independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.
+All 269 independently registered people and unresolved identities appear exactly once in one continuous plot, including those without dates. Maternal, paternal, subject and unlinked research records have separate groups. Time runs left to right on one year scale. An unlinked identity is not an additional confirmed relative.
 
 - **Filled box:** birth to death where both years are supported. Hatching flags an approximate endpoint.
 - **Hatched end cap:** the inclusive range of supported years for that endpoint. Conflicting records are not silently reconciled.
@@ -17,7 +17,7 @@ Census-derived years are estimates. No box extends to the present by default, an
 
 Regenerate from the data package: `poetry run kinship-study lifetimes`.
 
-Coverage: **74 with both endpoints**, **33 partial**, **27 undated** and **131 name-only**. Both endpoints can still be approximate, conflicting, or attached to a provisional family link.
+Coverage: **76 with both endpoints**, **33 partial**, **29 undated** and **131 name-only**. Both endpoints can still be approximate, conflicting, or attached to a provisional family link.
 
 Inspect or record reviewed dates with `poetry run kinship --root . lifetimes audit --gaps` and `lifetimes record`; see [the research workflow](../../docs/research.md#lifetime-coverage). [The coverage manifest](coverage.json) retains every person ID, source, qualification and next record.
 
@@ -110,6 +110,7 @@ Inspect or record reviewed dates with `poetry run kinship --root . lifetimes aud
 | Unnamed English-born father | Unknown | Unknown | scope-limited | Reported father; no dates or identity established |
 | Francis Blissett * | Unknown | Unknown | undated | S75, S76 |
 | Frank Panek | Unknown | Unknown | undated | S88 |
+| Frederick Francis Blissett | 1847-1848 | 1935 | both-endpoints | S74, S75. Cemetery gives September 10, 1848; 1900 census transcription gives September 1847 and age 53, an internally inconsistent combination. Death January 7, 1935 is compiled; originals uninspected |
 | Gary Will | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | George N. Aber * | 1842 | Unknown | partial | S80 |
 | Gina Yaskivich | Unknown | Unknown | scope-limited | S10. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
@@ -118,6 +119,7 @@ Inspect or record reviewed dates with `poetry run kinship --root . lifetimes aud
 | Grady Panek | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Phyllis Fackler Misso | Unknown | Unknown | scope-limited | S12, S03. Dates of public records only; no birth or death year plotted |
 | Guinevere (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Hannah (Sarah Collier's mother) | Unknown | Unknown | undated | S75 |
 | Hannah Fisher | Unknown | Unknown | undated | S33, S52 |
 | Hannah (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Elisabeth Hannah Talbot * | 1853 | 1916 | both-endpoints | S73, S74, S75, S76. Cemetery birth August 27, 1853. Obituary December 12 and cemetery December 13, 1916 disagree on the day. The ancestry link through Harriet remains provisional |
@@ -164,6 +166,7 @@ Inspect or record reviewed dates with `poetry run kinship --root . lifetimes aud
 | Jessica (Panek family) | Unknown | Unknown | scope-limited | S88. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Jillian Doyle | Unknown | Unknown | scope-limited | S86, S03, S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | John Fackler (1903 directory) | Unknown | Unknown | partial | S30. Independent directory identity; not merged with John Philip Sr |
+| John Collier (Sarah's father) | Unknown | Unknown | undated | S75 |
 | John Doyle | Unknown | Unknown | scope-limited | S38. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | John F. Doyle | Unknown | 1928 | partial | S69 |
 | John Edward Fackler | 1914 | 1977 | both-endpoints | S12, S10, S52. Reported to have died before James in 2020; death year unknown |
@@ -257,6 +260,7 @@ Inspect or record reviewed dates with `poetry run kinship --root . lifetimes aud
 | Sadie (Richard Miller's grandchild) | Unknown | Unknown | scope-limited | S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Sandra Messina | Unknown | Unknown | scope-limited | S04. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Sandra (Misso family) | Unknown | Unknown | scope-limited | S03. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
+| Sarah Collier Blissett | 1846-1847 | 1924 | both-endpoints | S74, S75. Cemetery gives April 3, 1847; 1900 census transcription gives April 1846 and age 54. Death October 11, 1924 is compiled; originals uninspected |
 | Sarah E. Wheeler | 1829-1830 | 1907 | both-endpoints | S18, S19. Cemetery gives March 20, 1829 and June 28, 1907, wife of James C.; 1875 age estimate was 1830 |
 | Scott Miller | Unknown | Unknown | scope-limited | S03, S87. Name-and-relationship scope for living or potentially living relatives; no private life details retained |
 | Scott Stremich | Unknown | Unknown | scope-limited | S09. Name-and-relationship scope for living or potentially living relatives; no private life details retained |

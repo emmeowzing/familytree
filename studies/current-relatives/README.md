@@ -4,7 +4,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 
 [Family-confirmed names and open links](../../pkg/kinship-data/src/kinship_data/research/current-relatives.md) | [All research profiles](../../pkg/kinship-data/src/kinship_data/research/README.md) | [Source register](../../pkg/kinship-data/src/kinship_data/sources/README.md)
 
-265 registered identities and 297 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
+269 registered identities and 302 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
 
 ## Complete relationship plot
 
@@ -94,8 +94,12 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Florence Rodon | listed companion | Richard (Rodon family) | documented; S88 |
 | Floyd W. Barry | No recorded relationship | No recorded relationship | unresolved |
 | Francis Blissett * | parent-child | Charles C. Blissett * | unresolved; S75, S76 |
+| Francis Blissett * | parent-child | Frederick Francis Blissett | transcription-supported; S75 |
+| Frederick Francis Blissett | spouse | Sarah Collier Blissett | transcription-supported; S75 |
 | Gordon Allis | No recorded relationship | No recorded relationship | unresolved |
+| Hannah (Sarah Collier's mother) | parent-child | Sarah Collier Blissett | transcription-supported; S75 |
 | Hannah Anne Tilling * | parent-child | Charles C. Blissett * | unresolved; S75, S76 |
+| Hannah Anne Tilling * | parent-child | Frederick Francis Blissett | transcription-supported; S75 |
 | Hannah Fisher | reported mother | Elizabeth Dayworker | transcription-supported; S33 |
 | Hannah Fisher | parent-child | Elizabeth Dayworker | transcription-supported; S33, S52 |
 | Harriet Emma Blissett | parent-child | Pauline Lillian Lewis | transcription-supported; S64, S67, S71 |
@@ -150,6 +154,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | Jennifer Ratajczak | listed companion | Raymond (Ratajczak family) | documented; S09 |
 | Jerry Vernon Doyle | No recorded relationship | No recorded relationship | unresolved |
 | Jesse Miller | parent-child | Richard S. Miller | documented; S87 |
+| John Collier (Sarah's father) | parent-child | Sarah Collier Blissett | transcription-supported; S75 |
 | John Doyle | listed companion | Stephanie (Doyle family) | documented; S38 |
 | John F. Doyle | No recorded relationship | No recorded relationship | unresolved |
 | John Fackler (1903 directory) | shared address 1903 | John P. Fackler (1903 directory) | documented; S30 |
@@ -400,6 +405,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `frances-e-doyle` | Frances Ellen Pratt |
 | `francis-blissett` | Francis Blissett * |
 | `frank-panek` | Frank Panek |
+| `frederick-francis-blissett` | Frederick Francis Blissett |
 | `gary-will` | Gary Will |
 | `george-n-aber` | George N. Aber * |
 | `gina-yaskivich` | Gina Yaskivich |
@@ -408,6 +414,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `grady-panek` | Grady Panek |
 | `guinevere-panek` | Guinevere (Panek family) |
 | `hannah-richard-grandchild` | Hannah (Richard Miller's grandchild) |
+| `hannah-collier-mother` | Hannah (Sarah Collier's mother) |
 | `hannah-tilling` | Hannah Anne Tilling * |
 | `hannah-fisher` | Hannah Fisher |
 | `harriet-blissett` | Harriet Emma Blissett |
@@ -453,6 +460,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `jesse-miller` | Jesse Miller |
 | `jessica-panek` | Jessica (Panek family) |
 | `jillian-doyle` | Jillian Doyle |
+| `john-collier` | John Collier (Sarah's father) |
 | `john-doyle-uncle` | John Doyle |
 | `john-fackler` | John Edward Fackler |
 | `john-f-doyle` | John F. Doyle |
@@ -548,6 +556,7 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 | `sadie-richard-grandchild` | Sadie (Richard Miller's grandchild) |
 | `sandra-misso` | Sandra (Misso family) |
 | `sandra-messina` | Sandra Messina |
+| `sarah-collier` | Sarah Collier Blissett |
 | `sarah-wheeler` | Sarah E. Wheeler |
 | `scott-miller` | Scott Miller |
 | `scott-stremich` | Scott Stremich |

@@ -189,6 +189,20 @@
     "note": "VA-derived burial listing; unit and service dates not supplied."
   },
   {
+    "id": "frederick-francis-blissett-civilian-agriculture",
+    "person_id": "frederick-francis-blissett",
+    "kind": "civilian",
+    "category": "Agriculture",
+    "role": "Farmer",
+    "date": "1900",
+    "organization": "",
+    "sources": [
+      "S74"
+    ],
+    "status": "supported",
+    "note": "Carlton census transcription, household 111-D2; occupation does not establish land or business ownership. Original census remains uninspected."
+  },
+  {
     "id": "george-n-aber-civilian-agriculture",
     "person_id": "george-n-aber",
     "kind": "civilian",
@@ -750,9 +764,10 @@
     "organization": "8th New York Artillery; 10th New York Infantry",
     "sources": [
       "S89",
-      "S91"
+      "S91",
+      "S115"
     ],
     "status": "supported",
-    "note": "Official publications disagree on transfer date and include printed age/muster anomalies."
+    "note": "Official publications disagree on transfer and discharge dates. S115 gives June 30, 1865 muster-out at Munson's Hill; S89 separately gives July 3. No unsupported explanation is selected."
   }
 ]

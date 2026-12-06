@@ -1,5 +1,5 @@
 {
-  "statement_sha256": "d122bdbe4a9c6e36b2fc82ac6ecd30cb57571777c88fb2c320541520a2aee73d",
+  "statement_sha256": "4bffae56a09eb2698d592b856bc5f283db55653f32201f06bb9df5865ae4117a",
   "selected_people": [
     "abijah-lewis",
     "alan-miller",
@@ -86,6 +86,7 @@
     "frances-father",
     "francis-blissett",
     "frank-panek",
+    "frederick-francis-blissett",
     "gary-will",
     "george-n-aber",
     "gina-yaskivich",
@@ -94,6 +95,7 @@
     "grady-panek",
     "grandmother-link",
     "guinevere-panek",
+    "hannah-collier-mother",
     "hannah-fisher",
     "hannah-richard-grandchild",
     "hannah-talbot",
@@ -140,6 +142,7 @@
     "jessica-panek",
     "jillian-doyle",
     "john-1903",
+    "john-collier",
     "john-doyle-uncle",
     "john-f-doyle",
     "john-fackler",
@@ -233,6 +236,7 @@
     "sadie-richard-grandchild",
     "sandra-messina",
     "sandra-misso",
+    "sarah-collier",
     "sarah-wheeler",
     "scott-miller",
     "scott-stremich",
@@ -1453,10 +1457,61 @@
       "person_id": ""
     },
     {
+      "relation": {
+        "a": "francis-blissett",
+        "b": "frederick-francis-blissett",
+        "kind": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S75"
+        ],
+        "label": "",
+        "basis": "Carlton cemetery compilation; original English parentage record remains uninspected.",
+        "date": ""
+      },
+      "left": "Francis Blissett *",
+      "right": "Frederick Francis Blissett",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "frederick-francis-blissett",
+        "b": "sarah-collier",
+        "kind": "spouse",
+        "status": "transcription-supported",
+        "sources": [
+          "S75"
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Frederick Francis Blissett",
+      "right": "Sarah Collier Blissett",
+      "person_id": ""
+    },
+    {
       "relation": null,
       "left": "Gordon Allis",
       "right": "No recorded relationship",
       "person_id": "gordon-allis"
+    },
+    {
+      "relation": {
+        "a": "hannah-collier-mother",
+        "b": "sarah-collier",
+        "kind": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S75"
+        ],
+        "label": "",
+        "basis": "Only Hannah's given name is supplied; maiden name and marriage are not established.",
+        "date": ""
+      },
+      "left": "Hannah (Sarah Collier's mother)",
+      "right": "Sarah Collier Blissett",
+      "person_id": ""
     },
     {
       "relation": {
@@ -1474,6 +1529,23 @@
       },
       "left": "Hannah Anne Tilling *",
       "right": "Charles C. Blissett *",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "hannah-tilling",
+        "b": "frederick-francis-blissett",
+        "kind": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S75"
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
+      },
+      "left": "Hannah Anne Tilling *",
+      "right": "Frederick Francis Blissett",
       "person_id": ""
     },
     {
@@ -2247,6 +2319,23 @@
       },
       "left": "Jesse Miller",
       "right": "Richard S. Miller",
+      "person_id": ""
+    },
+    {
+      "relation": {
+        "a": "john-collier",
+        "b": "sarah-collier",
+        "kind": "parent-child",
+        "status": "transcription-supported",
+        "sources": [
+          "S75"
+        ],
+        "label": "",
+        "basis": "",
+        "date": ""
+      },
+      "left": "John Collier (Sarah's father)",
+      "right": "Sarah Collier Blissett",
       "person_id": ""
     },
     {
@@ -4678,6 +4767,6 @@
   ],
   "plot": {
     "stem": "relationships",
-    "count": 297
+    "count": 302
   }
 }

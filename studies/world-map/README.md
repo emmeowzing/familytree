@@ -4,7 +4,7 @@ Where do the retained records place historical relatives, and which movements ar
 
 [![World map](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](world-map.svg)
 
-38 places and 243 observations cover 93 historical identities. 13 explicit movement statements are drawn. The [coverage receipt](coverage.json) classifies every one of the 265 active identities, including unknown and restricted records.
+40 places and 247 observations cover 95 historical identities. 15 explicit movement statements are drawn. The [coverage receipt](coverage.json) classifies every one of the 269 active identities, including unknown and restricted records.
 
 Markers distinguish physical presence, property associations and document origins. A book publication office, a filing office or an employer headquarters never establishes that a person visited that place. Journeys use source-supported endpoints; connecting arcs are schematic, not reconstructed itineraries. Candidate passengers remain dashed and cannot establish family origins.
 
@@ -14,49 +14,53 @@ Coordinates represent the named locality, county, region or country. [Coordinate
 
 | Number | Place | Precision | Coordinate source |
 | --- | --- | --- | --- |
-| 1 | Albion, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 2 | Barre, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 3 | Bavaria, Germany | region | [Source](https://www.geonames.org/2951839/bavaria.html) |
-| 4 | Brockport, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 5 | Canada | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
-| 6 | Carlton, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 7 | Centola, Salerno, Italy | locality | [Source](https://www.comune.centola.sa.it/it-it/vivere-il-comune/scheda) |
-| 8 | Clarence, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 9 | Clarendon, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 10 | Cold Harbor battlefield, Virginia | locality | [Source](https://www.nps.gov/planyourvisit/event-details.htm?id=B61FD525-CD4B-9008-F00FD0156E2ABD50) |
-| 11 | Conway, Massachusetts | locality | [Source](https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_cousub_ma.html) |
-| 12 | Elmira, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 13 | England | region | [Source](https://www.geonames.org/6269131) |
-| 14 | Gaines, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 15 | Genoa, Italy | locality | [Source](https://www.geonames.org/3176219/genoa.html) |
-| 16 | Germany | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
-| 17 | Gorham, Ontario County, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 18 | Hampshire County, Massachusetts | county | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_counties_25.txt) |
-| 19 | Holley, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 20 | Indiana | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
-| 21 | Italy | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
-| 22 | Kendall, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 23 | Le Havre, France | locality | [Source](https://ungegn.un.org/dashboard/cities/details?id=1122) |
-| 24 | Lockport, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 25 | Medina, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 26 | Michigan | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
-| 27 | Naples, Italy | locality | [Source](https://www.geonames.org/3172394/naples.html) |
-| 28 | New York City, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 29 | New York State | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
-| 30 | Ohio | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
-| 31 | Palmyra, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 32 | Phoenix, Arizona | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 33 | Queensbury, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 34 | Rochester, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 35 | Shelby, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
-| 36 | Spencerport, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
-| 37 | United States | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
-| 38 | Yates, Orleans County, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 1 | Wroughton, Wiltshire, England | locality | [Source](https://mapcarta.com/Wroughton) |
+| 2 | Munson's Hill, Virginia | locality | [Source](https://www.hmdb.org/m.asp?m=1778) |
+| 3 | Albion, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 4 | Barre, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 5 | Bavaria, Germany | region | [Source](https://www.geonames.org/2951839/bavaria.html) |
+| 6 | Brockport, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 7 | Canada | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
+| 8 | Carlton, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 9 | Centola, Salerno, Italy | locality | [Source](https://www.comune.centola.sa.it/it-it/vivere-il-comune/scheda) |
+| 10 | Clarence, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 11 | Clarendon, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 12 | Cold Harbor battlefield, Virginia | locality | [Source](https://www.nps.gov/planyourvisit/event-details.htm?id=B61FD525-CD4B-9008-F00FD0156E2ABD50) |
+| 13 | Conway, Massachusetts | locality | [Source](https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_cousub_ma.html) |
+| 14 | Elmira, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 15 | England | region | [Source](https://www.geonames.org/6269131) |
+| 16 | Gaines, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 17 | Genoa, Italy | locality | [Source](https://www.geonames.org/3176219/genoa.html) |
+| 18 | Germany | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
+| 19 | Gorham, Ontario County, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 20 | Hampshire County, Massachusetts | county | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_counties_25.txt) |
+| 21 | Holley, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 22 | Indiana | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
+| 23 | Italy | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
+| 24 | Kendall, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 25 | Le Havre, France | locality | [Source](https://ungegn.un.org/dashboard/cities/details?id=1122) |
+| 26 | Lockport, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 27 | Medina, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 28 | Michigan | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
+| 29 | Naples, Italy | locality | [Source](https://www.geonames.org/3172394/naples.html) |
+| 30 | New York City, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 31 | New York State | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
+| 32 | Ohio | region | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_state_national.zip) |
+| 33 | Palmyra, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 34 | Phoenix, Arizona | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 35 | Queensbury, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 36 | Rochester, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 37 | Shelby, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
+| 38 | Spencerport, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip) |
+| 39 | United States | country | [Source](https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip) |
+| 40 | Yates, Orleans County, New York | locality | [Source](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_gaz_cousubs_36.txt) |
 
 ## Explicit movements
 
 | Person | Date | From | To | Kind / match | Evidence |
 | --- | --- | --- | --- | --- | --- |
+| Frederick Francis Blissett | 1873 (reported in 1900) | England | United States | reported-immigration; matched | S74: Endpoints show birthplace and destination-country context; exact route, intermediate countries, port and ship remain unknown. |
+| Sarah Collier Blissett | 1873 (reported in 1900) | England | United States | reported-immigration; matched | S74: Reported immigration year; no shared sailing with Frederick or direct physical route is inferred. |
 | Elijah Allis | By 1805 | Conway, Massachusetts | Gorham, Ontario County, New York | move; matched | S22: Compiled relocation; relationship to Thomas remains provisional, no itinerary supplied. |
 | Thomas W. Allis | After 1805 | Gorham, Ontario County, New York | Hampshire County, Massachusetts | move; matched | S27: He describes being raised in his uncle's Hampshire family after his father died; route and town unknown. |
 | Thomas W. Allis | 1820-03 | Hampshire County, Massachusetts | Kendall, New York | move; matched | S27: First-person move with his younger brother to the part of Murray that became Kendall; no intermediate stops invented. |
@@ -75,6 +79,10 @@ Coordinates represent the named locality, county, region or country. [Coordinate
 
 | Person | Date | Place | Role / event | Evidence |
 | --- | --- | --- | --- | --- |
+| Wesley F. Barry | 1865-06-30 | Munson's Hill, Virginia | presence; muster-out | matched; original; S115: Official published individual roster. June 30 muster-out differs from S89's July 3 discharge; no prior duty station inferred. |
+| Sarah Collier Blissett | 1847-04-03 | Wroughton, Wiltshire, England | presence; birth | matched; compiled; S75: Compiled cemetery birthplace; original English record uninspected. S74 gives an earlier birth year. |
+| Frederick Francis Blissett | 1900 | Carlton, New York | presence; work | matched; transcription; S74: Carlton census household 111-D2 lists a farmer; original uninspected and no ownership implied. |
+| Sarah Collier Blissett | 1900 | Carlton, New York | presence; residence | matched; transcription; S74: Carlton census household 111-D2; original uninspected. |
 | John Misso | Date in cited birth/census record | Italy | presence; birth | matched; transcription; S01, S13: Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred. |
 | Antina Paolini | Date in cited birth/census record | Italy | presence; birth | matched; transcription; S01, S13: Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred. |
 | Celeste M. Misso Rossi | Date in cited birth/census record | United States | presence; birth | matched; transcription; S01, S13: Country-level birthplace already retained in the sourced birthplace register; no local birthplace inferred. |

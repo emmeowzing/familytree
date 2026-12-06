@@ -19,10 +19,10 @@
       "authority_url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history.html",
       "language": "English",
       "coverage": "National census, immigration, naturalization and military discovery; provincial vital and local institutional custody varies.",
-      "access": "Native census browser reviewed: Dayw* all years/provinces returned 64, first 25 screened; two 1881 Ontario originals inspected as unlinked candidates. Other series unsearched.",
-      "observed_on": "2026-12-05",
+      "access": "Native census review: Dayw* all years/provinces returned 64, first 25 screened previously; two 1881 originals and the 1901 Grantham Hannah Dayworker original inspected as unlinked candidates. S116 download returned 403 on the attempted HTTP surface.",
+      "observed_on": "2026-12-06",
       "review": "record-reviewed",
-      "next_step": "Compare Louth and Pelham candidates with U.S. marriage and Canadian census/church originals before assigning a province to the family."
+      "next_step": "Test Louth, Pelham and Grantham candidates with marriage/church originals before assigning a province or birth date to the family."
     },
     {
       "id": "archives-ca-vital",
@@ -122,6 +122,28 @@
       "observed_on": "2026-12-05",
       "review": "guide-reviewed",
       "next_step": "Anchor the Blissett/Talbot/Tilling and Pratt identities in originals before selecting same-name English parents."
+    },
+    {
+      "id": "archives-gb-wiltshire",
+      "title": "Wiltshire and Swindon History Centre",
+      "country": "United Kingdom",
+      "jurisdiction": "GB-WIL",
+      "kinds": [
+        "church",
+        "civil",
+        "census",
+        "probate",
+        "land",
+        "institutional"
+      ],
+      "url": "https://wshc.org.uk/our-services/archives/",
+      "authority_url": "https://wshc.org.uk/our-services/archives/researching-family-history/",
+      "language": "English",
+      "coverage": "Wiltshire parish, probate and local records; the linked collection includes 1813-1924 births and baptisms. Exact Wroughton series remains to identify.",
+      "access": "Official page reviewed. Free designated Ancestry collection requires a guest account for full results; no account created. CalmView and legacy parish list could not be read by the attempted web-reader surface.",
+      "observed_on": "2026-12-06",
+      "review": "guide-reviewed",
+      "next_step": "Inspect Wroughton 1846-1847 baptisms for Sarah Collier and compare John/Hannah before identifying parents in other records."
     },
     {
       "id": "archives-it-antenati",
@@ -1568,6 +1590,23 @@
       "next_step": "Open the agency search instructions, check inactive and historical holdings, then search the identified business and variants. Identify county partnership or assumed-name custody separately."
     },
     {
+      "id": "church-gb-freereg",
+      "title": "FreeREG parish-register transcription search",
+      "country": "United Kingdom",
+      "jurisdiction": "GB",
+      "kinds": [
+        "church"
+      ],
+      "url": "https://www.freereg.org.uk/",
+      "authority_url": "https://www.freereg.org.uk/",
+      "language": "English",
+      "coverage": "Volunteer parish transcriptions with explicit place coverage; incomplete index and not the official register custodian.",
+      "access": "Native searches reviewed for Charles/Francis Blissett and Sarah Collier. Wroughton absent from Wiltshire covered places; no secure match. Search receipts S117 retain exact bounds.",
+      "observed_on": "2026-12-06",
+      "review": "record-reviewed",
+      "next_step": "Use custodian originals for Wroughton; widen Blissett variants only with a source-supported parish or household anchor."
+    },
+    {
       "id": "medical-ca-ontario",
       "title": "Archives of Ontario patient and practitioner records guide",
       "country": "Canada",
@@ -1724,6 +1763,23 @@
       "observed_on": "2026-12-05",
       "review": "guide-reviewed",
       "next_step": "Obtain individual muster rolls and Walter's transfer date to Battery H."
+    },
+    {
+      "id": "military-us-ny10",
+      "title": "New York Military Museum 10th Infantry roster",
+      "country": "United States",
+      "jurisdiction": "US-NY",
+      "kinds": [
+        "military"
+      ],
+      "url": "https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11",
+      "authority_url": "https://museum.dmna.ny.gov/unit-history/infantry/10th-infantry-regiment",
+      "language": "English",
+      "coverage": "Published official individual roster; PDF page 11, printed 791, Wesley F. Barry entry.",
+      "access": "Original published page inspected and retained as S115 image. Individual entry gives June 30, 1865 muster-out at Munson's Hill; handwritten muster-out roll not obtained.",
+      "observed_on": "2026-12-06",
+      "review": "record-reviewed",
+      "next_step": "Compare June 30 with S89's July 3 discharge and June 5/7 transfer dates using original rolls or discharge paper."
     },
     {
       "id": "military-us-ny8",
@@ -1978,6 +2034,15 @@
       "note": "Use the historical town and county, not merely the modern map point. Source discovery route only; no completed locality or person search is implied."
     },
     {
+      "place_id": "grantham-candidate",
+      "country": "Canada",
+      "sources": [
+        "archives-ca-lac",
+        "business-ca-on"
+      ],
+      "note": "Ontario 1901 Hannah Dayworker candidate; no accepted identity match to Hannah Fisher or the Dayworker family."
+    },
+    {
       "place_id": "hampshire",
       "country": "United States",
       "sources": [
@@ -2098,6 +2163,16 @@
         "archives-us-states"
       ],
       "note": "State business route is cataloged; specific county/town civil and archival custody still needs identification. No local archive search is claimed."
+    },
+    {
+      "place_id": "munsons-hill",
+      "country": "United States",
+      "sources": [
+        "military-us-ny10",
+        "military-us-ompf",
+        "business-us-va"
+      ],
+      "note": "S115 explicitly names Wesley Barry's muster-out site. It does not establish prior duty postings or a private reason for assignment."
     },
     {
       "place_id": "naples",
@@ -2264,6 +2339,16 @@
         "archives-us-states"
       ],
       "note": "S25 reports Ida Mead's unnamed father born in Vermont. Identify the parent and town before person-specific research."
+    },
+    {
+      "place_id": "wroughton",
+      "country": "United Kingdom",
+      "sources": [
+        "archives-gb-wiltshire",
+        "archives-gb-civil",
+        "church-gb-freereg"
+      ],
+      "note": "Sarah Collier's compiled birthplace, not yet confirmed by an original. FreeREG does not cover this parish in the inspected selector."
     },
     {
       "place_id": "yates",

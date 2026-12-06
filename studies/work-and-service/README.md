@@ -4,9 +4,9 @@ Which kinds of work and service are supported by the retained evidence?
 
 [![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](occupations.svg)
 
-The pie counts **35 unique person-category pairs across 28 people**, not all people or a single occupation per life. Repeated census observations do not add slices. A person with several careers contributes once to each supported category. Household work does not imply paid employment; a named employer without a job title remains in the unknown-role category.
+The pie counts **36 unique person-category pairs across 29 people**, not all people or a single occupation per life. Repeated census observations do not add slices. A person with several careers contributes once to each supported category. Household work does not imply paid employment; a named employer without a job title remains in the unknown-role category.
 
-The full inventory contains 265 people: 106 historical identities have no supported civilian-work entry and 131 have restricted research scope. Source-supported service here includes obituaries and official publications; it does not imply a complete personnel file.
+The full inventory contains 269 people: 109 historical identities have no supported civilian-work entry and 131 have restricted research scope. Source-supported service here includes obituaries and official publications; it does not imply a complete personnel file.
 
 The [register](../../pkg/kinship-data/src/kinship_data/research/work.json) owns these observations. [Assignment research](../../pkg/kinship-data/src/kinship_data/research/service-assignments.md) distinguishes unit history from individual presence. [The research review](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md) retains business and employment questions.
 
@@ -26,7 +26,7 @@ The [register](../../pkg/kinship-data/src/kinship_data/research/work.json) owns 
 | Roger L. Misso | 1959-1963 | Marine; U.S. Marine Corps | supported: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso) | Obituary supports service; rank, unit and individual postings unknown. |
 | Walter M. Lewis | 1864-1865 | Private, Battery K then H; 1st New York Artillery | supported: [S90](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=137), [S92](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=249) | Transfer date unknown; individual discharge May 30, 1865 differs from later unit muster-out dates. |
 | Wesley Alpheus Aber * | 1864-1865 | Battery E soldier; 1st New York Artillery | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127), [S81](https://museum.dmna.ny.gov/application/files/1916/1711/4346/1stArtCW_Roster.pdf#page=3) | Official individual records; ancestry link to Jeanette remains unproved. |
-| Wesley F. Barry | 1863-1865 | Private, Company A then Company K; 8th New York Artillery; 10th New York Infantry | supported: [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21) | Official publications disagree on transfer date and include printed age/muster anomalies. |
+| Wesley F. Barry | 1863-1865 | Private, Company A then Company K; 8th New York Artillery; 10th New York Infantry | supported: [S89](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=128), [S91](https://dmna.ny.gov/historic/reghist/civil/rosters/Artillery/8thArtCW_Roster.pdf#page=21), [S115](https://museum.dmna.ny.gov/application/files/5515/5059/0950/10th_Infantry_CW_Roster.pdf#page=11) | Official publications disagree on transfer and discharge dates. S115 gives June 30, 1865 muster-out at Munson's Hill; S89 separately gives July 3. No unsupported explanation is selected. |
 
 ## Civilian occupations
 
@@ -40,6 +40,7 @@ The [register](../../pkg/kinship-data/src/kinship_data/research/work.json) owns 
 | Clement Coy Allis | 1915; 1930 | Farm laborer | supported: [S16](https://orleans.nygenweb.net/census/ba1930a.htm), [S21](https://orleans.nygenweb.net/census/cl1915a.htm), [S25](https://archive.org/details/newyorkcensus00reel1634/page/n702/mode/1up) | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | David G. Pratt | 1930 | Carpenter | supported: [S68](https://orleans.nygenweb.net/census/al1930d.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Earl James Doyle | 1950 | Probable farm helper | candidate: [S05](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156621%2F43290879-New_York-156621-0007.jpg/full/2500,/0/default.jpg) | Probable census entry; excluded from supported occupation counts. |
+| Frederick Francis Blissett | 1900 | Farmer | supported: [S74](https://orleans.nygenweb.net/census/ca1900b.htm) | Carlton census transcription, household 111-D2; occupation does not establish land or business ownership. Original census remains uninspected. |
 | George N. Aber * | 1862 | Farmer | supported: [S80](https://museum.dmna.ny.gov/application/files/1815/5492/2674/4th_Annual_Report_BMS_1867_p360_684.pdf#page=127) | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Ivan Hugh Barry | 1915 | Farm laborer | supported: [S79](https://orleans.nygenweb.net/census/ya1915m.htm) | Retained source observation; fuller employment dates and personnel records remain unverified. |
 | Ivan Hugh Barry | Personal obituary | Carpenter | supported: [S63](https://orleans.nygenweb.net/obits/obitb.htm#BARRY) | Retained source observation; fuller employment dates and personnel records remain unverified. |
@@ -116,6 +117,7 @@ Historical identities without supported civilian work:
 - [Francis Blissett *](../family-tree/people.md#francis-blissett)
 - [Frank Panek](../family-tree/people.md#frank-panek)
 - [Gordon Allis](../family-tree/people.md#gordon-allis)
+- [Hannah (Sarah Collier's mother)](../family-tree/people.md#hannah-collier-mother)
 - [Hannah Fisher](../family-tree/people.md#hannah-fisher)
 - [Elisabeth Hannah Talbot *](../family-tree/people.md#hannah-talbot)
 - [Hannah Anne Tilling *](../family-tree/people.md#hannah-tilling)
@@ -142,6 +144,7 @@ Historical identities without supported civilian work:
 - [Jerry Vernon Doyle](../family-tree/people.md#jerry-vernon-doyle)
 - [Jesse Miller](../family-tree/people.md#jesse-miller)
 - [John Fackler (1903 directory)](../family-tree/people.md#john-1903)
+- [John Collier (Sarah's father)](../family-tree/people.md#john-collier)
 - [John F. Doyle](../family-tree/people.md#john-f-doyle)
 - [John Misso Jr.](../family-tree/people.md#john-jr)
 - [John Misso](../family-tree/people.md#john-misso)
@@ -179,6 +182,7 @@ Historical identities without supported civilian work:
 - [Pearl Allis](../family-tree/people.md#pearl-allis)
 - [Ruth Allis](../family-tree/people.md#ruth-allis)
 - [Ruth W. Fackler](../family-tree/people.md#ruth-fackler)
+- [Sarah Collier Blissett](../family-tree/people.md#sarah-collier)
 - [Sarah E. Wheeler](../family-tree/people.md#sarah-wheeler)
 - [Seth A. Allis](../family-tree/people.md#seth-allis)
 - [Stanley H. Doyle](../family-tree/people.md#stanley-doyle)

@@ -14,7 +14,7 @@ Both plots run top-down, from current family toward earlier generations, using t
 
 [![Complete family network](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-network.png)](kinship-network.svg)
 
-The GraphML contains 265 individual people, 23 household connectors and 349 source-bound edges. Every active identity appears in this plot, including unlinked research identities. A household connector is not a person or a separate parent assertion.
+The GraphML contains 269 individual people, 23 household connectors and 354 source-bound edges. Every active identity appears in this plot, including unlinked research identities. A household connector is not a person or a separate parent assertion.
 
 [SVG](kinship-network.svg) | [PNG](kinship-network.png) | [Complete GraphML](kinship-network.graphml) | [DOT](kinship-network.dot) | [Coverage and line accounting](coverage.json)
 

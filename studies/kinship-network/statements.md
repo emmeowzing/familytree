@@ -78,10 +78,13 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Unnamed English-born father | Frances Ellen Pratt | reported father | unresolved |  | studies/network-overrides.json#extra_edges/10 |
 | Francis Blissett * | Household | Membership only | documented |  | studies/network-overrides.json#couples/blissett-tilling/francis-blissett |
 | Francis Blissett * | Charles C. Blissett * | parent-child | unresolved | S75,S76 | studies/network-overrides.json#extra_edges/41 |
+| Francis Blissett * | Frederick Francis Blissett | parent-child | transcription-supported | S75 | studies/network-overrides.json#extra_edges/219 |
+| Frederick Francis Blissett | Sarah Collier Blissett | spouse | transcription-supported | S75 | studies/network-overrides.json#extra_edges/221 |
 | Phyllis Fackler Misso | Patricia Ann Doyle | parent-child | family-reported |  | studies/network-overrides.json#extra_edges/9 |
 | Phyllis Fackler Misso | Judy Maines | sibling | documented | S09,S10 | studies/network-overrides.json#extra_edges/102 |
 | Phyllis Fackler Misso | Edward Fackler | sibling | documented | S09,S10 | studies/network-overrides.json#extra_edges/105 |
 | Phyllis Fackler Misso | Roger Fackler | sibling | documented | S09,S10 | studies/network-overrides.json#extra_edges/108 |
+| Hannah (Sarah Collier's mother) | Sarah Collier Blissett | parent-child | transcription-supported | S75 | studies/network-overrides.json#extra_edges/223 |
 | Hannah Fisher | Household | Membership only | documented |  | studies/network-overrides.json#couples/dayworker-household/hannah-fisher |
 | Hannah Fisher | Elizabeth Dayworker | parent-child | transcription-supported | S33,S52 | studies/network-overrides.json#extra_edges/22 |
 | Hannah Fisher | Elizabeth Dayworker | reported mother | transcription-supported | S33 | studies/fackler-leads/relationships.json#edges/7 |
@@ -89,6 +92,7 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Elisabeth Hannah Talbot * | Harriet Emma Blissett | parent-child | unresolved | S67,S73,S74 | studies/network-overrides.json#extra_edges/40 |
 | Hannah Anne Tilling * | Household | Membership only | documented |  | studies/network-overrides.json#couples/blissett-tilling/hannah-tilling |
 | Hannah Anne Tilling * | Charles C. Blissett * | parent-child | unresolved | S75,S76 | studies/network-overrides.json#extra_edges/42 |
+| Hannah Anne Tilling * | Frederick Francis Blissett | parent-child | transcription-supported | S75 | studies/network-overrides.json#extra_edges/220 |
 | Harriet Emma Blissett | Household | Membership only | documented |  | studies/network-overrides.json#couples/lewis-blissett/harriet-blissett |
 | Harriet Emma Blissett | Pauline Lillian Lewis | parent-child | transcription-supported | S64,S67,S71 | studies/network-overrides.json#extra_edges/32 |
 | Hettie E. Coy | Household | Membership only | documented |  | studies/network-overrides.json#couples/oliver-allis-household/hettie-coy |
@@ -133,6 +137,7 @@ Every source edge remains in the complete GraphML. Coverage receipts map each st
 | Jennifer Ratajczak | Raymond (Ratajczak family) | listed companion | documented | S09 | studies/network-overrides.json#extra_edges/118 |
 | Jesse Miller | Richard S. Miller | parent-child | documented | S87 | studies/network-overrides.json#extra_edges/214 |
 | John Fackler (1903 directory) | John P. Fackler (1903 directory) | shared address 1903 | documented | S30 | studies/fackler-leads/relationships.json#edges/8 |
+| John Collier (Sarah's father) | Sarah Collier Blissett | parent-child | transcription-supported | S75 | studies/network-overrides.json#extra_edges/222 |
 | John Doyle | Stephanie (Doyle family) | listed companion | documented | S38 | studies/network-overrides.json#extra_edges/85 |
 | John Edward Fackler | Household | Membership only | documented |  | studies/network-overrides.json#couples/fackler-allis/john-fackler |
 | John Francis Panek | Barbara Ann Shuler | spouse | documented | S88 | studies/network-overrides.json#extra_edges/166 |

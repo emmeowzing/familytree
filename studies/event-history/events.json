@@ -5323,6 +5323,33 @@
     "input": "studies/lifetimes/lifespans.json#clark-allis/death_year"
   },
   {
+    "id": "lifespan:frederick-francis-blissett:death_year",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1935",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "basis": "Cemetery gives September 10, 1848; 1900 census transcription gives September 1847 and age 53, an internally inconsistent combination. Death January 7, 1935 is compiled; originals uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1935.0,
+      "end": 1936.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#frederick-francis-blissett/death_year"
+  },
+  {
     "id": "timeline:ivan-barry:0",
     "person": {
       "id": "ivan-barry",
@@ -5480,6 +5507,32 @@
       "kind": "exact"
     },
     "input": "timelines.json#janet-barry/0"
+  },
+  {
+    "id": "timeline:frederick-francis-blissett:3",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1935-01-07",
+      "event": "Death at Carlton, New York, recorded in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Original death certificate and obituary uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1935.0164383561644,
+      "end": 1935.0164383561644,
+      "kind": "exact"
+    },
+    "input": "timelines.json#frederick-francis-blissett/3"
   },
   {
     "id": "lifespan:helen-m-fackler:death_year",
@@ -6736,6 +6789,32 @@
     "input": "studies/lifetimes/lifespans.json#irene/birth_year"
   },
   {
+    "id": "timeline:sarah-collier:3",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1924-10-11",
+      "event": "Death at Carlton, New York, recorded in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Original death certificate and obituary uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1924.775956284153,
+      "end": 1924.775956284153,
+      "kind": "exact"
+    },
+    "input": "timelines.json#sarah-collier/3"
+  },
+  {
     "id": "lifespan:hettie-coy:death_year",
     "person": {
       "id": "hettie-coy",
@@ -6761,6 +6840,33 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#hettie-coy/death_year"
+  },
+  {
+    "id": "lifespan:sarah-collier:death_year",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1924",
+      "event": "Death year in the lifespan register.",
+      "status": "register",
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "basis": "Cemetery gives April 3, 1847; 1900 census transcription gives April 1846 and age 54. Death October 11, 1924 is compiled; originals uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1924.0,
+      "end": 1925.0,
+      "kind": "year"
+    },
+    "input": "studies/lifetimes/lifespans.json#sarah-collier/death_year"
   },
   {
     "id": "timeline:hettie-coy:1",
@@ -9143,6 +9249,34 @@
     "input": "studies/lifetimes/lifespans.json#elizabeth-older/observed_years"
   },
   {
+    "id": "timeline:frederick-francis-blissett:0",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Carlton census transcription lists an England-born farmer with wife Sarah, immigration in 1873 and birth September 1847; printed age 53 does not agree with that month/year.",
+      "status": "inferred",
+      "sources": [
+        "S74"
+      ],
+      "basis": "Transcription, not the original census; conflicts with S75 birth in 1848. Immigration year does not identify a port or vessel.",
+      "related": [
+        "sarah-collier"
+      ]
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#frederick-francis-blissett/0"
+  },
+  {
     "id": "lifespan:herbert-allis:observed:1900",
     "person": {
       "id": "herbert-allis",
@@ -9501,6 +9635,34 @@
       "kind": "year"
     },
     "input": "timelines.json#oliver-allis/1"
+  },
+  {
+    "id": "timeline:sarah-collier:0",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1900",
+      "event": "Carlton census transcription lists England-born wife of Frederick, age 54, birth April 1846, married 27 years, two children born and living, and immigration in 1873.",
+      "status": "inferred",
+      "sources": [
+        "S74"
+      ],
+      "basis": "Transcription, not the original census; birth differs from S75's April 3, 1847. The children are not named in this household.",
+      "related": [
+        "frederick-francis-blissett"
+      ]
+    },
+    "window": {
+      "start": 1900.0,
+      "end": 1901.0,
+      "kind": "year"
+    },
+    "input": "timelines.json#sarah-collier/0"
   },
   {
     "id": "lifespan:david-g-pratt:birth_year_range",
@@ -11308,6 +11470,58 @@
     "input": "studies/lifetimes/lifespans.json#louis-lorenzo-barry/birth_year_range"
   },
   {
+    "id": "travel:frederick-blissett-1900-reported-1873",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1873 (reported in 1900)",
+      "event": "Reported immigration to United States; recorded birthplace: England.",
+      "status": "matched",
+      "sources": [
+        "S74"
+      ],
+      "basis": "Carlton household 111-D2 census transcription; reported immigration year only. No port, vessel, ticket or travelling companion verified. Birthplace does not identify an embarkation port.",
+      "related": []
+    },
+    "window": {
+      "start": 1873.0,
+      "end": 1874.0,
+      "kind": "year"
+    },
+    "input": "research/travel.json#frederick-blissett-1900-reported-1873"
+  },
+  {
+    "id": "travel:sarah-collier-1900-reported-1873",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1873 (reported in 1900)",
+      "event": "Reported immigration to United States; recorded birthplace: England.",
+      "status": "matched",
+      "sources": [
+        "S74"
+      ],
+      "basis": "Carlton household 111-D2 census transcription; reported immigration year only. Matching spouse years do not prove a shared sailing or direct England-to-U.S. route.",
+      "related": []
+    },
+    "window": {
+      "start": 1873.0,
+      "end": 1874.0,
+      "kind": "year"
+    },
+    "input": "research/travel.json#sarah-collier-1900-reported-1873"
+  },
+  {
     "id": "lifespan:arthur-barry:birth_year_range",
     "person": {
       "id": "arthur-barry",
@@ -11655,6 +11869,32 @@
       "kind": "year"
     },
     "input": "studies/lifetimes/lifespans.json#wesley-alpheus-aber/observed_years"
+  },
+  {
+    "id": "timeline:wesley-barry:5",
+    "person": {
+      "id": "wesley-barry",
+      "name": "Wesley F. Barry",
+      "branch": "paternal-doyle",
+      "folder": "trees/paternal-doyle/barry-aber",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1865-06-30",
+      "event": "The 10th New York Infantry register reports Wesley F. Barry mustered out with Company K at Munson's Hill, Virginia.",
+      "status": "recorded",
+      "sources": [
+        "S115"
+      ],
+      "basis": "Original published register, printed p. 791, visually inspected. Its June 5 transfer from Company A, 8th Artillery matches S91. S89 separately gives July 3 discharge; the administrative distinction or error remains unresolved.",
+      "related": []
+    },
+    "window": {
+      "start": 1865.4931506849316,
+      "end": 1865.4931506849316,
+      "kind": "exact"
+    },
+    "input": "timelines.json#wesley-barry/5"
   },
   {
     "id": "timeline:daniel-ganson-aber:3",
@@ -12697,6 +12937,118 @@
       "kind": "approximate"
     },
     "input": "studies/lifetimes/lifespans.json#ruth-allis/birth_year"
+  },
+  {
+    "id": "timeline:frederick-francis-blissett:1",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1848-09-10",
+      "event": "Birth date in the Carlton cemetery compilation; parents Francis Blissett and Hannah Anne Tilling.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Compiled transcription; original birth or baptism uninspected.",
+      "related": [
+        "francis-blissett",
+        "hannah-tilling"
+      ]
+    },
+    "window": {
+      "start": 1848.691256830601,
+      "end": 1848.691256830601,
+      "kind": "exact"
+    },
+    "input": "timelines.json#frederick-francis-blissett/1"
+  },
+  {
+    "id": "lifespan:frederick-francis-blissett:birth_year_range",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1847-1848",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "basis": "Cemetery gives September 10, 1848; 1900 census transcription gives September 1847 and age 53, an internally inconsistent combination. Death January 7, 1935 is compiled; originals uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1847.0,
+      "end": 1849.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#frederick-francis-blissett/birth_year_range"
+  },
+  {
+    "id": "timeline:sarah-collier:1",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1847-04-03",
+      "event": "Reported birth at Wroughton, Wiltshire, England, daughter of John Collier and Hannah.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Compiled cemetery record, not an original English baptism.",
+      "related": [
+        "john-collier",
+        "hannah-collier-mother"
+      ]
+    },
+    "window": {
+      "start": 1847.2520547945205,
+      "end": 1847.2520547945205,
+      "kind": "exact"
+    },
+    "input": "timelines.json#sarah-collier/1"
+  },
+  {
+    "id": "lifespan:sarah-collier:birth_year_range",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "1846-1847",
+      "event": "Birth year range in the lifespan register.",
+      "status": "approximate",
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "basis": "Cemetery gives April 3, 1847; 1900 census transcription gives April 1846 and age 54. Death October 11, 1924 is compiled; originals uninspected.",
+      "related": []
+    },
+    "window": {
+      "start": 1846.0,
+      "end": 1848.0,
+      "kind": "range"
+    },
+    "input": "studies/lifetimes/lifespans.json#sarah-collier/birth_year_range"
   },
   {
     "id": "timeline:wesley-alpheus-aber:0",
@@ -15595,6 +15947,34 @@
     "input": "timelines.json#frank-panek/0"
   },
   {
+    "id": "timeline:frederick-francis-blissett:2",
+    "person": {
+      "id": "frederick-francis-blissett",
+      "name": "Frederick Francis Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Husband of Sarah Collier in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "",
+      "related": [
+        "sarah-collier"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#frederick-francis-blissett/2"
+  },
+  {
     "id": "timeline:gary-will:0",
     "person": {
       "id": "gary-will",
@@ -15749,6 +16129,34 @@
       "kind": "undated"
     },
     "input": "timelines.json#hannah-richard-grandchild/0"
+  },
+  {
+    "id": "timeline:hannah-collier-mother:0",
+    "person": {
+      "id": "hannah-collier-mother",
+      "name": "Hannah (Sarah Collier's mother)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Sarah Collier Blissett's mother; maiden name and dates not supplied.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "",
+      "related": [
+        "sarah-collier"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#hannah-collier-mother/0"
   },
   {
     "id": "timeline:hannah-tilling:0",
@@ -16732,6 +17140,34 @@
       "kind": "undated"
     },
     "input": "timelines.json#jillian-doyle/0"
+  },
+  {
+    "id": "timeline:john-collier:0",
+    "person": {
+      "id": "john-collier",
+      "name": "John Collier (Sarah's father)",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Named as Sarah Collier Blissett's father in the Carlton cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "",
+      "related": [
+        "sarah-collier"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#john-collier/0"
   },
   {
     "id": "timeline:john-doyle-uncle:0",
@@ -18778,6 +19214,34 @@
       "kind": "undated"
     },
     "input": "timelines.json#sandra-messina/0"
+  },
+  {
+    "id": "timeline:sarah-collier:2",
+    "person": {
+      "id": "sarah-collier",
+      "name": "Sarah Collier Blissett",
+      "branch": "paternal-doyle",
+      "folder": "",
+      "status": "transcription-supported"
+    },
+    "record": {
+      "date": "Date not stated",
+      "event": "Wife of Frederick Francis Blissett in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "",
+      "related": [
+        "frederick-francis-blissett"
+      ]
+    },
+    "window": {
+      "start": null,
+      "end": null,
+      "kind": "undated"
+    },
+    "input": "timelines.json#sarah-collier/2"
   },
   {
     "id": "timeline:scott-miller:0",

@@ -755,7 +755,8 @@
     "sources": [
       "S33",
       "S52",
-      "S112"
+      "S112",
+      "S116"
     ],
     "obituary_status": "not-located",
     "obituaries": [],
@@ -1803,6 +1804,7 @@
     "obituary_status": "not-located",
     "obituaries": [],
     "next_steps": [
+      "Test the 1901 Grantham Hannah Dayworker candidate, a widowed Germany-born servant, against marriage and family records. Her maiden name and relationship to this family remain unproved.",
       "Test whether the Pelham Johanah is Hannah Fisher through marriage/church evidence; preserve the candidate and do not merge from a similar given name.",
       "Find the Canadian family household and the Charles-Hannah marriage."
     ]
@@ -5090,22 +5092,23 @@
     ],
     "search_allowed": true,
     "reason": "",
-    "summary": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate.",
+    "summary": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. S115 reports muster-out June 30, 1865 at Munson's Hill, Virginia; S89 separately gives July 3 discharge. Birth month, enlistment locality, muster-in and transfer details also disagree; the records remain separate.",
     "sources": [
       "S64",
       "S65",
       "S72",
       "S89",
       "S91",
-      "S104"
+      "S104",
+      "S115"
     ],
     "obituary_status": "not-searched",
     "obituaries": [],
     "next_steps": [
-      "Compare company muster rolls and original transfer orders with the unit chronology in research/service-assignments.md; personal presence and June 5/7 transfer disagreement remain open.",
+      "Compare S115's June 30, 1865 Munson's Hill muster-out with S89's July 3 discharge and the June 5/7 transfer disagreement; obtain the original muster-out roll and discharge paper.",
       "Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."
     ],
-    "breadcrumb": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. Birth month, enlistment locality, muster-in and transfer details disagree; the records remain separate. Next: Obtain the original muster rolls or pension file for Wesley F. Barry, Company A, 8th New York Artillery and Company K, 10th Infantry, to reconcile the two transfer dates and printed muster/age anomalies."
+    "breadcrumb": "Wesley Fillmore Barry, 1839-1920, was a farmer before Civil War service and a mechanic in 1875. Official reports identify his parents James and Martha Bullock and Company A, 8th New York Artillery, later Company K, 10th Infantry. S115 reports muster-out June 30, 1865 at Munson's Hill, Virginia; S89 separately gives July 3 discharge. Birth month, enlistment locality, muster-in and transfer details also disagree; the records remain separate. Next: Compare S115's June 30, 1865 Munson's Hill muster-out with S89's July 3 discharge and the June 5/7 transfer disagreement; obtain the original muster-out roll and discharge paper."
   },
   {
     "person_id": "william-cook",
@@ -5149,5 +5152,94 @@
       "Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
     ],
     "breadcrumb": "1940: Age 27, listed as a child of John and Frances in Albion. 1950: Recorded in the same family household in Albion. Adult work and an individual obituary remain to be established. Lifetime review: Cemetery names both parents and gives 1912 to July 14, 1994. Age 27 in 1940 permits 1912-1913. Next: Search dated local newspaper issues and civil/church records, checking relatives and locality before accepting a match."
+  },
+  {
+    "person_id": "frederick-francis-blissett",
+    "aliases": [
+      "Frederick Francis Blissett",
+      "Frederick Blissett"
+    ],
+    "places": [
+      "England",
+      "Carlton, Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "The Carlton cemetery compilation gives September 10, 1848 to January 7, 1935, wife Sarah Collier and parents Francis Blissett and Hannah Anne Tilling. The 1900 Carlton census transcription lists him as a farmer with immigration in 1873 and birth September 1847; its printed age 53 is inconsistent. His route through Charles to Harriet remains provisional.",
+    "sources": [
+      "S75",
+      "S74"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Find his January 1935 obituary and original English baptism; compare his household with Charles before strengthening the provisional family route."
+    ]
+  },
+  {
+    "person_id": "sarah-collier",
+    "aliases": [
+      "Sarah Collier",
+      "Sarah Blissett"
+    ],
+    "places": [
+      "Wroughton, Wiltshire, England",
+      "Carlton, Orleans County, New York"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "The Carlton cemetery compilation gives birth April 3, 1847 at Wroughton, Wiltshire, death October 11, 1924 at Carlton, husband Frederick Francis Blissett and parents John Collier and Hannah. The 1900 census transcription instead gives April 1846, immigration in 1873 and two living children. Original baptism, marriage and death evidence remains uninspected.",
+    "sources": [
+      "S75",
+      "S117",
+      "S74",
+      "S118"
+    ],
+    "obituary_status": "not-located",
+    "obituaries": [],
+    "next_steps": [
+      "Inspect Wroughton's original 1846-1847 baptism register and the Frederick-Sarah marriage. FreeREG's searched index did not cover Wroughton; the History Centre's free Ancestry collection requires a guest account to see full results.",
+      "Find the October 1924 obituary, preserving any date or parentage disagreements."
+    ]
+  },
+  {
+    "person_id": "john-collier",
+    "aliases": [
+      "John Collier"
+    ],
+    "places": [
+      "Wroughton, Wiltshire, England"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named as Sarah Collier Blissett's father in the Carlton cemetery compilation. The Wroughton locality belongs to Sarah's reported birth; John's own residence, dates and identity are not independently established.",
+    "sources": [
+      "S75"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Read Sarah's original 1847 baptism and the relevant census household before identifying John with another same-name record."
+    ]
+  },
+  {
+    "person_id": "hannah-collier-mother",
+    "aliases": [
+      "Hannah"
+    ],
+    "places": [
+      "Wroughton, Wiltshire, England"
+    ],
+    "search_allowed": true,
+    "reason": "",
+    "summary": "Named only as Hannah, mother of Sarah Collier Blissett, in the Carlton cemetery compilation. Her maiden name, dates, residence and marital record remain unidentified.",
+    "sources": [
+      "S75"
+    ],
+    "obituary_status": "not-searched",
+    "obituaries": [],
+    "next_steps": [
+      "Use Sarah's original baptism and a securely matched parents' marriage to establish Hannah's identity; do not infer her maiden name."
+    ]
   }
 ]

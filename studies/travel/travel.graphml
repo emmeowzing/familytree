@@ -12,6 +12,22 @@
   <key id="d1" for="node" attr.name="label" attr.type="string" />
   <key id="d0" for="node" attr.name="kind" attr.type="string" />
   <graph edgedefault="directed">
+    <node id="frederick-francis-blissett">
+      <data key="d0">person</data>
+      <data key="d1">Frederick Francis Blissett</data>
+    </node>
+    <node id="country:England">
+      <data key="d0">country</data>
+      <data key="d1">England</data>
+    </node>
+    <node id="country:United States">
+      <data key="d0">country</data>
+      <data key="d1">United States</data>
+    </node>
+    <node id="sarah-collier">
+      <data key="d0">person</data>
+      <data key="d1">Sarah Collier Blissett</data>
+    </node>
     <node id="jonathan-sr">
       <data key="d0">person</data>
       <data key="d1">John Philip Fackler Sr.</data>
@@ -19,10 +35,6 @@
     <node id="country:Germany">
       <data key="d0">country</data>
       <data key="d1">Germany</data>
-    </node>
-    <node id="country:United States">
-      <data key="d0">country</data>
-      <data key="d1">United States</data>
     </node>
     <node id="country:France">
       <data key="d0">country</data>
@@ -52,6 +64,40 @@
       <data key="d0">person</data>
       <data key="d1">J. Arthur Elson</data>
     </node>
+    <edge source="frederick-francis-blissett" target="country:United States" id="0">
+      <data key="d2">reported-migration</data>
+      <data key="d3">Unknown</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">frederick-blissett-1900-reported-1873</data>
+      <data key="d6">matched</data>
+      <data key="d7">1873 (reported in 1900)</data>
+      <data key="d8">S74</data>
+    </edge>
+    <edge source="country:England" target="frederick-francis-blissett" id="0">
+      <data key="d2">birthplace</data>
+      <data key="d9">England</data>
+      <data key="d5">frederick-blissett-1900-reported-1873</data>
+      <data key="d6">matched</data>
+      <data key="d7">1873 (reported in 1900)</data>
+      <data key="d8">S74</data>
+    </edge>
+    <edge source="country:England" target="sarah-collier" id="0">
+      <data key="d2">birthplace</data>
+      <data key="d9">England</data>
+      <data key="d5">sarah-collier-1900-reported-1873</data>
+      <data key="d6">matched</data>
+      <data key="d7">1873 (reported in 1900)</data>
+      <data key="d8">S74</data>
+    </edge>
+    <edge source="sarah-collier" target="country:United States" id="0">
+      <data key="d2">reported-migration</data>
+      <data key="d3">Unknown</data>
+      <data key="d4">Unknown</data>
+      <data key="d5">sarah-collier-1900-reported-1873</data>
+      <data key="d6">matched</data>
+      <data key="d7">1873 (reported in 1900)</data>
+      <data key="d8">S74</data>
+    </edge>
     <edge source="jonathan-sr" target="country:United States" id="0">
       <data key="d2">manifest</data>
       <data key="d3">Mary Elizabeth</data>

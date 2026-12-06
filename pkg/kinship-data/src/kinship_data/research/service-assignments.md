@@ -26,3 +26,17 @@ These findings partially reconstruct service histories. Personal postings,
 assignment orders, medical treatment and reasons for an individual's placement
 remain open wherever the table says so. The questionnaire retains those gaps
 rather than accepting unit movements as personal events.
+
+## Wesley Barry's final service entry
+
+The newly inspected 10th Infantry register, printed page 791 (S115), names
+Wesley F. Barry as a private transferred from Company A, 8th Artillery to
+Company K on June 5, 1865. It reports his muster-out with that company on
+June 30, 1865 at Munson's Hill, Virginia. The exact name and transfer chain
+link it to S91 and the Yates soldier in S89.
+
+This adds an individual location and date. S89 separately reports discharge on
+July 3, 1865. Muster-out and discharge may describe different administrative
+steps, but no document yet explains that difference. Retain both statements
+until the original discharge and muster-out rolls resolve it. The new entry
+does not establish earlier attendance at every battle in the unit history.

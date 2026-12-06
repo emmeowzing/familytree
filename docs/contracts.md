@@ -114,8 +114,8 @@ Living-person search restrictions continue to be checked by the research loader.
 
 ```python
 from kinship.domain.relationships import Relationship
-from kinship.schema import Codec
-from kinship.serialization import CONVERTER
+from kinship.storage.schema import Codec
+from kinship.storage.serialization import CONVERTER
 
 relation = Codec(Relationship).decode(
     {

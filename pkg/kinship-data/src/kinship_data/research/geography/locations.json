@@ -1,6 +1,28 @@
 {
   "places": [
     {
+      "id": "wroughton",
+      "name": "Wroughton, Wiltshire, England",
+      "country": "United Kingdom",
+      "precision": "locality",
+      "latitude": 51.5252,
+      "longitude": -1.7911,
+      "coordinate_source": "https://mapcarta.com/Wroughton",
+      "coordinate_locator": "Mapcarta locality point; OpenStreetMap node 21517660, GeoNames 2633476",
+      "note": "Modern village point, not an exact historical birth site. Mapcarta identifies its OpenStreetMap/GeoNames data sources."
+    },
+    {
+      "id": "munsons-hill",
+      "name": "Munson's Hill, Virginia",
+      "country": "United States",
+      "precision": "locality",
+      "latitude": 38.859,
+      "longitude": -77.1448,
+      "coordinate_source": "https://www.hmdb.org/m.asp?m=1778",
+      "coordinate_locator": "Historical marker location 38 degrees 51.54 minutes N, 77 degrees 8.688 minutes W",
+      "note": "Representative roadside marker near the named hill; not the proven position of the 1865 muster-out. The marker's 1861 Confederate narrative is not evidence of Wesley Barry's service."
+    },
+    {
       "id": "albion",
       "name": "Albion, New York",
       "country": "United States",
@@ -420,6 +442,58 @@
     }
   ],
   "observations": [
+    {
+      "id": "wesley-barry-munsons-hill-muster-out-s115",
+      "person_id": "wesley-barry",
+      "place_id": "munsons-hill",
+      "date": "1865-06-30",
+      "role": "presence",
+      "kind": "muster-out",
+      "identity": "matched",
+      "evidence": "original",
+      "sources": ["S115"],
+      "input": "sources/ny-tenth-infantry-barry.png",
+      "note": "Official published individual roster. June 30 muster-out differs from S89's July 3 discharge; no prior duty station inferred."
+    },
+    {
+      "id": "sarah-collier-wroughton-birth-s75",
+      "person_id": "sarah-collier",
+      "place_id": "wroughton",
+      "date": "1847-04-03",
+      "role": "presence",
+      "kind": "birth",
+      "identity": "matched",
+      "evidence": "compiled",
+      "sources": ["S75"],
+      "input": "timelines.json#sarah-collier",
+      "note": "Compiled cemetery birthplace; original English record uninspected. S74 gives an earlier birth year."
+    },
+    {
+      "id": "frederick-blissett-carlton-work-s74",
+      "person_id": "frederick-francis-blissett",
+      "place_id": "carlton",
+      "date": "1900",
+      "role": "presence",
+      "kind": "work",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": ["S74"],
+      "input": "timelines.json#frederick-francis-blissett",
+      "note": "Carlton census household 111-D2 lists a farmer; original uninspected and no ownership implied."
+    },
+    {
+      "id": "sarah-collier-carlton-residence-s74",
+      "person_id": "sarah-collier",
+      "place_id": "carlton",
+      "date": "1900",
+      "role": "presence",
+      "kind": "residence",
+      "identity": "matched",
+      "evidence": "transcription",
+      "sources": ["S74"],
+      "input": "timelines.json#sarah-collier",
+      "note": "Carlton census household 111-D2; original uninspected."
+    },
     {
       "id": "john-misso-italy-birth-001",
       "person_id": "john-misso",
@@ -4096,6 +4170,30 @@
     }
   ],
   "journeys": [
+    {
+      "id": "frederick-blissett-reported-immigration-1873",
+      "person_id": "frederick-francis-blissett",
+      "origin": "england",
+      "destination": "united-states",
+      "date": "1873 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": ["S74"],
+      "input": "research/travel.json#frederick-blissett-1900-reported-1873",
+      "note": "Endpoints show birthplace and destination-country context; exact route, intermediate countries, port and ship remain unknown."
+    },
+    {
+      "id": "sarah-collier-reported-immigration-1873",
+      "person_id": "sarah-collier",
+      "origin": "england",
+      "destination": "united-states",
+      "date": "1873 (reported in 1900)",
+      "kind": "reported-immigration",
+      "identity": "matched",
+      "sources": ["S74"],
+      "input": "research/travel.json#sarah-collier-1900-reported-1873",
+      "note": "Reported immigration year; no shared sailing with Frederick or direct physical route is inferred."
+    },
     {
       "id": "elijah-allis-conway-gorham-01",
       "person_id": "elijah-allis",
