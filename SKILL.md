@@ -57,15 +57,31 @@ directory with `kinship-study family`; use `--check` for freshness and
 `kinship-study diagrams` for local Mermaid validation. Keep all independent
 identities and source edges. Partner cards must be adjacent with an intervening
 junction; only recorded shared parentage may use that junction for a child path.
+The network and household plots default to calendar bands with earlier records
+above later ones. Each household has separate person occurrences, linked by
+matching references and dotted same-person continuations. Keep those occurrences
+distinct from independent identities. Preserve undated cards and date conflicts;
+layout placement never supplies a missing birth or marriage date.
+
+The third family plot, `kinship-unconfirmed`, admits all registered research leads
+and highlights explicit uncertainty or limited citation coverage. Regenerate it
+with `kinship-study network`. Keep its original evidence statuses and source
+selectors in the accompanying register. Citation counts do not prove independent
+corroboration; a tentative identity or relationship may appear without being
+promoted to established ancestry. Preserve disconnected candidates, distinct
+possible matches and approved name-only limits for current relatives.
 
 # Open research questions
 
-The common [questionnaire](docs/questions.md) tracks 78 questions for every
+The common [questionnaire](docs/questions.md) tracks 84 shared questions for every
 independent person, including disconnected candidates. Use
 `kinship-questions --root . next` or `show` to read a current task and its retained
 context, then insert reviewed findings with `record` or the blocking `run`
 command. Add newly requested questions through `catalog put` so they apply to
-every person. Run `sync` after graph changes; never narrow the completion gate
+every person. Add evidence-led personal questions with `catalog put --person ID`;
+they supplement the shared obligations. Follow each supported organization into
+its own records and related newspaper reporting, preserving exact institutional
+names and the person's documented role. Run `sync` after graph changes; never narrow the completion gate
 to a selected branch or a few ancestors.
 
 Use `kinship --root . repositories list --place PLACE_ID` for official custodians,

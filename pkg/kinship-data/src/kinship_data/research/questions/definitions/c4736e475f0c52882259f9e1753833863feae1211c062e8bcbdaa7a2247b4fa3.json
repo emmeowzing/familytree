@@ -1,0 +1,7 @@
+{
+  "id": "organizations.follow-up",
+  "topic": "Organization follow-up questions",
+  "prompt": "Which person-specific questions and further organizational or associate leads arise from the records already reviewed?",
+  "criteria": "Turn concrete names, roles, dates, collaborators, quotations and source references into additional person-specific questions. Name the triggering evidence and next record for each. Follow the organization and its relevant newspaper coverage recursively, preserving identity confidence, independent people and existing family-expansion exceptions. Shared questions remain mandatory; specific questions add obligations rather than replacing them.",
+  "scope": "historical"
+}

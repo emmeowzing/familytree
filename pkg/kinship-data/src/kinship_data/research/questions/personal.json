@@ -1,0 +1,70 @@
+[
+  {
+    "person_id": "clark-allis",
+    "questions": [
+      {
+        "id": "clark-allis.fruit-growers",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "When was Clark Allis president or another officer of the New York State Fruit Growers Association, and what did he do in those roles?",
+        "criteria": "Start with S22 entry 1012 and S44's 1912 convention. Check annual officer lists and proceedings before and after 1912, the 1911 delegation reported in the February 7 New York Times, and related press. Identify exact terms, speeches, collaborators and policy positions from actual records.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.state-agriculture",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "What office, if any, did Clark Allis hold in the New York State Agricultural Society, and when?",
+        "criteria": "The Medina apple-history account reports president or vice-president roles collectively across several societies. Treat this as an unallocated lead. Check society annual reports and Transactions for his name and an explicit title; do not substitute the Orleans County Agricultural Society directorship in S22.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.county-agriculture",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "When and how did Clark Allis serve the Orleans County Agricultural Society or county fruit-growers organizations?",
+        "criteria": "S22 entry 1012 identifies an Orleans County Agricultural Society directorship. Resolve the separate county fruit-grower name in the Medina history, then inspect fair reports, officer lists, meeting notices and minutes for dates and responsibilities.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.horticulture",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which state or Western New York horticultural society did Clark Allis belong to or lead, and which reports record his participation?",
+        "criteria": "S22 names membership in the Western New York Horticultural Society; the Medina history uses New York State Horticultural Society and unspecified leadership. Compare exact institutional names, officer lists and conference proceedings. Follow the Cold Storage on the Farm proceedings lead without assuming which society published it.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.niagara-farmers",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "What was Clark Allis's connection to the Niagara County Farmers Club?",
+        "criteria": "S22 names club membership. Locate dated club reports, rosters and newspaper meeting notices, recording whether the evidence shows membership, office, a speech or attendance.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.banking",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which bank employed or elected Clark Allis, what office did he hold, and for which years?",
+        "criteria": "Read the January 1910 Rand McNally Bankers Directory Medina Central Bank row and its column headings. Compare earlier and later directories, bank reports, charter records and officer-election notices. Preserve the distinction between bank office and ownership.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.manufacturing",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "What was Clark Allis's role in the Van Aervaur Manufacturing Company, and is that the correctly transcribed company name?",
+        "criteria": "S22 entry 1012 calls him vice-president of this Medina milk-pasteurizer manufacturer. Inspect the printed name, period company directories, incorporation records, advertisements and trade press before normalizing the spelling or inferring ownership.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.cold-storage",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which records establish Clark Allis's cold-storage and cider enterprises, their operation and later transfer?",
+        "criteria": "S22 identifies a Medina cold-storage proprietor. Follow the March 1919 New York State Fruit Grower reference, cold-storage conference papers, railway-siding claims, advertisements, property records and the reported New York Insecticide Company successor. Treat motive and sale terms as unknown until supported.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.prohibition",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "How did Clark Allis participate in Prohibition politics beyond the 1912 and 1922 candidacies?",
+        "criteria": "S22 explicitly describes party membership; S119 supplies the 1922 return. Inspect the 1904 Congressional Record petition in favor of the Hepburn-Dolliver bill, original 1912 nomination/canvass records, campaign reports and party proceedings. Match name, Medina locality and chronology; keep actions distinct from inferred lifelong beliefs.",
+        "scope": "historical"
+      }
+    ]
+  }
+]

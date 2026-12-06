@@ -20,7 +20,17 @@ from kinship.presentation.network.labels import BranchCaption, place_branch_capt
 __all__ = ["_export_original_style", "SHADES"]
 
 
-def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: Path, stem: str, title: str) -> None:
+def _export_original_style(
+    layout: dict,
+    display: nx.MultiDiGraph,
+    destination: Path,
+    stem: str,
+    title: str,
+    *,
+    chronological: bool = False,
+    time_band_years: int = 25,
+    research: bool = False,
+) -> float:
     """Apply the established Matplotlib chart style to Graphviz's geometry only."""
     matplotlib.use("Agg")
     matplotlib.rcParams["svg.hashsalt"] = "kinship-aligned"
@@ -36,7 +46,11 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
     fig.text(
         padding / width,
         1 - 57 / height,
-        "How do the documented and provisional relationships connect across generations?",
+        "Which retained people and relationships still need independent corroboration?"
+        if research
+        else "How do children connect to specific households and later partnerships over time?"
+        if chronological
+        else "How do the documented and provisional relationships connect across generations?",
         fontsize=12,
         color="#41546A",
         va="top",
@@ -44,7 +58,9 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
     fig.text(
         padding / width,
         1 - 77 / height,
-        "Current family at the top; earlier generations below. Shared couple stems retain partner-specific branch names.",
+        f"Earlier above, later below; {time_band_years}-year bands, spacing not to scale. Matching P references identify repeated people. Undated cards have no inferred date."
+        if chronological
+        else "Current family at the top; earlier generations below. Shared couple stems retain partner-specific branch names.",
         fontsize=10,
         color="#41546A",
         va="top",
@@ -56,7 +72,12 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
         color = "#875AB5" if kind in {"spouse", "former-spouse", "partner", "former-partner", "listed-companion"} else "#8095AA"
         if kind in {"sibling", "half-sibling", "step-sibling", "cousin", "possible-same-person"}:
             color = "#906A36"
-        dashed = source["status"] in {"unresolved", "family-reported"}
+        if kind == "same-person":
+            color = "#B1A6C4"
+        if research and source.get("research_flag"):
+            color = "#A87634"
+        dashed = source["status"] in {"unresolved", "family-reported"} or source.get("research_flag")
+        style = ":" if kind == "same-person" else "--" if dashed else "-"
         segments = []
         for operation in edge.get("_draw_", []):
             if operation["op"] in {"b", "B", "L"}:
@@ -74,7 +95,7 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
                         fill=False,
                         edgecolor=color,
                         linewidth=1.4 if color == "#875AB5" else 1.1,
-                        linestyle="--" if dashed else "-",
+                        linestyle=style,
                         zorder=1,
                     )
                 )
@@ -85,7 +106,7 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
                     [point[1] for point in points],
                     color=color,
                     linewidth=1.1,
-                    linestyle="--" if dashed else "-",
+                    linestyle=style,
                     zorder=1,
                 )
         for operation in edge.get("_ldraw_", []):
@@ -142,8 +163,14 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
             continue
         width_pt, height_pt = float(node["width"]) * 72, float(node["height"]) * 72
         fill, border = SHADES[record["status"]]
-        if key == "tree-proband":
-            fill, border = "#1C415D", "#1C415D"
+        needs_review = research and record.get("research_flag", False)
+        if needs_review:
+            fill, border = "#FFF3DB", "#A87634"
+        highlighted = record.get("person_id", key) == "tree-proband"
+        if highlighted:
+            fill = "#1C415D"
+            if not needs_review:
+                border = fill
         box = FancyBboxPatch(
             (x - width_pt / 2, y - height_pt / 2),
             width_pt,
@@ -151,7 +178,8 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
             boxstyle="round,pad=0,rounding_size=5",
             facecolor=fill,
             edgecolor=border,
-            linewidth=0.9,
+            linewidth=1.4 if needs_review else 0.9,
+            linestyle="--" if needs_review else "-",
             zorder=4,
         )
         ax.add_patch(box)
@@ -163,20 +191,29 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
             ha="center",
             va="center",
             fontsize=NODE_FONT_SIZE,
-            color="white" if key == "tree-proband" else "#182C44",
-            weight="semibold" if key == "tree-proband" else "normal",
+            color="white" if highlighted else "#182C44",
+            weight="semibold" if highlighted else "normal",
             linespacing=1.1,
             zorder=5,
             url=node.get("URL"),
         )
         boxes.append((box, text))
     fig.legend(
-        handles=[
-            Line2D([0], [0], color="#875AB5", lw=1.8, label="Partner or named companion"),
-            Line2D([0], [0], color="#8095AA", lw=1.1, label="Sourced ancestry / household"),
-            Line2D([0], [0], color="#8095AA", lw=1.1, ls="--", label="Family-reported or provisional"),
-            Line2D([0], [0], color="#906A36", lw=1.1, label="Lateral relationship / identity lead"),
-        ],
+        handles=(
+            [
+                Line2D([0], [0], color="#A87634", lw=1.4, ls="--", label="Unconfirmed or citation-limited (see register)"),
+                Line2D([0], [0], color="#8095AA", lw=1.1, label="Recorded context; corroboration not certified"),
+                Line2D([0], [0], color="#875AB5", lw=1.8, label="Partner / household junction"),
+            ]
+            if research
+            else [
+                Line2D([0], [0], color="#875AB5", lw=1.8, label="Partner or named companion"),
+                Line2D([0], [0], color="#8095AA", lw=1.1, label="Sourced ancestry / household"),
+                Line2D([0], [0], color="#8095AA", lw=1.1, ls="--", label="Family-reported or provisional"),
+                Line2D([0], [0], color="#906A36", lw=1.1, label="Lateral relationship / identity lead"),
+            ]
+        )
+        + ([Line2D([0], [0], color="#B1A6C4", lw=1.1, ls=":", label="Same person in another household")] if chronological else []),
         ncol=4,
         loc="lower left",
         bbox_to_anchor=(padding / width, 20 / height),
@@ -211,12 +248,17 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
         assert fig.bbox.contains(*bounds.min) and fig.bbox.contains(*bounds.max), caption.get_text()
         collisions = [other.get_text() for other in ax.texts if other is not caption and bounds.overlaps(other.get_window_extent(renderer))]
         assert not collisions, (caption.get_text(), collisions)
+    # Complete family chronologies can be taller than their generation views.
+    # Bound raster memory while keeping the full text and geometry in SVG.
+    inches = fig.get_size_inches()
+    raster_dpi = min(240, (70_000_000 / (inches[0] * inches[1])) ** 0.5)
     for extension in ("svg", "png"):
         path = destination / f"{stem}.{extension}"
-        fig.savefig(path, dpi=240, metadata={"Date": None} if extension == "svg" else {})
+        fig.savefig(path, dpi=raster_dpi, metadata={"Date": None} if extension == "svg" else {})
         if extension == "svg":
             path.write_text("\n".join(line.rstrip() for line in path.read_text().splitlines()) + "\n")
     plt.close(fig)
+    return raster_dpi
 
 
 SHADES = {

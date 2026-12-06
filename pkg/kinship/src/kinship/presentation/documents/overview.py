@@ -45,7 +45,7 @@ def render_overview(evidence: Overview) -> str:
     Returns:
         str: Complete Markdown with GitHub superscript footnotes and a final newline.
     """
-    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/"
+    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/"
     archive = "pkg/kinship-data/src/kinship_data/"
 
     def sources(*identifiers: str) -> str:
@@ -69,11 +69,12 @@ def render_overview(evidence: Overview) -> str:
         f"[![Historical ancestry]({asset}kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)",
         "",
         f"The archive follows **{evidence.people} people**. This ancestry view shows {evidence.ancestors} people, "
-        "including name-only current anchors, from the present toward earlier generations. Spouses sit together; "
-        "branches can use extra rows to keep their paths separate. Dashed links preserve uncertainty.[^tree]",
+        "including name-only current anchors. The family views retain each household and its children, with matching references "
+        "for people who appear in later partnerships. Dashed links preserve uncertainty.[^tree]",
         "",
         "[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | "
-        "[Open the complete network](studies/kinship-network/kinship-network.svg)",
+        "[Open the complete network](studies/kinship-network/kinship-network.svg) | "
+        "[Full tree with unconfirmed leads highlighted](studies/kinship-network/kinship-unconfirmed.svg)",
         "",
         f"The [merged life history](studies/event-history/README.md) brings together **{evidence.observations} source observations**. "
         "A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]",

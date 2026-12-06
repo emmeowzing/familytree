@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.banking",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "Which bank employed or elected Clark Allis, what office did he hold, and for which years?",
+  "criteria": "Read the January 1910 Rand McNally Bankers Directory Medina Central Bank row and its column headings. Compare earlier and later directories, bank reports, charter records and officer-election notices. Preserve the distinction between bank office and ownership.",
+  "scope": "historical"
+}

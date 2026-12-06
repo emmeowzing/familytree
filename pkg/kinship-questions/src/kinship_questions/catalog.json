@@ -544,5 +544,47 @@
     "prompt": "What dated route of camps, garrisons, training stations, campaigns and deployments can be linked to this person's actual service?",
     "criteria": "Build the sequence from matched personnel assignments, rolls, morning reports, war diaries, orders and official unit histories. Distinguish enlistment and muster-out sites from duty stations. A unit's itinerary is contextual until the person's presence during that interval is established; account for leave, hospitalization, detachment and transfer. Cite the reason or mission only where documented.",
     "scope": "historical"
+  },
+  {
+    "id": "politics.activity",
+    "topic": "Political activity",
+    "prompt": "What political activity, candidacies, public offices, campaigning or civic advocacy are documented for this person?",
+    "criteria": "Record the specific activity, role, jurisdiction, dates and election outcome when supported. Distinguish candidacy from election, civil office from military service, and public advocacy from inferred beliefs. Match the historical identity using locality, chronology and family evidence. Cite original election returns, official records, contemporary newspapers or explicitly identified secondary accounts. Describe the actual search coverage and unresolved identity or access limits; an unsuccessful bounded search does not establish political inactivity. Preserve the existing research restrictions on living and potentially living people.",
+    "scope": "historical"
+  },
+  {
+    "id": "politics.affiliation",
+    "topic": "Political affiliation",
+    "prompt": "Which political parties, movements or political organizations did this person explicitly belong to, represent or publicly support, and when?",
+    "criteria": "Require an explicit dated record of party nomination, registration, membership, organizational office, self-identification or public endorsement. Distinguish these evidence types and changes over time; a party nomination establishes representation for that contest, not lifelong membership or a private voting choice. Never infer affiliation from relatives, surname, ethnicity, religion, occupation, residence or military service. Match the historical identity and name the source and its limits. Keep unknown affiliation explicit after bounded searches. Preserve the existing research restrictions on living and potentially living people.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.identity",
+    "topic": "Organization identity",
+    "prompt": "Which exact organizations are connected to this person, including historical names, mergers, local branches and distinct similarly named bodies?",
+    "criteria": "Build from reviewed work, community, political and newspaper evidence. Record each named institution, location, period, role and source. Distinguish membership, employment, governance, event participation and a mere mention. Resolve name variants against contemporary documents; do not merge state and county organizations from similar names. Follow each supported organization into its own records while preserving living-person scope.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.records",
+    "topic": "Organization records",
+    "prompt": "Which officer lists, minutes, annual reports, proceedings, membership rolls, institutional archives and trade publications can test each organizational connection?",
+    "criteria": "Identify the actual custodian, collection or publication title, dates and access route for every supported affiliation. Read matching entries and record page locators, roles, term boundaries and source limits. An uninspected finding aid is a lead. Preserve unresolved publication access and missing volumes; do not claim a complete run from one issue.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.press",
+    "topic": "Organization newspaper coverage",
+    "prompt": "What newspaper reports about each connected organization explicitly name this person or document an event in which they participated?",
+    "criteria": "Search the person and organization together, historical organization variants, officers, meetings, conventions, speeches, petitions and business events. Follow cited newspapers to issue, date and page; compare original reporting with later summaries. Organizational activity does not establish individual attendance, belief or responsibility without a named connection. Retain bounded search receipts and excluded namesakes.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.follow-up",
+    "topic": "Organization follow-up questions",
+    "prompt": "Which person-specific questions and further organizational or associate leads arise from the records already reviewed?",
+    "criteria": "Turn concrete names, roles, dates, collaborators, quotations and source references into additional person-specific questions. Name the triggering evidence and next record for each. Follow the organization and its relevant newspaper coverage recursively, preserving identity confidence, independent people and existing family-expansion exceptions. Shared questions remain mandatory; specific questions add obligations rather than replacing them.",
+    "scope": "historical"
   }
 ]

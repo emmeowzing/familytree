@@ -1,0 +1,7 @@
+{
+  "id": "politics.affiliation",
+  "topic": "Political affiliation",
+  "prompt": "Which political parties, movements or political organizations did this person explicitly belong to, represent or publicly support, and when?",
+  "criteria": "Require an explicit dated record of party nomination, registration, membership, organizational office, self-identification or public endorsement. Distinguish these evidence types and changes over time; a party nomination establishes representation for that contest, not lifelong membership or a private voting choice. Never infer affiliation from relatives, surname, ethnicity, religion, occupation, residence or military service. Match the historical identity and name the source and its limits. Keep unknown affiliation explicit after bounded searches. Preserve the existing research restrictions on living and potentially living people.",
+  "scope": "historical"
+}

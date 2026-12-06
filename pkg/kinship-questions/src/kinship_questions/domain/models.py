@@ -15,7 +15,7 @@ RESOLVED: frozenset[str] = frozenset({"answered", "dead-end", "not-applicable", 
 @frozen
 class Question:
     """
-    Define one identical obligation applied to every person, without exclusions.
+    Define an obligation whose assignment is owned by its containing catalog.
 
     Attributes:
         id (str): Stable question identifier.
@@ -30,6 +30,20 @@ class Question:
     prompt: str = field(metadata={"minLength": 1})
     criteria: str = field(metadata={"minLength": 1})
     scope: Literal["identity", "historical"] = "historical"
+
+
+@frozen
+class PersonalQuestions:
+    """
+    Add evidence-led questions for one person without replacing shared obligations.
+
+    Attributes:
+        person_id (str): Existing independent identity receiving these questions.
+        questions (tuple[Question, ...]): Additional definitions with globally unique IDs.
+    """
+
+    person_id: str = field(metadata={"minLength": 1})
+    questions: tuple[Question, ...] = field(metadata={"minItems": 1})
 
 
 @frozen
@@ -105,8 +119,8 @@ class Progress:
 
     Attributes:
         people (int): All independent identities, including disconnected candidates.
-        questions (int): Active shared catalog questions.
-        total (int): Complete person-by-question product.
+        questions (int): Unique shared and person-specific definitions.
+        total (int): Full shared matrix plus every person-specific obligation.
         resolved (int): Current accepted dispositions under the declared policy.
         remaining (int): Missing, stale or unfinished obligations.
         stale (int): Previously recorded answers invalidated by changed inputs.

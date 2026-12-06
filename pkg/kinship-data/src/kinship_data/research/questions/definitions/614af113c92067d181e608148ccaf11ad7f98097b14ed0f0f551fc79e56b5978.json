@@ -1,0 +1,7 @@
+{
+  "id": "organizations.press",
+  "topic": "Organization newspaper coverage",
+  "prompt": "What newspaper reports about each connected organization explicitly name this person or document an event in which they participated?",
+  "criteria": "Search the person and organization together, historical organization variants, officers, meetings, conventions, speeches, petitions and business events. Follow cited newspapers to issue, date and page; compare original reporting with later summaries. Organizational activity does not establish individual attendance, belief or responsibility without a named connection. Retain bounded search receipts and excluded namesakes.",
+  "scope": "historical"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.prohibition",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "How did Clark Allis participate in Prohibition politics beyond the 1912 and 1922 candidacies?",
+  "criteria": "S22 explicitly describes party membership; S119 supplies the 1922 return. Inspect the 1904 Congressional Record petition in favor of the Hepburn-Dolliver bill, original 1912 nomination/canvass records, campaign reports and party proceedings. Match name, Medina locality and chronology; keep actions distinct from inferred lifelong beliefs.",
+  "scope": "historical"
+}

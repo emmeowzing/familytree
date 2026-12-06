@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.niagara-farmers",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "What was Clark Allis's connection to the Niagara County Farmers Club?",
+  "criteria": "S22 names club membership. Locate dated club reports, rosters and newspaper meeting notices, recording whether the evidence shows membership, office, a speech or attendance.",
+  "scope": "historical"
+}

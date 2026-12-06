@@ -12,7 +12,7 @@ from typing import TYPE_CHECKING
 from kinship.storage.schema import Codec
 from kinship.storage.serialization import CONVERTER
 
-from kinship_questions.domain.models import Question
+from kinship_questions.domain.models import PersonalQuestions, Question
 from kinship_questions.exceptions import QuestionError
 from kinship_questions.storage.journal import atomic_write
 from kinship_questions.workflow.context import digest
@@ -20,10 +20,36 @@ from kinship_questions.workflow.context import digest
 if TYPE_CHECKING:
     from collections.abc import Sequence
 
-__all__ = ["read_catalog", "source_catalog_path", "validate_catalog", "retain_definitions"]
+__all__ = ["read_catalog", "read_personal", "source_catalog_path", "validate_catalog", "retain_definitions"]
 
 CATALOG_DIRECTORY = Path("pkg/kinship-questions")
 CATALOG_RESOURCE = Path("src/kinship_questions/catalog.json")
+PERSONAL_RESOURCE = Path("research/questions/personal.json")
+
+
+def read_personal(root: Path) -> tuple[PersonalQuestions, ...]:
+    """
+    Read archive-owned additions without changing the shared package catalog.
+
+    Args:
+        root (Path): Resolved archive data owner.
+
+    Returns:
+        tuple[PersonalQuestions, ...]: Validated groups, empty for a legacy archive.
+
+    Raises:
+        QuestionError: A person is repeated or question IDs/descriptions are invalid.
+    """
+    path = root / PERSONAL_RESOURCE
+    if not path.exists():
+        return ()
+    groups = Codec(tuple[PersonalQuestions, ...]).read(path)
+    if len({group.person_id for group in groups}) != len(groups):
+        raise QuestionError("Person-specific catalog repeats a person")
+    questions = tuple(question for group in groups for question in group.questions)
+    if questions:
+        validate_catalog(questions)
+    return groups
 
 
 def source_catalog_path(root: Path) -> Path:

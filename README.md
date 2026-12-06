@@ -12,17 +12,17 @@ My family tree.
 
 ## Family tree
 
-[![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
+[![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
 
-The archive follows **269 people**. This ancestry view shows 55 people, including name-only current anchors, from the present toward earlier generations. Spouses sit together; branches can use extra rows to keep their paths separate. Dashed links preserve uncertainty.[^tree]
+The archive follows **269 people**. This ancestry view shows 55 people, including name-only current anchors. The family views retain each household and its children, with matching references for people who appear in later partnerships. Dashed links preserve uncertainty.[^tree]
 
-[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | [Open the complete network](studies/kinship-network/kinship-network.svg)
+[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | [Open the complete network](studies/kinship-network/kinship-network.svg) | [Full tree with unconfirmed leads highlighted](studies/kinship-network/kinship-unconfirmed.svg)
 
 The [merged life history](studies/event-history/README.md) brings together **734 source observations**. A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]
 
 ## Life and work
 
-[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
+[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
 
 Retained records describe civilian work for **29 people** and affirmative military service for **10 people**. The chart allows several careers in one life, counting each person once per category.[^work]
 
@@ -52,7 +52,7 @@ The [service study](studies/work-and-service/README.md) retains every military o
 
 ## Places and journeys
 
-[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](studies/world-map/README.md)
+[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/world-map/world-map.png)](studies/world-map/README.md)
 
 The world map brings together **40 reviewed places**. Birthplaces, residences, property and document origins remain distinct. A line represents a sourced movement, not a journey inferred between two dates.[^places]
 

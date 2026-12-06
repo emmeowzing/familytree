@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.county-agriculture",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "When and how did Clark Allis serve the Orleans County Agricultural Society or county fruit-growers organizations?",
+  "criteria": "S22 entry 1012 identifies an Orleans County Agricultural Society directorship. Resolve the separate county fruit-grower name in the Medina history, then inspect fair reports, officer lists, meeting notices and minutes for dates and responsibilities.",
+  "scope": "historical"
+}
