@@ -49,6 +49,20 @@ align a selected row; [minimum edge length](https://graphviz.org/docs/attrs/minl
 supplies lower bounds on rank separation. Mechanical checks verify parent order,
 partner adjacency, full coverage and non-overlapping card bounds after routing.
 
+Couples have one relationship caption, with measured space between their cards.
+Lower ancestry connections share a vertical stem before branching. A short partner
+name identifies a branch belonging to one spouse; the receipt retains its original
+person endpoints. Household membership remains labeled `household` unless a
+partnership is sourced. A person with two partners keeps an individual ancestry
+path when no single couple owns that connection.
+
+The final fixed-position routing pass uses Graphviz's
+[head clipping](https://graphviz.org/docs/attrs/headclip/) and
+[tail clipping](https://graphviz.org/docs/attrs/tailclip/) controls to connect lines
+to junction centers while retaining clipping at person cards. Shared stems are
+drawing geometry, not additional people or relationship claims. Caption counts,
+containment and clearance are checked after the Matplotlib draw.
+
 Graphviz computes orthogonal geometry; Matplotlib applies the established chart
 style. Partner chains occupy adjacent positions on the same row. A small junction
 sits between each pair, with shared child paths attached only when both parent

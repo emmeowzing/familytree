@@ -10,7 +10,7 @@ work. It does not certify complete research, full standards compliance or hosted
   the spouse and unallocated grandchildren retain their stated scope.
 - Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- One hundred fifty-four tests pass, covering existing research boundaries plus generation
+- One hundred sixty-one tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
@@ -26,12 +26,17 @@ work. It does not certify complete research, full standards compliance or hosted
   views pass adjacency, node overlap and generation-order checks.
 - Generation lenience is configurable from zero through four. The default keeps
   ten nominal levels in twenty display rows in the complete graph, and nine in
-  seventeen rows in the ancestry view. The complete layout's width decreased
-  from 13,435 to 9,098 points while preserving all people, claims and 14-point
-  card labels. This is geometry evidence, not a claim of optimal crossings.
+  seventeen rows in the ancestry view. The layout preserves all people, claims
+  and 14-point card labels. Current bounds are retained in each coverage receipt;
+  they do not establish optimal crossings.
   Property tests check row bounds, ordering, input preservation and deterministic
   allocation; partner chains remain indivisible. Household and travel card space
   is measured before routing, and the final text-fit checks pass.
+- Pair captions now occur once per junction: 24 in the ancestry view and 31 in
+  the complete view. Sixteen ancestry stems and 21 complete-view stems share
+  lower connections. Ann Hile's and Walter Lewis's branches use one stem while
+  retaining their distinct parent households. Regressions preserve branch ownership,
+  source keys, household-only evidence and ambiguous multiple-partner assignments.
 - The root and study READMEs lead with family findings and figures, with source
   footnotes and maintenance details below. Every footnote has exactly one
   definition and all local citation targets pass link validation. The Fackler

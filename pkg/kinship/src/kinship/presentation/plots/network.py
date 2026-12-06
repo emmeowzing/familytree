@@ -34,7 +34,7 @@ def main(root: Path | None = None, debug: bool = False, generation_lenience: int
         int: Zero after writing or validating the requested archive output.
     """
     matplotlib.use("Agg")
-    matplotlib.rcParams["svg.hashsalt"] = "family-history"
+    matplotlib.rcParams.update({"svg.hashsalt": "family-history", "svg.fonttype": "none"})
 
     logging.basicConfig(level=logging.DEBUG if debug else logging.INFO, format="%(levelname)s %(message)s")
     logging.info("Rendering birthplace counts and kinship overview")

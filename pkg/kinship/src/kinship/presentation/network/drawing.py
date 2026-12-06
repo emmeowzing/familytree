@@ -4,6 +4,7 @@ Apply the established Matplotlib cards and evidence colors to fixed graph geomet
 
 from __future__ import annotations
 
+import logging
 from pathlib import Path
 
 import matplotlib
@@ -14,6 +15,7 @@ from matplotlib.patches import FancyBboxPatch, PathPatch
 from matplotlib.path import Path as PlotPath
 
 from kinship.presentation.labels import NODE_FONT_SIZE
+from kinship.presentation.network.labels import BranchCaption, place_branch_captions
 
 __all__ = ["_export_original_style", "SHADES"]
 
@@ -42,11 +44,12 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
     fig.text(
         padding / width,
         1 - 77 / height,
-        "Current family at the top; earlier generations below. Full-size names are preserved across the canvas.",
+        "Current family at the top; earlier generations below. Shared couple stems retain partner-specific branch names.",
         fontsize=10,
         color="#41546A",
         va="top",
     )
+    branch_captions = []
     for edge in layout["edges"]:
         source = next(attributes for _, _, key, attributes in display.edges(keys=True, data=True) if key == edge["id"])
         kind = source["kind"]
@@ -54,7 +57,14 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
         if kind in {"sibling", "half-sibling", "step-sibling", "cousin", "possible-same-person"}:
             color = "#906A36"
         dashed = source["status"] in {"unresolved", "family-reported"}
+        segments = []
         for operation in edge.get("_draw_", []):
+            if operation["op"] in {"b", "B", "L"}:
+                segments.extend(
+                    ((float(a[0]), float(a[1])), (float(b[0]), float(b[1])))
+                    for a, b in zip(operation["points"], operation["points"][1:])
+                    if a != b
+                )
             if operation["op"] in {"b", "B"}:
                 points = operation["points"]
                 path = PlotPath(points, [PlotPath.MOVETO] + [PlotPath.CURVE4] * (len(points) - 1))
@@ -80,7 +90,7 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
                 )
         for operation in edge.get("_ldraw_", []):
             if operation["op"] == "T":
-                ax.text(
+                caption = ax.text(
                     *operation["pt"],
                     operation["text"],
                     fontsize=10,
@@ -90,15 +100,45 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
                     bbox={"facecolor": "#F7F9FC", "edgecolor": "none", "pad": 1},
                     zorder=3,
                 )
+                if source.get("owner_caption"):
+                    branch_captions.append(BranchCaption(caption, tuple(segments)))
     boxes = []
+    couple_captions = []
     for node in layout["objects"]:
         if "pos" not in node:
             continue
         key = node["name"]
         record = display.nodes[key]
         x, y = map(float, node["pos"].split(","))
+        if record["node_type"] == "drawing-stem":
+            continue
         if record["node_type"] in {"household", "partnership"}:
             ax.scatter([x], [y], s=10, color="#875AB5", zorder=3)
+            if caption := record.get("relationship_label"):
+                width_pt, height_pt = float(node["width"]) * 72, float(node["height"]) * 72
+                reserved = FancyBboxPatch(
+                    (x - width_pt / 2, y - height_pt / 2),
+                    width_pt,
+                    height_pt,
+                    boxstyle="square,pad=0",
+                    facecolor="none",
+                    edgecolor="none",
+                )
+                ax.add_patch(reserved)
+                text = ax.text(
+                    x,
+                    y + 6,
+                    caption,
+                    ha="center",
+                    va="bottom",
+                    fontsize=NODE_FONT_SIZE,
+                    color="#665987",
+                    linespacing=1.2,
+                    bbox={"facecolor": "#F7F9FC", "edgecolor": "none", "pad": 1},
+                    zorder=5,
+                )
+                boxes.append((reserved, text))
+                couple_captions.append(text)
             continue
         width_pt, height_pt = float(node["width"]) * 72, float(node["height"]) * 72
         fill, border = SHADES[record["status"]]
@@ -158,6 +198,19 @@ def _export_original_style(layout: dict, display: nx.MultiDiGraph, destination: 
         bound = box.get_window_extent(renderer)
         text_bound = label.get_window_extent(renderer)
         assert bound.contains(text_bound.x0, text_bound.y0) and bound.contains(text_bound.x1, text_bound.y1), label.get_text()
+    moved = place_branch_captions(ax, renderer, tuple(branch_captions), tuple(box.get_window_extent(renderer) for box, _ in boxes))
+    logging.info("Placed %d ancestry-owner captions, relocating %d beside their own branches", len(branch_captions), moved)
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    # Card containment alone missed duplicated relationship captions. Each pair
+    # owns one measured label, checked against every graph label after routing.
+    assert len(couple_captions) == sum(bool(record.get("relationship_label")) for _, record in display.nodes(data=True))
+    clearance = renderer.points_to_pixels(2)
+    for caption in couple_captions + [branch.text for branch in branch_captions]:
+        bounds = caption.get_window_extent(renderer).padded(clearance)
+        assert fig.bbox.contains(*bounds.min) and fig.bbox.contains(*bounds.max), caption.get_text()
+        collisions = [other.get_text() for other in ax.texts if other is not caption and bounds.overlaps(other.get_window_extent(renderer))]
+        assert not collisions, (caption.get_text(), collisions)
     for extension in ("svg", "png"):
         path = destination / f"{stem}.{extension}"
         fig.savefig(path, dpi=240, metadata={"Date": None} if extension == "svg" else {})

@@ -27,6 +27,10 @@ def connect_partners(display: nx.MultiDiGraph, accounting: dict, blocks: tuple[P
                 for left, right, key, edge in display.edges(keys=True, data=True)
                 if {left, right} == {pair.left, pair.right} and edge["kind"] in PARTNER_KINDS
             ]
+            # The pair owns one caption. Its two routing arms are not two
+            # relationships, and household membership alone is not a marriage.
+            kinds = sorted({relation[3]["kind"] for relation in relations})
+            display.nodes[pair.connector]["relationship_label"] = "\n".join(kind.replace("-", " ") for kind in kinds) or "household"
             # Existing household lines already connect the pair. Attach explicit
             # partnership evidence to those lines instead of drawing duplicate chords.
             for person in (pair.left, pair.right):
@@ -45,6 +49,7 @@ def connect_partners(display: nx.MultiDiGraph, accounting: dict, blocks: tuple[P
                 if relations:
                     edge["kind"] = relations[0][3]["kind"]
                     edge["status"] = relations[0][3]["status"]
+                edge["pair_arm"] = True
             for left, right, key, _ in relations:
                 display.remove_edge(left, right, key)
 

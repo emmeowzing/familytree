@@ -124,7 +124,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "How do current relatives and earlier generations connect?",
         "",
-        "Start with the present and follow the family downward into earlier generations. Spouses sit together with a junction between them. Dashed paths keep uncertain relationships visible, and extra rows give branches room without adding people or ancestors.[^layout]",
+        "Start with the present and follow the family downward into earlier generations. Spouses share one labeled junction and a stem below it. Short branch names identify each partner's ancestry. Dashed paths keep uncertain relationships visible, and extra rows give branches room without adding people or ancestors.[^layout]",
         "",
         "## Historical ancestry",
         "",

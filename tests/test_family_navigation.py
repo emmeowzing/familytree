@@ -6,6 +6,7 @@ from __future__ import annotations
 
 from copy import deepcopy
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import pytest
 from attrs import evolve
@@ -16,6 +17,12 @@ from kinship.graph.hierarchy import ancestor_ids
 from kinship.graph.mermaid import mermaid_source, person_anchor
 from kinship.graph.partnerships import aligned_partner_positions, partner_blocks
 from kinship.graph.topology import Household, RelationshipClaim, Topology, load_topology
+from kinship.presentation.network.partners import connect_partners
+from kinship.presentation.network.projection import evidence_graph, presentation_graph
+from kinship.presentation.network.routing import couple_stems
+
+if TYPE_CHECKING:
+    from kinship.domain.types import RelationshipKind
 
 
 def tree(*relations: Relationship) -> Topology:
@@ -100,3 +107,70 @@ def test_retained_directory_covers_the_entire_ancestor_set() -> None:
     source = mermaid_source(topology)
     assert source.count("  click p") == len(topology.people)
     assert len(source.encode()) < 50_000
+
+
+@pytest.mark.parametrize("kinds", [(), ("spouse",), ("spouse", "former-spouse")])
+def test_pair_caption_belongs_to_one_junction(kinds: tuple[RelationshipKind, ...]) -> None:
+    topology = evolve(
+        tree(*(Relationship("parent", "spouse", kind, "documented") for kind in kinds)),
+        households=(Household("group", ("parent", "spouse"), "example.json#group"),),
+    )
+    graph = evidence_graph(topology)
+    display, accounting = presentation_graph(graph)
+    blocks = partner_blocks(topology, frozenset(graph))
+    connect_partners(display, accounting, blocks)
+    captions = [row["relationship_label"] for _, row in display.nodes(data=True) if row.get("relationship_label")]
+    assert captions == ["\n".join(kind.replace("-", " ") for kind in sorted(kinds)) or "household"]
+    assert sum(bool(row.get("pair_arm")) for *_, row in display.edges(data=True)) == 2
+    assert set(accounting) == {key for *_, key in graph.edges(keys=True)}
+
+
+def test_lower_ancestry_uses_one_couple_stem_with_individual_ownership() -> None:
+    topology = tree(
+        Relationship("other", "parent", "parent-child", "documented"),
+        Relationship("isolated", "spouse", "parent-child", "documented"),
+        Relationship("parent", "spouse", "spouse", "documented"),
+    )
+    graph = evidence_graph(topology)
+    display, accounting = presentation_graph(graph)
+    blocks = partner_blocks(topology, frozenset(graph))
+    connect_partners(display, accounting, blocks)
+    connector = blocks[0].pairs[0].connector
+    positions = {
+        "parent": (0.0, 200.0, 80.0),
+        "spouse": (160.0, 200.0, 80.0),
+        "other": (0.0, 0.0, 80.0),
+        "isolated": (160.0, 0.0, 80.0),
+        "child": (300.0, 200.0, 80.0),
+        connector: (80.0, 200.0, 70.0),
+    }
+    original_positions = deepcopy(positions)
+    before_keys = {source for *_, edge in display.edges(data=True) for source in edge["source_keys"]}
+    routed = couple_stems(display, positions, {node: 40.0 for node in positions}, blocks)
+    stems = [node for node, row in display.nodes(data=True) if row["node_type"] == "drawing-stem"]
+    assert len(stems) == 1
+    assert routed[stems[0]][0] == positions[connector][0]
+    assert routed[stems[0]][1] < positions[connector][1] - 20
+    branches = [(left, right, row) for left, right, row in display.edges(data=True) if row.get("couple_stem")]
+    assert {right for _, right, _ in branches} == set(stems)
+    assert {row["original_endpoints"] for _, _, row in branches} == {("other", "parent"), ("isolated", "spouse")}
+    assert {row["owner_caption"] for _, _, row in branches} == {"Parent", "Spouse"}
+    assert before_keys == {source for *_, edge in display.edges(data=True) for source in edge["source_keys"]}
+    assert positions == original_positions
+    assert set(accounting) == {key for *_, key in graph.edges(keys=True)}
+
+
+def test_stem_does_not_assign_a_shared_person_to_one_of_two_spouses() -> None:
+    topology = tree(
+        Relationship("parent", "spouse", "spouse", "documented"),
+        Relationship("parent", "other", "former-spouse", "documented"),
+        Relationship("isolated", "parent", "parent-child", "documented"),
+    )
+    graph = evidence_graph(topology)
+    display, accounting = presentation_graph(graph)
+    blocks = partner_blocks(topology, frozenset(graph))
+    connect_partners(display, accounting, blocks)
+    positions = {node: (float(index * 100), 200.0, 80.0) for index, node in enumerate(display)}
+    positions["isolated"] = (0.0, 0.0, 80.0)
+    assert couple_stems(display, positions, {node: 40.0 for node in positions}, blocks) == positions
+    assert not any(row["node_type"] == "drawing-stem" for _, row in display.nodes(data=True))

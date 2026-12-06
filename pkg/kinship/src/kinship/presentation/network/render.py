@@ -19,10 +19,11 @@ from kinship.graph.hierarchy import ancestor_ids, hierarchy_levels
 from kinship.graph.layers import DEFAULT_GENERATION_LENIENCE, layout_layers
 from kinship.graph.partnerships import aligned_partner_positions, partner_blocks
 from kinship.graph.topology import Topology
-from kinship.presentation.labels import NODE_FONT_SIZE
+from kinship.presentation.labels import NODE_FONT_SIZE, label_dimensions
 from kinship.presentation.network.drawing import _export_original_style
 from kinship.presentation.network.partners import connect_partners
 from kinship.presentation.network.projection import evidence_graph, presentation_graph
+from kinship.presentation.network.routing import couple_stems
 
 __all__ = ["_render_view", "render_complete_kinship", "PALETTE"]
 
@@ -85,7 +86,20 @@ def _render_view(
     dot.attr("edge", fontname="DejaVu Sans", fontsize="10", color="#227D6A", fontcolor="#41546A", arrowsize="0.55", penwidth="1.4")
     for node, record in display.nodes(data=True):
         if record["node_type"] in {"household", "partnership"}:
-            dot.node(node, label="", shape="point", width="0.10", color="#778697", tooltip=f"Household layout: {node}")
+            caption = record.get("relationship_label", "")
+            if caption:
+                text_width, text_height = label_dimensions(caption)
+                dot.node(
+                    node,
+                    label="",
+                    shape="box",
+                    style="invis",
+                    width=str((text_width + 16) / 72),
+                    height=str(2 * (text_height + 12) / 72),
+                    tooltip=f"Pair caption: {caption}",
+                )
+            else:
+                dot.node(node, label="", shape="point", width="0.10", color="#778697", tooltip=f"Household layout: {node}")
             continue
         label = "\n".join(textwrap.wrap(record["label"], 25, break_long_words=False, break_on_hyphens=False))
         if record["node_type"] == "generation-group":
@@ -130,6 +144,7 @@ def _render_view(
         "niece-nephew-aunt-uncle": "niece-aunt",
         "co-resident": "co-resident",
     }
+    edge_styles = {}
     for left, right, key, edge in display.edges(keys=True, data=True):
         kind = edge["kind"]
         uncertain = edge["status"] in {"unresolved", "family-reported"}
@@ -148,12 +163,10 @@ def _render_view(
             for pair in block.pairs:
                 if right == pair.connector and left in {pair.left, pair.right}:
                     ports = {"weight": "1000"}
-        dot.edge(
-            left,
-            right,
+        attributes = dict(
             id=key,
             xlabel=compact.get(kind, "")
-            if "generation-group" not in {display.nodes[left]["node_type"], display.nodes[right]["node_type"]}
+            if not edge.get("pair_arm") and "generation-group" not in {display.nodes[left]["node_type"], display.nodes[right]["node_type"]}
             else "",
             tooltip=edge["details"],
             style="dashed" if uncertain else "solid",
@@ -163,6 +176,8 @@ def _render_view(
             dir="none",
             **ports,
         )
+        edge_styles[key] = attributes
+        dot.edge(left, right, **attributes)
 
     # Invisible ordering edges constrain layout only. They are not relationship
     # claims and are excluded from source-edge accounting and the drawn export.
@@ -192,10 +207,44 @@ def _render_view(
     # Dot reserves disjoint partner clusters but may put their junction on an
     # outside edge. Arrange each reserved span explicitly, then recompute all
     # connector routes against those final coordinates without moving any row.
-    for name, (x, y, _) in aligned.items():
-        dot.node(name, pos=f"{x},{y}!", width=initial_nodes[name]["width"], height=initial_nodes[name]["height"], fixedsize="true")
-    renderer = graphviz.Source(dot.source, engine="neato")
-    layout = json.loads(renderer.pipe(format="json", neato_no_op=2))
+    heights = {name: float(item["height"]) * 72 for name, item in initial_nodes.items()}
+    routed = couple_stems(display, aligned, heights, blocks)
+    routing = graphviz.Digraph(stem, engine="neato", strict=False)
+    routing.attr(splines="ortho", outputorder="edgesfirst", notranslate="true")
+    routing.attr("edge", fontname="DejaVu Sans", fontsize="10", arrowsize="0.55")
+    for name, (x, y, width_pt) in routed.items():
+        record = display.nodes[name]
+        if record["node_type"] == "drawing-stem":
+            owner = record["owner"]
+            levels[name], rows[name] = levels[owner], rows[owner]
+            routing.node(name, label="", shape="point", width="0.0277778", height="0.0277778", pos=f"{x},{y}!", fixedsize="true")
+            continue
+        node = initial_nodes[name]
+        routing.node(
+            name,
+            label=node["label"],
+            shape=node.get("shape", "box"),
+            style=node.get("style", ""),
+            pos=f"{x},{y}!",
+            width=str(width_pt / 72),
+            height=node["height"],
+            fixedsize="true",
+            fontname="DejaVu Sans",
+            fontsize=str(NODE_FONT_SIZE),
+            URL=node.get("URL", ""),
+        )
+    for left, right, key, edge in display.edges(keys=True, data=True):
+        attributes = dict(edge_styles.get(key, {"id": key, "xlabel": "", "dir": "none"}))
+        if edge.get("owner_caption"):
+            prefix = attributes.get("xlabel", "")
+            attributes["xlabel"] = f"{prefix}: {edge['owner_caption']}" if prefix else edge["owner_caption"]
+        # Reserved caption boxes must not leave gaps between the visible point
+        # and its lines. Clipping stays enabled at actual person cards.
+        for endpoint, option in ((left, "tailclip"), (right, "headclip")):
+            if display.nodes[endpoint]["node_type"] in {"household", "partnership", "drawing-stem"}:
+                attributes[option] = "false"
+        routing.edge(left, right, **attributes)
+    layout = json.loads(routing.pipe(format="json", neato_no_op=2))
     nodes = {item["name"]: item for item in layout["objects"] if "pos" in item}
     assert set(nodes) == set(display), "Graphviz omitted a displayed node"
     layout["edges"] = [edge for edge in layout["edges"] if edge.get("id") not in ordering_edges]
@@ -229,7 +278,7 @@ def _render_view(
                 for name, record in display.nodes(data=True)
             ), (pair.left, pair.right, "intervening person")
 
-    (destination / f"{stem}.dot").write_text(dot.source)
+    (destination / f"{stem}.dot").write_text(routing.source)
     _export_original_style(layout, display, destination, stem, title)
     nx.write_graphml(graph, destination / f"{stem}.graphml")
     receipt = {
@@ -259,6 +308,20 @@ def _render_view(
         "layout_conflicts": list(hierarchy.conflicts),
         "partner_blocks": [list(block.sequence) for block in blocks],
         "partner_adjacency_checked": True,
+        "couple_labels": {
+            node: record["relationship_label"] for node, record in display.nodes(data=True) if record.get("relationship_label")
+        },
+        "couple_label_clearance_checked": True,
+        "shared_stems": {node: record["owner"] for node, record in display.nodes(data=True) if record["node_type"] == "drawing-stem"},
+        "branch_endpoints": {
+            key: {
+                "original_endpoints": edge["original_endpoints"],
+                "stem": edge["couple_stem"],
+                "owner_caption": edge.get("owner_caption", ""),
+            }
+            for _, _, key, edge in display.edges(keys=True, data=True)
+            if edge.get("couple_stem")
+        },
     }
     receipt_name = "coverage.json" if stem == "kinship-network" else f"{stem}-coverage.json"
     (destination / receipt_name).write_text(json.dumps(receipt, indent=2) + "\n")
@@ -288,7 +351,16 @@ def render_complete_kinship(
     graph = evidence_graph(topology)
     ancestors = ancestor_ids(topology, "tree-proband") | {"tree-proband"}
     groups = {group.id for group in topology.households if set(group.members) <= ancestors}
-    historical = graph.subgraph(ancestors | groups).copy()
+    # A subgraph view may iterate its membership set in hash order. Build the
+    # ancestral projection explicitly so identical inputs keep one layout order.
+    included = ancestors | groups
+    historical = nx.MultiDiGraph()
+    historical.add_nodes_from((node, dict(graph.nodes[node])) for node in sorted(included))
+    historical.add_edges_from(
+        (left, right, key, dict(edge))
+        for left, right, key, edge in graph.edges(keys=True, data=True)
+        if left in included and right in included
+    )
     _render_view(
         topology,
         historical,
