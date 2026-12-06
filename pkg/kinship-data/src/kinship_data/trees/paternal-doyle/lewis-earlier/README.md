@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Catherine Lewis](#catherine-lewis)
+  - [Ishiah Lewis](#ishiah-lewis)
+- [Life timeline](#life-timeline)
+  - [Ishiah Lewis](#ishiah-lewis-1)
+  - [Catherine Lewis](#catherine-lewis-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Catherine Lewis

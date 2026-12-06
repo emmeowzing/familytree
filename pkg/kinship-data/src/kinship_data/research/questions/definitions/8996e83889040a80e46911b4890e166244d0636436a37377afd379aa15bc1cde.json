@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.fruit-growers",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "When was Clark Allis president or another officer of the New York State Fruit Growers Association, and what did he do in those roles?",
+  "criteria": "Start with S22 entry 1012 and S44's 1912 convention. Check annual officer lists and proceedings before and after 1912, the 1911 delegation reported in the February 7 New York Times, and related press. Identify exact terms, speeches, collaborators and policy positions from actual records.",
+  "scope": "historical"
+}

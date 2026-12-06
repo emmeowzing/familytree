@@ -6,6 +6,15 @@ The 1940 census (S14, line 27) lists Earl, age 13, as John and Frances’s son. 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Earl James Doyle](#earl-james-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Earl James Doyle](#earl-james-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Earl James Doyle

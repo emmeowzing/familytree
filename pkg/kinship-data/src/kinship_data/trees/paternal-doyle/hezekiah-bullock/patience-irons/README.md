@@ -4,6 +4,15 @@ A compiled-tree lead identifies her as Martha Bullock's mother and Hezekiah Bull
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Patience Irons *](#patience-irons--1)
+- [Life timeline](#life-timeline)
+  - [Patience Irons *](#patience-irons--2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Patience Irons *

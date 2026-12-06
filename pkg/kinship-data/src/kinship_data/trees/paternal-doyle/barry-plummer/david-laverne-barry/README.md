@@ -4,6 +4,15 @@ Laverne in the 1915 household; the cemetery names his parents and reports 1913-1
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [David Laverne Barry](#david-laverne-barry-1)
+- [Life timeline](#life-timeline)
+  - [David Laverne Barry](#david-laverne-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### David Laverne Barry

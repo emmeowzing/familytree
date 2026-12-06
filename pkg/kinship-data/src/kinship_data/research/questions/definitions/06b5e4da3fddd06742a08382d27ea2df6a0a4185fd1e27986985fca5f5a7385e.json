@@ -1,0 +1,7 @@
+{
+  "id": "nellie-panek.army-nursing",
+  "topic": "Nellie Panek: institutional records",
+  "prompt": "Which service records establish Nellie Panek's Army nursing, Reserve career, units, postings and retirement rank?",
+  "criteria": "Start with S129's Korean-conflict-era nursing and Reserve colonel claims. Seek personnel and unit records, Army nursing registers and retirement notices. Separate era from deployment to Korea and avoid inventing service or commission dates.",
+  "scope": "historical"
+}

@@ -4,6 +4,15 @@ Indiana-born son of Walter and Ann, reported 1880-1956; husband of Anna Marie Lo
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Sylvester S. Lewis](#sylvester-s-lewis-1)
+- [Life timeline](#life-timeline)
+  - [Sylvester S. Lewis](#sylvester-s-lewis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Sylvester S. Lewis

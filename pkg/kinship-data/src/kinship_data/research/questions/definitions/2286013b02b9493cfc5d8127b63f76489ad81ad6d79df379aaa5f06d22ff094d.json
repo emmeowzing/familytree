@@ -1,0 +1,7 @@
+{
+  "id": "thomas-allis.kendall-offices",
+  "topic": "Named institutional records",
+  "prompt": "Which Kendall town records establish Thomas Wells Allis's public offices and terms?",
+  "criteria": "Start with the 1871 editorial passage after S27's signed 1863 memoir. Inspect town minutes, appointments, election returns and dated local histories for justice-of-peace terms and the unspecified other offices. The adjacent Caleb Wells Allis political biography does not identify this Thomas.",
+  "scope": "historical"
+}

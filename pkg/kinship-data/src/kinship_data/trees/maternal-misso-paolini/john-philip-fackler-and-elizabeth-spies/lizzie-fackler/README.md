@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Lizzie Fackler](#lizzie-fackler-1)
+- [Life timeline](#life-timeline)
+  - [Lizzie Fackler](#lizzie-fackler-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Lizzie Fackler

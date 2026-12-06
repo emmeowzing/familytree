@@ -4,6 +4,15 @@ Family confirmation identifies James Earl Doyle as Earl James Doyle’s son. The
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James Earl Doyle](#james-earl-doyle-1)
+- [Life timeline](#life-timeline)
+  - [James Earl Doyle](#james-earl-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James Earl Doyle

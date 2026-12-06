@@ -10,6 +10,7 @@ from pathlib import Path
 
 import networkx as nx
 
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.documents.overview import Overview, render_overview
 from kinship.research.inventory import source_urls
 from kinship.storage.paths import data_root, repository_root, source_path
@@ -36,7 +37,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
 
     def append(path, tail, initial=None):
         old = path.read_text().split(marker, 1)[0].rstrip() if path.exists() else initial
-        path.write_text(old + "\n" + marker + "\n\n" + tail.rstrip() + "\n")
+        path.write_text(with_contents(old + "\n" + marker + "\n\n" + tail.rstrip() + "\n"))
 
     def rel(src, dst):
         return os.path.relpath(source_path(root, dst), source_path(root, src).parent)
@@ -44,7 +45,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     def link(src, dst, label):
         return f"[{label}]({rel(src, dst)})"
 
-    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/"
+    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/"
     households = json.loads((root / "studies/households/coverage.json").read_text())
     relatives = json.loads((root / "studies/current-relatives/relationships.json").read_text())
     work = json.loads((root / "studies/work-and-service/coverage.json").read_text())
@@ -62,7 +63,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             f"- {link(folder, 'SKILL.md', 'Open leads')}: competing identities and next evidence.",
             f"- {link(folder, 'studies/households/README.md', 'Household diagrams')}: one complete chart with evidence status.",
         ]
-        source_path(root, folder).write_text("\n".join(content) + "\n")
+        source_path(root, folder).write_text(with_contents("\n".join(content) + "\n"))
         for n in b["people"]:
             src = n["folder"] + "/README.md"
             children = [c for c in b["people"] if c.get("parent") == n["id"]]
@@ -104,33 +105,38 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "Which children are linked to each parent or household?",
         "",
-        f"[![All household panels]({asset}studies/households/households.png)](households.svg)",
+        f"[![Chronological households]({asset}studies/households/households.png)](households.svg)",
         "",
-        f"Follow all {len(households['people'])} people from earlier households into their descendants' families. Each continuation passes through the same child's identity. A parent's later partner does not inherit their earlier children, and unlinked people retain their own panels.[^households]",
+        f"Follow all {len(households['people'])} people from earlier households above to their children below. Every partnership has its own junction; repeated cards carry matching person references. A later partner does not inherit earlier children. Undated and unlinked identities remain visible.[^households]",
         "",
         "[Explore the relationship chart](../current-relatives/README.md) | [Browse every person](../family-tree/people.md)",
         "",
-        "[^households]: [Panel ownership and coverage](coverage.json) and [household method](../../docs/studies.md#family-views).",
+        "[^households]: [Household ownership, dates and coverage](coverage.json) and [chronology method](../../docs/studies.md#family-views). Lateral statements remain in the complete network.",
         "",
     ]
-    (root / "studies/households/README.md").write_text("\n".join(chart_docs))
+    (root / "studies/households/README.md").write_text(with_contents("\n".join(chart_docs)))
     graph = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml")
     individuals = sum(node["node_type"] == "person" for _, node in graph.nodes(data=True))
     junctions = len(graph) - individuals
     ancestry = json.loads((root / "studies/kinship-network/kinship-ancestors-coverage.json").read_text())
     complete = json.loads((root / "studies/kinship-network/coverage.json").read_text())
+    research = json.loads((root / "studies/kinship-network/kinship-unconfirmed-coverage.json").read_text())
+    flagged_people = sum(bool(row["reasons"]) for row in research["evidence_review"]["people"].values())
+    flagged_statements = sum(bool(row["reasons"]) for row in research["evidence_review"]["statements"].values())
     network_docs = [
         "# Kinship network",
         "",
         "How do current relatives and earlier generations connect?",
         "",
-        "Start with the present and follow the family downward into earlier generations. Spouses share one labeled junction and a stem below it. Short branch names identify each partner's ancestry. Dashed paths keep uncertain relationships visible, and extra rows give branches room without adding people or ancestors.[^layout]",
+        "Follow dated households from earlier records above to later records below. Children branch beneath their recorded household or parent. Each partnership has its own junction, and matching person references identify repeated cards across households. Dotted lines connect occurrences of the same person; dashed relationship lines retain uncertainty.[^layout]"
+        if complete.get("layout_mode") == "chronological"
+        else "The selected generation view places the current family above earlier generations. Partner junctions and named lower stems preserve each person's ancestry.[^layout]",
         "",
         "## Historical ancestry",
         "",
         f"[![Historical ancestry]({asset}studies/kinship-network/kinship-ancestors.png)](kinship-ancestors.svg)",
         "",
-        f"{len(ancestry['people'])} people across {ancestry['generation_count']} nominal generation levels, including name-only current anchors. The current layout uses {ancestry['display_row_count']} display rows.[^ancestors]",
+        f"{len(ancestry['people'])} independent people, including name-only current anchors, occupy {ancestry['display_row_count']} display rows. Repeated cards are occurrences of those people, not additional ancestors.[^ancestors]",
         "",
         "[Open the full ancestry view](kinship-ancestors.svg) | [Browse its people](../family-tree/directory.md)",
         "",
@@ -138,30 +144,42 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         f"[![Complete family network]({asset}studies/kinship-network/kinship-network.png)](kinship-network.svg)",
         "",
-        f"The complete view keeps all {individuals} people and {graph.number_of_edges()} source statements, including current relatives and disconnected research leads. Its {complete['generation_count']} nominal generation levels occupy {complete['display_row_count']} display rows.[^complete]",
+        f"The complete view keeps all {individuals} independent people and {graph.number_of_edges()} source statements, including current relatives and disconnected research leads, across {complete['display_row_count']} display rows.[^complete]",
         "",
         "[Open the full network](kinship-network.svg) | [Explore the linked family tree](../family-tree/README.md)",
         "",
         "Repeated claims can share a line. Groups marked Parents not assigned identify a gap; they do not create missing ancestors. The statement register preserves every claim's wording, status and sources.[^statements]",
         "",
+        "## Expanded research tree, including unconfirmed leads",
+        "",
+        f"[![Expanded research tree with unconfirmed leads]({asset}studies/kinship-network/kinship-unconfirmed.png)](kinship-unconfirmed.svg)",
+        "",
+        f"The third view retains all {len(research['people'])} people and highlights {flagged_people} identities and {flagged_statements} relationship or lineage statements for further review. "
+        "Amber dashed cards and lines mark explicit uncertainty or limited citations. Other records remain visible for context; their presence does not certify independent corroboration.[^unconfirmed]",
+        "",
+        "[Open the expanded research tree](kinship-unconfirmed.svg) | [Read each highlight's evidence and reason](unconfirmed.md)",
+        "",
         "[Households](../households/README.md) | [Relationships](../current-relatives/README.md) | [Lifetimes](../lifetimes/README.md)",
         "",
         "## Sources and settings",
         "",
-        f"The saved layout uses generation lenience **{complete['generation_lenience']}**. The [generation guide](../../docs/studies.md#family-views) explains the setting, source-preserving constraints and commands. All person cards use the same font size.",
+        f"The saved layout is **{complete.get('layout_mode', 'generations')}**, with row lenience **{complete['generation_lenience']}**. The [layout guide](../../docs/studies.md#family-views) explains calendar bands, repeated identities and the optional generation view. All person cards use the same font size.",
+        "",
+        "A child birth used to place a household does not date its marriage. Cards marked undated have no inferred year; their position follows recorded relationships. Calendar bands are ordered, but row spacing is not a linear time scale.",
         "",
         "[^layout]: [Layout method and settings](../../docs/studies.md#family-views) and [research scope](../../pkg/kinship-data/src/kinship_data/research/scope.md).",
         "[^ancestors]: [Ancestry coverage](kinship-ancestors-coverage.json) and [source graph](kinship-ancestors.graphml).",
         f"[^complete]: [Coverage and line accounting](coverage.json), [source graph](kinship-network.graphml) and [layout source](kinship-network.dot). The source graph also retains {junctions} household connectors, which are not people.",
         "[^statements]: [Complete relationship statement register](statements.md).",
+        "[^unconfirmed]: [Evidence register](unconfirmed.md), [coverage and input hashes](kinship-unconfirmed-coverage.json), and [source graph with original statuses](kinship-unconfirmed.graphml). Citation counts are not a measure of independent confirmation.",
         "",
     ]
-    (root / "studies/kinship-network/README.md").write_text("\n".join(network_docs))
+    (root / "studies/kinship-network/README.md").write_text(with_contents("\n".join(network_docs)))
     studies = [
         (
             "kinship-network",
-            "Historical ancestry and complete family network",
-            "Every active identity and all source-bound relationship claims",
+            "Historical ancestry, complete network and unconfirmed research tree",
+            "Every active identity and source-bound claim, with a third view highlighting uncertain or citation-limited records",
         ),
         ("households", "Households", "One complete chart with parent and household ownership"),
         ("current-relatives", "Relationships", "One complete relationship and unlinked-person chart"),

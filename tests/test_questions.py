@@ -23,12 +23,19 @@ from kinship.storage.json import write_json
 from kinship.storage.schema import Codec, schema_for
 from kinship.storage.serialization import CONVERTER
 from kinship_questions.cli.main import main
-from kinship_questions.domain.models import Evidence, Question, Record, Response
+from kinship_questions.domain.models import Evidence, PersonalQuestions, Question, Record, Response
 from kinship_questions.exceptions import QuestionError
-from kinship_questions.storage.catalog import CATALOG_DIRECTORY, CATALOG_RESOURCE, read_catalog, source_catalog_path
+from kinship_questions.storage.catalog import (
+    CATALOG_DIRECTORY,
+    CATALOG_RESOURCE,
+    PERSONAL_RESOURCE,
+    read_catalog,
+    read_personal,
+    source_catalog_path,
+)
 from kinship_questions.storage.journal import atomic_write, read_journal
 from kinship_questions.workflow.context import digest, evidence_digest, traversal
-from kinship_questions.workflow.mutations import put_questions, record_responses, synchronize
+from kinship_questions.workflow.mutations import put_personal_questions, put_questions, record_responses, synchronize
 from kinship_questions.workflow.revisit import plan_revisit
 from kinship_questions.workflow.seed import seed_retained
 from kinship_questions.workflow.state import load_state
@@ -152,6 +159,33 @@ def test_sync_resume_and_readonly_views_are_idempotent(questionnaire: Path, caps
     report = json.loads(capsys.readouterr().out.splitlines()[-1])
     assert report["total"] == 6 and report["remaining"] == 5
     assert (questionnaire / "research/questions/progress.jsonl").read_bytes() == before
+
+
+def test_detailed_list_preserves_packet_freshness_and_full_scope(questionnaire: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """
+    Return a paged review batch with the same revision bindings as individual inspection.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire with six pending pairs.
+        capsys (pytest.CaptureFixture[str]): Captured machine-readable command output.
+
+    Returns:
+        None: Verifies exact packets, complete progress and an unchanged journal.
+    """
+    journal = questionnaire / "research/questions/progress.jsonl"
+    before = journal.read_bytes()
+    args = ["--root", str(questionnaire)]
+    assert main([*args, "list", "--question", "history.test", "--details", "--offset", "1", "--limit", "1"]) == 0
+    batch = json.loads(capsys.readouterr().out)
+    assert batch["matches"] == 3
+    assert batch["progress"]["total"] == batch["progress"]["remaining"] == 6
+    assert len(batch["items"]) == 1
+    packet = batch["items"][0]
+    person_id = packet["response_template"]["person_id"]
+    assert main([*args, "show", "--person", person_id, "--question", "history.test"]) == 0
+    assert json.loads(capsys.readouterr().out) == packet
+    assert packet["response_template"]["expected_revision"] > 0
+    assert journal.read_bytes() == before
 
 
 @pytest.mark.parametrize("status", ["partial", "blocked", "dead-end", "not-applicable"])
@@ -583,7 +617,12 @@ def test_catalog_removal_is_rejected_and_schemas_are_current(questionnaire: Path
     write_json(source_catalog_path(questionnaire), CONVERTER.unstructure(QUESTIONS[:1]))
     with pytest.raises(QuestionError, match="cannot be silently removed"):
         load_state(questionnaire)
-    for name, annotation in (("catalog", tuple[Question, ...]), ("responses", tuple[Response, ...]), ("record", Record)):
+    for name, annotation in (
+        ("catalog", tuple[Question, ...]),
+        ("personal", tuple[PersonalQuestions, ...]),
+        ("responses", tuple[Response, ...]),
+        ("record", Record),
+    ):
         expected = schema_for(annotation)
         retained = json.loads(files("kinship_questions").joinpath(f"schemas/{name}.schema.json").read_text())
         assert retained == expected
@@ -630,4 +669,136 @@ def test_installed_archive_reads_package_without_mutating_it(archive: Path) -> N
     assert not (archive / "research/questions/catalog.json").exists()
     with pytest.raises(QuestionError, match="source checkout"):
         put_questions(archive, (QUESTIONS[0],))
+    assert files("kinship_questions").joinpath("catalog.json").read_bytes() == packaged
+
+
+def test_personal_questions_add_to_shared_coverage_and_preserve_history(questionnaire: Path) -> None:
+    """
+    Retain the full shared matrix and legacy fingerprints when adding one person's lead.
+
+    Args:
+        questionnaire (Path): Synthetic three-person archive with two shared questions.
+
+    Returns:
+        None: Checks additive coverage, idempotence, ownership and the completion gate.
+    """
+    before = load_state(questionnaire)
+    journal = questionnaire / "research/questions/progress.jsonl"
+    original = journal.read_bytes()
+    personal = Question("child.organization", "Organization", "Which officer list names this person?", "Read the original list.")
+    assert put_personal_questions(questionnaire, "child", (personal,)) == 1
+    assert put_personal_questions(questionnaire, "child", (personal,)) == 0
+    state = load_state(questionnaire)
+    assert set(state.pairs()) == set(before.pairs()) | {("child", personal.id)}
+    assert state.progress().total == 7
+    assert journal.read_bytes().startswith(original)
+    assert all(state.latest[key] == before.latest[key] for key in before.pairs())
+    assert read_catalog(questionnaire) == QUESTIONS
+
+    # A current context digest cannot authorize answering another person's lead.
+    response = answer(questionnaire, "child", personal.id)
+    wrong_subject = evolve(response, person_id="parent-a", context_digest=state.context.people["parent-a"].digest, expected_revision=0)
+    with pytest.raises(QuestionError, match="unassigned"):
+        record_responses(questionnaire, [wrong_subject], "example-researcher")
+    record_responses(questionnaire, [answer(questionnaire, *key) for key in before.pairs()], "example-researcher")
+    assert load_state(questionnaire).progress().remaining == 1
+    record_responses(questionnaire, [response], "example-researcher")
+    assert load_state(questionnaire).progress().complete
+
+
+def test_personal_revisions_reopen_only_the_assigned_obligation(questionnaire: Path) -> None:
+    """
+    Keep shared answers current while a person's changed acceptance criteria reopen its lead.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Verifies preserved snapshots and a single stale additional question.
+    """
+    personal = Question("child.offices", "Offices", "Which office?", "Read the annual report.")
+    put_personal_questions(questionnaire, "child", (personal,))
+    record_responses(questionnaire, [answer(questionnaire, *key) for key in load_state(questionnaire).pairs()], "example-researcher")
+    original_digest = digest(CONVERTER.unstructure(personal))
+    put_personal_questions(questionnaire, "child", (evolve(personal, criteria="Compare the annual report and meeting minutes."),))
+    state = load_state(questionnaire)
+    assert state.unresolved() == (("child", personal.id),)
+    assert state.progress().stale == 1
+    assert Codec(Question).read(questionnaire / "research/questions/definitions" / f"{original_digest}.json") == personal
+    put_questions(questionnaire, (Question("shared.new", "Shared", "New common question?", "Review its source."),))
+    assert load_state(questionnaire).progress().total == 10
+    assert personal.id not in {question.id for question in read_catalog(questionnaire)}
+
+
+def test_personal_invalid_batches_and_reassignments_preserve_obligations(questionnaire: Path) -> None:
+    """
+    Reject colliding IDs, invalid subjects and silent removal or reassignment.
+
+    Args:
+        questionnaire (Path): Synthetic questionnaire.
+
+    Returns:
+        None: Checks atomic invalid writes and persisted ownership enforcement.
+    """
+    personal = Question("child.lead", "Lead", "Which record?", "Read the actual record.")
+    put_personal_questions(questionnaire, "child", (personal,))
+    source = questionnaire / PERSONAL_RESOURCE
+    original = source.read_bytes()
+    journal = (questionnaire / "research/questions/progress.jsonl").read_bytes()
+    for subject, batch in (("missing", (personal,)), ("parent-a", (personal,)), ("child", (personal, QUESTIONS[0]))):
+        with pytest.raises(QuestionError):
+            put_personal_questions(questionnaire, subject, batch)
+        assert source.read_bytes() == original
+        assert (questionnaire / "research/questions/progress.jsonl").read_bytes() == journal
+    with pytest.raises(QuestionError, match="person-specific"):
+        put_questions(questionnaire, (personal,))
+    write_json(source, CONVERTER.unstructure((PersonalQuestions("parent-a", (personal,)),)))
+    with pytest.raises(QuestionError, match="reassigned"):
+        load_state(questionnaire)
+    write_json(source, [])
+    with pytest.raises(QuestionError, match="silently removed"):
+        load_state(questionnaire)
+
+
+def test_personal_cli_uses_archive_owner_and_preserves_privacy(archive: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """
+    Maintain personal questions in a flat editable archive without modifying the installed catalog.
+
+    Args:
+        archive (Path): Synthetic flat archive without an editable code package.
+        capsys (pytest.CaptureFixture[str]): Captured structured CLI output.
+
+    Returns:
+        None: Verifies CLI routing, personal schema and restriction seeding.
+    """
+    from kinship.domain.people import Profile
+
+    profiles_path = archive / "research/people.json"
+    profiles = Codec(tuple[Profile, ...]).read(profiles_path)
+    write_json(
+        profiles_path,
+        CONVERTER.unstructure(
+            tuple(
+                evolve(profile, search_allowed=False, reason="Name-only example scope.") if profile.person_id == "child" else profile
+                for profile in profiles
+            )
+        ),
+    )
+    synchronize(archive)
+    packaged = files("kinship_questions").joinpath("catalog.json").read_bytes()
+    question = Question("child.association", "Association", "Which association?", "Check a dated membership list.")
+    input_path = archive / "personal-input.json"
+    write_json(input_path, CONVERTER.unstructure((question,)))
+    assert main(["--root", str(archive), "catalog", "put", "--person", "child", "--input", str(input_path)]) == 0
+    capsys.readouterr()
+    assert main(["--root", str(archive), "catalog", "list", "--person", "child"]) == 0
+    assert json.loads(capsys.readouterr().out) == CONVERTER.unstructure((question,))
+    assert main(["--root", str(archive), "catalog", "list", "--person", "parent-a"]) == 0
+    assert json.loads(capsys.readouterr().out) == []
+    assert main(["--root", str(archive), "catalog", "list", "--person", "missing"]) == 2
+    seed_retained(archive)
+    state = load_state(archive)
+    assert state.latest[("child", question.id)].response.status == "scope-limited"
+    assert state.latest[("child", question.id)].response.rationale == "Name-only example scope."
+    assert read_personal(archive) == (PersonalQuestions("child", (question,)),)
     assert files("kinship_questions").joinpath("catalog.json").read_bytes() == packaged

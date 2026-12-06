@@ -4,6 +4,15 @@ S01 lists Roger L., age 10. S03 gives birth February 19, 1940 in Medina and deat
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Roger L. Misso](#roger-l-misso-1)
+- [Life timeline](#life-timeline)
+  - [Roger L. Misso](#roger-l-misso-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Roger L. Misso

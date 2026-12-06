@@ -4,6 +4,17 @@ Married 1891; New York and Canada. Relationships here are transcription-supporte
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Elizabeth Dayworker](#elizabeth-dayworker)
+  - [Leonard Fackler](#leonard-fackler)
+- [Life timeline](#life-timeline)
+  - [Leonard Fackler](#leonard-fackler-1)
+  - [Elizabeth Dayworker](#elizabeth-dayworker-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Elizabeth Dayworker

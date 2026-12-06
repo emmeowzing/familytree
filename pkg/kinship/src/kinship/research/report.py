@@ -7,6 +7,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import TYPE_CHECKING
 
+from kinship.presentation.documents.contents import with_contents
 from kinship.storage.paths import data_root
 
 if TYPE_CHECKING:
@@ -76,7 +77,7 @@ def render_report(root: Path) -> str:
         latest = f"{checked[-1].observed_at[:10]}: {checked[-1].provider}, {checked[-1].outcome}. " if checked else "No recorded search. "
         next_steps = " ".join(row.next_steps)
         lines.append(f"| {name} | {escape(row.summary)} {citations} | {status} | {escape(latest + row.reason + ' ' + next_steps)} |")
-    return "\n".join(lines) + "\n"
+    return with_contents("\n".join(lines) + "\n")
 
 
 RESEARCH_START = "<!-- RESEARCH_START -->"

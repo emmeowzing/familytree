@@ -2,11 +2,22 @@
 
 `pkg/kinship-questions` applies one catalog to every independent identity in the
 family graph, including disconnected candidates and people in shared households.
-Its current catalog has 78 questions, including official business registries,
-international jurisdictions, historical medical records and military assignments.
+Its current catalog has 84 shared questions, including official business registries,
+international jurisdictions, historical medical records, military assignments,
+political activity, political affiliation and organizational records.
 The catalog is extensible; it cannot enumerate every conceivable
 historical question. Add a newly requested question once and it becomes an
-obligation for every person.
+obligation for every person. Evidence can also create additional questions for
+one person. These supplement the shared catalog and remain part of the complete
+research gate.
+
+Candidates beyond an unproved relationship receive all the same questions.
+Research their independent lives and collateral families before the proposed
+connection is resolved; downstream records may supply the missing earlier
+evidence. Answers must distinguish candidate facts from the disputed link and
+record contradictions as well as support. Relationship uncertainty alone does
+not justify a blocked or scope-limited response. Actual access failures and the
+explicit living-person or later-life-spouse exclusions remain separate limits.
 
 ## Start and resume
 
@@ -59,6 +70,15 @@ and `rationale` as appropriate. The evidence command returns a source binding
 with its SHA-256 digest. Evidence can name a registered source such as `S07`,
 an archive-relative file such as `research/military-review.md`, or a JSON Pointer
 such as `research/people.json#/0`. Inspect the selected record before citing it.
+
+Read a bounded batch of complete packets from one source snapshot with `list
+--details`. Filters and pagination only select the displayed packets; each packet
+and the outer report retain full-graph progress. The command does not search or
+write the journal:
+
+```sh
+poetry run kinship-questions --root . list --question politics.activity --details --limit 300 > .cache/research/political-packets.json
+```
 
 For batch entry, save an array of completed response objects in the ignored
 `.cache/research/reviewed-answers.json` file, then run:
@@ -133,6 +153,12 @@ an explicit scope disposition only when `search_allowed` is false; identity and
 relationship questions remain within the approved name-and-relationship scope.
 Unknown parentage and prohibited living-person research are different limits.
 
+The political questions distinguish candidacy, election, public office, campaigning
+and advocacy from explicit party or movement affiliation. Record dates and the
+kind of evidence: a nomination establishes the party represented in that contest,
+not lifelong membership or a private voting choice. Family connections, religion,
+occupation and military service never establish an individual's politics.
+
 The gate validates evidence references, fingerprints, required outcome fields and
 complete matrix coverage. The researcher assesses whether the cited evidence
 actually supports the specific criteria. Passing this structural gate is not
@@ -154,6 +180,8 @@ an unrelated command or a person from bypassing it.
 ```sh
 poetry run kinship-questions --root . catalog list
 poetry run kinship-questions --root . catalog put --input .cache/research/new-questions.json
+poetry run kinship-questions --root . catalog list --person clark-allis
+poetry run kinship-questions --root . catalog put --person clark-allis --input .cache/research/clark-questions.json
 poetry run kinship-questions --root . validate
 ```
 
@@ -170,6 +198,23 @@ fingerprints bind source-register rows, not the live contents of remote websites
 JSON Pointers bind the selected retained record; a whole-file reference binds all
 its bytes. Existing sources are never fetched by inspection or validation.
 
+With `--person`, `catalog put` assigns the definitions only to the selected
+existing identity. IDs remain globally unique and cannot move between people or
+replace shared questions. `catalog list --person` returns only those additional
+definitions; ordinary `list --person` includes both shared and personal work.
+The full gate checks the shared person-by-question matrix plus every personal
+obligation. The status question count includes both kinds of definition, so it
+is not a multiplier for the total obligation count.
+
+Follow a named organization's historical variants, local branches, officer lists,
+minutes, reports and newspaper coverage. Add a personal question when a reviewed
+record supplies a concrete role, date, associate or unresolved institutional name.
+Record that triggering evidence and the next record to inspect. Organization
+membership alone does not establish attendance at every meeting or agreement with
+every policy. Clark Allis's nine initial personal questions distinguish the state,
+county and horticultural societies from his banking, manufacturing, cold-storage
+and political leads.
+
 The question package exclusively owns the active definitions in
 `pkg/kinship-questions/src/kinship_questions/catalog.json`. Source-checkout reads
 use that owner; installed archives read the catalog shipped in `kinship-questions`.
@@ -177,6 +222,12 @@ use that owner; installed archives read the catalog shipped in `kinship-question
 requires an existing source checkout and updates the question package under its
 own writer lock. Installed users upgrade the question package to receive new
 definitions, then run `sync` against their editable archive.
+
+Person-specific active definitions belong to the archive's
+`research/questions/personal.json`. They contain that archive's evidence-led
+research agenda, not generic questions shipped to unrelated archives. They use
+the package's model-derived `personal` schema and the same definition snapshots,
+writer lock and revision checks as shared obligations.
 
 The data package owns the append-only revision history in
 `research/questions/progress.jsonl` and content-addressed historical question

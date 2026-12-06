@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1875a.htm) (S18
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [E. J. Allis](#e-j-allis-1)
+- [Life timeline](#life-timeline)
+  - [E. J. Allis](#e-j-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### E. J. Allis

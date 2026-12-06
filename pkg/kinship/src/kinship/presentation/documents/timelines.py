@@ -7,6 +7,7 @@ import os
 import re
 from pathlib import Path
 
+from kinship.presentation.documents.contents import with_contents
 from kinship.storage.paths import data_root, repository_root
 
 
@@ -67,7 +68,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
                 note = "; ".join(v for v in [sources, a.get("basis"), ", ".join(related)] if v)
                 lines.append(f"| {date} | {a['event']} | {note} |")
             lines.append("")
-        src.write_text(main.rstrip() + "\n" + start + "\n" + "\n".join(lines) + end + (sep + nav if sep else ""))
+        src.write_text(with_contents(main.rstrip() + "\n" + start + "\n" + "\n".join(lines) + end + (sep + nav if sep else "")))
 
     for k, path in {k: person_paths[k] for k in people}.items():
         build(path, [i for i, _ in overrides["couples"][k]] if k in overrides["couples"] else [k])

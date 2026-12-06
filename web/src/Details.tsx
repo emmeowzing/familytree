@@ -1,0 +1,79 @@
+import { useMemo, useState } from 'react';
+import { BookOpen, Clock3, ExternalLink, FileText, Network, X } from 'lucide-react';
+import type { WebArchive, WebPerson } from './archive.generated';
+import { archiveDirectory, branchNames, lifeLabel, personEdges, sourceDocument } from './model';
+import type { Index } from './model';
+import { Markdown } from './Markdown';
+
+type Props = { row: WebPerson; archive: WebArchive; index: Index; onSelect: (id: string) => void; onClose: () => void };
+
+/** Keep evidence classifications beside each fact and each navigable source statement. */
+export function Details({ row, archive, index, onSelect, onClose }: Props) {
+  const [tab, setTab] = useState('story');
+  const edges = useMemo(() => personEdges(archive, index, row.person.id), [archive, index, row]);
+  const citations = [...new Set([
+    ...(row.profile.sources ?? []), ...(row.lifespan?.sources ?? []),
+    ...row.events.flatMap(event => event.sources ?? []), ...edges.flatMap(edge => edge.sources),
+  ])].sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
+  const sourceChips = (ids: string[]) => <span className="source-chips">{ids.map(id => <button key={id} onClick={() => {
+    setTab('sources'); requestAnimationFrame(() => document.getElementById(`citation-${id}`)?.scrollIntoView({ block: 'nearest' }));
+  }} aria-label={`View source ${id}`}>{id}</button>)}</span>;
+  const nodeName = (id: string) => index.people.get(id)?.person.name ?? 'Household connector';
+  const nodeLink = (id: string) => index.people.has(id)
+    ? <button className="text-link" onClick={() => onSelect(id)}>{nodeName(id)}</button>
+    : <span>{index.households.get(id)?.members.map(member => nodeName(member)).join(' + ') ?? id} <small>(household)</small></span>;
+  const tabs = [{ id: 'story', label: 'Overview', icon: BookOpen }, { id: 'family', label: 'Family', icon: Network },
+    { id: 'timeline', label: 'Timeline', icon: Clock3 }, { id: 'sources', label: 'Sources', icon: FileText }];
+  return <aside className="details" aria-label="Person details">
+    <div className="person-heading">
+      <div className="eyebrow">{branchNames[row.person.branch] ?? 'Family archive'}</div>
+      <button className="close-details" onClick={onClose} aria-label="Close details"><X size={19} /></button>
+      <h2>{row.person.name}</h2>
+      <p className="lifespan">{lifeLabel(row)}</p>
+      <span className={`evidence-tag ${row.person.status === 'unresolved' ? 'uncertain' : ''}`}>{row.person.status.replaceAll('-', ' ')}</span>
+    </div>
+    <div className="detail-tabs" role="tablist" aria-label="Person information">
+      {tabs.map(({ id, label, icon: Icon }) => <button role="tab" key={id} aria-selected={tab === id} onClick={() => setTab(id)}><Icon size={16} />{label}</button>)}
+    </div>
+    <div className="detail-body" role="tabpanel" aria-label={tabs.find(item => item.id === tab)?.label}>
+      {tab === 'story' && <>
+        {!row.profile.search_allowed && <p className="scope-note">This profile is limited to approved names and relationships.</p>}
+        <h3>The recorded story</h3><p>{row.profile.summary}</p>{sourceChips(row.profile.sources ?? [])}
+        {!!row.profile.places?.length && <><h3>Places in the records</h3><p>{row.profile.places.join(' · ')}</p></>}
+        {!!row.lifespan?.note && <><h3>About these dates</h3><p>{row.lifespan.note}</p></>}
+        {!!row.profile.next_steps?.length && <><h3>Still to discover</h3><ul>{row.profile.next_steps.map(step => <li key={step}>{step}</li>)}</ul></>}
+        {row.person.folder && <a className="document-link" href={`#${new URLSearchParams({ doc: `${archiveDirectory}/${row.person.folder}/README.md` })}`}><BookOpen size={18} /> Read the family record <ExternalLink size={14} /></a>}
+        <p className="quiet-note">Evidence belongs to each individual statement. A named relative or shared household does not prove a missing connection.</p>
+      </>}
+      {tab === 'family' && <>
+        <h3>{edges.length} recorded connections</h3>
+        <p className="quiet-note">Original wording and direction are preserved. Repeated citations remain separate statements.</p>
+        {edges.map(edge => <article className="relationship" key={edge.id}>
+          <div className="relationship-people">{nodeLink(edge.a)}<span className="connection-word">{edge.label}</span>{nodeLink(edge.b)}</div>
+          <span className={`evidence-tag ${['unresolved', 'family-reported'].includes(edge.status) ? 'uncertain' : ''}`}>{edge.status.replaceAll('-', ' ')}</span>
+          {edge.basis && <p>{edge.basis}</p>}{edge.date && <p>{edge.date}</p>}{sourceChips(edge.sources)}
+          {!edge.sources.length && edge.kind !== 'membership' && <p className="quiet-note">Citation not yet attached to this statement.</p>}
+        </article>)}
+        {!edges.length && <p>No connected relationship has been established for this identity.</p>}
+      </>}
+      {tab === 'timeline' && <>
+        <h3>Life in the records</h3><p className="quiet-note">Source observations retain their original dates and qualifications.</p>
+        <ol className="timeline">{row.events.map((event, i) => <li key={i}>
+          <time>{event.date}</time><p>{event.event}</p><span className="evidence-tag">{event.status.replaceAll('-', ' ')}</span>
+          {event.basis && <p className="event-basis">{event.basis}</p>}{sourceChips(event.sources ?? [])}
+        </li>)}</ol>
+        {!row.events.length && <p>{row.profile.search_allowed ? 'No dated observations have been attached yet.' : 'Life details are outside this profile’s name-and-relationship scope.'}</p>}
+      </>}
+      {tab === 'sources' && <>
+        <h3>{citations.length} linked sources</h3><p className="quiet-note">Original pages, indexes and transcriptions retain their distinct evidence limits.</p>
+        {citations.map(id => {
+          const source = index.sources.get(id);
+          return <article className="citation" id={`citation-${id}`} key={id}><span className="citation-id">{id}</span>
+            {source ? <><Markdown text={source.record} from={sourceDocument} archive={archive} /><Markdown text={source.note} from={sourceDocument} archive={archive} /></> : <p>Source description unavailable.</p>}
+          </article>;
+        })}
+        <a className="document-link" href={`#${new URLSearchParams({ doc: sourceDocument })}`}><BookOpen size={18} /> Complete source register</a>
+      </>}
+    </div>
+  </aside>;
+}

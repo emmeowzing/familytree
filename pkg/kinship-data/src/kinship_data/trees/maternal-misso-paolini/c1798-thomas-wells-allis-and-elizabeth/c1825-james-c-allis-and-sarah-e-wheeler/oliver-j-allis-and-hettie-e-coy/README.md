@@ -6,6 +6,17 @@ Source note: cited census and cemetery text is a published transcription unless 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Hettie E. Coy](#hettie-e-coy)
+  - [Oliver J. Allis](#oliver-j-allis)
+- [Life timeline](#life-timeline)
+  - [Oliver J. Allis](#oliver-j-allis-1)
+  - [Hettie E. Coy](#hettie-e-coy-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Hettie E. Coy

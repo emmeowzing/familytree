@@ -7,18 +7,20 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
+    from kinship_questions.domain.models import Progress
     from kinship_questions.workflow.state import Key, State
 
 __all__ = ["question_view"]
 
 
-def question_view(state: State, key: Key) -> dict[str, object]:
+def question_view(state: State, key: Key, *, progress: Progress | None = None) -> dict[str, object]:
     """
     Present one obligation, its retained context and a fingerprinted response template.
 
     Args:
         state (State): Complete current state.
         key (Key): Existing person and question pair.
+        progress (Progress | None): Previously computed full progress for the same state, or None to compute it.
 
     Returns:
         dict[str, object]: Question packet including full-graph progress and previous result.
@@ -48,5 +50,5 @@ def question_view(state: State, key: Key) -> dict[str, object]:
         "previous": CONVERTER.unstructure(state.latest[key]) if key in state.latest else None,
         "stale": key in state.latest and key not in state.current,
         "response_template": CONVERTER.unstructure(template),
-        "progress": CONVERTER.unstructure(state.progress()),
+        "progress": CONVERTER.unstructure(state.progress() if progress is None else progress),
     }

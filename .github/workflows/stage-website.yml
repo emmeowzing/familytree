@@ -1,0 +1,50 @@
+name: Website
+on:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  build:
+    # Public x64 VM: 4 CPUs, 16 GB RAM. Graphviz and real desktop/mobile browser
+    # checks need the complete runner image and its browser system libraries.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+        with:
+          native: "true"
+          website: "true"
+      - name: Export the validated source archive
+        run: python -m scripts.website
+      - name: Check and build the browser application
+        run: npm run build --prefix web
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0, node24
+        with:
+          path: ~/.cache/ms-playwright
+          key: browser-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('web/package-lock.json') }}
+      - name: Install browser and system libraries
+        working-directory: web
+        run: |
+          echo 'INFO Preparing the pinned browser test runtime' >&2
+          npx --no-install playwright install --with-deps chromium
+      - name: Exercise the built website on desktop and mobile
+        run: npm run test:browser --prefix web
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2, node24
+        if: failure()
+        with:
+          name: website-diagnostics-${{ inputs.revision }}
+          path: web/test-results/
+          retention-days: 2
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0, node24
+        with:
+          name: github-pages-${{ inputs.revision }}
+          path: web/dist
+          retention-days: 2

@@ -14,3 +14,10 @@
 /.gitignore @emmeowzing
 /.config/diagrams/ @emmeowzing
 /.tool-versions @emmeowzing
+/scripts/ @emmeowzing
+/web/ @emmeowzing
+/.config/automation.json @emmeowzing
+/.config/ci-events.json @emmeowzing
+/.config/pr-palette.json @emmeowzing
+/.config/work-graph.json @emmeowzing
+/.config/signing/ @emmeowzing

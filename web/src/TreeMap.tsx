@@ -1,0 +1,156 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { Data, Layout, PlotlyHTMLElement, PlotMouseEvent } from 'plotly.js';
+import Plotly from 'plotly.js-basic-dist-min';
+import { Crosshair, Expand, Minus, Plus } from 'lucide-react';
+import { branchColors, lifeLabel, plotText } from './model';
+import type { selectView } from './model';
+import { labelLines, readableLabels } from './labels';
+
+type View = ReturnType<typeof selectView>;
+type Props = { view: View; selected: string; onSelect: (id: string) => void; focus: number; viewKey: string; labels: boolean };
+type Chart = PlotlyHTMLElement & { removeAllListeners: (name: string) => void };
+const config = { responsive: true, scrollZoom: true, displayModeBar: false, displaylogo: false, doubleClick: 'reset' as const };
+
+/** Own Plotly's imperative lifecycle and retain camera state across detail-only selections. */
+export function TreeMap({ view, selected, onSelect, focus, viewKey, labels }: Props) {
+  const element = useRef<HTMLDivElement>(null);
+  const queue = useRef<Promise<unknown>>(Promise.resolve());
+  const [failure, setFailure] = useState('');
+  const points = useMemo(() => new Map([
+    ...view.people.map(row => [row.person.id, row.position] as const),
+    ...view.households.map(row => [row.id, row.position] as const),
+  ]), [view]);
+  const data = useMemo((): Data[] => {
+    const traces: Data[] = [];
+    const styles = [
+      { name: 'Recorded links', color: '#aebdc5', dash: 'solid' as const, test: (kind: string, status: string) => kind !== 'membership' && !['unresolved', 'family-reported'].includes(status) },
+      { name: 'Provisional or family reported', color: '#b58647', dash: 'dot' as const, test: (_kind: string, status: string) => ['unresolved', 'family-reported'].includes(status) },
+      { name: 'Household membership', color: '#ab99bb', dash: 'solid' as const, test: (kind: string) => kind === 'membership' },
+    ];
+    for (const style of styles) {
+      const x: (number | null)[] = [], y: (number | null)[] = [];
+      for (const edge of view.edges.filter(edge => style.test(edge.kind, edge.status))) {
+        const a = points.get(edge.a), b = points.get(edge.b);
+        if (!a || !b) continue;
+        x.push(a.x, b.x, null); y.push(a.y, b.y, null);
+      }
+      traces.push({ type: 'scatter', mode: 'lines', x, y, line: { color: style.color, width: 1.4, dash: style.dash },
+        hoverinfo: 'skip', name: style.name });
+    }
+    traces.push({ type: 'scatter', mode: 'markers', x: view.households.map(row => row.position.x),
+      y: view.households.map(row => row.position.y), marker: { symbol: 'diamond', size: 6, color: '#ab99bb' },
+      text: view.households.map(() => 'Household connector, not a person'), hoverinfo: 'text' });
+    traces.push({ type: 'scatter', mode: 'text+markers', cliponaxis: false,
+      x: view.people.map(row => row.position.x), y: view.people.map(row => row.position.y),
+      customdata: view.people.map(row => row.person.id),
+      // Initial names let Plotly reserve label space before collision filtering.
+      text: view.people.map(row => labels ? labelLines(row.person.name).map(plotText).join('<br>') : ''),
+      textposition: 'bottom center', textfont: { size: 14, color: '#203d3b', family: 'system-ui, sans-serif' },
+      hovertext: view.people.map(row => `${plotText(row.person.name)}<br>${plotText(lifeLabel(row))}<br>${plotText(row.person.status.replaceAll('-', ' '))}`),
+      hoverinfo: 'text',
+      marker: {
+        size: view.people.map(row => row.person.id === selected ? 24 : 14),
+        color: view.people.map(row => branchColors[row.person.branch] ?? '#986623'),
+        symbol: view.people.map(row => row.person.status === 'unresolved' ? 'circle-open' : 'circle'),
+        line: { color: '#f7f9fc', width: 2 },
+      },
+    });
+    return traces;
+  }, [view, selected, points, labels]);
+  const layout = useMemo((): Partial<Layout> => ({
+    autosize: true, showlegend: false, dragmode: 'pan', hovermode: 'closest',
+    uirevision: viewKey, margin: { l: 34, r: 34, t: 30, b: 60 },
+    paper_bgcolor: '#f7f9fc', plot_bgcolor: '#f7f9fc',
+    xaxis: { visible: false, zeroline: false }, yaxis: { visible: false, zeroline: false },
+    hoverlabel: { bgcolor: '#173c34', bordercolor: '#173c34', font: { color: '#fff', size: 14 } },
+  }), [viewKey]);
+
+  // Serialize chart updates; a stale render must not attach handlers after unmount.
+  useEffect(() => {
+    let cancelled = false;
+    const div = element.current;
+    if (!div) return;
+    queue.current = queue.current.then(async () => {
+      if (cancelled) return;
+      const chart = await Plotly.react(div, data, layout, config) as Chart;
+      if (cancelled) return;
+      const context = document.createElement('canvas').getContext('2d');
+      if (context) context.font = '14px system-ui';
+      const updateLabels = () => {
+        const x = chart.layout.xaxis?.range, y = chart.layout.yaxis?.range;
+        if (!x || !y || !context) return;
+        const plotWidth = div.clientWidth - 68, plotHeight = div.clientHeight - 90;
+        // Labels may use Plotly's margins, while camera controls and the footer retain clearance.
+        const visible = labels ? readableLabels(view.people.map(row => ({ id: row.person.id, name: row.person.name,
+          x: 34 + (row.position.x - Number(x[0])) / (Number(x[1]) - Number(x[0])) * plotWidth,
+          y: 30 + (Number(y[1]) - row.position.y) / (Number(y[1]) - Number(y[0])) * plotHeight,
+        })), selected, div.clientWidth - 60, div.clientHeight - 42, text => context.measureText(text).width) : [];
+        const text = new Map(visible.map(label => [label.id, label.lines.map(plotText).join('<br>')]));
+        void Plotly.restyle(chart, { text: [view.people.map(row => text.get(row.person.id) ?? '')] }, [data.length - 1]);
+      };
+      chart.removeAllListeners('plotly_click');
+      chart.removeAllListeners('plotly_relayout');
+      chart.on('plotly_click', (event: PlotMouseEvent) => {
+        const id = event.points[0]?.customdata;
+        if (typeof id === 'string') onSelect(id);
+      });
+      chart.on('plotly_relayout', updateLabels);
+      updateLabels();
+    }).catch(() => setFailure('The map could not be drawn. You can still browse people and records from the sidebar.'));
+    return () => { cancelled = true; };
+  }, [data, layout, onSelect, view, labels, selected]);
+
+  useEffect(() => {
+    const div = element.current;
+    if (!div) return;
+    const observer = new ResizeObserver(() => { if (div.classList.contains('js-plotly-plot')) void Plotly.Plots.resize(div); });
+    observer.observe(div);
+    return () => { observer.disconnect(); void queue.current.then(() => Plotly.purge(div)); };
+  }, []);
+
+  // A search or an explicit focus request recenters without relying on URL reloads.
+  useEffect(() => {
+    if (!focus) return;
+    const point = points.get(selected);
+    const div = element.current;
+    if (point && div) {
+      queue.current = queue.current.then(() => Plotly.relayout(div, {
+        'xaxis.range': [point.x - 680, point.x + 680], 'yaxis.range': [point.y - 360, point.y + 360],
+      }));
+    }
+  }, [focus, selected, points]);
+
+  const camera = (action: 'in' | 'out' | 'fit' | 'focus') => {
+    const chart = element.current as PlotlyHTMLElement | null;
+    if (!chart) return;
+    if (action === 'fit') { void Plotly.relayout(chart, { 'xaxis.autorange': true, 'yaxis.autorange': true }); return; }
+    const point = points.get(selected);
+    if (action === 'focus' && point) {
+      void Plotly.relayout(chart, { 'xaxis.range': [point.x - 680, point.x + 680], 'yaxis.range': [point.y - 360, point.y + 360] }); return;
+    }
+    const multiplier = action === 'in' ? 0.65 : 1 / 0.65;
+    const next: Record<string, number[]> = {};
+    for (const axis of ['xaxis', 'yaxis'] as const) {
+      const range = chart.layout[axis]?.range;
+      if (!range || typeof range[0] !== 'number' || typeof range[1] !== 'number') return;
+      const center = (range[0] + range[1]) / 2, half = (range[1] - range[0]) * multiplier / 2;
+      next[`${axis}.range`] = [center - half, center + half];
+    }
+    void Plotly.relayout(chart, next);
+  };
+
+  return <div className="map-frame">
+    <div ref={element} className="tree-plot" data-testid="tree-map" role="img" aria-label={`Family tree showing ${view.people.length} people. Use the people list to navigate with a keyboard.`} />
+    {failure && <p role="alert" className="map-error">{failure}</p>}
+    {!view.people.length && <div className="map-empty">No people in this view. Choose another branch or search the full archive.</div>}
+    <div className="camera-controls" aria-label="Map controls">
+      <button onClick={() => camera('in')} aria-label="Zoom in" title="Zoom in"><Plus size={19} /></button>
+      <button onClick={() => camera('out')} aria-label="Zoom out" title="Zoom out"><Minus size={19} /></button>
+      <span />
+      <button onClick={() => camera('fit')} aria-label="Fit tree" title="Fit this tree"><Expand size={18} /></button>
+      <button onClick={() => camera('focus')} aria-label="Center selected person" title="Center selected person"><Crosshair size={19} /></button>
+    </div>
+    <div className="map-tip">Drag to explore · Scroll or pinch to zoom · Select a person</div>
+    <div className="map-count">{view.people.length} people <span>/ {view.edges.length} source links</span></div>
+  </div>;
+}

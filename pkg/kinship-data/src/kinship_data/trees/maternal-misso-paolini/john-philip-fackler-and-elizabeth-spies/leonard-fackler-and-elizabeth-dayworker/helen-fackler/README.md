@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Helen Fackler](#helen-fackler-1)
+- [Life timeline](#life-timeline)
+  - [Helen Fackler](#helen-fackler-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Helen Fackler

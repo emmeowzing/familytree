@@ -4,6 +4,15 @@ Cemetery names Wesley and Jeanette as parents and reports 1873-1947. The 1875 ho
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Louis Lorenzo Barry](#louis-lorenzo-barry-1)
+- [Life timeline](#life-timeline)
+  - [Louis Lorenzo Barry](#louis-lorenzo-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Louis Lorenzo Barry

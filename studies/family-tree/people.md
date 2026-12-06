@@ -75,6 +75,7 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
 - [Albert Panek (John's father)](people.md#person-albert-panek-sr) -> [John Francis Panek](people.md#person-john-francis-panek): parent-child; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Albert Panek (John's father)](people.md#person-albert-panek-sr) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
 
 <a id="person-alice-panek"></a>
 
@@ -197,6 +198,19 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
 - [Anna Polak](people.md#person-anna-polak) -> [John Francis Panek](people.md#person-john-francis-panek): parent-child; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Anna Polak](people.md#person-anna-polak) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
+
+<a id="person-antina-paolina-lettomanoppello"></a>
+
+## Antina Paolina Paolini (Lettomanoppello)
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+
+- [Saverio Paolini](people.md#person-saverio-paolini) -> [Antina Paolina Paolini (Lettomanoppello)](people.md#person-antina-paolina-lettomanoppello): father in the Italian birth act; documented. [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+- [Celeste D'Amato](people.md#person-celeste-damato) -> [Antina Paolina Paolini (Lettomanoppello)](people.md#person-antina-paolina-lettomanoppello): mother in the Italian birth act; documented. [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+- [Antina Paolina Paolini (Lettomanoppello)](people.md#person-antina-paolina-lettomanoppello) -> [Antina Paolini](people.md#person-antina-paolini): possible identity; conflicting date and place; unresolved. [S100](https://orleans.nygenweb.net/cemeteries/stmarysm.htm), [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
 
 <a id="person-antina-paolini"></a>
 
@@ -208,6 +222,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S02](https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S100](https://orleans.nygenweb.net/cemeteries/stmarysm.htm), [S103](https://antenati.cultura.gov.it/ark:/12657/an_ua19206484/5dRRvYG), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
 
+- [Antina Paolina Paolini (Lettomanoppello)](people.md#person-antina-paolina-lettomanoppello) -> [Antina Paolini](people.md#person-antina-paolini): possible identity; conflicting date and place; unresolved. [S100](https://orleans.nygenweb.net/cemeteries/stmarysm.htm), [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Celeste M. Misso Rossi](people.md#person-celeste): ancestry layout; documented. No registered source ID on this statement.
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Otto Misso](people.md#person-otto): ancestry layout; documented. No registered source ID on this statement.
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Anna Bernice Misso Piazza](people.md#person-anna): ancestry layout; documented. No registered source ID on this statement.
@@ -432,6 +447,17 @@ Sources: [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso
 
 - [Roger L. Misso](people.md#person-roger) -> [Cathleen Mastrodicasa](people.md#person-cathleen-mastrodicasa): grandparent-grandchild; documented. [S03](https://www.mitchellfamilyfuneralhomes.com/obituaries/roger-misso).
 
+<a id="person-celeste-damato"></a>
+
+## Celeste D'Amato
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+
+- [Celeste D'Amato](people.md#person-celeste-damato) -> [Antina Paolina Paolini (Lettomanoppello)](people.md#person-antina-paolina-lettomanoppello): mother in the Italian birth act; documented. [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+- [Saverio Paolini](people.md#person-saverio-paolini) -> [Celeste D'Amato](people.md#person-celeste-damato): spouses in the Italian birth act; documented. [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+
 <a id="person-celeste"></a>
 
 ## Celeste M. Misso Rossi
@@ -440,7 +466,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/celeste-misso-rossi/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Celeste M. Misso Rossi](people.md#person-celeste): ancestry layout; documented. No registered source ID on this statement.
 
@@ -522,7 +548,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/clark-allis/README.md)
 
-Sources: [S18](https://orleans.nygenweb.net/census/cl1875a.htm), [S40](https://politicalgraveyard.com/bio/allensworth-allis.html), [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5), [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/), [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm).
+Sources: [S119](https://clerk.house.gov/member_info/electionInfo/1922election.pdf#page=11), [S120](https://fraser.stlouisfed.org/files/docs/publications/rmbd/rmbd_191001_06_newyork.pdf#page=18), [S121](https://file.iflora.cn/fastdfs/group2/M00/64/C9/wKhno12BMoiAVjENATROCXfsBbY023.pdf), [S122](https://www.congress.gov/58/crecb/1904/01/30/GPO-CRECB-1904-pt2-v38-9.pdf#page=25), [S123](https://www.prohibitionists.org/History/votes/NY_can.html), [S124](https://upload.wikimedia.org/wikipedia/commons/f/fa/Better_fruit_%28IA_CAT30991733081%29.pdf#page=25), [S125](https://upload.wikimedia.org/wikipedia/commons/d/da/Preliminary_report_of_the_Joint_legislative_committee_on_dairy_products%2C_live_stock_and_poultry._Transmitted_to_the_Legislature_February_15%2C_1917_%28IA_cu31924013852722%29.pdf#page=39), [S126](https://www.gutenberg.org/cache/epub/9308/pg9308-images.html), [S18](https://orleans.nygenweb.net/census/cl1875a.htm), [S22](https://archive.org/details/genealogyofwilli00alli), [S40](https://politicalgraveyard.com/bio/allensworth-allis.html), [S43](https://genoahistorical.org/wp-content/uploads/2022/12/Genoa-NY-Tribune-March-8-1912.pdf#page=5), [S44](https://orleanshub.com/in-1912-albion-hosted-state-wide-fruit-growers-convention-attended-by-1000-plus/), [S97](https://orleans.nygenweb.net/cemeteries/wridgea.htm).
 
 - [James C. Allis](people.md#person-james-allis) / [Sarah E. Wheeler](people.md#person-sarah-wheeler) -> [Clark Allis](people.md#person-clark-allis): ancestry layout; documented. No registered source ID on this statement.
 
@@ -610,6 +636,28 @@ Sources: [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-woold
 - [Janet Barry Doyle Wooldridge](people.md#person-janet-barry) -> [Courtney Kleinbach](people.md#person-courtney-kleinbach): listed grandchild; documented. [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge).
 - [Courtney Kleinbach](people.md#person-courtney-kleinbach) -> [Derek (Kleinbach family)](people.md#person-derek-kleinbach): listed companion; documented. [S38](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge).
 
+<a id="person-daniel-bale"></a>
+
+## Daniel Bale (reported husband of Lydia)
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S22](https://archive.org/details/genealogyofwilli00alli).
+
+- [Lydia Warren](people.md#person-lydia-warren) -> [Daniel Bale (reported husband of Lydia)](people.md#person-daniel-bale): reported later marriage; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Daniel Bale (reported husband of Lydia)](people.md#person-daniel-bale) -> [Daniel Bale (reported son of Lydia)](people.md#person-daniel-bale-son): reported father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+
+<a id="person-daniel-bale-son"></a>
+
+## Daniel Bale (reported son of Lydia)
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S22](https://archive.org/details/genealogyofwilli00alli).
+
+- [Lydia Warren](people.md#person-lydia-warren) -> [Daniel Bale (reported son of Lydia)](people.md#person-daniel-bale-son): reported mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Daniel Bale (reported husband of Lydia)](people.md#person-daniel-bale) -> [Daniel Bale (reported son of Lydia)](people.md#person-daniel-bale-son): reported father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+
 <a id="person-daniel-ganson-aber"></a>
 
 ## Daniel Ganson Aber *
@@ -679,6 +727,20 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich), [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler).
 
 - [Edward Fackler](people.md#person-edward-fackler-later) -> [Diane (Fackler family)](people.md#person-diane-fackler): listed companion; documented. [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich), [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler).
+
+<a id="person-dimmis-allis-childs"></a>
+
+## Dimmis Allis Childs
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+
+- [Elijah Allis](people.md#person-elijah-allis) -> [Dimmis Allis Childs](people.md#person-dimmis-allis-childs): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Dimmis Allis Childs](people.md#person-dimmis-allis-childs): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Dimmis Allis Childs](people.md#person-dimmis-allis-childs) -> [Enos Childs](people.md#person-enos-childs): spouses in compiled histories; transcription-supported. [S22](https://archive.org/details/genealogyofwilli00alli), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+- [Dimmis Allis Childs](people.md#person-dimmis-allis-childs) -> [Elijah A. Childs](people.md#person-elijah-a-childs): mother in county-history sketch; transcription-supported. [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+- [Lucius Allis](people.md#person-lucius-allis-1737) -> [Dimmis Allis Childs](people.md#person-dimmis-allis-childs): grandfather in county-history sketch; transcription-supported. [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
 
 <a id="person-dorothy-allen"></a>
 
@@ -790,15 +852,43 @@ Sources: [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich), [S
 - [James L. Fackler](people.md#person-james-f) -> [Edward Fackler](people.md#person-edward-fackler-later): sibling; documented. [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich), [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler).
 - [Edward Fackler](people.md#person-edward-fackler-later) -> [Diane (Fackler family)](people.md#person-diane-fackler): listed companion; documented. [S09](https://www.newcomerrochester.com/obituaries/bonnie-stremich), [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler).
 
+<a id="person-elijah-a-childs"></a>
+
+## Elijah A. Childs
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S22](https://archive.org/details/genealogyofwilli00alli), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+
+- [Dimmis Allis Childs](people.md#person-dimmis-allis-childs) -> [Elijah A. Childs](people.md#person-elijah-a-childs): mother in county-history sketch; transcription-supported. [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+- [Enos Childs](people.md#person-enos-childs) -> [Elijah A. Childs](people.md#person-elijah-a-childs): father in county-history sketch; transcription-supported. [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+
 <a id="person-elijah-allis"></a>
 
 ## Elijah Allis
 
 Identity evidence: unresolved. Branch: maternal-misso-paolini.
 
-Sources: [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up).
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up).
 
-- [Elijah Allis](people.md#person-elijah-allis) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. No registered source ID on this statement.
+- [Elijah Allis](people.md#person-elijah-allis) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828). Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.
+- [Lucius Allis](people.md#person-lucius-allis-1737) -> [Elijah Allis](people.md#person-elijah-allis): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Mary Wells (wife of Lucius Allis)](people.md#person-mary-wells-allis) -> [Elijah Allis](people.md#person-elijah-allis): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Elijah Allis](people.md#person-elijah-allis) -> [Lydia Warren](people.md#person-lydia-warren): compiled spouses; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Elijah Allis](people.md#person-elijah-allis) -> [Dimmis Allis Childs](people.md#person-dimmis-allis-childs): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Elijah Allis](people.md#person-elijah-allis) -> [Oliver Graves Allis](people.md#person-oliver-graves-allis): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Elijah Allis](people.md#person-elijah-allis) -> [Elijah Allis (born 1802)](people.md#person-elijah-allis-1802): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+
+<a id="person-elijah-allis-1802"></a>
+
+## Elijah Allis (born 1802)
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S22](https://archive.org/details/genealogyofwilli00alli).
+
+- [Elijah Allis](people.md#person-elijah-allis) -> [Elijah Allis (born 1802)](people.md#person-elijah-allis-1802): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Elijah Allis (born 1802)](people.md#person-elijah-allis-1802): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
 
 <a id="person-hannah-talbot"></a>
 
@@ -920,6 +1010,17 @@ Sources: No registered source ID on this statement.
 - [Emma Doyle](people.md#person-tree-proband) -> [Roger Misso III](people.md#person-roger-misso-iii): cousin; family-reported. [S86](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/current-relatives.md).
 - [Emma Doyle](people.md#person-tree-proband) -> [Josh Misso](people.md#person-josh-misso): cousin; family-reported. [S86](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/current-relatives.md).
 - [Emma Doyle](people.md#person-tree-proband) -> [Erica Gardner](people.md#person-erica-gardner): cousin; family-reported. [S86](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/pkg/kinship-data/src/kinship_data/research/current-relatives.md).
+
+<a id="person-enos-childs"></a>
+
+## Enos Childs
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+
+- [Dimmis Allis Childs](people.md#person-dimmis-allis-childs) -> [Enos Childs](people.md#person-enos-childs): spouses in compiled histories; transcription-supported. [S22](https://archive.org/details/genealogyofwilli00alli), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+- [Enos Childs](people.md#person-enos-childs) -> [Elijah A. Childs](people.md#person-elijah-a-childs): father in county-history sketch; transcription-supported. [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
 
 <a id="person-erica-gardner"></a>
 
@@ -1312,7 +1413,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/irene-misso/README.md)
 
-Sources: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
+Sources: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Irene Misso](people.md#person-irene): ancestry layout; documented. No registered source ID on this statement.
 
@@ -1812,7 +1913,7 @@ Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek)
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Albert Panek (John's brother)](people.md#person-albert-panek-brother): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Josephine Panek](people.md#person-josephine-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Anna Panek (John's sister)](people.md#person-anna-panek-sister): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
-- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie A. Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Mary Sumeriski](people.md#person-mary-sumeriski): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Julia Gabriel](people.md#person-julia-gabriel): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Dorothy Allen](people.md#person-dorothy-allen): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
@@ -1887,7 +1988,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/john-misso-jr/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [John Misso Jr.](people.md#person-john-jr): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2271,6 +2372,18 @@ Sources: [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S72](http
 
 - [Wesley F. Barry](people.md#person-wesley-barry) / [Jeanette Aber](people.md#person-jeanette-aber) -> [Louis Lorenzo Barry](people.md#person-louis-lorenzo-barry): ancestry layout; transcription-supported. [S64](https://orleans.nygenweb.net/cemeteries/cemyates.htm), [S72](https://orleans.nygenweb.net/census/ya1875b.htm).
 
+<a id="person-lucius-allis-1737"></a>
+
+## Lucius Allis
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S135](https://tile.loc.gov/storage-services/public/gdcmassbookdig/vitalrecordsofde01deer/vitalrecordsofde01deer_bw.pdf#page=153), [S137](https://upload.wikimedia.org/wikipedia/commons/1/19/Catalogue_of_the_collection_of_relics_in_Memorial_hall_%28IA_catalogueofcolle01pocu%29.pdf), [S22](https://archive.org/details/genealogyofwilli00alli), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828), [S31](https://deerfield-ma.org/wp-content/uploads/2020/10/Miscellaneous-Family-Papers-Collections11.pdf#page=3).
+
+- [Lucius Allis](people.md#person-lucius-allis-1737) -> [Mary Wells (wife of Lucius Allis)](people.md#person-mary-wells-allis): marriage documented in printed transcription; date conflict; transcription-supported. [S135](https://tile.loc.gov/storage-services/public/gdcmassbookdig/vitalrecordsofde01deer/vitalrecordsofde01deer_bw.pdf#page=153), [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lucius Allis](people.md#person-lucius-allis-1737) -> [Elijah Allis](people.md#person-elijah-allis): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lucius Allis](people.md#person-lucius-allis-1737) -> [Dimmis Allis Childs](people.md#person-dimmis-allis-childs): grandfather in county-history sketch; transcription-supported. [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828).
+
 <a id="person-lydia-richard-grandchild"></a>
 
 ## Lydia (Richard Miller's grandchild)
@@ -2303,9 +2416,25 @@ Sources: [S65](https://orleans.nygenweb.net/cemeteries/lynhb.htm), [S78](https:/
 
 Identity evidence: unresolved. Branch: maternal-misso-paolini.
 
-Sources: [S22](https://archive.org/details/genealogyofwilli00alli).
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli).
 
-- [Lydia Warren](people.md#person-lydia-warren) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. No registered source ID on this statement.
+- [Lydia Warren](people.md#person-lydia-warren) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828). Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.
+- [Elijah Allis](people.md#person-elijah-allis) -> [Lydia Warren](people.md#person-lydia-warren): compiled spouses; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Dimmis Allis Childs](people.md#person-dimmis-allis-childs): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Oliver Graves Allis](people.md#person-oliver-graves-allis): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Elijah Allis (born 1802)](people.md#person-elijah-allis-1802): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Daniel Bale (reported husband of Lydia)](people.md#person-daniel-bale): reported later marriage; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Daniel Bale (reported son of Lydia)](people.md#person-daniel-bale-son): reported mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+
+<a id="person-lynde-ellis-1815"></a>
+
+## Lynde Ellis (1815 petitioner)
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas).
+
+No ancestry or relationship claim is registered for this identity.
 
 <a id="person-madelyn-richard-grandchild"></a>
 
@@ -2349,7 +2478,9 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/c1825-james-c-allis-and-sarah-e-wheeler/oliver-j-allis-and-hettie-e-coy/c1886-clement-allis-and-c1890-ida-mead/c1914-john-edward-fackler-and-1919-pearl-allis/mariea-fackler-draper/README.md)
 
-Sources: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler), [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg).
+Sources: [S10](https://www.mitchellfamilyfuneralhomes.com/obituaries/james-fackler), [S12](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156625%2F43290879-New_York-156625-0013.jpg/full/2200,/0/default.jpg), [S127](https://westsidenewsny.com/obituaries/2013-08-04/obituaries-week-of-august-4-2013/), [S128](https://www.nycourts.gov/legacyPDFs/courts/7jd/courts/surrogates/county/monroe/calendars/2017_decedent.pdf#page=23).
+
+- [Mariea J. Draper, 2013 newspaper death notice](https://westsidenewsny.com/obituaries/2013-08-04/obituaries-week-of-august-4-2013/): matched; The notice names Marguerite Churchill, Phyllis Misso, Edward, Roger and James Fackler, Judy Maines and Bonnie Stremich as siblings, matching the retained family notices. Age 72 in July 2013 agrees with the approximate 1941 census birth.
 
 - [John Edward Fackler](people.md#person-john-fackler) / [Pearl Allis](people.md#person-pearl-allis) -> [Mariea Fackler Draper](people.md#person-mariea): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2443,6 +2574,16 @@ Sources: [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S51](https://o
 - [John Philip Fackler Jr.](people.md#person-jonathan-jr) / [Mary A. Cook](people.md#person-mary-cook) -> [Ruth W. Fackler](people.md#person-ruth-fackler): ancestry layout; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S51](https://orleans.nygenweb.net/marriages/marrc2.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 - [John Philip Fackler Jr.](people.md#person-jonathan-jr) / [Mary A. Cook](people.md#person-mary-cook) -> [Helen M. Fackler](people.md#person-helen-m-fackler): ancestry layout; transcription-supported. [S32](https://orleans.nygenweb.net/marriages/marrf.htm), [S49](https://orleans.nygenweb.net/census/al1900f.htm), [S50](https://orleans.nygenweb.net/census/sh1915f.htm), [S51](https://orleans.nygenweb.net/marriages/marrc2.htm), [S52](https://orleans.nygenweb.net/cemeteries/mtalbf.htm).
 
+<a id="person-mary-ann-beach"></a>
+
+## Mary Ann Beach Allis
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S136](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/B/BEACH.htm), [S22](https://archive.org/details/genealogyofwilli00alli).
+
+- [Oliver Graves Allis](people.md#person-oliver-graves-allis) -> [Mary Ann Beach Allis](people.md#person-mary-ann-beach): spouses in compiled genealogy; transcription-supported. [S22](https://archive.org/details/genealogyofwilli00alli).
+
 <a id="person-mary-sumeriski"></a>
 
 ## Mary Sumeriski
@@ -2452,6 +2593,17 @@ Identity evidence: record-named. Branch: maternal-misso-paolini.
 Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
 - [John Francis Panek](people.md#person-john-francis-panek) -> [Mary Sumeriski](people.md#person-mary-sumeriski): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+
+<a id="person-mary-wells-allis"></a>
+
+## Mary Wells (wife of Lucius Allis)
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S135](https://tile.loc.gov/storage-services/public/gdcmassbookdig/vitalrecordsofde01deer/vitalrecordsofde01deer_bw.pdf#page=153), [S137](https://upload.wikimedia.org/wikipedia/commons/1/19/Catalogue_of_the_collection_of_relics_in_Memorial_hall_%28IA_catalogueofcolle01pocu%29.pdf), [S22](https://archive.org/details/genealogyofwilli00alli).
+
+- [Lucius Allis](people.md#person-lucius-allis-1737) -> [Mary Wells (wife of Lucius Allis)](people.md#person-mary-wells-allis): marriage documented in printed transcription; date conflict; transcription-supported. [S135](https://tile.loc.gov/storage-services/public/gdcmassbookdig/vitalrecordsofde01deer/vitalrecordsofde01deer_bw.pdf#page=153), [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Mary Wells (wife of Lucius Allis)](people.md#person-mary-wells-allis) -> [Elijah Allis](people.md#person-elijah-allis): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
 
 <a id="person-matt-gardner"></a>
 
@@ -2526,7 +2678,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/mildred-misso-princiavelli/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg), [S45](https://www.nyshistoricnewspapers.org/?a=d&d=jnr19740829-01.1.3).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Mildred Misso Princiavelli](people.md#person-mildred): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2554,13 +2706,17 @@ Sources: [S21](https://orleans.nygenweb.net/census/cl1915a.htm).
 
 <a id="person-nellie-panek"></a>
 
-## Nellie Panek
+## Nellie A. Panek
 
 Identity evidence: record-named. Branch: maternal-misso-paolini.
 
-Sources: [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+Sources: [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704), [S130](https://www.geneseeny.gov/files/sharedassets/county/v/1/history/military-records/koreanwar1952.pdf#page=35), [S131](https://www.bu.edu/bostonia/wpassets/issues/summer14/faculty-obituaries.pdf#page=2), [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
 
-- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Nellie A. Panek, 2014 personal obituary](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704): matched; Parents Albert and Anna Polak and the sibling list agree with John Francis Panek's notice, which reports Nellie predeceased him.
+
+- [John Francis Panek](people.md#person-john-francis-panek) -> [Nellie A. Panek](people.md#person-nellie-panek): sibling; documented. [S88](https://www.mitchellfamilyfuneralhomes.com/obituaries/john-panek).
+- [Albert Panek (John's father)](people.md#person-albert-panek-sr) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
+- [Anna Polak](people.md#person-anna-polak) -> [Nellie A. Panek](people.md#person-nellie-panek): parent-child; documented. [S129](https://www.bataviafuneralhomes.com/obituaries/nellie-panek-50704).
 
 <a id="person-nelson"></a>
 
@@ -2570,7 +2726,7 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/nelson-c-misso/README.md)
 
-Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S01](https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-156649%2F43290879-New_York-156649-0013.jpg/full/3000,/0/default.jpg), [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Nelson C. Misso](people.md#person-nelson): ancestry layout; documented. No registered source ID on this statement.
 
@@ -2582,9 +2738,21 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1887-john-misso-and-c1900-antina-paolini/norman-misso/README.md)
 
-Sources: [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
+Sources: [S04](https://www.dignitymemorial.com/obituaries/manahawkin-nj/anna-piazza-9893419), [S13](https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/orleans-county/ed/37-27/m-t0627-02713-00597.jpg).
 
 - [John Misso](people.md#person-john-misso) / [Antina Paolini](people.md#person-antina-paolini) -> [Norman Misso](people.md#person-norman): ancestry layout; documented. No registered source ID on this statement.
+
+<a id="person-oliver-graves-allis"></a>
+
+## Oliver Graves Allis
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S136](https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/B/BEACH.htm), [S22](https://archive.org/details/genealogyofwilli00alli).
+
+- [Elijah Allis](people.md#person-elijah-allis) -> [Oliver Graves Allis](people.md#person-oliver-graves-allis): compiled father; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Lydia Warren](people.md#person-lydia-warren) -> [Oliver Graves Allis](people.md#person-oliver-graves-allis): compiled mother; unresolved. [S22](https://archive.org/details/genealogyofwilli00alli).
+- [Oliver Graves Allis](people.md#person-oliver-graves-allis) -> [Mary Ann Beach Allis](people.md#person-mary-ann-beach): spouses in compiled genealogy; transcription-supported. [S22](https://archive.org/details/genealogyofwilli00alli).
 
 <a id="person-oliver-allis"></a>
 
@@ -3005,6 +3173,17 @@ Sources: [S18](https://orleans.nygenweb.net/census/cl1875a.htm), [S19](https://o
 - [James C. Allis](people.md#person-james-allis) / [Sarah E. Wheeler](people.md#person-sarah-wheeler) -> [Seth A. Allis](people.md#person-seth-allis): ancestry layout; documented. No registered source ID on this statement.
 - [James C. Allis](people.md#person-james-allis) / [Sarah E. Wheeler](people.md#person-sarah-wheeler) -> [Clark Allis](people.md#person-clark-allis): ancestry layout; documented. No registered source ID on this statement.
 
+<a id="person-saverio-paolini"></a>
+
+## Saverio Paolini
+
+Identity evidence: unresolved. Branch: maternal-misso-paolini.
+
+Sources: [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+
+- [Saverio Paolini](people.md#person-saverio-paolini) -> [Antina Paolina Paolini (Lettomanoppello)](people.md#person-antina-paolina-lettomanoppello): father in the Italian birth act; documented. [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+- [Saverio Paolini](people.md#person-saverio-paolini) -> [Celeste D'Amato](people.md#person-celeste-damato): spouses in the Italian birth act; documented. [S53](https://antenati.cultura.gov.it/ark:/12657/an_ud19021727/?lang=it).
+
 <a id="person-scott-miller"></a>
 
 ## Scott Miller
@@ -3235,10 +3414,10 @@ Identity evidence: documented. Branch: maternal-misso-paolini.
 
 [Profile and timeline](../../pkg/kinship-data/src/kinship_data/trees/maternal-misso-paolini/c1798-thomas-wells-allis-and-elizabeth/README.md)
 
-Sources: [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up).
+Sources: [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up).
 
-- [Elijah Allis](people.md#person-elijah-allis) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. No registered source ID on this statement.
-- [Lydia Warren](people.md#person-lydia-warren) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. No registered source ID on this statement.
+- [Elijah Allis](people.md#person-elijah-allis) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828). Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.
+- [Lydia Warren](people.md#person-lydia-warren) -> [Thomas W. Allis](people.md#person-thomas-allis): possible parent of Thomas; unresolved. [S134](https://www.ontariocountyny.gov/DocumentCenter/View/26943/INDEX_Partitions_CommonPleas), [S22](https://archive.org/details/genealogyofwilli00alli), [S27](https://archive.org/details/pioneerhistory00thom/page/n165/mode/1up), [S28](https://www.libraryweb.org/~digitized/books/History_of_Ontario_County_New_York.pdf#page=828). Compiled genealogy proposes the relationship. The memoir, collateral Childs account and 1815 partition index are consistent leads; the index groups parties but states no kinship. The original case remains uninspected.
 - [Thomas W. Allis](people.md#person-thomas-allis) / [Elizabeth Allis](people.md#person-elizabeth-allis) -> [James C. Allis](people.md#person-james-allis): ancestry layout; documented. No registered source ID on this statement.
 
 <a id="person-tim-fackler"></a>

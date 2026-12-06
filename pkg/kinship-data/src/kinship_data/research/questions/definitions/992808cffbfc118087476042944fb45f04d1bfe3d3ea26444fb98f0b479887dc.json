@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.cold-storage",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "Which records establish Clark Allis's cold-storage and cider enterprises, their operation and later transfer?",
+  "criteria": "S22 identifies a Medina cold-storage proprietor. Follow the March 1919 New York State Fruit Grower reference, cold-storage conference papers, railway-siding claims, advertisements, property records and the reported New York Insecticide Company successor. Treat motive and sale terms as unknown until supported.",
+  "scope": "historical"
+}

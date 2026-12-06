@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Abijah M. Lewis](#abijah-m-lewis)
+  - [Harriet Emma Blissett](#harriet-emma-blissett)
+- [Life timeline](#life-timeline)
+  - [Abijah M. Lewis](#abijah-m-lewis-1)
+  - [Harriet Emma Blissett](#harriet-emma-blissett-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Abijah M. Lewis

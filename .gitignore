@@ -10,3 +10,9 @@ __pycache__/
 htmlcov/
 .questions-*
 node_modules/
+web/dist/
+web/public/data/
+web/src/archive.generated.d.ts
+web/test-results/
+web/playwright-report/
+web/public/THIRD_PARTY_NOTICES.txt

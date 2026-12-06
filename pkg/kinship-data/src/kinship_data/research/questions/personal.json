@@ -1,0 +1,201 @@
+[
+  {
+    "person_id": "clark-allis",
+    "questions": [
+      {
+        "id": "clark-allis.fruit-growers",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "When was Clark Allis president or another officer of the New York State Fruit Growers Association, and what did he do in those roles?",
+        "criteria": "Start with S22 entry 1012 and S44's 1912 convention. Check annual officer lists and proceedings before and after 1912, the 1911 delegation reported in the February 7 New York Times, and related press. Identify exact terms, speeches, collaborators and policy positions from actual records.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.state-agriculture",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "What office, if any, did Clark Allis hold in the New York State Agricultural Society, and when?",
+        "criteria": "The Medina apple-history account reports president or vice-president roles collectively across several societies. Treat this as an unallocated lead. Check society annual reports and Transactions for his name and an explicit title; do not substitute the Orleans County Agricultural Society directorship in S22.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.county-agriculture",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "When and how did Clark Allis serve the Orleans County Agricultural Society or county fruit-growers organizations?",
+        "criteria": "S22 entry 1012 identifies an Orleans County Agricultural Society directorship. Resolve the separate county fruit-grower name in the Medina history, then inspect fair reports, officer lists, meeting notices and minutes for dates and responsibilities.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.horticulture",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which state or Western New York horticultural society did Clark Allis belong to or lead, and which reports record his participation?",
+        "criteria": "S22 names membership in the Western New York Horticultural Society; the Medina history uses New York State Horticultural Society and unspecified leadership. Compare exact institutional names, officer lists and conference proceedings. Follow the Cold Storage on the Farm proceedings lead without assuming which society published it.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.niagara-farmers",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "What was Clark Allis's connection to the Niagara County Farmers Club?",
+        "criteria": "S22 names club membership. Locate dated club reports, rosters and newspaper meeting notices, recording whether the evidence shows membership, office, a speech or attendance.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.banking",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which bank employed or elected Clark Allis, what office did he hold, and for which years?",
+        "criteria": "Read the January 1910 Rand McNally Bankers Directory Medina Central Bank row and its column headings. Compare earlier and later directories, bank reports, charter records and officer-election notices. Preserve the distinction between bank office and ownership.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.manufacturing",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "What was Clark Allis's role in the Van Aervaur Manufacturing Company, and is that the correctly transcribed company name?",
+        "criteria": "S22 entry 1012 calls him vice-president of this Medina milk-pasteurizer manufacturer. Inspect the printed name, period company directories, incorporation records, advertisements and trade press before normalizing the spelling or inferring ownership.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.cold-storage",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which records establish Clark Allis's cold-storage and cider enterprises, their operation and later transfer?",
+        "criteria": "S22 identifies a Medina cold-storage proprietor. Follow the March 1919 New York State Fruit Grower reference, cold-storage conference papers, railway-siding claims, advertisements, property records and the reported New York Insecticide Company successor. Treat motive and sale terms as unknown until supported.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.prohibition",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "How did Clark Allis participate in Prohibition politics beyond the 1912 and 1922 candidacies?",
+        "criteria": "S22 explicitly describes party membership; S119 supplies the 1922 return. Inspect the 1904 Congressional Record petition in favor of the Hepburn-Dolliver bill, original 1912 nomination/canvass records, campaign reports and party proceedings. Match name, Medina locality and chronology; keep actions distinct from inferred lifelong beliefs.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.advertising",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Did Clark Allis implement the apple-advertising stamp proposal he endorsed, and what records connect him to its organizers?",
+        "criteria": "Start with Better Fruit, March 1913, pp. 24-25. Follow the New York State Fruitgrowers' Association and International Apple Shippers' Association proceedings, U. Grant Border's committee reports, stamp accounts and related press. Keep a pledge separate from implementation, payment or membership.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.sheep-legislation",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "When and where did Clark Allis testify about sheep losses, and what happened to his Ridgway compensation claims or the proposed dog-law changes?",
+        "criteria": "Start with the New York joint legislative committee's February 15, 1917 report, pp. 19-20. Locate hearing dates, original testimony, county or town claim ledgers, the committee recommendations and subsequent law or press coverage. Keep witness claims, adjudicated compensation and legislative outcomes distinct.",
+        "scope": "historical"
+      },
+      {
+        "id": "clark-allis.exposition",
+        "topic": "Clark Allis: organization leads",
+        "prompt": "Which records document Clark Allis's 1904 St. Louis apple exhibit, and do any establish a personal visit or award?",
+        "criteria": "Start with Group 107 Pomology in the New York state commission's 1907 report. Inspect the original exhibitor register, shipment records, award lists and contemporary local newspapers. An exhibit alone establishes neither personal travel nor a medal.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "nellie-panek",
+    "questions": [
+      {
+        "id": "nellie-panek.army-nursing",
+        "topic": "Nellie Panek: institutional records",
+        "prompt": "Which service records establish Nellie Panek's Army nursing, Reserve career, units, postings and retirement rank?",
+        "criteria": "Start with S129's Korean-conflict-era nursing and Reserve colonel claims. Seek personnel and unit records, Army nursing registers and retirement notices. Separate era from deployment to Korea and avoid inventing service or commission dates.",
+        "scope": "historical"
+      },
+      {
+        "id": "nellie-panek.nursing-institutions",
+        "topic": "Nellie Panek: institutional records",
+        "prompt": "When did Nellie Panek study and work at the named nursing institutions and the New York State Department of Health?",
+        "criteria": "Follow S129 through Deaconess School and Hospital, University of Buffalo, Boston University and state-health records. Check commencement lists, alumni notices, annual reports and newspapers for exact qualifications, employment dates and duties. Preserve historical institutional names and distinguish obituary claims from independently inspected records.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "roger",
+    "questions": [
+      {
+        "id": "roger.kodak-records",
+        "topic": "Named institutional records",
+        "prompt": "Which Eastman Kodak records identify Roger L. Misso's job, department and employment dates?",
+        "criteria": "Start with S03. Search the employee version of Kodakery, Eastman News, service-anniversary and retirement notices using Roger's 1940-2018 identity. Distinguish the earlier amateur-photography magazine, Canadian Kodak and modern namesakes; an employer name alone does not establish a role or term.",
+        "scope": "historical"
+      },
+      {
+        "id": "roger.knights-records",
+        "topic": "Named institutional records",
+        "prompt": "Which council or assembly and dated offices document Roger Misso's Knights of Columbus work?",
+        "criteria": "S03 calls him a past Grand Knight and mentions St. Joan of Arc Assembly, fourth degree. Resolve council office versus assembly membership in officer lists, parish bulletins and local newspapers; do not silently treat those as the same organizational unit. Establish dates and activities from named records.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "john-francis-panek",
+    "questions": [
+      {
+        "id": "john-francis-panek.kodak-records",
+        "topic": "Named institutional records",
+        "prompt": "Which Eastman Kodak records establish John Francis Panek's reported thirty years of employment?",
+        "criteria": "Start with S88 and search employee newsletters, anniversary and retirement notices. Match family and dates, identify department/job and boundaries, and distinguish thirty reported years from an invented continuous date range.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "otto",
+    "questions": [
+      {
+        "id": "otto.harrison-radiator",
+        "topic": "Named institutional records",
+        "prompt": "What Harrison Radiator records identify Otto Misso's role and employment dates?",
+        "criteria": "Start with S45. Follow Lockport employee publications, historical company records, oral-history finding aids and newspaper notices. Match the Medina family and pre-1974 chronology; company history, plant photographs or an unlinked namesake do not establish his job.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "janet-barry",
+    "questions": [
+      {
+        "id": "janet-barry.nursing-home",
+        "topic": "Named institutional records",
+        "prompt": "Which county records or contemporary notices document Janet Barry Doyle's nursing-home work?",
+        "criteria": "Start with S38's nurse's-aide statement. Confirm the historical institution name, dates and duties through Orleans County reports and named newspaper notices. Exclude patient records and do not infer qualifications or party affiliation from county employment.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "james-f",
+    "questions": [
+      {
+        "id": "james-f.county-dispatch",
+        "topic": "Named institutional records",
+        "prompt": "Which records document James L. Fackler's Orleans County dispatcher career?",
+        "criteria": "Start with S10's employment statement. Inspect public county reports, retirement/service notices and local press for dates, title and agency. Distinguish emergency dispatch, any other county dispatch function, and farming; do not infer an agency or political affiliation.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "thomas-allis",
+    "questions": [
+      {
+        "id": "thomas-allis.kendall-offices",
+        "topic": "Named institutional records",
+        "prompt": "Which Kendall town records establish Thomas Wells Allis's public offices and terms?",
+        "criteria": "Start with the 1871 editorial passage after S27's signed 1863 memoir. Inspect town minutes, appointments, election returns and dated local histories for justice-of-peace terms and the unspecified other offices. The adjacent Caleb Wells Allis political biography does not identify this Thomas.",
+        "scope": "historical"
+      }
+    ]
+  },
+  {
+    "person_id": "leonard",
+    "questions": [
+      {
+        "id": "leonard.j-and-l-fackler",
+        "topic": "Named institutional records",
+        "prompt": "Who were the partners behind J. & L. Fackler, and which business records identify Leonard's role?",
+        "criteria": "Compare S34's 1902 initials, S47's occupations, S30's directory and county partnership or assumed-name records. Resolve which John, premises, dates and any successor. S59's farm mortgage-sale purchase does not locate the cigar factory or establish incorporation.",
+        "scope": "historical"
+      }
+    ]
+  }
+]

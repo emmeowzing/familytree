@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.manufacturing",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "What was Clark Allis's role in the Van Aervaur Manufacturing Company, and is that the correctly transcribed company name?",
+  "criteria": "S22 entry 1012 calls him vice-president of this Medina milk-pasteurizer manufacturer. Inspect the printed name, period company directories, incorporation records, advertisements and trade press before normalizing the spelling or inferring ownership.",
+  "scope": "historical"
+}

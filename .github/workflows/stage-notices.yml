@@ -1,0 +1,38 @@
+name: Verified release notices
+on:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+      tag:
+        type: string
+        required: true
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: release-notices-${{ github.repository }}-${{ inputs.tag }}
+  cancel-in-progress: false
+jobs:
+  notify:
+    # Public x64 container: 1 CPU, 5 GB RAM. Verified inventory and deduplicated comments only.
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+        id: setup
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4, reviewed composite
+        with:
+          cosign-release: ${{ steps.setup.outputs.cosign }}
+      - name: Notify included contributors after verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+          RELEASE_REVISION: ${{ inputs.revision }}
+          COSIGN_PUBLIC_KEY_SHA256: ${{ vars.COSIGN_PUBLIC_KEY_SHA256 }}
+        run: python -m scripts.ci notify --repo "$GITHUB_REPOSITORY" --tag "$RELEASE_TAG" --revision "$RELEASE_REVISION"

@@ -21,6 +21,14 @@
       2
     ],
     [
+      "Banking",
+      1
+    ],
+    [
+      "Cold storage",
+      1
+    ],
+    [
       "Dispatch",
       1
     ],
@@ -29,7 +37,19 @@
       1
     ],
     [
+      "Manufacturing",
+      1
+    ],
+    [
       "Mechanical work",
+      1
+    ],
+    [
+      "Nursing",
+      1
+    ],
+    [
+      "Public health",
       1
     ]
   ],
@@ -54,6 +74,7 @@
     "jonathan-jr",
     "jonathan-sr",
     "leonard",
+    "nellie-panek",
     "oliver-allis",
     "otto",
     "richard-miller",
@@ -70,6 +91,7 @@
     "george-n-aber",
     "john-francis-panek",
     "joseph-piazza-sr",
+    "nellie-panek",
     "otto",
     "roger",
     "walter-lewis",
@@ -82,6 +104,7 @@
     "ann-hile",
     "anna",
     "anna-panek-sister",
+    "antina-paolina-lettomanoppello",
     "arlene-allis",
     "augusta-lindke",
     "barbara-shuler",
@@ -90,24 +113,32 @@
     "carl-fackler",
     "catherine-lewis",
     "celeste",
+    "celeste-damato",
     "charles-dayworker",
+    "daniel-bale",
+    "daniel-bale-son",
     "daniel-ganson-aber",
     "david-laverne-barry",
     "delphia-lewis",
+    "dimmis-allis-childs",
     "dorothy",
     "earl-james-doyle",
     "edna-allis",
     "edward-barry-infant",
     "edward-doyle",
     "ej-allis",
+    "elijah-a-childs",
     "elijah-allis",
+    "elijah-allis-1802",
     "elizabeth-allis",
     "elizabeth-dayworker",
     "elizabeth-older",
+    "enos-childs",
     "erma-allis",
     "ethan-stremich",
     "floyd-barry",
     "frances-e-doyle",
+    "frances-father",
     "francis-blissett",
     "frank-panek",
     "gordon-allis",
@@ -153,24 +184,28 @@
     "lola-barry",
     "lorenzo-aber",
     "louis-lorenzo-barry",
+    "lucius-allis-1737",
     "lydia-ann-aber",
     "lydia-warren",
+    "lynde-ellis-1815",
     "margie-barry",
     "marguerite",
     "mariea",
     "marjorie-lewis",
     "marriet-tucker",
     "martha-bullock",
+    "mary-ann-beach",
     "mary-cook",
     "mary-sumeriski",
+    "mary-wells-allis",
     "may-allis",
     "melvin-barry",
     "mildred",
     "mildred-robertson",
     "morris-allis",
-    "nellie-panek",
     "nelson",
     "norman",
+    "oliver-graves-allis",
     "patience-irons",
     "pauline-lewis",
     "pearl-allis",
@@ -178,6 +213,7 @@
     "ruth-fackler",
     "sarah-collier",
     "sarah-wheeler",
+    "saverio-paolini",
     "seth-allis",
     "stanley-doyle",
     "sylvester-lewis",
@@ -231,7 +267,6 @@
     "erica-gardner",
     "eulalie-panek",
     "florence-rodon",
-    "frances-father",
     "gary-will",
     "gina-yaskivich",
     "grace-richard-grandchild",
@@ -327,7 +362,12 @@
     "bonnie-civilian-care-work",
     "charles-blissett-civilian-agriculture",
     "clark-allis-civic-association-leadership",
+    "clark-allis-civic-county-agriculture",
+    "clark-allis-civic-prohibition-candidacies",
     "clark-allis-civilian-agriculture",
+    "clark-allis-civilian-banking",
+    "clark-allis-civilian-cold-storage",
+    "clark-allis-civilian-manufacturing",
     "clement-allis-civilian-agriculture",
     "daniel-ganson-aber-military-military-service",
     "david-g-pratt-civilian-carpentry",
@@ -358,6 +398,9 @@
     "leonard-civilian-agriculture",
     "leonard-civilian-cigar-making",
     "martha-bullock-civic-community-service",
+    "nellie-panek-civilian-health-inspection",
+    "nellie-panek-civilian-hospital-nursing",
+    "nellie-panek-military-army-nursing",
     "oliver-allis-civilian-agriculture",
     "otto-civilian-employer-known---role-unknown",
     "otto-military-military-service",
@@ -376,5 +419,5 @@
     "wesley-barry-civilian-mechanical-work",
     "wesley-barry-military-military-service"
   ],
-  "source_sha256": "a5268b9594831a952f9d28b21c38076ead555e303899e56d81b6687258e76fd5"
+  "source_sha256": "526c9b676e8d30ab2ef2ab2a8bab6c0ac30540a8fceb6b580037884f1428cea1"
 }

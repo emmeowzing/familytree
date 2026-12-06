@@ -5,6 +5,23 @@ description: Research and maintain this sourced family-history archive, its indi
 
 # Kinship research and maintenance
 
+For repository tooling, follow [development](docs/development.md) and
+[signed releases](docs/releases.md). Apply settings through
+`poetry run python -m scripts.ci settings --repo OWNER/REPO`; it is a plan until
+`--apply` is supplied. Signing setup and publication require their own explicit
+destination and authorization. Preserve the existing `v0.0.1` tag.
+Run the locked hooks and `python -m scripts.ci events` before delivery. README
+generators own their navigation; use `kinship-study contents --check` to validate
+every root and nested README. Test success is separate from research completion.
+
+The React and Plotly explorer lives under `web/`. Run `python -m scripts.website`
+from the repository root to export validated records and generate the browser's
+schema; `npm run build --prefix web` generates its TypeScript contract and builds
+the static site. See [website operations](docs/website.md). Preserve source edge
+multiplicity, provisional identities and name-only living-person scope. The
+existing CI workflow deploys the tested artifact only from `master` through the
+`github-pages` environment. A website build is not a completed deployment.
+
 Use this existing checkout to investigate historical lives. Begin with
 `kinship --root . inventory`, then inspect each person's entry in
 [`research/people.json`](pkg/kinship-data/src/kinship_data/research/people.json). The
@@ -17,6 +34,16 @@ relationships recursively, retain unresolved identities separately, and check
 name, dates, locality and relatives before merging records. Cite the original
 page where available; label indexes, transcriptions and family reports accurately.
 Never fill a lineage gap using an unrelated older namesake.
+
+Continue through evidence-led provisional branches without waiting for the
+earlier family link to be proved. Give each candidate a separate identity and
+the full shared questionnaire, and recursively inspect their relatives,
+associates and institutional records in every relevant state or country. Books,
+registries and collateral descendants can supply evidence for an earlier link.
+Keep candidate facts separate from the proposed connection, record contrary
+evidence, and preserve competing identities. Weak evidence is a reason to label
+the hypothesis, not to stop researching it. The explicit privacy and
+later-life-spouse exclusions below still govern their own scope.
 
 Use free archives. Reading this skill does not authorize purchases, subscriptions,
 accounts, messages to repositories, or publication of private family material.
@@ -45,7 +72,8 @@ retain conflicting years as explicit ranges with sources and a note. Do not
 exclude an identified candidate's documented lifespan merely because the family
 link is provisional. Respect the existing name-only scope for current relatives.
 The [military review](pkg/kinship-data/src/kinship_data/research/military-review.md)
-covers every recorded ancestor identity and retains unresolved unit searches.
+retains the earlier ancestor review and unresolved unit searches. New candidates
+receive the same military questions; unsearched records remain pending.
 
 Follow the [package hierarchy](docs/architecture.md) when changing code. Keep
 domain records, storage, graph operations, research, analysis, presentation and
@@ -57,15 +85,31 @@ directory with `kinship-study family`; use `--check` for freshness and
 `kinship-study diagrams` for local Mermaid validation. Keep all independent
 identities and source edges. Partner cards must be adjacent with an intervening
 junction; only recorded shared parentage may use that junction for a child path.
+The network and household plots default to calendar bands with earlier records
+above later ones. Each household has separate person occurrences, linked by
+matching references and dotted same-person continuations. Keep those occurrences
+distinct from independent identities. Preserve undated cards and date conflicts;
+layout placement never supplies a missing birth or marriage date.
+
+The third family plot, `kinship-unconfirmed`, admits all registered research leads
+and highlights explicit uncertainty or limited citation coverage. Regenerate it
+with `kinship-study network`. Keep its original evidence statuses and source
+selectors in the accompanying register. Citation counts do not prove independent
+corroboration; a tentative identity or relationship may appear without being
+promoted to established ancestry. Preserve disconnected candidates, distinct
+possible matches and approved name-only limits for current relatives.
 
 # Open research questions
 
-The common [questionnaire](docs/questions.md) tracks 78 questions for every
+The common [questionnaire](docs/questions.md) tracks 84 shared questions for every
 independent person, including disconnected candidates. Use
 `kinship-questions --root . next` or `show` to read a current task and its retained
 context, then insert reviewed findings with `record` or the blocking `run`
 command. Add newly requested questions through `catalog put` so they apply to
-every person. Run `sync` after graph changes; never narrow the completion gate
+every person. Add evidence-led personal questions with `catalog put --person ID`;
+they supplement the shared obligations. Follow each supported organization into
+its own records and related newspaper reporting, preserving exact institutional
+names and the person's documented role. Run `sync` after graph changes; never narrow the completion gate
 to a selected branch or a few ancestors.
 
 Use `kinship --root . repositories list --place PLACE_ID` for official custodians,

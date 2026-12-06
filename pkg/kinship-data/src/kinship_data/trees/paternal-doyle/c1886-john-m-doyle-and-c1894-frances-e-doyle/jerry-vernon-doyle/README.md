@@ -4,6 +4,15 @@ Cemetery identifies John and Frances's twin son, born May 1932 and died December
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Jerry Vernon Doyle](#jerry-vernon-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Jerry Vernon Doyle](#jerry-vernon-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Jerry Vernon Doyle

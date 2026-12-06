@@ -54,9 +54,13 @@ search did not establish a match or resolve this child's U.S. identity.
 
 Medina Antina -> Italian name-index candidate -> original birth act -> named
 parents. The current endpoint is **identity unresolved**, not exhausted research.
-The next decisive check is a U.S. record naming Lettomanoppello, the December 29
-birth date, or these parents. After that bridge is established, inspect the
-parents' marriage and birth acts in the appropriate Lettomanoppello collections.
+Continue both sides of the possible connection now. Search U.S. records for
+Lettomanoppello, the December 29 birth date or these parents, while independently
+researching Saverio Paolini, Celeste D'Amato and their children in Italian civil,
+parish, military and other relevant records. Their marriage and birth acts,
+children's later records and relatives' migrations may supply the missing
+connection. None of that research requires the Medina identity to be resolved
+first. Keep the Italian family separate unless the evidence supports a merger.
 
 The separate Antenati search for Giovanni Misso opened an
 [1807 marriage-linked index entry](https://antenati.cultura.gov.it/detail-nominative/?s_id=4862023)

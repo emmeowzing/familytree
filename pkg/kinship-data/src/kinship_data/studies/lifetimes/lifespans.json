@@ -1,18 +1,38 @@
 {
   "frederick-francis-blissett": {
-    "sources": ["S74", "S75"],
-    "birth_year_range": [1847, 1848],
+    "sources": [
+      "S74",
+      "S75"
+    ],
+    "birth_year_range": [
+      1847,
+      1848
+    ],
     "death_year": 1935,
     "note": "Cemetery gives September 10, 1848; 1900 census transcription gives September 1847 and age 53, an internally inconsistent combination. Death January 7, 1935 is compiled; originals uninspected."
   },
   "sarah-collier": {
-    "sources": ["S74", "S75"],
-    "birth_year_range": [1846, 1847],
+    "sources": [
+      "S74",
+      "S75"
+    ],
+    "birth_year_range": [
+      1846,
+      1847
+    ],
     "death_year": 1924,
     "note": "Cemetery gives April 3, 1847; 1900 census transcription gives April 1846 and age 54. Death October 11, 1924 is compiled; originals uninspected."
   },
-  "john-collier": {"sources": ["S75"]},
-  "hannah-collier-mother": {"sources": ["S75"]},
+  "john-collier": {
+    "sources": [
+      "S75"
+    ]
+  },
+  "hannah-collier-mother": {
+    "sources": [
+      "S75"
+    ]
+  },
   "john-misso": {
     "sources": [
       "S13",
@@ -337,15 +357,18 @@
     "sources": [
       "S12",
       "S11",
-      "S10"
+      "S10",
+      "S127",
+      "S128"
     ],
     "birth_year": 1941,
+    "death_year": 2013,
     "observed_years": [
       1950,
       2001
     ],
     "estimated_birth": true,
-    "note": "Reported to have died before James in 2020; death year unknown."
+    "note": "Birth remains the approximate census year. The matched personal death notice reports July 28, 2013 at age 72; the Monroe court index agrees on the death date. No exact birth date or original death certificate inspected."
   },
   "bonnie": {
     "sources": [
@@ -2056,8 +2079,12 @@
   },
   "nellie-panek": {
     "sources": [
-      "S88"
-    ]
+      "S88",
+      "S129"
+    ],
+    "birth_year": 1924,
+    "death_year": 2014,
+    "note": "Matched personal obituary reports July 3, 1924 to January 14, 2014. Original vital certificates remain uninspected."
   },
   "mary-sumeriski": {
     "sources": [
@@ -2203,5 +2230,131 @@
     "sources": [
       "S88"
     ]
+  },
+  "antina-paolina-lettomanoppello": {
+    "sources": [
+      "S53"
+    ],
+    "birth_year": 1900,
+    "observed_years": [
+      1900
+    ],
+    "note": "Italian birth-act subject, born December 29, 1900 to Saverio Paolini and Celeste D'Amato. The Medina Antina has a different reported day and municipality; the possible identity is unresolved."
+  },
+  "saverio-paolini": {
+    "sources": [
+      "S53"
+    ],
+    "observed_years": [
+      1900
+    ],
+    "note": "Father in Antina Paolina's Italian birth act; reported age 27 and occupation shoemaker. His own birthplace and parents are not established. The family connection to Medina remains a separate question."
+  },
+  "celeste-damato": {
+    "sources": [
+      "S53"
+    ],
+    "observed_years": [
+      1900
+    ],
+    "note": "Mother in Antina Paolina's Italian birth act and wife of Saverio Paolini, living with him in 1900. No birth date, parents or migration has been established."
+  },
+  "lucius-allis-1737": {
+    "sources": [
+      "S22",
+      "S28",
+      "S31",
+      "S135",
+      "S137"
+    ],
+    "birth_year": 1737,
+    "death_year": 1822,
+    "note": "Compiled father of Elijah Allis and grandfather who reportedly raised Dimmis. S22 describes farming, town activity and Revolutionary service. The Deerfield transcription and later books disagree on his marriage date to Mary Wells; the family link to Thomas remains provisional."
+  },
+  "mary-wells-allis": {
+    "sources": [
+      "S22",
+      "S135",
+      "S137"
+    ],
+    "death_year": 1776,
+    "note": "Compiled second wife of Lucius Allis and mother of Elijah. S22 names her father as Thomas Wells and reports death July 2, 1776. S135 records their marriage April 14, 1766, conflicting with S22 and S137. No birth year is adopted from the competing online trees."
+  },
+  "dimmis-allis-childs": {
+    "sources": [
+      "S22",
+      "S28",
+      "S134"
+    ],
+    "birth_year": 1796,
+    "death_year": 1860,
+    "note": "S22 places Dimmis among Elijah Allis and Lydia Warren's children and reports marriage to Enos Childs. S28 says her grandfather Lucius raised her after her father's death. S134 indexes Dimmis and Enos in the same 1815 partition file as Thomas Wells Ellis and other Ellis petitioners; the original file has not been read."
+  },
+  "enos-childs": {
+    "sources": [
+      "S22",
+      "S28",
+      "S134"
+    ],
+    "birth_year": 1789,
+    "observed_years": [
+      1815
+    ],
+    "note": "S28 reports Conway birth in 1789, a move to Seneca and marriage to Dimmis Allis; it names his parents as Lebbeus and Sarah Childs. S134 indexes an Enos Childs in partition file 147 with Dimmis and the Ellis group."
+  },
+  "elijah-a-childs": {
+    "sources": [
+      "S22",
+      "S28"
+    ],
+    "birth_year": 1816,
+    "note": "The county-history sketch reports birth September 24, 1816 and identifies Enos and Dimmis as his parents. The middle initial is retained as printed; the Allis genealogy lists a child Elijah Allis in their family."
+  },
+  "oliver-graves-allis": {
+    "sources": [
+      "S22",
+      "S134",
+      "S136"
+    ],
+    "birth_year": 1800,
+    "death_year": 1848,
+    "note": "S22 lists Oliver among Elijah and Lydia's children and reports birth March 15, 1800, marriage to Mary Ann Beach in 1823, and death December 23, 1848. It describes a farmer, surveyor and town officer. Oliver Ellis in the 1815 partition index is a candidate match; Bible locators are not inspected Bible contents."
+  },
+  "mary-ann-beach": {
+    "sources": [
+      "S22",
+      "S136"
+    ],
+    "birth_year": 1803,
+    "death_year": 1880,
+    "note": "S22 reports birth October 12, 1803, marriage to Oliver Graves Allis February 10, 1823 and death September 6, 1880. The Bible index names the couple, but its underlying entries and her parentage remain uninspected."
+  },
+  "elijah-allis-1802": {
+    "sources": [
+      "S22"
+    ],
+    "birth_year": 1802,
+    "note": "S22 lists a younger Elijah, born February 24, 1802, among Elijah and Lydia's children and reports disappearance from Albany at about age 20. This is a compiled account, not proof of death or of identity with another record."
+  },
+  "daniel-bale": {
+    "sources": [
+      "S22"
+    ],
+    "note": "S22 reports that Lydia Warren married Daniel Bale after Elijah's death and had a son Daniel. His own dates, residence and identity are not established; Gorham is a search lead from Lydia's reported family, not his proven residence."
+  },
+  "daniel-bale-son": {
+    "sources": [
+      "S22"
+    ],
+    "note": "S22 reports a son Daniel from Lydia Warren's later marriage to Daniel Bale. No date or independently matched record is established. The proposed half-sibling link to the Allis children remains qualified."
+  },
+  "lynde-ellis-1815": {
+    "sources": [
+      "S134"
+    ],
+    "observed_years": [
+      1815
+    ],
+    "note": "Named exactly as Lynde Ellis in the county index for 1815 Gorham partition file 147. Age, gender, kinship and identity are unstated. This person remains separate from Lydia Ellis and the younger Elijah Allis."
   }
 }

@@ -2,29 +2,34 @@
 
 My family tree.
 
+[Open the interactive family explorer](https://tree.aperiodicity.com/) to search people, pan and zoom through the tree, and follow timelines, documents and source evidence. [Website development and deployment](docs/website.md).
+
+<!-- toc:start -->
 - [Family tree](#family-tree)
 - [Life and work](#life-and-work)
+  - [Military service](#military-service)
 - [Places and journeys](#places-and-journeys)
 - [Current relatives](#current-relatives)
 - [Research in progress](#research-in-progress)
 - [Contribute](#contribute)
 - [Sources and methods](#sources-and-methods)
+<!-- toc:end -->
 
 ## Family tree
 
-[![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
+[![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)
 
-The archive follows **269 people**. This ancestry view shows 55 people, including name-only current anchors, from the present toward earlier generations. Spouses sit together; branches can use extra rows to keep their paths separate. Dashed links preserve uncertainty.[^tree]
+The archive follows **283 people**. This ancestry view shows 57 people, including name-only current anchors. The family views retain each household and its children, with matching references for people who appear in later partnerships. Dashed links preserve uncertainty.[^tree]
 
-[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | [Open the complete network](studies/kinship-network/kinship-network.svg)
+[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | [Open the complete network](studies/kinship-network/kinship-network.svg) | [Full tree with unconfirmed leads highlighted](studies/kinship-network/kinship-unconfirmed.svg)
 
-The [merged life history](studies/event-history/README.md) brings together **734 source observations**. A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]
+The [merged life history](studies/event-history/README.md) brings together **792 source observations**. A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]
 
 ## Life and work
 
-[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
+[![Recorded occupations](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/work-and-service/occupations.png)](studies/work-and-service/README.md)
 
-Retained records describe civilian work for **29 people** and affirmative military service for **10 people**. The chart allows several careers in one life, counting each person once per category.[^work]
+Retained records describe civilian work for **30 people** and affirmative military service for **11 people**. The chart allows several careers in one life, counting each person once per category.[^work]
 
 | Relative | Work and contributions |
 | --- | --- |
@@ -52,17 +57,19 @@ The [service study](studies/work-and-service/README.md) retains every military o
 
 ## Places and journeys
 
-[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/world-map/world-map.png)](studies/world-map/README.md)
+[![Historical places and movements](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/world-map/world-map.png)](studies/world-map/README.md)
 
 The world map brings together **40 reviewed places**. Birthplaces, residences, property and document origins remain distinct. A line represents a sourced movement, not a journey inferred between two dates.[^places]
 
 [Travel and migration](studies/travel/README.md) preserves passenger candidates and census-reported arrival years. The arrival search covers U.S. and Canadian ports, land borders and possible returns, with its actual search limits recorded.[^travel]
 
+[![Travel and migration evidence](https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/travel/travel.png)](studies/travel/README.md)
+
 ## Current relatives
 
 The descendant register includes Emma's sisters Lindsey, Serena and Jillian Doyle, confirmed cousins, both parents' named siblings, and wider families identified in the cited notices. Some first-name-only relatives remain unresolved identities.[^relatives]
 
-[The complete relationship chart](studies/current-relatives/README.md) keeps 302 relationship or unlinked-person rows. [The household hierarchy](studies/households/README.md) follows children into their later households while preserving each parent's stated role. Later spouses remain in the archive; their separate families need an independent blood connection before expansion.[^scope]
+[The complete relationship chart](studies/current-relatives/README.md) keeps 326 relationship or unlinked-person rows. [The household hierarchy](studies/households/README.md) follows children into their later households while preserving each parent's stated role. Later spouses remain in the archive; their separate families need an independent blood connection before expansion.[^scope]
 
 ## Research in progress
 
@@ -83,12 +90,15 @@ Use Python 3.13 and Poetry. On macOS, `brew bundle` supplies native prerequisite
 
 ```sh
 poetry sync
+npm ci --prefix .config/diagrams
+npm ci --prefix web --ignore-scripts
+poetry run pre-commit install
 poetry run kinship --root . inventory
 poetry run kinship-study all
 poetry run pytest
 ```
 
-The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. Python architecture, schema contracts and validation evidence live in the documentation.[^methods]
+The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. The [development guide](docs/development.md) covers the shared local/CI checks; [release setup](docs/releases.md) explains signed tags, artifact verification and repository-scoped keys. Python architecture, schema contracts and validation evidence live in the documentation.[^methods]
 
 ## Sources and methods
 

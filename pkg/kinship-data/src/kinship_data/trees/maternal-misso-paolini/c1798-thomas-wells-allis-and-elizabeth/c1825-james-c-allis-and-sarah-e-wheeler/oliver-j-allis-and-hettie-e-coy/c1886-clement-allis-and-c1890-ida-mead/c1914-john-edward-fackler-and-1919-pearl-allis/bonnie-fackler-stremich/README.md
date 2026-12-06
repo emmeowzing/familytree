@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Bonnie Fackler Stremich](#bonnie-fackler-stremich-1)
+- [Life timeline](#life-timeline)
+  - [Bonnie Fackler Stremich](#bonnie-fackler-stremich-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Bonnie Fackler Stremich

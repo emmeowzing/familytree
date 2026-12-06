@@ -10,7 +10,7 @@ from attrs import frozen
 
 from kinship.graph.topology import Topology
 
-__all__ = ["PartnerPair", "PartnerBlock", "aligned_partner_positions", "partner_blocks"]
+__all__ = ["PartnerPair", "PartnerBlock", "aligned_partner_positions", "partner_pairs", "partner_blocks"]
 
 PARTNER_KINDS = frozenset({"spouse", "former-spouse", "partner", "former-partner"})
 
@@ -47,6 +47,31 @@ class PartnerBlock:
     pairs: tuple[PartnerPair, ...]
 
 
+def partner_pairs(topology: Topology, included: frozenset[str]) -> tuple[PartnerPair, ...]:
+    """
+    Collect independent recorded pairs without imposing a one-row partner limit.
+
+    Args:
+        topology (Topology): Complete source-bound graph, unchanged by this query.
+        included (frozenset[str]): People and household connectors retained in a view.
+
+    Returns:
+        tuple[PartnerPair, ...]: Stable pairs; household membership remains distinct from marriage.
+    """
+    pairs: dict[tuple[str, str], tuple[str, bool]] = {}
+    for household in topology.households:
+        if household.id in included and len(household.members) == 2 and set(household.members) <= included:
+            left, right = sorted(household.members)
+            pairs[left, right] = (household.id, True)
+    for claim in topology.relationships:
+        relation = claim.relationship
+        if relation.kind in PARTNER_KINDS and {relation.a, relation.b} <= included:
+            left, right = sorted((relation.a, relation.b))
+            identity = hashlib.sha256(f"{left}\0{right}".encode()).hexdigest()[:16]
+            pairs.setdefault((left, right), (f"layout-partners-{identity}", False))
+    return tuple(PartnerPair(left, right, connector, household) for (left, right), (connector, household) in sorted(pairs.items()))
+
+
 def partner_blocks(topology: Topology, included: frozenset[str]) -> tuple[PartnerBlock, ...]:
     """
     Arrange supported partner chains without copying identities or inventing marriages.
@@ -66,17 +91,7 @@ def partner_blocks(topology: Topology, included: frozenset[str]) -> tuple[Partne
         ValueError: A cycle or more than two partners cannot all be immediate neighbors
             in one row without duplicating a person.
     """
-    pairs: dict[tuple[str, str], tuple[str, bool]] = {}
-    for household in topology.households:
-        if household.id in included and len(household.members) == 2 and set(household.members) <= included:
-            left, right = sorted(household.members)
-            pairs[left, right] = (household.id, True)
-    for claim in topology.relationships:
-        relation = claim.relationship
-        if relation.kind in PARTNER_KINDS and {relation.a, relation.b} <= included:
-            left, right = sorted((relation.a, relation.b))
-            identity = hashlib.sha256(f"{left}\0{right}".encode()).hexdigest()[:16]
-            pairs.setdefault((left, right), (f"layout-partners-{identity}", False))
+    pairs = {(pair.left, pair.right): (pair.connector, pair.household) for pair in partner_pairs(topology, included)}
 
     neighbors: dict[str, set[str]] = {}
     for left, right in pairs:

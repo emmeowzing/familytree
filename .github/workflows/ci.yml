@@ -1,0 +1,110 @@
+name: CI
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+jobs:
+  quality:
+    uses: ./.github/workflows/stage-quality.yml
+    with:
+      revision: ${{ github.sha }}
+  tests:
+    uses: ./.github/workflows/stage-test.yml
+    with:
+      revision: ${{ github.sha }}
+  packages:
+    uses: ./.github/workflows/stage-build.yml
+    with:
+      revision: ${{ github.sha }}
+      tag: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || '' }}
+  security:
+    uses: ./.github/workflows/stage-security.yml
+    with:
+      revision: ${{ github.sha }}
+  website:
+    uses: ./.github/workflows/stage-website.yml
+    with:
+      revision: ${{ github.sha }}
+  gate:
+    name: CI gate
+    needs: [quality, tests, packages, security, website]
+    if: always()
+    # Public repository: 1 x64 CPU, 5 GB RAM. This job only evaluates five results.
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - name: Require all source checks
+        env:
+          QUALITY: ${{ needs.quality.result }}
+          TESTS: ${{ needs.tests.result }}
+          PACKAGES: ${{ needs.packages.result }}
+          SECURITY: ${{ needs.security.result }}
+          WEBSITE: ${{ needs.website.result }}
+        run: |
+          echo 'INFO Checking required source outcomes' >&2
+          test "$QUALITY" = success
+          test "$TESTS" = success
+          test "$PACKAGES" = success
+          test "$SECURITY" = success
+          test "$WEBSITE" = success
+  pages:
+    name: Publish family explorer
+    needs: [gate, website]
+    if: ${{ !cancelled() && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master' && needs.gate.result == 'success' && needs.website.result == 'success' }}
+    # Public repository: 1 x64 CPU, 5 GB RAM. Deployment transfers an already tested artifact.
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0, node24
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1, node24
+        with:
+          artifact_name: github-pages-${{ github.sha }}
+  release:
+    needs: [gate, packages]
+    if: ${{ !cancelled() && github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') && needs.gate.result == 'success' && needs.packages.result == 'success' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/stage-release.yml
+    with:
+      revision: ${{ github.sha }}
+      tag: ${{ github.ref_name }}
+    secrets:
+      COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
+      COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
+  release-acceptance:
+    needs: [release]
+    if: ${{ always() && github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') }}
+    uses: ./.github/workflows/stage-acceptance.yml
+    with:
+      revision: ${{ github.sha }}
+      tag: ${{ github.ref_name }}
+      publication-result: ${{ needs.release.result }}
+  release-notices:
+    needs: [release-acceptance]
+    if: ${{ !cancelled() && needs.release-acceptance.result == 'success' }}
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ./.github/workflows/stage-notices.yml
+    with:
+      revision: ${{ github.sha }}
+      tag: ${{ github.ref_name }}

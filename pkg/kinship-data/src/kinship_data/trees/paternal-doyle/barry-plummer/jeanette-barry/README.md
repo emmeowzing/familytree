@@ -4,6 +4,15 @@ Age four, daughter in the 1915 household. Jeanette Neal in later Yates records i
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Jeanette S. Barry](#jeanette-s-barry-1)
+- [Life timeline](#life-timeline)
+  - [Jeanette S. Barry](#jeanette-s-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Jeanette S. Barry

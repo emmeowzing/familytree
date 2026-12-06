@@ -1,0 +1,7 @@
+{
+  "id": "family.older-generations",
+  "topic": "family",
+  "prompt": "Which earlier generations are established or proposed in every country of origin, and what research can extend each branch?",
+  "criteria": "Follow established and evidence-led provisional parent and collateral links recursively through relevant historical municipalities and countries. Research each candidate independently with the full question catalog; weak linkage alone is not a stopping condition. Use books, newspapers, original civil, parish, household, probate, land and other relevant records, including later descendants and associates that may identify an earlier connection. Separate candidate facts from the proposed relationship, retain competing and contrary evidence, and identify the last supported link, actual search coverage and next discriminating record. Preserve original-language citations and English translations and the explicit living-person and later-life-spouse scope limits.",
+  "scope": "identity"
+}

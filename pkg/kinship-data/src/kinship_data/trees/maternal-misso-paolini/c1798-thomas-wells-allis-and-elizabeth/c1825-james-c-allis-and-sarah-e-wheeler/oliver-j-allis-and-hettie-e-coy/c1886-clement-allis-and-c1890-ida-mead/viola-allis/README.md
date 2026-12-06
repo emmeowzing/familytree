@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1915a.htm) (S21
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Viola Allis](#viola-allis-1)
+- [Life timeline](#life-timeline)
+  - [Viola Allis](#viola-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Viola Allis

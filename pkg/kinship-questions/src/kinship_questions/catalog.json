@@ -100,8 +100,8 @@
   {
     "id": "family.older-generations",
     "topic": "family",
-    "prompt": "Which earlier generations are established in every country of origin, and where does each ancestral trail currently stop?",
-    "criteria": "Follow supported parent links recursively through each historical municipality and country, using original civil, parish, household, probate and other relevant public records. Name the last supported link, conflicting candidates, repository and next discriminating record. Preserve original-language citations and English translations; provisional ancestors and surname-only associations remain qualified.",
+    "prompt": "Which earlier generations are established or proposed in every country of origin, and what research can extend each branch?",
+    "criteria": "Follow established and evidence-led provisional parent and collateral links recursively through relevant historical municipalities and countries. Research each candidate independently with the full question catalog; weak linkage alone is not a stopping condition. Use books, newspapers, original civil, parish, household, probate, land and other relevant records, including later descendants and associates that may identify an earlier connection. Separate candidate facts from the proposed relationship, retain competing and contrary evidence, and identify the last supported link, actual search coverage and next discriminating record. Preserve original-language citations and English translations and the explicit living-person and later-life-spouse scope limits.",
     "scope": "identity"
   },
   {
@@ -506,8 +506,8 @@
   {
     "id": "research.recursive-foreign-search",
     "topic": "research",
-    "prompt": "Have supported ancestral and collateral leads been followed recursively in every country of origin and subsequent residence?",
-    "criteria": "For each new identity, retain a stable ID, exact relationship, source, confidence, locality and next record; apply the full question catalog again. Follow original civil, parish, household and other public records across historical borders, preserving original-language citations and English translations. Keep namesakes and tentative branches separate, deduplicate existing work, respect the later-life-spouse exception and living-person scope, and retain a resumable frontier rather than claiming an arbitrary depth is exhaustive.",
+    "prompt": "Have established and provisional ancestral and collateral branches been researched recursively across every relevant country and subsequent residence?",
+    "criteria": "For each evidence-led candidate, retain a stable independent ID, proposed relationship, source, confidence, locality and next record; apply the full question catalog before the earlier connection is proved. Follow books, newspapers, civil, parish, household, probate, land and institutional records across historical borders. Compare later relatives and associates for evidence that supports or contradicts an earlier link. Preserve original-language citations and English translations, keep namesakes and competing branches separate, deduplicate actual work, respect the later-life-spouse exception and living-person scope, and retain a resumable frontier. Weak relationship evidence alone does not justify a blocked response or a claim of exhausted research.",
     "scope": "historical"
   },
   {
@@ -543,6 +543,48 @@
     "topic": "military",
     "prompt": "What dated route of camps, garrisons, training stations, campaigns and deployments can be linked to this person's actual service?",
     "criteria": "Build the sequence from matched personnel assignments, rolls, morning reports, war diaries, orders and official unit histories. Distinguish enlistment and muster-out sites from duty stations. A unit's itinerary is contextual until the person's presence during that interval is established; account for leave, hospitalization, detachment and transfer. Cite the reason or mission only where documented.",
+    "scope": "historical"
+  },
+  {
+    "id": "politics.activity",
+    "topic": "Political activity",
+    "prompt": "What political activity, candidacies, public offices, campaigning or civic advocacy are documented for this person?",
+    "criteria": "Record the specific activity, role, jurisdiction, dates and election outcome when supported. Distinguish candidacy from election, civil office from military service, and public advocacy from inferred beliefs. Match the historical identity using locality, chronology and family evidence. Cite original election returns, official records, contemporary newspapers or explicitly identified secondary accounts. Describe the actual search coverage and unresolved identity or access limits; an unsuccessful bounded search does not establish political inactivity. Preserve the existing research restrictions on living and potentially living people.",
+    "scope": "historical"
+  },
+  {
+    "id": "politics.affiliation",
+    "topic": "Political affiliation",
+    "prompt": "Which political parties, movements or political organizations did this person explicitly belong to, represent or publicly support, and when?",
+    "criteria": "Require an explicit dated record of party nomination, registration, membership, organizational office, self-identification or public endorsement. Distinguish these evidence types and changes over time; a party nomination establishes representation for that contest, not lifelong membership or a private voting choice. Never infer affiliation from relatives, surname, ethnicity, religion, occupation, residence or military service. Match the historical identity and name the source and its limits. Keep unknown affiliation explicit after bounded searches. Preserve the existing research restrictions on living and potentially living people.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.identity",
+    "topic": "Organization identity",
+    "prompt": "Which exact organizations are connected to this person, including historical names, mergers, local branches and distinct similarly named bodies?",
+    "criteria": "Build from reviewed work, community, political and newspaper evidence. Record each named institution, location, period, role and source. Distinguish membership, employment, governance, event participation and a mere mention. Resolve name variants against contemporary documents; do not merge state and county organizations from similar names. Follow each supported organization into its own records while preserving living-person scope.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.records",
+    "topic": "Organization records",
+    "prompt": "Which officer lists, minutes, annual reports, proceedings, membership rolls, institutional archives and trade publications can test each organizational connection?",
+    "criteria": "Identify the actual custodian, collection or publication title, dates and access route for every supported affiliation. Read matching entries and record page locators, roles, term boundaries and source limits. An uninspected finding aid is a lead. Preserve unresolved publication access and missing volumes; do not claim a complete run from one issue.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.press",
+    "topic": "Organization newspaper coverage",
+    "prompt": "What newspaper reports about each connected organization explicitly name this person or document an event in which they participated?",
+    "criteria": "Search the person and organization together, historical organization variants, officers, meetings, conventions, speeches, petitions and business events. Follow cited newspapers to issue, date and page; compare original reporting with later summaries. Organizational activity does not establish individual attendance, belief or responsibility without a named connection. Retain bounded search receipts and excluded namesakes.",
+    "scope": "historical"
+  },
+  {
+    "id": "organizations.follow-up",
+    "topic": "Organization follow-up questions",
+    "prompt": "Which person-specific questions and further organizational or associate leads arise from the records already reviewed?",
+    "criteria": "Turn concrete names, roles, dates, collaborators, quotations and source references into additional person-specific questions. Name the triggering evidence and next record for each. Follow the organization and its relevant newspaper coverage recursively, preserving identity confidence, independent people and existing family-expansion exceptions. Shared questions remain mandatory; specific questions add obligations rather than replacing them.",
     "scope": "historical"
   }
 ]

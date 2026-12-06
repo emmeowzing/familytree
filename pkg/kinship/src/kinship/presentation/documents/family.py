@@ -16,6 +16,7 @@ from kinship.graph.directory import ancestor_directory
 from kinship.graph.hierarchy import ancestor_ids
 from kinship.graph.mermaid import mermaid_source, person_anchor
 from kinship.graph.topology import load_topology
+from kinship.presentation.documents.contents import with_contents
 from kinship.research.inventory import profiles, source_urls
 from kinship.storage.paths import data_root, repository_root
 
@@ -189,7 +190,7 @@ def main(root: Path | None = None, debug: bool = False, check: bool = False) -> 
         "",
     ]
     outputs = {
-        "README.md": "\n".join(readme),
+        "README.md": with_contents("\n".join(readme)),
         "family-tree.mmd": source_text,
         "directory.md": "\n".join(directory),
         "people.md": "\n".join(register),

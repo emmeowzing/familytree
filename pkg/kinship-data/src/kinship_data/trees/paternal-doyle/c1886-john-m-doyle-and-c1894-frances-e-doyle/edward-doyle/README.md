@@ -4,6 +4,15 @@ S14 and S06 list Edward in the household. S08 reports him as one of Jay’s brot
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Edward A. Doyle](#edward-a-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Edward A. Doyle](#edward-a-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Edward A. Doyle

@@ -1,0 +1,47 @@
+name: Dependency security
+on:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  dependencies:
+    # Public x64 container: 1 CPU, 5 GB RAM. No rendering or privileged operations.
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Audit the locked Python environment
+        run: pip-audit --local --skip-editable
+  javascript:
+    # Public x64 container: 1 CPU, 5 GB RAM. Audits metadata without browser setup.
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - id: versions
+        run: python3 -m scripts.ci.bootstrap
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0, node24
+        with:
+          node-version: ${{ steps.versions.outputs.node }}
+          cache: npm
+          cache-dependency-path: |
+            .config/diagrams/package-lock.json
+            web/package-lock.json
+      - name: Audit the locked JavaScript tooling
+        run: |
+          echo 'INFO Auditing locked JavaScript dependencies' >&2
+          npm ci --prefix .config/diagrams --ignore-scripts
+          npm audit --prefix .config/diagrams
+          npm ci --prefix web --ignore-scripts
+          npm audit --prefix web

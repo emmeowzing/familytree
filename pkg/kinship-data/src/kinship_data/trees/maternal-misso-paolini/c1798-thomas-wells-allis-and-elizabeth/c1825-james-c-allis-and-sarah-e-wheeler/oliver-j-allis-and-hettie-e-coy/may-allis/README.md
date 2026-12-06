@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1900a.htm) (S17
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [May Coy Allis](#may-coy-allis-1)
+- [Life timeline](#life-timeline)
+  - [May Coy Allis](#may-coy-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### May Coy Allis

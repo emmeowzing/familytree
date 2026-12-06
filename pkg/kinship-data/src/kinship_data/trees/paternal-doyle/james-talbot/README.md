@@ -4,6 +4,15 @@ Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an edi
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James Talbot *](#james-talbot--1)
+- [Life timeline](#life-timeline)
+  - [James Talbot *](#james-talbot--2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James Talbot *
@@ -13,9 +22,9 @@ Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an edi
 Own obituary: **not-searched**.
 
 
-Next records: Identify Hannah's English birth or marriage record before following another James Talbot.
+Next records: Find Hannah's English birth or marriage record while independently investigating evidence-led James Talbot candidates and their families; preserve namesake distinctions and test the proposed connection.
 
-Breadcrumb endpoint: Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an editorial note. Earlier English identity is not established. Next: Identify Hannah's English birth or marriage record before following another James Talbot.
+Breadcrumb endpoint: Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an editorial note. Earlier English identity is not established.
 
 Research remains open; this is not an exhausted trail.
 

@@ -4,6 +4,15 @@ Cemetery names Lorenzo C. and Lydia A. as parents; July 11, 1856 to January 26, 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Walter Aber](#walter-aber-1)
+- [Life timeline](#life-timeline)
+  - [Walter Aber](#walter-aber-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Walter Aber

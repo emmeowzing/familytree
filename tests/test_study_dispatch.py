@@ -21,8 +21,11 @@ def test_all_resolves_every_command_and_stops_on_failure(archive: Path, monkeypa
     def load(name: str) -> SimpleNamespace:
         def render(**kwargs: object) -> int:
             expected: dict[str, object] = {"root": archive, "debug": False}
-            if name == studies.COMMANDS["network"][0]:
+            if name in {studies.COMMANDS["network"][0], studies.COMMANDS["households"][0]}:
                 expected["generation_lenience"] = 3
+                expected["time_band_years"] = 25
+            if name == studies.COMMANDS["network"][0]:
+                expected["layout_mode"] = "chronological"
             assert kwargs == expected
             calls.append(name)
             return int(name == failure)

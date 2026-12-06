@@ -19,6 +19,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 from kinship.analysis.travel import load_records
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, label_dimensions, save_figure
 from kinship.research.inventory import inventory
 from kinship.storage.paths import repository_root
@@ -222,7 +223,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "",
         "[^scope]: [Structured crossing evidence](../../pkg/kinship-data/src/kinship_data/research/travel.json), [source graph](travel.graphml) and [port coverage](../../pkg/kinship-data/src/kinship_data/research/immigration.md).",
     ]
-    (destination / "README.md").write_text("\n".join(lines) + "\n")
+    (destination / "README.md").write_text(with_contents("\n".join(lines) + "\n"))
     LOGGER.info("Rendered %d country/person nodes and %d evidence edges", len(graph), graph.number_of_edges())
     return 0
 

@@ -1,0 +1,8 @@
+import tseslint from 'typescript-eslint';
+import hooks from 'eslint-plugin-react-hooks';
+
+export default [
+  { ignores: ['dist/**', 'public/**', 'src/archive.generated.d.ts', 'playwright-report/**', 'test-results/**'] },
+  ...tseslint.configs.recommended,
+  { files: ['src/**/*.{ts,tsx}'], plugins: { 'react-hooks': hooks }, rules: hooks.configs.recommended.rules },
+];

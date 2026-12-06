@@ -5,6 +5,13 @@ The three distributions retain their existing command names and archive formats.
 Each Python package initializer stays small; importing a domain or graph module
 does not load plotting libraries or run a command.
 
+The static React and Plotly application lives under `web/`. Its separate build
+projection in `scripts/website/` composes the validated archive models and generates
+one JSON Schema for both Python export validation and browser TypeScript/runtime
+validation. It preserves every independent person and source statement; the public
+profile boundary omits life details for name-only subjects. See [the website
+guide](website.md) for navigation, source links and Pages deployment.
+
 ## Source hierarchy
 
 ```text

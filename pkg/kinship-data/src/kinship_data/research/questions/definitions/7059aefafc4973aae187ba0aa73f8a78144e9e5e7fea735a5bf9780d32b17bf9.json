@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.state-agriculture",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "What office, if any, did Clark Allis hold in the New York State Agricultural Society, and when?",
+  "criteria": "The Medina apple-history account reports president or vice-president roles collectively across several societies. Treat this as an unallocated lead. Check society annual reports and Transactions for his name and an explicit title; do not substitute the Orleans County Agricultural Society directorship in S22.",
+  "scope": "historical"
+}

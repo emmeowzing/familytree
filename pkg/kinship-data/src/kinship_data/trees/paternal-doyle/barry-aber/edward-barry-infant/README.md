@@ -4,6 +4,15 @@ Cemetery names Wesley and Jeanette as parents; January 1870 to February 17, 1871
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Edward Barry](#edward-barry-1)
+- [Life timeline](#life-timeline)
+  - [Edward Barry](#edward-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Edward Barry

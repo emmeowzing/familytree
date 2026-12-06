@@ -9,6 +9,7 @@ import logging
 from typing import TYPE_CHECKING
 
 from kinship.domain.people import Person
+from kinship.presentation.documents.contents import with_contents
 
 if TYPE_CHECKING:
     pass
@@ -68,6 +69,7 @@ def command_render(args: argparse.Namespace) -> int:
             marker = "<!-- Generated navigation follows -->"
             before, sep, after = original.partition(marker)
             updated = before.rstrip() + "\n\n" + rendered + "\n\n" + sep + after
+        updated = with_contents(updated)
         stale = stale or original != updated
         if not args.check:
             target.write_text(updated)

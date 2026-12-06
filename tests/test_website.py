@@ -1,0 +1,205 @@
+"""
+Verify complete source projection, public scope and static publication boundaries.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import subprocess
+from pathlib import Path
+
+import pytest
+import yaml
+from kinship.domain.people import Person
+from kinship.domain.relationships import Relationship
+from kinship.domain.types import EvidenceStatus
+from kinship.graph.hierarchy import hierarchy_levels
+from kinship.graph.topology import Household, RelationshipClaim, Topology, load_topology
+from kinship.validation.outputs import maintained_markdown, markdown_links
+
+from scripts.ci.events import route
+from scripts.website.export import export_archive, registered_sources, source_edges
+
+
+def test_source_links_respect_markdown_destination_syntax() -> None:
+    """
+    Recognize angle URLs and nested parentheses without treating code as a live link.
+
+    Returns:
+        None: Standard destinations survive parsing with their complete meaning.
+    """
+    document = (
+        "[Site](<https://example.org/page>) [File](record_(original).pdf) ![Scan](scan.png)\n"
+        "`[Example](missing.md)`\n\n[^source]: [Original](source.pdf)\n"
+    )
+    assert set(markdown_links(document)) == {"https://example.org/page", "record_(original).pdf", "scan.png", "source.pdf"}
+
+
+def test_source_link_validation_excludes_ignored_build_copies(tmp_path: Path) -> None:
+    """
+    Keep generated browser copies out while retaining newly authored source documents.
+
+    Args:
+        tmp_path (Path): Isolated temporary Git fixture.
+
+    Returns:
+        None: Maintained source links remain in scope before and after staging.
+    """
+    subprocess.run(["git", "init", "--quiet", str(tmp_path)], check=True)
+    (tmp_path / ".gitignore").write_text("build/\n")
+    (tmp_path / "README.md").write_text("[Guide](guide.md)\n")
+    (tmp_path / "guide.md").write_text("# Guide\n")
+    (tmp_path / "build").mkdir()
+    (tmp_path / "build/copy.md").write_text("[Guide](guide.md)\n")
+    (tmp_path / "linked.md").symlink_to(tmp_path / "guide.md")
+    expected = (tmp_path / "README.md", tmp_path / "guide.md")
+    assert maintained_markdown(tmp_path) == expected
+    subprocess.run(["git", "add", "README.md"], cwd=tmp_path, check=True)
+    assert maintained_markdown(tmp_path) == expected
+
+
+def test_projection_preserves_parallel_claims_and_membership_meaning() -> None:
+    """
+    Keep independently sourced relationships separate from a household connector.
+
+    Returns:
+        None: Direction, evidence and every source selector remain intact.
+    """
+    people = tuple(Person(identity, identity.upper(), "both", "", "unresolved") for identity in ("a", "b"))
+    statuses: tuple[EvidenceStatus, ...] = ("unresolved", "documented")
+    graph = Topology(
+        people,
+        (Household("home", ("a", "b"), "family.json#/household"),),
+        (),
+        tuple(
+            RelationshipClaim(Relationship("a", "b", "spouse", status, (f"S{i}",)), f"input/{i}") for i, status in enumerate(statuses, 1)
+        ),
+    )
+    edges = source_edges(graph)
+    assert len(edges) == 4
+    assert [(edge.a, edge.b, edge.status) for edge in edges[:2]] == [("a", "b", "unresolved"), ("a", "b", "documented")]
+    assert all(edge.kind == "membership" and edge.status == "layout-only" and not edge.sources for edge in edges[2:])
+
+
+def test_export_retains_every_identity_and_excludes_restricted_life_details(tmp_path: Path) -> None:
+    """
+    Exercise the real archive through schema validation and the public-data boundary.
+
+    Args:
+        tmp_path (Path): Test-owned static output directory.
+
+    Returns:
+        None: Complete geometry, source edges, document bytes and restricted profiles pass.
+    """
+    root = Path(__file__).resolve().parents[1]
+    topology = load_topology(root)
+    payload = export_archive(root, tmp_path, "example/kinship", "a" * 40, False)
+    assert {row.person.id for row in payload.people} == {person.id for person in topology.people}
+    assert len(payload.edges) == len(topology.relationships) + len(topology.lineage) + sum(
+        len(group.members) for group in topology.households
+    )
+    assert len({edge.id for edge in payload.edges}) == len(payload.edges)
+    assert len({(row.position.x, row.position.y) for row in payload.people}) == len(payload.people)
+    levels = hierarchy_levels(topology, "tree-proband").levels
+    rows: dict[int, set[float]] = {}
+    for row in payload.people:
+        rows.setdefault(levels[row.person.id], set()).add(row.position.y)
+    ordered = sorted(rows)
+    assert all(len(values) == 1 for values in rows.values())
+    assert all(min(rows[earlier]) > max(rows[later]) for earlier, later in zip(ordered, ordered[1:]))
+    assert all(not path.endswith(".jsonl") and "/questions/" not in path for path in payload.files)
+    for row in payload.people:
+        if not row.profile.search_allowed:
+            assert not row.events and row.lifespan is None
+            assert not row.profile.places and not row.profile.aliases and not row.profile.obituaries
+            assert row.profile.summary == "Only approved names and recorded relationships are shown for this person."
+    for document in payload.documents:
+        exported = tmp_path / document.url.removeprefix("data/")
+        assert hashlib.sha256(exported.read_bytes()).hexdigest() == document.sha256
+        assert exported.read_bytes() == (root / document.path).read_bytes()
+    assert {source.id for source in payload.sources} >= {source for edge in payload.edges for source in edge.sources}
+
+
+@pytest.mark.parametrize("register", ["| S1 | malformed |", "| S1 | [Record](https://example.org) | Note |\n" * 2])
+def test_source_register_rejects_missing_columns_and_duplicate_ids(register: str) -> None:
+    """
+    Reject source input drift rather than silently dropping links or qualifications.
+
+    Args:
+        register (str): Malformed or duplicate synthetic source rows.
+
+    Returns:
+        None: The exporter reports a domain error.
+    """
+    with pytest.raises(ValueError):
+        registered_sources(register)
+
+
+def test_source_register_keeps_nested_links_and_escaped_pipes() -> None:
+    """
+    Preserve URLs containing parentheses and literal pipes in archive explanations.
+
+    Returns:
+        None: Every original Markdown cell remains byte-preserved after trimming.
+    """
+    record = "[Archive](https://example.org/file_(original).pdf)"
+    note = r"[Original image](page.jpg), column A \| B."
+    source = registered_sources(f"| S1 | {record} | {note} |\n")[0]
+    assert source.record == record
+    assert source.note == note
+
+
+def test_pages_deployment_uses_same_run_artifact_and_required_gates() -> None:
+    """
+    Bind the website producer and protected deployment to the same tested source.
+
+    Returns:
+        None: The actual workflow retains source checks, event/ref limits and OIDC permissions.
+    """
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.load((root / ".github/workflows/ci.yml").read_text(), Loader=yaml.BaseLoader)
+    jobs = workflow["jobs"]
+    assert "website" in jobs["gate"]["needs"]
+    assert "needs" not in jobs["website"]
+    assert jobs["pages"]["needs"] == ["gate", "website"]
+    condition = jobs["pages"]["if"]
+    for requirement in (
+        "!cancelled()",
+        "github.event_name == 'push'",
+        "github.event_name == 'workflow_dispatch'",
+        "github.ref == 'refs/heads/master'",
+        "needs.gate.result == 'success'",
+        "needs.website.result == 'success'",
+    ):
+        assert requirement in condition
+    assert jobs["pages"]["permissions"] == {"contents": "read", "pages": "write", "id-token": "write"}
+    assert jobs["pages"]["environment"]["name"] == "github-pages"
+    assert jobs["pages"]["steps"][-1]["with"]["artifact_name"] == "github-pages-${{ github.sha }}"
+    assert jobs["website"]["with"]["revision"] == "${{ github.sha }}"
+
+
+@pytest.mark.parametrize(
+    "event,ref,action,expected",
+    [
+        ("push", "refs/heads/master", "", True),
+        ("workflow_dispatch", "refs/heads/master", "", True),
+        ("push", "refs/heads/example", "", False),
+        ("workflow_dispatch", "refs/heads/example", "", False),
+        ("push", "refs/tags/v0.0.2", "", False),
+        ("pull_request", "refs/pull/7/merge", "opened", False),
+    ],
+)
+def test_pages_event_routes(event: str, ref: str, action: str, expected: bool) -> None:
+    """
+    Require an explicit primary-branch event before Pages is even eligible.
+
+    Args:
+        event (str): Synthetic GitHub trigger.
+        ref (str): Synthetic immutable event reference.
+        action (str): PR activity, when relevant.
+        expected (bool): Whether website publication is eligible before source gates.
+
+    Returns:
+        None: Feature, PR and tag events cannot publish the website.
+    """
+    assert route(event, ref, action)["pages"] is expected

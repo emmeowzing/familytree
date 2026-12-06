@@ -8,7 +8,7 @@ from collections import Counter
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from attrs import frozen
+from attrs import field, frozen
 from kinship.storage.schema import Codec
 from kinship.storage.serialization import CONVERTER
 
@@ -20,7 +20,7 @@ from kinship_questions.workflow.context import Context, digest, evidence_digest,
 if TYPE_CHECKING:
     pass
 
-from kinship_questions.storage.catalog import read_catalog
+from kinship_questions.storage.catalog import read_catalog, read_personal, validate_catalog
 from kinship_questions.workflow.validation import validate_response
 
 __all__ = ["Key", "State", "load_state"]
@@ -35,10 +35,11 @@ class State:
 
     Attributes:
         context (Context): Complete graph observations.
-        questions (tuple[Question, ...]): Common questions in declared order.
+        questions (tuple[Question, ...]): Shared definitions followed by person-specific definitions.
         history (tuple[Record, ...]): All durable response revisions.
         latest (dict[Key, Record]): Most recent revision for every historical pair.
         current (frozenset[Key]): Pairs whose context, question and cited bytes still agree.
+        owners (dict[str, str]): Person-specific question IDs mapped to their sole subject.
     """
 
     context: Context
@@ -46,15 +47,21 @@ class State:
     history: tuple[Record, ...]
     latest: dict[Key, Record]
     current: frozenset[Key]
+    owners: dict[str, str] = field(factory=dict)
 
     def pairs(self) -> tuple[Key, ...]:
         """
         Return the complete matrix, including isolated and restricted people.
 
         Returns:
-            tuple[Key, ...]: Every person and question in stable traversal order.
+            tuple[Key, ...]: Full shared matrix and personal additions in stable traversal order.
         """
-        return tuple((person, question.id) for person in self.context.people for question in self.questions)
+        return tuple(
+            (person, question.id)
+            for person in self.context.people
+            for question in self.questions
+            if self.owners.get(question.id, person) == person
+        )
 
     def unresolved(self) -> tuple[Key, ...]:
         """
@@ -82,7 +89,7 @@ class State:
             else:
                 counts[self.latest[key].response.status] += 1
         resolved = sum(counts[status] for status in RESOLVED)
-        total = len(self.context.people) * len(self.questions)
+        total = len(self.pairs())
         return Progress(
             len(self.context.people),
             len(self.questions),
@@ -110,11 +117,19 @@ def load_state(root: Path) -> State:
         QuestionError: Initialization is missing, catalog obligations were removed or current records are invalid.
     """
     context = load_context(root)
-    questions = read_catalog(context.root)
+    common = read_catalog(context.root)
+    personal = read_personal(context.root)
+    if any(group.person_id not in context.people for group in personal):
+        raise QuestionError("Person-specific questions require an existing independent person")
+    questions = common + tuple(question for group in personal for question in group.questions)
+    validate_catalog(questions)
+    owners = {question.id: group.person_id for group in personal for question in group.questions}
     by_id = {question.id: question for question in questions}
     history = read_journal(context.root)
     if any(record.response.question_id not in by_id for record in history):
         raise QuestionError("Previously asked questions cannot be silently removed from the catalog")
+    if any(owners.get(record.response.question_id, record.response.person_id) != record.response.person_id for record in history):
+        raise QuestionError("Previously asked questions cannot be reassigned to another person")
     for identity, question_id in {(row.response.question_digest, row.response.question_id) for row in history}:
         snapshot = context.root / "research/questions/definitions" / f"{identity}.json"
         if len(identity) != 64 or any(character not in "0123456789abcdef" for character in identity) or not snapshot.is_file():
@@ -144,4 +159,4 @@ def load_state(root: Path) -> State:
                     source_cache[evidence.reference] = None
         if all(source_cache[item.reference] == item.sha256 for item in response.evidence):
             current.add(key)
-    return State(context, questions, history, latest, frozenset(current))
+    return State(context, questions, history, latest, frozenset(current), owners)

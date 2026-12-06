@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James L. Fackler](#james-l-fackler-1)
+- [Life timeline](#life-timeline)
+  - [James L. Fackler](#james-l-fackler-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James L. Fackler

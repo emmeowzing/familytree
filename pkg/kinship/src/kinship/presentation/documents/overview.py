@@ -8,6 +8,8 @@ from collections.abc import Mapping
 
 from attrs import frozen
 
+from kinship.presentation.documents.contents import with_contents
+
 
 @frozen
 class Overview:
@@ -45,7 +47,7 @@ def render_overview(evidence: Overview) -> str:
     Returns:
         str: Complete Markdown with GitHub superscript footnotes and a final newline.
     """
-    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/research/kinship-records-and-readability/studies/"
+    asset = "https://raw.githubusercontent.com/emmeowzing/kinship/master/studies/"
     archive = "pkg/kinship-data/src/kinship_data/"
 
     def sources(*identifiers: str) -> str:
@@ -56,24 +58,20 @@ def render_overview(evidence: Overview) -> str:
         "",
         "My family tree.",
         "",
-        "- [Family tree](#family-tree)",
-        "- [Life and work](#life-and-work)",
-        "- [Places and journeys](#places-and-journeys)",
-        "- [Current relatives](#current-relatives)",
-        "- [Research in progress](#research-in-progress)",
-        "- [Contribute](#contribute)",
-        "- [Sources and methods](#sources-and-methods)",
+        "[Open the interactive family explorer](https://tree.aperiodicity.com/) to search people, pan and zoom through "
+        "the tree, and follow timelines, documents and source evidence. [Website development and deployment](docs/website.md).",
         "",
         "## Family tree",
         "",
         f"[![Historical ancestry]({asset}kinship-network/kinship-ancestors.png)](studies/kinship-network/kinship-ancestors.svg)",
         "",
         f"The archive follows **{evidence.people} people**. This ancestry view shows {evidence.ancestors} people, "
-        "including name-only current anchors, from the present toward earlier generations. Spouses sit together; "
-        "branches can use extra rows to keep their paths separate. Dashed links preserve uncertainty.[^tree]",
+        "including name-only current anchors. The family views retain each household and its children, with matching references "
+        "for people who appear in later partnerships. Dashed links preserve uncertainty.[^tree]",
         "",
         "[Explore everyone](studies/family-tree/README.md) | [Browse the ancestor directory](studies/family-tree/directory.md) | "
-        "[Open the complete network](studies/kinship-network/kinship-network.svg)",
+        "[Open the complete network](studies/kinship-network/kinship-network.svg) | "
+        "[Full tree with unconfirmed leads highlighted](studies/kinship-network/kinship-unconfirmed.svg)",
         "",
         f"The [merged life history](studies/event-history/README.md) brings together **{evidence.observations} source observations**. "
         "A separate [lifetime chart](studies/lifetimes/README.md) keeps people with missing or conflicting dates visible.[^history]",
@@ -120,6 +118,8 @@ def render_overview(evidence: Overview) -> str:
         "[Travel and migration](studies/travel/README.md) preserves passenger candidates and census-reported arrival years. "
         "The arrival search covers U.S. and Canadian ports, land borders and possible returns, with its actual search limits recorded.[^travel]",
         "",
+        f"[![Travel and migration evidence]({asset}travel/travel.png)](studies/travel/README.md)",
+        "",
         "## Current relatives",
         "",
         "The descendant register includes Emma's sisters Lindsey, Serena and Jillian Doyle, confirmed cousins, both parents' named siblings, "
@@ -150,12 +150,17 @@ def render_overview(evidence: Overview) -> str:
         "",
         "```sh",
         "poetry sync",
+        "npm ci --prefix .config/diagrams",
+        "npm ci --prefix web --ignore-scripts",
+        "poetry run pre-commit install",
         "poetry run kinship --root . inventory",
         "poetry run kinship-study all",
         "poetry run pytest",
         "```",
         "",
         "The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. "
+        "The [development guide](docs/development.md) covers the shared local/CI checks; "
+        "[release setup](docs/releases.md) explains signed tags, artifact verification and repository-scoped keys. "
         "Python architecture, schema contracts and validation evidence live in the documentation.[^methods]",
         "",
         "## Sources and methods",
@@ -187,4 +192,4 @@ def render_overview(evidence: Overview) -> str:
         "[^methods]: [Architecture](docs/architecture.md), [data contracts](docs/contracts.md), [reviewed checks](docs/review.md) and [agent entrypoint](SKILL.md).",
         "",
     ]
-    return "\n".join(lines)
+    return with_contents("\n".join(lines))

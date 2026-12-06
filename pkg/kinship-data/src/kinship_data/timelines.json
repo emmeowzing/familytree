@@ -1,21 +1,123 @@
 {
   "frederick-francis-blissett": [
-    {"date": "1900", "event": "Carlton census transcription lists an England-born farmer with wife Sarah, immigration in 1873 and birth September 1847; printed age 53 does not agree with that month/year.", "status": "inferred", "sources": ["S74"], "basis": "Transcription, not the original census; conflicts with S75 birth in 1848. Immigration year does not identify a port or vessel.", "related": ["sarah-collier"]},
-    {"date": "1848-09-10", "event": "Birth date in the Carlton cemetery compilation; parents Francis Blissett and Hannah Anne Tilling.", "status": "inferred", "sources": ["S75"], "basis": "Compiled transcription; original birth or baptism uninspected.", "related": ["francis-blissett", "hannah-tilling"]},
-    {"date": "Date not stated", "event": "Husband of Sarah Collier in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "related": ["sarah-collier"]},
-    {"date": "1935-01-07", "event": "Death at Carlton, New York, recorded in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "basis": "Original death certificate and obituary uninspected."}
+    {
+      "date": "1900",
+      "event": "Carlton census transcription lists an England-born farmer with wife Sarah, immigration in 1873 and birth September 1847; printed age 53 does not agree with that month/year.",
+      "status": "inferred",
+      "sources": [
+        "S74"
+      ],
+      "basis": "Transcription, not the original census; conflicts with S75 birth in 1848. Immigration year does not identify a port or vessel.",
+      "related": [
+        "sarah-collier"
+      ]
+    },
+    {
+      "date": "1848-09-10",
+      "event": "Birth date in the Carlton cemetery compilation; parents Francis Blissett and Hannah Anne Tilling.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Compiled transcription; original birth or baptism uninspected.",
+      "related": [
+        "francis-blissett",
+        "hannah-tilling"
+      ]
+    },
+    {
+      "date": "Date not stated",
+      "event": "Husband of Sarah Collier in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "related": [
+        "sarah-collier"
+      ]
+    },
+    {
+      "date": "1935-01-07",
+      "event": "Death at Carlton, New York, recorded in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Original death certificate and obituary uninspected."
+    }
   ],
   "sarah-collier": [
-    {"date": "1900", "event": "Carlton census transcription lists England-born wife of Frederick, age 54, birth April 1846, married 27 years, two children born and living, and immigration in 1873.", "status": "inferred", "sources": ["S74"], "basis": "Transcription, not the original census; birth differs from S75's April 3, 1847. The children are not named in this household.", "related": ["frederick-francis-blissett"]},
-    {"date": "1847-04-03", "event": "Reported birth at Wroughton, Wiltshire, England, daughter of John Collier and Hannah.", "status": "inferred", "sources": ["S75"], "basis": "Compiled cemetery record, not an original English baptism.", "related": ["john-collier", "hannah-collier-mother"]},
-    {"date": "Date not stated", "event": "Wife of Frederick Francis Blissett in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "related": ["frederick-francis-blissett"]},
-    {"date": "1924-10-11", "event": "Death at Carlton, New York, recorded in the cemetery compilation.", "status": "inferred", "sources": ["S75"], "basis": "Original death certificate and obituary uninspected."}
+    {
+      "date": "1900",
+      "event": "Carlton census transcription lists England-born wife of Frederick, age 54, birth April 1846, married 27 years, two children born and living, and immigration in 1873.",
+      "status": "inferred",
+      "sources": [
+        "S74"
+      ],
+      "basis": "Transcription, not the original census; birth differs from S75's April 3, 1847. The children are not named in this household.",
+      "related": [
+        "frederick-francis-blissett"
+      ]
+    },
+    {
+      "date": "1847-04-03",
+      "event": "Reported birth at Wroughton, Wiltshire, England, daughter of John Collier and Hannah.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Compiled cemetery record, not an original English baptism.",
+      "related": [
+        "john-collier",
+        "hannah-collier-mother"
+      ]
+    },
+    {
+      "date": "Date not stated",
+      "event": "Wife of Frederick Francis Blissett in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "related": [
+        "frederick-francis-blissett"
+      ]
+    },
+    {
+      "date": "1924-10-11",
+      "event": "Death at Carlton, New York, recorded in the cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "basis": "Original death certificate and obituary uninspected."
+    }
   ],
   "john-collier": [
-    {"date": "Date not stated", "event": "Named as Sarah Collier Blissett's father in the Carlton cemetery compilation.", "status": "inferred", "sources": ["S75"], "related": ["sarah-collier"]}
+    {
+      "date": "Date not stated",
+      "event": "Named as Sarah Collier Blissett's father in the Carlton cemetery compilation.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "related": [
+        "sarah-collier"
+      ]
+    }
   ],
   "hannah-collier-mother": [
-    {"date": "Date not stated", "event": "Named as Sarah Collier Blissett's mother; maiden name and dates not supplied.", "status": "inferred", "sources": ["S75"], "related": ["sarah-collier"]}
+    {
+      "date": "Date not stated",
+      "event": "Named as Sarah Collier Blissett's mother; maiden name and dates not supplied.",
+      "status": "inferred",
+      "sources": [
+        "S75"
+      ],
+      "related": [
+        "sarah-collier"
+      ]
+    }
   ],
   "john-misso": [
     {
@@ -264,6 +366,18 @@
       "related": [
         "roger"
       ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
     }
   ],
   "otto": [
@@ -330,6 +444,18 @@
       "related": [
         "john-misso",
         "antina-paolini"
+      ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
       ]
     }
   ],
@@ -398,6 +524,18 @@
       "related": [
         "roger"
       ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
     }
   ],
   "norman": [
@@ -411,6 +549,18 @@
       "related": [
         "john-misso",
         "antina-paolini"
+      ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
       ]
     }
   ],
@@ -437,6 +587,18 @@
       "related": [
         "roger"
       ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
     }
   ],
   "nelson": [
@@ -461,6 +623,18 @@
       ],
       "related": [
         "roger"
+      ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
       ]
     }
   ],
@@ -999,6 +1173,16 @@
       "sources": [
         "S10"
       ]
+    },
+    {
+      "date": "2013-07-28",
+      "event": "Mariea J. Draper's personal newspaper death notice reports her death at age 72 and names the Fackler siblings; the Monroe County court index records the same date.",
+      "status": "recorded",
+      "sources": [
+        "S127",
+        "S128"
+      ],
+      "basis": "The matching sibling list connects the personal notice to the family member; the court index agrees on name and date. No underlying death certificate or estate file has been inspected."
     }
   ],
   "bonnie": [
@@ -1246,6 +1430,23 @@
       ],
       "basis": "Editorial account following his memoir, printed p. 152; exact offices and terms are not stated.",
       "related": []
+    },
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
     }
   ],
   "elizabeth-allis": [
@@ -1675,6 +1876,105 @@
         "S97"
       ],
       "basis": "Cemetery and secondary biography identify the same two spouses; census-age estimate differs by a year."
+    },
+    {
+      "date": "1904-01-30",
+      "event": "Wadsworth presented a petition of Clark Allis and 47 others in favor of the Hepburn-Dolliver bill, referred to the House Judiciary Committee.",
+      "status": "inferred",
+      "sources": [
+        "S122",
+        "S40"
+      ],
+      "basis": "Original Congressional Record, p. 1431. Place printed Medicina, N.Y.; Medina identification is a qualified name/locality match, not a signature comparison. The House date is January 30, before the February 1 Senate heading."
+    },
+    {
+      "date": "1904",
+      "event": "The New York exposition report lists Clark Allis of Medina exhibiting Stump apples in Group 107, Pomology, at the Louisiana Purchase Exposition.",
+      "status": "inferred",
+      "sources": [
+        "S126",
+        "S40"
+      ],
+      "basis": "Transcription of the 1907 state commission report. Exhibit does not prove personal travel or an award; original entry remains to inspect."
+    },
+    {
+      "date": "1910-01",
+      "event": "The Bankers Directory lists Clark Allis as vice-president of Central Bank in Medina, Orleans County.",
+      "status": "inferred",
+      "sources": [
+        "S120",
+        "S40"
+      ],
+      "basis": "Original directory column headings and row inspected; contemporary name/place and secondary banking biography support the match. Term boundaries and ownership are unknown."
+    },
+    {
+      "date": "1912",
+      "event": "Secondary electoral and biographical accounts identify Clark Allis as the Prohibition candidate for New York lieutenant governor; the party historical compilation gives 19,764 votes.",
+      "status": "inferred",
+      "sources": [
+        "S40",
+        "S123",
+        "S22"
+      ],
+      "basis": "Original 1912 nomination and canvass are not yet retained. This count belongs to lieutenant governor, not the gubernatorial candidate."
+    },
+    {
+      "date": "By 1913-03",
+      "event": "Better Fruit names Clark Allis president of the New York State Fruitgrowers' Association and reports his support for U. Grant Border's cooperative apple-advertising stamp proposal.",
+      "status": "inferred",
+      "sources": [
+        "S124",
+        "S44"
+      ],
+      "basis": "Contemporary trade report, pp. 24-25. His reported pledge to stamp shipments does not establish that he bought or used stamps, or belonged to the International Apple Shippers' Association."
+    },
+    {
+      "date": "1914-12",
+      "event": "Michigan horticultural proceedings publish Clark Allis of Medina on fruit-farm planning and cold storage, describing roughly 300 acres, about 150 in fruit, worker housing, railway access and approximately 15,000-barrel storage capacity.",
+      "status": "inferred",
+      "sources": [
+        "S121",
+        "S22"
+      ],
+      "basis": "Contemporary first-person presentations, printed pp. 71-74 and 106-111, follow the Kalamazoo annual-meeting opening on p. 55. The introduction and secretary's report place that meeting December 1-3, 1914, at the Knights of Pythias Temple auditorium. Exact presentation days remain unstated; operational figures are his account, not independently checked books or deeds."
+    },
+    {
+      "date": "By 1917-02-15",
+      "event": "A New York legislative committee report prints Clark Allis's testimony about sheep losses, dog licensing and unpaid Ridgway compensation claims, including reported losses in October 1916.",
+      "status": "inferred",
+      "sources": [
+        "S125",
+        "S22"
+      ],
+      "basis": "Original report, pp. 19-20, explicitly identifies Clark Allis of Medina. February 15 is the report-transmission date, not an established hearing date. The figures and claims are the witness's account."
+    },
+    {
+      "date": "By 1919",
+      "event": "The Allis genealogy identifies Clark as a Prohibition Party member, a former two-year fruit-growers association president, Orleans County Agricultural Society director, and member of the Niagara County Farmers Club and Western New York Horticultural Society.",
+      "status": "inferred",
+      "sources": [
+        "S22"
+      ],
+      "basis": "Compiled biography, p. 221, entry 1012. No exact membership or office terms; different organizations remain distinct."
+    },
+    {
+      "date": "By 1919",
+      "event": "The Allis genealogy calls Clark vice-president of the Van Aervaur Manufacturing Company of Medina, a milk-pasteurizer manufacturer, and proprietor of a cold-storage enterprise.",
+      "status": "inferred",
+      "sources": [
+        "S22"
+      ],
+      "basis": "Printed company spelling retained. Corporate registration, title dates, share ownership and later transfer remain unverified."
+    },
+    {
+      "date": "1922",
+      "event": "The official congressional election return records Clark Allis, Prohibition, receiving 2,100 votes in New York's 39th district; Archie D. Sanders received 37,852 and David A. White 22,585.",
+      "status": "inferred",
+      "sources": [
+        "S119",
+        "S40"
+      ],
+      "basis": "Original return establishes candidacy and votes. Identification with the family member uses the matching secondary biography; it does not imply election, lifelong membership or a private voting choice."
     }
   ],
   "herbert-allis": [
@@ -2976,6 +3276,23 @@
       "related": [
         "thomas-allis"
       ]
+    },
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
     }
   ],
   "john-1903": [
@@ -3714,6 +4031,18 @@
       "sources": [
         "S04"
       ]
+    },
+    {
+      "date": "Before 2020-11-07",
+      "event": "Anna Bernice Piazza's obituary names this relative among the husband and siblings she joins in death.",
+      "status": "inferred",
+      "sources": [
+        "S04"
+      ],
+      "basis": "The matched family obituary establishes a reported death before Anna's November 7, 2020 death, without an exact date or an individual obituary.",
+      "related": [
+        "anna"
+      ]
     }
   ],
   "sandra-messina": [
@@ -4202,6 +4531,54 @@
       "sources": [
         "S88"
       ]
+    },
+    {
+      "date": "1924-07-03",
+      "event": "Nellie A. Panek's personal obituary reports birth in Albion to Albert and Anna Polak Panek.",
+      "status": "recorded",
+      "sources": [
+        "S129"
+      ],
+      "related": [
+        "albert-panek-sr",
+        "anna-polak"
+      ]
+    },
+    {
+      "date": "Korean conflict era; exact service dates unknown",
+      "event": "Her obituary reports Army nursing during the Korean conflict and continued Reserve service, retiring as a colonel.",
+      "status": "inferred",
+      "sources": [
+        "S129"
+      ],
+      "basis": "Obituary-supported service and rank; no personnel record, unit, posting in Korea, commission date or retirement date inspected."
+    },
+    {
+      "date": "Before 2014; dates unknown",
+      "event": "Her obituary reports study at Deaconess School of Nursing, the University of Buffalo and Boston University, followed by hospital and state-health work.",
+      "status": "inferred",
+      "sources": [
+        "S129"
+      ],
+      "basis": "Nursing qualifications and institutional employment are reported in the notice; graduation and appointment records remain to inspect."
+    },
+    {
+      "date": "2014-01-14",
+      "event": "Nellie A. Panek died at age 89 according to her matched personal obituary; burial was planned at St. Cecilia's Cemetery.",
+      "status": "recorded",
+      "sources": [
+        "S129"
+      ]
+    },
+    {
+      "date": "1969",
+      "event": "Boston University's later memorial identifies Nellie A. Panek of Oakfield as School of Nursing class of 1969.",
+      "status": "inferred",
+      "sources": [
+        "S131",
+        "S129"
+      ],
+      "basis": "University memorial independently corroborates the institution and class year. Degree level and exact conferral date are not given; the obituary's master's qualification remains a separate claim."
     }
   ],
   "mary-sumeriski": [
@@ -4491,6 +4868,193 @@
       "status": "recorded",
       "sources": [
         "S88"
+      ]
+    }
+  ],
+  "lydia-warren": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "dimmis-allis-childs": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "enos-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "enos-childs": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "oliver-graves-allis",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "oliver-graves-allis": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "inferred",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "lynde-ellis-1815"
+      ]
+    }
+  ],
+  "lynde-ellis-1815": [
+    {
+      "date": "1815",
+      "event": "The Ontario County Common Pleas index places the Ellis and Childs parties in Gorham partition file 147, bin AM03-164, box 10702.",
+      "status": "recorded",
+      "sources": [
+        "S134"
+      ],
+      "basis": "Index only. Elijah Ellis is the decedent; Lydia, Lynde, Oliver and Thomas Wells Ellis and Dimmis and Enos Childs are petitioners. The index states no kinship. Candidate matches to Allis identities require the original file; 1815 is the case year, not the decedent death year.",
+      "related": [
+        "elijah-allis",
+        "lydia-warren",
+        "thomas-allis",
+        "dimmis-allis-childs",
+        "enos-childs",
+        "oliver-graves-allis"
+      ]
+    }
+  ],
+  "antina-paolina-lettomanoppello": [
+    {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "saverio-paolini",
+        "celeste-damato"
+      ]
+    }
+  ],
+  "saverio-paolini": [
+    {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "antina-paolina-lettomanoppello",
+        "celeste-damato"
+      ]
+    }
+  ],
+  "celeste-damato": [
+    {
+      "date": "1900-12-29",
+      "event": "Lettomanoppello birth act records Antina Paolina Paolini, daughter of Saverio Paolini and his wife Celeste D'Amato.",
+      "status": "recorded",
+      "sources": [
+        "S53"
+      ],
+      "basis": "Retained partial original-act transcription. Saverio is reported as a 27-year-old shoemaker. The connection of this household to Medina Antina remains unresolved.",
+      "related": [
+        "antina-paolina-lettomanoppello",
+        "saverio-paolini"
+      ]
+    }
+  ],
+  "lucius-allis-1737": [
+    {
+      "date": "1765-1766",
+      "event": "Accounts of the Lucius Allis and Mary Wells marriage disagree: April 14, 1766 in the Deerfield transcription, August 14, 1766 in the genealogy, and April 14, 1765 in the Memorial Hall catalog.",
+      "status": "disputed",
+      "sources": [
+        "S135",
+        "S22",
+        "S137"
+      ],
+      "basis": "One marriage with conflicting reported dates. The original town register has not been inspected.",
+      "related": [
+        "mary-wells-allis"
+      ]
+    }
+  ],
+  "mary-wells-allis": [
+    {
+      "date": "1765-1766",
+      "event": "Accounts of the Lucius Allis and Mary Wells marriage disagree: April 14, 1766 in the Deerfield transcription, August 14, 1766 in the genealogy, and April 14, 1765 in the Memorial Hall catalog.",
+      "status": "disputed",
+      "sources": [
+        "S135",
+        "S22",
+        "S137"
+      ],
+      "basis": "One marriage with conflicting reported dates. The original town register has not been inspected.",
+      "related": [
+        "lucius-allis-1737"
+      ]
+    }
+  ],
+  "elijah-a-childs": [
+    {
+      "date": "1816-09-24",
+      "event": "The county-history sketch reports his birth and names Enos Childs and Dimmis Allis as his parents.",
+      "status": "recorded",
+      "sources": [
+        "S28"
+      ],
+      "basis": "Compiled county-history account, not an original birth register.",
+      "related": [
+        "enos-childs",
+        "dimmis-allis-childs"
       ]
     }
   ]

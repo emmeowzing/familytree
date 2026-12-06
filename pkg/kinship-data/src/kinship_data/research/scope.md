@@ -1,5 +1,15 @@
 # Research scope
 
+The December 6, 2026 clarification requires continued research through weak or
+unproved ancestral and collateral links. Each evidence-led candidate receives
+the full questionnaire and independent research across relevant jurisdictions;
+later records in that branch may establish or disprove an earlier connection.
+Keep the proposed connection qualified while recording supported facts about
+the candidate. An uncertain link alone does not pause that branch.
+
+The explicit later-life-spouse exclusion below and living-person research
+limits remain separate scope decisions.
+
 The December 5, 2026 scope decision excludes expansion through a relative's
 later-life spouse unless a separate blood relationship is established. The
 marriage and spouse remain part of that relative's history.

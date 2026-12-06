@@ -4,6 +4,15 @@ Family confirmation identifies Patricia Ann Doyle as the daughter of Roger L. Mi
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Patricia Ann Doyle](#patricia-ann-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Patricia Ann Doyle](#patricia-ann-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Patricia Ann Doyle

@@ -4,6 +4,15 @@ S14 and S06 list Stanley in the household; S08 names him as a brother. [Mount Al
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Stanley H. Doyle](#stanley-h-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Stanley H. Doyle](#stanley-h-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Stanley H. Doyle

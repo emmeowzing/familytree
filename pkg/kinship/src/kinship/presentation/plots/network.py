@@ -11,9 +11,11 @@ import matplotlib
 import matplotlib.pyplot as plt
 
 from kinship.analysis.geography import birthplace_coverage, load_geography
+from kinship.graph.chronology import DEFAULT_TIME_BAND_YEARS
 from kinship.graph.layers import DEFAULT_GENERATION_LENIENCE
 from kinship.graph.relationships import relationship_rows
 from kinship.graph.topology import load_topology
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import check_labels
 from kinship.presentation.network.render import render_complete_kinship
 from kinship.presentation.plots.relatives import render_relatives
@@ -21,7 +23,13 @@ from kinship.research.inventory import profiles
 from kinship.storage.paths import data_root, repository_root
 
 
-def main(root: Path | None = None, debug: bool = False, generation_lenience: int = DEFAULT_GENERATION_LENIENCE) -> int:
+def main(
+    root: Path | None = None,
+    debug: bool = False,
+    generation_lenience: int = DEFAULT_GENERATION_LENIENCE,
+    layout_mode: str = "chronological",
+    time_band_years: int = DEFAULT_TIME_BAND_YEARS,
+) -> int:
     """
     Run render studies in an explicitly located source workspace.
 
@@ -29,6 +37,8 @@ def main(root: Path | None = None, debug: bool = False, generation_lenience: int
         root (Path | None): Workspace directory, defaulting to the current directory.
         debug (bool): Whether to emit diagnostic logs on stderr.
         generation_lenience (int): Extra display rows allowed within each generation.
+        layout_mode (str): Household chronology, or the retained generation layout.
+        time_band_years (int): Calendar band size for chronological placement.
 
     Returns:
         int: Zero after writing or validating the requested archive output.
@@ -119,11 +129,11 @@ def main(root: Path | None = None, debug: bool = False, generation_lenience: int
             "[^birthplaces]: [Per-person coverage](coverage.json), [reviewed place evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [original birthplace transcription](../../pkg/kinship-data/src/kinship_data/studies/country-density/birthplaces.csv).",
         ]
     )
-    (country / "README.md").write_text("\n".join(rows) + "\n")
+    (country / "README.md").write_text(with_contents("\n".join(rows) + "\n"))
 
     network = study / "kinship-network"
     network.mkdir(parents=True, exist_ok=True)
-    render_complete_kinship(topology, network, archive, generation_lenience)
+    render_complete_kinship(topology, network, archive, generation_lenience, layout_mode, time_band_years)
     names = {person.id: person.name for person in topology.people}
     statements = tuple(claim.relationship for claim in topology.relationships)
     selected = frozenset(names)

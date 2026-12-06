@@ -1,0 +1,7 @@
+{
+  "id": "politics.activity",
+  "topic": "Political activity",
+  "prompt": "What political activity, candidacies, public offices, campaigning or civic advocacy are documented for this person?",
+  "criteria": "Record the specific activity, role, jurisdiction, dates and election outcome when supported. Distinguish candidacy from election, civil office from military service, and public advocacy from inferred beliefs. Match the historical identity using locality, chronology and family evidence. Cite original election returns, official records, contemporary newspapers or explicitly identified secondary accounts. Describe the actual search coverage and unresolved identity or access limits; an unsuccessful bounded search does not establish political inactivity. Preserve the existing research restrictions on living and potentially living people.",
+  "scope": "historical"
+}

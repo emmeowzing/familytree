@@ -1,0 +1,7 @@
+{
+  "id": "otto.harrison-radiator",
+  "topic": "Named institutional records",
+  "prompt": "What Harrison Radiator records identify Otto Misso's role and employment dates?",
+  "criteria": "Start with S45. Follow Lockport employee publications, historical company records, oral-history finding aids and newspaper notices. Match the Medina family and pre-1974 chronology; company history, plant photographs or an unlinked namesake do not establish his job.",
+  "scope": "historical"
+}

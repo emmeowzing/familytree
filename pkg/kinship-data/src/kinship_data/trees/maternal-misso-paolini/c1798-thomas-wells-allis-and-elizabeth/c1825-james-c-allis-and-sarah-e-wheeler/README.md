@@ -6,6 +6,17 @@ Source note: cited census and cemetery text is a published transcription unless 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James C. Allis](#james-c-allis)
+  - [Sarah E. Wheeler](#sarah-e-wheeler)
+- [Life timeline](#life-timeline)
+  - [James C. Allis](#james-c-allis-1)
+  - [Sarah E. Wheeler](#sarah-e-wheeler-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James C. Allis

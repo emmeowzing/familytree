@@ -62,8 +62,13 @@ def seed_retained(root: Path) -> int:
             )
             for question in state.questions:
                 key = (person_id, question.id)
+                if state.owners.get(question.id, person_id) != person_id:
+                    continue
                 previous = state.latest[key]
-                if previous.actor != "kinship-questions:sync" or key not in state.current or question != defaults.get(question.id):
+                if previous.actor != "kinship-questions:sync" or key not in state.current:
+                    continue
+                restricted = not person.profile.search_allowed and question.scope == "historical"
+                if question != defaults.get(question.id) and not restricted:
                     continue
                 status: str = "answered"
                 rationale = ""

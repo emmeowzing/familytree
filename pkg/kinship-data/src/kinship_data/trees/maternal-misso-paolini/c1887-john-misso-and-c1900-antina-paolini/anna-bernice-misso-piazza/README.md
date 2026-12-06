@@ -4,6 +4,15 @@ S04 gives April 12, 1927 in Medina and November 7, 2020, identifies her parents,
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Anna Bernice Misso Piazza](#anna-bernice-misso-piazza-1)
+- [Life timeline](#life-timeline)
+  - [Anna Bernice Misso Piazza](#anna-bernice-misso-piazza-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Anna Bernice Misso Piazza

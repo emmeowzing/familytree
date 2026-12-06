@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1915a.htm) (S21
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Irvin Allis](#irvin-allis-1)
+- [Life timeline](#life-timeline)
+  - [Irvin Allis](#irvin-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Irvin Allis

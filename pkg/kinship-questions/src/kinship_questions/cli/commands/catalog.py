@@ -20,28 +20,39 @@ __all__ = ["catalog_command", "catalog_put_command", "catalog_history_command", 
 
 def catalog_command(options: Options) -> int:
     """
-    Read the complete current question catalog.
+    Read shared definitions or one person's additional questions.
 
     Args:
-        options (Options): Existing archive selection.
+        options (Options): Existing archive and optional person selector.
 
     Returns:
-        int: Zero after emitting all definitions.
+        int: Zero after emitting the selected definitions without modifying sources.
+
+    Raises:
+        ValueError: The selected person is absent from the archive.
     """
     from kinship.storage.serialization import CONVERTER
 
-    from kinship_questions.storage.catalog import read_catalog
+    from kinship_questions.storage.catalog import read_catalog, read_personal
+    from kinship_questions.workflow.context import load_context
 
-    emit(CONVERTER.unstructure(read_catalog(root_for(options))))
+    root = root_for(options)
+    if options.person is None:
+        questions = read_catalog(root)
+    else:
+        if options.person not in load_context(root).people:
+            raise ValueError("Person-specific questions require an existing independent person")
+        questions = tuple(question for group in read_personal(root) if group.person_id == options.person for question in group.questions)
+    emit(CONVERTER.unstructure(questions))
     return 0
 
 
 def catalog_put_command(options: Options) -> int:
     """
-    Add or revise shared questions and discover newly required pairs.
+    Add or revise shared or person-specific questions and discover their obligations.
 
     Args:
-        options (Options): Explicit archive and JSON array of definitions.
+        options (Options): Explicit archive, JSON definitions and optional sole subject.
 
     Returns:
         int: Zero after persisting valid catalog changes and pending obligations.
@@ -49,9 +60,12 @@ def catalog_put_command(options: Options) -> int:
     from kinship.storage.schema import Codec
 
     from kinship_questions.domain.models import Question
-    from kinship_questions.workflow.mutations import put_questions
+    from kinship_questions.workflow.mutations import put_personal_questions, put_questions
 
-    emit({"changed": put_questions(root_for(options, write=True), Codec(tuple[Question, ...]).read(options.input))})
+    root = root_for(options, write=True)
+    questions = Codec(tuple[Question, ...]).read(options.input)
+    changed = put_questions(root, questions) if options.person is None else put_personal_questions(root, options.person, questions)
+    emit({"changed": changed})
     return 0
 
 
@@ -99,10 +113,15 @@ def schema_command(options: Options) -> int:
     """
     from kinship.storage.schema import schema_for
 
-    from kinship_questions.domain.models import Question, Record, Response
+    from kinship_questions.domain.models import PersonalQuestions, Question, Record, Response
     from kinship_questions.storage.journal import atomic_write
 
-    targets = {"catalog": tuple[Question, ...], "responses": tuple[Response, ...], "record": Record}
+    targets = {
+        "catalog": tuple[Question, ...],
+        "personal": tuple[PersonalQuestions, ...],
+        "responses": tuple[Response, ...],
+        "record": Record,
+    }
     schema = schema_for(targets[options.kind])
     payload = json.dumps(schema, indent=2, sort_keys=True) + "\n"
     if options.output is None:

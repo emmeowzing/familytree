@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Lorenzo C. Aber](#lorenzo-c-aber)
+  - [Lydia Ann Aber](#lydia-ann-aber)
+- [Life timeline](#life-timeline)
+  - [Lorenzo C. Aber](#lorenzo-c-aber-1)
+  - [Lydia Ann Aber](#lydia-ann-aber-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Lorenzo C. Aber

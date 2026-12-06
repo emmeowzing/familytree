@@ -5,6 +5,17 @@ Janet's obituary names Ivan Barry and Pauline (Lewis) Barry as her parents. Thei
 [Janet's obituary](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge) (S38).
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Ivan Hugh Barry](#ivan-hugh-barry)
+  - [Pauline Lillian Lewis](#pauline-lillian-lewis)
+- [Life timeline](#life-timeline)
+  - [Ivan Hugh Barry](#ivan-hugh-barry-1)
+  - [Pauline Lillian Lewis](#pauline-lillian-lewis-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Ivan Hugh Barry

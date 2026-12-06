@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Charles C. Blissett *](#charles-c-blissett-)
+  - [Elisabeth Hannah Talbot *](#elisabeth-hannah-talbot-)
+- [Life timeline](#life-timeline)
+  - [Charles C. Blissett *](#charles-c-blissett--1)
+  - [Elisabeth Hannah Talbot *](#elisabeth-hannah-talbot--1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Charles C. Blissett *

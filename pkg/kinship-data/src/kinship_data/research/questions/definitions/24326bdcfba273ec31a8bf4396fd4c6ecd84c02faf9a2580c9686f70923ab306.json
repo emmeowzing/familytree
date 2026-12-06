@@ -1,0 +1,7 @@
+{
+  "id": "organizations.records",
+  "topic": "Organization records",
+  "prompt": "Which officer lists, minutes, annual reports, proceedings, membership rolls, institutional archives and trade publications can test each organizational connection?",
+  "criteria": "Identify the actual custodian, collection or publication title, dates and access route for every supported affiliation. Read matching entries and record page locators, roles, term boundaries and source limits. An uninspected finding aid is a lead. Preserve unresolved publication access and missing volumes; do not claim a complete run from one issue.",
+  "scope": "historical"
+}

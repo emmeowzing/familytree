@@ -1,0 +1,7 @@
+{
+  "id": "clark-allis.horticulture",
+  "topic": "Clark Allis: organization leads",
+  "prompt": "Which state or Western New York horticultural society did Clark Allis belong to or lead, and which reports record his participation?",
+  "criteria": "S22 names membership in the Western New York Horticultural Society; the Medina history uses New York State Horticultural Society and unspecified leadership. Compare exact institutional names, officer lists and conference proceedings. Follow the Cold Storage on the Farm proceedings lead without assuming which society published it.",
+  "scope": "historical"
+}

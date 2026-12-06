@@ -77,29 +77,107 @@
     "person_id": "clark-allis",
     "kind": "civic",
     "category": "Association leadership",
-    "role": "Fruit growers' association leadership",
-    "date": "County history",
-    "organization": "",
+    "role": "President",
+    "date": "1912-1913 observations; full term unknown",
+    "organization": "New York State Fruitgrowers' Association",
     "sources": [
-      "S44"
+      "S22",
+      "S44",
+      "S124"
     ],
     "status": "supported",
-    "note": "Association role distinct from farming employment; exact terms require minutes."
+    "note": "Contemporary March 1913 trade report and later county history support the title. The genealogy says two years but does not allocate exact years. Advertising pledge is distinct from proven implementation."
+  },
+  {
+    "id": "clark-allis-civic-county-agriculture",
+    "person_id": "clark-allis",
+    "kind": "civic",
+    "category": "Association leadership",
+    "role": "Director",
+    "date": "By 1919",
+    "organization": "Orleans County Agricultural Society",
+    "sources": [
+      "S22"
+    ],
+    "status": "supported",
+    "note": "Compiled biography only; dated officer lists, minutes and exact term remain to obtain."
+  },
+  {
+    "id": "clark-allis-civic-prohibition-candidacies",
+    "person_id": "clark-allis",
+    "kind": "civic",
+    "category": "Political candidacy",
+    "role": "Candidate for lieutenant governor and Congress",
+    "date": "1912; 1922",
+    "organization": "Prohibition Party",
+    "sources": [
+      "S22",
+      "S40",
+      "S119",
+      "S123"
+    ],
+    "status": "supported",
+    "note": "1912 candidacy depends on secondary sources; 1922 official return gives NY39 and 2,100 votes. Candidacy is not public-office tenure or lifelong affiliation."
   },
   {
     "id": "clark-allis-civilian-agriculture",
     "person_id": "clark-allis",
     "kind": "civilian",
     "category": "Agriculture",
-    "role": "Fruit grower",
-    "date": "1912",
+    "role": "Fruit grower and sheep raiser",
+    "date": "1912-1917 observations",
     "organization": "",
     "sources": [
       "S43",
-      "S44"
+      "S121",
+      "S125"
     ],
     "status": "supported",
-    "note": "Retained source observation; fuller employment dates and personnel records remain unverified."
+    "note": "Contemporary reports and his printed testimony. Acreage, storage volume and livestock-loss figures are reported claims, not independently audited accounts."
+  },
+  {
+    "id": "clark-allis-civilian-banking",
+    "person_id": "clark-allis",
+    "kind": "civilian",
+    "category": "Banking",
+    "role": "Vice-president",
+    "date": "1910-01 directory",
+    "organization": "Central Bank, Medina",
+    "sources": [
+      "S120",
+      "S40"
+    ],
+    "status": "supported",
+    "note": "Orleans is the county heading. Term boundaries, compensation and share ownership remain unknown."
+  },
+  {
+    "id": "clark-allis-civilian-cold-storage",
+    "person_id": "clark-allis",
+    "kind": "civilian",
+    "category": "Cold storage",
+    "role": "Operator and proprietor",
+    "date": "December 1-3, 1914 meeting, report published 1915; 1919 biography",
+    "organization": "Medina cold-storage enterprise; formal name unresolved",
+    "sources": [
+      "S121",
+      "S22"
+    ],
+    "status": "supported",
+    "note": "Printed first-person operational account and later biography; exact incorporation, startup, ownership and sale terms remain open."
+  },
+  {
+    "id": "clark-allis-civilian-manufacturing",
+    "person_id": "clark-allis",
+    "kind": "civilian",
+    "category": "Manufacturing",
+    "role": "Vice-president",
+    "date": "By 1919",
+    "organization": "Van Aervaur Manufacturing Company",
+    "sources": [
+      "S22"
+    ],
+    "status": "supported",
+    "note": "Compiled biography names a Medina milk-pasteurizer manufacturer. Printed spelling retained; original corporate records and term dates remain uninspected."
   },
   {
     "id": "clement-allis-civilian-agriculture",
@@ -529,6 +607,48 @@
     "note": "Church involvement does not establish paid work or military service."
   },
   {
+    "id": "nellie-panek-civilian-health-inspection",
+    "person_id": "nellie-panek",
+    "kind": "civilian",
+    "category": "Public health",
+    "role": "Inspector",
+    "date": "Reported in 2014 obituary; employment dates unknown",
+    "organization": "New York State Department of Health, Buffalo",
+    "sources": [
+      "S129"
+    ],
+    "status": "supported",
+    "note": "No appointment date, title grade or employment records inspected. Government employment is not evidence of party affiliation."
+  },
+  {
+    "id": "nellie-panek-civilian-hospital-nursing",
+    "person_id": "nellie-panek",
+    "kind": "civilian",
+    "category": "Nursing",
+    "role": "Nurse",
+    "date": "Before Army service; exact dates unknown",
+    "organization": "Deaconess Hospital, Buffalo",
+    "sources": [
+      "S129"
+    ],
+    "status": "supported",
+    "note": "Obituary-supported employment; personnel and institutional records remain uninspected."
+  },
+  {
+    "id": "nellie-panek-military-army-nursing",
+    "person_id": "nellie-panek",
+    "kind": "military",
+    "category": "Nursing",
+    "role": "Army nurse; Reserve colonel at retirement",
+    "date": "Korean conflict era and later Reserve service; exact dates unknown",
+    "organization": "United States Army and Army Reserve",
+    "sources": [
+      "S129"
+    ],
+    "status": "supported",
+    "note": "Matched obituary only; units, postings, commission and retirement dates await service records. Era does not establish deployment in Korea."
+  },
+  {
     "id": "oliver-allis-civilian-agriculture",
     "person_id": "oliver-allis",
     "kind": "civilian",
@@ -645,14 +765,14 @@
     "person_id": "thomas-allis",
     "kind": "civic",
     "category": "Public office",
-    "role": "Justice of the peace; town offices",
-    "date": "1863 account",
-    "organization": "",
+    "role": "Justice of the peace; other town offices",
+    "date": "Reported by 1871; terms unspecified",
+    "organization": "Town of Kendall, New York",
     "sources": [
       "S27"
     ],
     "status": "supported",
-    "note": "Reported civilian public offices; exact terms require town records."
+    "note": "The editorial paragraph follows Thomas's signed January 1863 memoir. It is not his first-person claim and gives no party, term dates or names of the other offices."
   },
   {
     "id": "thomas-allis-civilian-agriculture",

@@ -1,0 +1,7 @@
+{
+  "id": "organizations.identity",
+  "topic": "Organization identity",
+  "prompt": "Which exact organizations are connected to this person, including historical names, mergers, local branches and distinct similarly named bodies?",
+  "criteria": "Build from reviewed work, community, political and newspaper evidence. Record each named institution, location, period, role and source. Distinguish membership, employment, governance, event participation and a mere mention. Resolve name variants against contemporary documents; do not merge state and county organizations from similar names. Follow each supported organization into its own records while preserving living-person scope.",
+  "scope": "historical"
+}

@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/ba1930a.htm) (S16
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Arlene Allis](#arlene-allis-1)
+- [Life timeline](#life-timeline)
+  - [Arlene Allis](#arlene-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Arlene Allis

@@ -4,6 +4,15 @@ Two official publications agree on his enlistment and battery but disagree on hi
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Daniel Ganson Aber *](#daniel-ganson-aber--1)
+- [Life timeline](#life-timeline)
+  - [Daniel Ganson Aber *](#daniel-ganson-aber--2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Daniel Ganson Aber *

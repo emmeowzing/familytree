@@ -4,6 +4,15 @@ The original census and the obituaries of her deceased siblings document the con
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Phyllis Fackler Misso](#phyllis-fackler-misso-1)
+- [Life timeline](#life-timeline)
+  - [Phyllis Fackler Misso](#phyllis-fackler-misso-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Phyllis Fackler Misso

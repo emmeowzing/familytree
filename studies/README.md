@@ -4,7 +4,7 @@ Each study has a rendered figure and a stated evidence scope. Domain-specific st
 
 | Study | Evidence scope |
 | --- | --- |
-| [Historical ancestry and complete family network](kinship-network/README.md) | Every active identity and all source-bound relationship claims |
+| [Historical ancestry, complete network and unconfirmed research tree](kinship-network/README.md) | Every active identity and source-bound claim, with a third view highlighting uncertain or citation-limited records |
 | [Households](households/README.md) | One complete chart with parent and household ownership |
 | [Relationships](current-relatives/README.md) | One complete relationship and unlinked-person chart |
 | [Lifetimes](lifetimes/README.md) | One calendar for every identity, including unknown dates |
