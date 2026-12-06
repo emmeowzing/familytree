@@ -4,6 +4,15 @@ The 1875 census transcription calls him Wesley and Janette's seven-year-old son,
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Melvin F. Barry](#melvin-f-barry-1)
+- [Life timeline](#life-timeline)
+  - [Melvin F. Barry](#melvin-f-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Melvin F. Barry

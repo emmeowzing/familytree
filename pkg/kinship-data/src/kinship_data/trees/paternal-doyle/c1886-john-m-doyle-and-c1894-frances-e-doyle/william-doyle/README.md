@@ -4,6 +4,15 @@ The 1940 and 1950 census sheets place him in his parents’ household (S14 and S
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [William M. Doyle](#william-m-doyle-1)
+- [Life timeline](#life-timeline)
+  - [William M. Doyle](#william-m-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### William M. Doyle

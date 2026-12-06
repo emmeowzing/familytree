@@ -6,6 +6,12 @@ Every row preserves a source statement. Grandchildren, stepchildren and listed c
 
 269 registered identities and 302 relationship rows are retained here. Source-era survivors are not assumed to be living today. Some first-name-only records may eventually resolve to the same person.
 
+<!-- toc:start -->
+- [Complete relationship plot](#complete-relationship-plot)
+- [Complete statement register](#complete-statement-register)
+- [Identity index](#identity-index)
+<!-- toc:end -->
+
 ## Complete relationship plot
 
 [PNG](relationships.png) | [Zoomable SVG](relationships.svg)

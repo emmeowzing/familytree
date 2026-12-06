@@ -19,6 +19,11 @@ Coverage: **76 with both endpoints**, **33 partial**, **29 undated** and **131 n
 
 The coverage record keeps every person's sources, qualifications and next record to pursue.[^coverage]
 
+<!-- toc:start -->
+- [Every person's retained dates](#every-persons-retained-dates)
+- [Maintain these dates](#maintain-these-dates)
+<!-- toc:end -->
+
 ## Every person's retained dates
 
 | Person | Birth year | Death year | Coverage | Sources and qualifications |

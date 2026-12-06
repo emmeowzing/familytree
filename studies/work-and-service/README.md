@@ -10,6 +10,14 @@ The full inventory contains 269 people: 109 historical identities have no suppor
 
 Each entry below preserves its source and uncertainty. Individual postings remain separate from unit history, and a named employer does not establish ownership.[^methods]
 
+<!-- toc:start -->
+- [Every retained military-service observation](#every-retained-military-service-observation)
+- [Civilian occupations](#civilian-occupations)
+- [Public office and community contributions](#public-office-and-community-contributions)
+- [Research coverage](#research-coverage)
+- [Sources](#sources)
+<!-- toc:end -->
+
 ## Every retained military-service observation
 
 | Person | Date | Role / organization | Evidence | Limits |

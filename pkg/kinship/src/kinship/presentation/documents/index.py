@@ -10,6 +10,7 @@ from pathlib import Path
 
 import networkx as nx
 
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.documents.overview import Overview, render_overview
 from kinship.research.inventory import source_urls
 from kinship.storage.paths import data_root, repository_root, source_path
@@ -36,7 +37,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
 
     def append(path, tail, initial=None):
         old = path.read_text().split(marker, 1)[0].rstrip() if path.exists() else initial
-        path.write_text(old + "\n" + marker + "\n\n" + tail.rstrip() + "\n")
+        path.write_text(with_contents(old + "\n" + marker + "\n\n" + tail.rstrip() + "\n"))
 
     def rel(src, dst):
         return os.path.relpath(source_path(root, dst), source_path(root, src).parent)
@@ -62,7 +63,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             f"- {link(folder, 'SKILL.md', 'Open leads')}: competing identities and next evidence.",
             f"- {link(folder, 'studies/households/README.md', 'Household diagrams')}: one complete chart with evidence status.",
         ]
-        source_path(root, folder).write_text("\n".join(content) + "\n")
+        source_path(root, folder).write_text(with_contents("\n".join(content) + "\n"))
         for n in b["people"]:
             src = n["folder"] + "/README.md"
             children = [c for c in b["people"] if c.get("parent") == n["id"]]
@@ -113,7 +114,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "[^households]: [Household ownership, dates and coverage](coverage.json) and [chronology method](../../docs/studies.md#family-views). Lateral statements remain in the complete network.",
         "",
     ]
-    (root / "studies/households/README.md").write_text("\n".join(chart_docs))
+    (root / "studies/households/README.md").write_text(with_contents("\n".join(chart_docs)))
     graph = nx.read_graphml(root / "studies/kinship-network/kinship-network.graphml")
     individuals = sum(node["node_type"] == "person" for _, node in graph.nodes(data=True))
     junctions = len(graph) - individuals
@@ -173,7 +174,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "[^unconfirmed]: [Evidence register](unconfirmed.md), [coverage and input hashes](kinship-unconfirmed-coverage.json), and [source graph with original statuses](kinship-unconfirmed.graphml). Citation counts are not a measure of independent confirmation.",
         "",
     ]
-    (root / "studies/kinship-network/README.md").write_text("\n".join(network_docs))
+    (root / "studies/kinship-network/README.md").write_text(with_contents("\n".join(network_docs)))
     studies = [
         (
             "kinship-network",

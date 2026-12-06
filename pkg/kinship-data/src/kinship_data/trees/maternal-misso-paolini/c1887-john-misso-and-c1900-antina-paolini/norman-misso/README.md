@@ -6,6 +6,15 @@ S13 places this child in John and Antina’s household in 1940, age 9, born in N
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Norman Misso](#norman-misso-1)
+- [Life timeline](#life-timeline)
+  - [Norman Misso](#norman-misso-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Norman Misso

@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Joseph Raver Hile](#joseph-raver-hile)
+  - [Marriet Tucker](#marriet-tucker)
+- [Life timeline](#life-timeline)
+  - [Joseph Raver Hile](#joseph-raver-hile-1)
+  - [Marriet Tucker](#marriet-tucker-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Joseph Raver Hile

@@ -4,6 +4,15 @@ S14 and S06 list Thomas. S08 names him among Jay’s brothers. The handwriting o
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Thomas Doyle](#thomas-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Thomas Doyle](#thomas-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Thomas Doyle

@@ -4,6 +4,15 @@ Age 20, daughter of Arthur and Lillian in the 1915 Yates transcription. A later 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Lola Barry](#lola-barry-1)
+- [Life timeline](#life-timeline)
+  - [Lola Barry](#lola-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Lola Barry

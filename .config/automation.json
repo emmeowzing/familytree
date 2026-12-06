@@ -1,0 +1,7 @@
+{
+  "python": "3.13.18",
+  "poetry": "2.5.2",
+  "cosign": "v3.1.6",
+  "development_artifact_days": 2,
+  "packages": ["kinship-data", "kinship", "kinship-questions"]
+}

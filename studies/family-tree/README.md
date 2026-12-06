@@ -8,6 +8,11 @@ The diagram includes **all 269 people**, 23 household connectors, 69 ancestry-la
 - [Hierarchical ancestor directory](directory.md)
 - [Every person and source](people.md)
 
+<!-- toc:start -->
+- [Mermaid diagram](#mermaid-diagram)
+- [Regenerate](#regenerate)
+<!-- toc:end -->
+
 ## Mermaid diagram
 
 Select a person to open their source and relationship entry. The directory and person register provide ordinary Markdown links when a viewer disables diagram links. Dashed arrows retain provisional or family-reported claims. Small circular connectors represent existing household groups; membership alone does not assert marriage. The arrow points from the first named relationship role to the second. Unconnected candidates remain visible.

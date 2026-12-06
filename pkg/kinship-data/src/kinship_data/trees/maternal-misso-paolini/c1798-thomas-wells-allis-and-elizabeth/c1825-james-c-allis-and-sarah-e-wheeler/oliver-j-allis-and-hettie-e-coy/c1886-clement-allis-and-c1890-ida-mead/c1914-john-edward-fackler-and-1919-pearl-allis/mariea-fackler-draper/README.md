@@ -4,6 +4,15 @@ The 1950 census names Mariea, age 9 and born in New York. Bonnie’s obituary (S
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Mariea Fackler Draper](#mariea-fackler-draper-1)
+- [Life timeline](#life-timeline)
+  - [Mariea Fackler Draper](#mariea-fackler-draper-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Mariea Fackler Draper

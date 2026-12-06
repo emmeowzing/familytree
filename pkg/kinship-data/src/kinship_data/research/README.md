@@ -8,6 +8,10 @@ Newspaper research remains open. Search results, OCR excerpts, and family-tree h
 
 [Archive coverage](archives.md) | [Search receipts](searches.jsonl) | [Structured person data](people.json) | [Research commands](https://github.com/emmeowzing/kinship/blob/research/kinship-records-and-readability/docs/research.md)
 
+<!-- toc:start -->
+- [People](#people)
+<!-- toc:end -->
+
 ## People
 
 | Person | Life and work | Own obituary | Research and next records |

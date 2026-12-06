@@ -4,6 +4,15 @@ Named as Elisabeth Hannah Talbot's father in the cemetery compilation and an edi
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James Talbot *](#james-talbot--1)
+- [Life timeline](#life-timeline)
+  - [James Talbot *](#james-talbot--2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James Talbot *

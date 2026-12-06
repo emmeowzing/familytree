@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Jeanette Aber](#jeanette-aber)
+  - [Wesley F. Barry](#wesley-f-barry)
+- [Life timeline](#life-timeline)
+  - [Wesley F. Barry](#wesley-f-barry-1)
+  - [Jeanette Aber](#jeanette-aber-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Jeanette Aber

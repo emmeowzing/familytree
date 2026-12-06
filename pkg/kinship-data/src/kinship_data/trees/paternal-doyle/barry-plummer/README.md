@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James Arthur Barry](#james-arthur-barry)
+  - [Lillian F. Plummer](#lillian-f-plummer)
+- [Life timeline](#life-timeline)
+  - [James Arthur Barry](#james-arthur-barry-1)
+  - [Lillian F. Plummer](#lillian-f-plummer-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James Arthur Barry

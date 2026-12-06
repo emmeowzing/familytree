@@ -4,6 +4,15 @@ Age 30, single carpenter and brother-in-law in John Doyle's 1930 household. Shar
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [David G. Pratt](#david-g-pratt-1)
+- [Life timeline](#life-timeline)
+  - [David G. Pratt](#david-g-pratt-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### David G. Pratt

@@ -4,6 +4,15 @@ Cemetery identifies John and Frances's twin daughter, born May 1932 and died Dec
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Jean Catherine Doyle](#jean-catherine-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Jean Catherine Doyle](#jean-catherine-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Jean Catherine Doyle

@@ -4,6 +4,15 @@ The soldier is documented in two official publications. His identification as Je
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Wesley Alpheus Aber *](#wesley-alpheus-aber--1)
+- [Life timeline](#life-timeline)
+  - [Wesley Alpheus Aber *](#wesley-alpheus-aber--2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Wesley Alpheus Aber *

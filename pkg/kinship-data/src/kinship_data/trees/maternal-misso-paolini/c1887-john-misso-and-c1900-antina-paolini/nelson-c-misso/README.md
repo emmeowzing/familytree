@@ -4,6 +4,15 @@ S01 lists son Nelson C., age 15, born in New York. S04 names a brother Nelson.
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Nelson C. Misso](#nelson-c-misso-1)
+- [Life timeline](#life-timeline)
+  - [Nelson C. Misso](#nelson-c-misso-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Nelson C. Misso

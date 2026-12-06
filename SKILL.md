@@ -5,6 +5,15 @@ description: Research and maintain this sourced family-history archive, its indi
 
 # Kinship research and maintenance
 
+For repository tooling, follow [development](docs/development.md) and
+[signed releases](docs/releases.md). Apply settings through
+`poetry run python -m scripts.ci settings --repo OWNER/REPO`; it is a plan until
+`--apply` is supplied. Signing setup and publication require their own explicit
+destination and authorization. Preserve the existing `v0.0.1` tag.
+Run the locked hooks and `python -m scripts.ci events` before delivery. README
+generators own their navigation; use `kinship-study contents --check` to validate
+every root and nested README. Test success is separate from research completion.
+
 Use this existing checkout to investigate historical lives. Begin with
 `kinship --root . inventory`, then inspect each person's entry in
 [`research/people.json`](pkg/kinship-data/src/kinship_data/research/people.json). The

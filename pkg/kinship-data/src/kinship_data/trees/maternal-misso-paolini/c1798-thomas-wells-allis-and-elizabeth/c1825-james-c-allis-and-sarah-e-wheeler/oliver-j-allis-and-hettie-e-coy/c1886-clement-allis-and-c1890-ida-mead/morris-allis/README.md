@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1915a.htm) (S21
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Morris Allis](#morris-allis-1)
+- [Life timeline](#life-timeline)
+  - [Morris Allis](#morris-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Morris Allis

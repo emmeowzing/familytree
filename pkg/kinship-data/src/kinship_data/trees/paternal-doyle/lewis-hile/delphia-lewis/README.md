@@ -4,6 +4,15 @@ Daughter in Walter and Annaliza's 1900 household, born December 1886 in New York
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Delphia Lewis](#delphia-lewis-1)
+- [Life timeline](#life-timeline)
+  - [Delphia Lewis](#delphia-lewis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Delphia Lewis

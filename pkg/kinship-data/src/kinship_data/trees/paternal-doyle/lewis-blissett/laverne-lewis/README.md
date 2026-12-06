@@ -4,6 +4,15 @@ Named son of Abijah and Harriet; cemetery reports 1912-1984 and wife Harriet Hai
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Laverne A. Lewis](#laverne-a-lewis-1)
+- [Life timeline](#life-timeline)
+  - [Laverne A. Lewis](#laverne-a-lewis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Laverne A. Lewis

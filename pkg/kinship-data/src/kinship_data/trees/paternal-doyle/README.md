@@ -1,5 +1,10 @@
 # Paternal tree · Doyle
 
+<!-- toc:start -->
+- [Earliest documented or family-confirmed people](#earliest-documented-or-family-confirmed-people)
+- [Records and research](#records-and-research)
+<!-- toc:end -->
+
 ## Earliest documented or family-confirmed people
 
 - [John M. Doyle & Frances E. Doyle](c1886-john-m-doyle-and-c1894-frances-e-doyle/README.md): Albion, Orleans County, NY.

@@ -4,6 +4,15 @@ S06 lists Jay B., 16 (the handwriting reads Jay, not Jack). [Death notice](https
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Jay B. Doyle](#jay-b-doyle-1)
+- [Life timeline](#life-timeline)
+  - [Jay B. Doyle](#jay-b-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Jay B. Doyle

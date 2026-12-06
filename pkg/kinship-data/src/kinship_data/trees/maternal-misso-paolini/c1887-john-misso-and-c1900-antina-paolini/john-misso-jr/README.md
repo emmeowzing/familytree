@@ -4,6 +4,15 @@ S01 lists John Jr., age 18, born in New York. Do not confuse this entry with his
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [John Misso Jr.](#john-misso-jr-1)
+- [Life timeline](#life-timeline)
+  - [John Misso Jr.](#john-misso-jr-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### John Misso Jr.

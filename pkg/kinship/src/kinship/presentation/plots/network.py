@@ -15,6 +15,7 @@ from kinship.graph.chronology import DEFAULT_TIME_BAND_YEARS
 from kinship.graph.layers import DEFAULT_GENERATION_LENIENCE
 from kinship.graph.relationships import relationship_rows
 from kinship.graph.topology import load_topology
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import check_labels
 from kinship.presentation.network.render import render_complete_kinship
 from kinship.presentation.plots.relatives import render_relatives
@@ -128,7 +129,7 @@ def main(
             "[^birthplaces]: [Per-person coverage](coverage.json), [reviewed place evidence](../../pkg/kinship-data/src/kinship_data/research/geography/locations.json) and [original birthplace transcription](../../pkg/kinship-data/src/kinship_data/studies/country-density/birthplaces.csv).",
         ]
     )
-    (country / "README.md").write_text("\n".join(rows) + "\n")
+    (country / "README.md").write_text(with_contents("\n".join(rows) + "\n"))
 
     network = study / "kinship-network"
     network.mkdir(parents=True, exist_ok=True)

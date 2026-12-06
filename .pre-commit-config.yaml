@@ -3,13 +3,13 @@ repos:
     hooks:
       - id: python-lint
         name: Python lint
-        entry: poetry run ruff check pkg tests
+        entry: poetry run ruff check pkg scripts tests
         language: system
         pass_filenames: false
         always_run: true
       - id: python-format
         name: Python format
-        entry: poetry run ruff format --check pkg tests
+        entry: poetry run ruff format --check pkg scripts tests
         language: system
         pass_filenames: false
         always_run: true
@@ -21,19 +21,19 @@ repos:
         always_run: true
       - id: research-docstrings
         name: Research docstrings
-        entry: poetry run pydocstyle pkg/kinship/src/kinship pkg/kinship-data/src/kinship_data pkg/kinship-questions/src/kinship_questions
+        entry: poetry run pydocstyle pkg/kinship/src/kinship pkg/kinship-data/src/kinship_data pkg/kinship-questions/src/kinship_questions scripts
         language: system
         pass_filenames: false
         always_run: true
       - id: research-contracts
         name: Research documentation contracts
-        entry: poetry run pydoclint pkg/kinship/src/kinship pkg/kinship-questions/src/kinship_questions --exclude "(presentation|validation/outputs.py)"
+        entry: poetry run pydoclint pkg/kinship/src/kinship pkg/kinship-questions/src/kinship_questions scripts --exclude "(presentation|validation/outputs.py)"
         language: system
         pass_filenames: false
         always_run: true
       - id: research-tests
         name: Research boundary tests
-        entry: poetry run pytest -q
+        entry: poetry run python -m scripts.ci test --workers 2
         language: system
         pass_filenames: false
         always_run: true
@@ -94,6 +94,42 @@ repos:
       - id: mermaid-syntax
         name: Complete family Mermaid syntax and rendering
         entry: poetry run kinship-study diagrams
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: workflow-contracts
+        name: GitHub workflow and embedded shell contracts
+        entry: poetry run actionlint
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: workflow-events
+        name: Synthetic GitHub event coverage
+        entry: poetry run python -m scripts.ci events
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: readme-contents
+        name: Root and nested README navigation
+        entry: poetry run kinship-study contents --check
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: markdown-math
+        name: Markdown math grammar and delimiters
+        entry: node .config/diagrams/check-math.mjs
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: documentation-javascript
+        name: Documentation JavaScript lint
+        entry: node .config/diagrams/node_modules/eslint/bin/eslint.js --config .config/diagrams/eslint.config.mjs .config/diagrams
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: markdown-math-tests
+        name: Markdown math parser regressions
+        entry: node --test .config/diagrams/check-math.test.mjs
         language: system
         pass_filenames: false
         always_run: true

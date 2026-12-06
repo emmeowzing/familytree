@@ -16,6 +16,7 @@ from matplotlib.lines import Line2D
 
 from kinship.analysis.geography import HistoricalRecord
 from kinship.graph.topology import load_topology
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import check_labels, save_figure
 from kinship.research.inventory import source_urls
 from kinship.storage.paths import data_root, repository_root
@@ -130,9 +131,9 @@ def main(root: Path | None = None, debug: bool = False) -> int:
     ]
     for record in ordered:
         links = ", ".join(f"[{source}]({citations[source]})" for source in record.sources if citations[source]) or ", ".join(record.sources)
-        lines.append(
-            f"| {record.date} | {record.title} | {', '.join(names[person] for person in record.people)} | {links} | {record.note} |"
-        )
+        title = record.title.replace("$", "\\$")
+        note = record.note.replace("$", "\\$")
+        lines.append(f"| {record.date} | {title} | {', '.join(names[person] for person in record.people)} | {links} | {note} |")
     lines += [
         "",
         "Regenerate with `poetry run kinship-study records`.",
@@ -141,6 +142,6 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         "[^reviews]: [Property evidence](../../pkg/kinship-data/src/kinship_data/research/property-records.md), [Fackler identities](../../pkg/kinship-data/src/kinship_data/research/fackler-evidence.md) and [work and service](../../pkg/kinship-data/src/kinship_data/research/work-and-service.md).",
         "",
     ]
-    (destination / "README.md").write_text("\n".join(lines))
+    (destination / "README.md").write_text(with_contents("\n".join(lines)))
     logging.info("Wrote one plot and a %d-record evidence table", len(records))
     return 0

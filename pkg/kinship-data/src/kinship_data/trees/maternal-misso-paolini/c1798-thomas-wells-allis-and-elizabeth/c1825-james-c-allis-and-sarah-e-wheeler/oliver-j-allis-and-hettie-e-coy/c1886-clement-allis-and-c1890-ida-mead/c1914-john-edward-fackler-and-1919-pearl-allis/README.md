@@ -6,6 +6,17 @@ Their deceased children’s obituaries (S09, S10) call the parents John and Pear
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [John Edward Fackler](#john-edward-fackler)
+  - [Pearl Allis](#pearl-allis)
+- [Life timeline](#life-timeline)
+  - [John Edward Fackler](#john-edward-fackler-1)
+  - [Pearl Allis](#pearl-allis-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### John Edward Fackler

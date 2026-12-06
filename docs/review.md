@@ -10,7 +10,7 @@ work. It does not certify complete research, full standards compliance or hosted
   the spouse and unallocated grandchildren retain their stated scope.
 - Eighteen subjects have matched personal obituary/death-notice citations.
   Candidate locators, absent matches and unsearched scopes remain distinct.
-- One hundred sixty-one tests pass, covering existing research boundaries plus generation
+- Two hundred thirteen tests pass, covering existing research boundaries plus generation
   constraints, preserved parent ownership, disconnected identities, geographic
   evidence roles, restricted subjects, duplicate births and archive containers.
   New checks cover conflicting lifetime ranges, reviewed concurrent updates and
@@ -57,7 +57,7 @@ work. It does not certify complete research, full standards compliance or hosted
   historical identities received bounded searches; official Barry and Lewis
   service records, Earl's burial listing and Roger's obituary remain distinct
   evidence classes. Earl's unit and POW-duty recollection remain unresolved.
-- The questionnaire retains 78 common questions for all 269 identities and
+- The questionnaire retains 84 common questions plus nine person-specific questions and
   append-only progress. Integrity validation passes; the separate full research
   completion gate remains incomplete, including responses reopened by changed
   person-context fingerprints. No historical answer is inferred from that gate.
@@ -91,10 +91,22 @@ work. It does not certify complete research, full standards compliance or hosted
   source checksums, local links and complete inventory checks passed. No new
   visual inspection or hosted CI pass is claimed.
 - Core modules pass strict mypy and documentation checks. All Python files pass
-  the configured Ruff lint and format checks. The sixteen repository hooks are
+  the configured Ruff lint and format checks. The twenty-two repository hooks are
   run against the final candidate before publication.
 - All three local distributions build as wheels and source archives. New schemas and
   pinned geographic assets are included; tests and caches are excluded.
+- The parallel test command retains raw coverage and machine-readable reports.
+  The measured line-and-branch coverage is 59%; no unsupported coverage threshold
+  or hosted badge is claimed.
+- A common Markdown parser maintains shallow contents in all 112 READMEs and
+  is shared by their generators. Markdown math and JavaScript checks pass.
+- Local event replay covers declared branch, tag, pull-request and manual routes.
+  Release tests reject incomplete or altered payloads, mismatched identities,
+  untrusted keys, mutable releases and interrupted signing setup without recovery.
+  Substituted signature tests do not establish real cryptographic verification.
+- Repository metadata and approved protection settings were read back from GitHub:
+  required CI, signed commits, resolved conversations, no force pushes or branch
+  deletion, automated security fixes, and immutable future releases.
 
 ## Remaining work
 
@@ -102,20 +114,18 @@ work. It does not certify complete research, full standards compliance or hosted
 | --- | --- | --- |
 | High | Most subjects still lack a verified personal obituary. | Continue the archive title/date searches and inspect original pages; use the retained receipts to avoid repeating completed scopes. |
 | High | General web results and OCR do not establish identities. | Match names, dates, relatives and localities before adding accepted events or relationships. |
-| Medium | No hosted CI workflow validates this repository. | Add an authorized source-check workflow with the same local checks and explicit PR-event coverage. No hosted pass is claimed. |
+| Medium | The new CI workflow has not yet demonstrated a hosted pass. | Publish the reviewed branch and inspect its registered run; local validation is separate evidence. |
 | Medium | Complete source-intent graph custody and the full standards review remain unfinished. | Establish the approved project graph client, retain inspected source bindings, and finish the outstanding review coverage. |
 | Medium | Strict typing and complete function contracts cover new research modules, not every legacy renderer. | Extend checks as each legacy module is maintained, preserving rendering behavior. |
-| Medium | Nested README contents are not maintained by a common updater/checker. | Integrate an updater with the existing generators and verify all README entrypoints. |
-| Medium | Test coverage is not measured or published. | Add a source-scoped coverage producer before displaying a coverage badge. |
+| Medium | Signed release automation is configured but its repository signing secrets are absent. | Run the documented explicit signing setup, then exercise the next authorized release; the existing tag remains unchanged. |
 | Low | Existing visualization dependencies have pending upgrade proposals. | Review compatible upstream versions and regenerate figures with the pinned updated environment. |
 
 All three local distributions were rebuilt as wheels and source archives. The installed
 wheels validate all 269 identities, 239 relationship claims and fifteen archive schemas
-outside the checkout, using the locked development environment's dependencies.
-Contents checks exclude tests and caches. Builds ran from each package directory;
-the local Poetry `-C` invocation failed with a duplicated `src/src` path, so no
-successful `-C` build is claimed.
-Registry publishing and hosted release automation are not configured.
+outside the checkout. The shared builder stages each package and uses its native
+build backend; contents checks exclude tests and caches. Tagged builds additionally
+require immutable clean source and a trusted signed tag. Registry publishing is not
+configured; GitHub release automation is implemented but has not been exercised.
 The archive uses public citations and short paraphrases. Selected original page images are retained with citations and checksums;
 working downloads remain outside the repository. Living-person profiles retain
 the existing name/relationship limits. The Italian birth-image download remains

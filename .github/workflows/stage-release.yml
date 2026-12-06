@@ -1,0 +1,55 @@
+name: Signed release
+on:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+      tag:
+        type: string
+        required: true
+    secrets:
+      COSIGN_PRIVATE_KEY:
+        required: true
+      COSIGN_PASSWORD:
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: release-${{ github.repository }}-${{ inputs.tag }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    # Public x64 container: 1 CPU, 5 GB RAM. Sequential signing and network upload only.
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          ref: ${{ inputs.revision }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+        id: setup
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4, reviewed composite
+        with:
+          cosign-release: ${{ steps.setup.outputs.cosign }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2, node24
+        with:
+          name: packages-${{ inputs.revision }}
+          path: .cache/release
+      - name: Resolve the shared contribution inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m scripts.ci inventory --directory .cache/release
+      - name: Sign and verify final artifact bytes
+        env:
+          COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
+          COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
+          COSIGN_PUBLIC_KEY_SHA256: ${{ vars.COSIGN_PUBLIC_KEY_SHA256 }}
+        run: python -m scripts.ci sign --directory .cache/release
+      - name: Verify draft and publish immutable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COSIGN_PUBLIC_KEY_SHA256: ${{ vars.COSIGN_PUBLIC_KEY_SHA256 }}
+        run: python -m scripts.ci publish --directory .cache/release

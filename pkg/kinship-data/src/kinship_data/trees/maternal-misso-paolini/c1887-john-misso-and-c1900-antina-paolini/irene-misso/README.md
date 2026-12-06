@@ -6,6 +6,15 @@ S13 places this child in John and Antina’s household in 1940, age 15, born in 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Irene Misso](#irene-misso-1)
+- [Life timeline](#life-timeline)
+  - [Irene Misso](#irene-misso-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Irene Misso

@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/ba1930a.htm) (S16
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Albert Allis](#albert-allis-1)
+- [Life timeline](#life-timeline)
+  - [Albert Allis](#albert-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Albert Allis

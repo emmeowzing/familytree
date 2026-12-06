@@ -4,6 +4,17 @@ Bavaria to New York; municipality unknown. Relationships here are transcription-
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Elizabeth Spies](#elizabeth-spies)
+  - [John Philip Fackler Sr.](#john-philip-fackler-sr)
+- [Life timeline](#life-timeline)
+  - [John Philip Fackler Sr.](#john-philip-fackler-sr-1)
+  - [Elizabeth Spies](#elizabeth-spies-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Elizabeth Spies

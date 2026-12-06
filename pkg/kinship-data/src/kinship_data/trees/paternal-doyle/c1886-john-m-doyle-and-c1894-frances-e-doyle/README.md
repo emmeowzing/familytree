@@ -8,6 +8,17 @@ Jay’s [2004 death notice](https://westsidenewsny.com/pastarchives/OldSite/west
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Frances Ellen Pratt](#frances-ellen-pratt)
+  - [John Martin Doyle](#john-martin-doyle)
+- [Life timeline](#life-timeline)
+  - [John Martin Doyle](#john-martin-doyle-1)
+  - [Frances Ellen Pratt](#frances-ellen-pratt-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Frances Ellen Pratt

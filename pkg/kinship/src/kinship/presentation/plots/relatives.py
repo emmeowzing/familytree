@@ -16,6 +16,7 @@ from attrs import asdict
 from matplotlib.patches import FancyBboxPatch
 
 from kinship.graph.relationships import RelationshipRow
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, save_figure
 
 
@@ -106,7 +107,7 @@ def render_relatives(rows: Sequence[RelationshipRow], names: Mapping[str, str], 
     index.extend(["", "## Identity index", "", "| Identity | Name |", "| --- | --- |"])
     index.extend(f"| `{key}` | {names[key]} |" for key in sorted(selected, key=lambda key: (names[key].casefold(), key)))
     index.extend(["", "Regenerate with `poetry run kinship-study network`. [Machine-readable statement receipt](relationships.json).", ""])
-    (destination / "README.md").write_text("\n".join(index))
+    (destination / "README.md").write_text(with_contents("\n".join(index)))
     statements = [asdict(row) for row in rows]
     digest = hashlib.sha256(json.dumps(statements, sort_keys=True).encode()).hexdigest()
     receipt = {

@@ -6,6 +6,15 @@ S13 places this child in John and Antina’s household in 1940, age 17, born in 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Celeste M. Misso Rossi](#celeste-m-misso-rossi-1)
+- [Life timeline](#life-timeline)
+  - [Celeste M. Misso Rossi](#celeste-m-misso-rossi-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Celeste M. Misso Rossi

@@ -6,6 +6,17 @@ Source note: cited census and cemetery text is a published transcription unless 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Clement Coy Allis](#clement-coy-allis)
+  - [Ida Pearl Mead](#ida-pearl-mead)
+- [Life timeline](#life-timeline)
+  - [Clement Coy Allis](#clement-coy-allis-1)
+  - [Ida Pearl Mead](#ida-pearl-mead-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Clement Coy Allis

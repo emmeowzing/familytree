@@ -4,6 +4,15 @@ Named son of James Arthur Barry and Lillian Plummer; the cemetery reports 1901-1
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Floyd W. Barry](#floyd-w-barry-1)
+- [Life timeline](#life-timeline)
+  - [Floyd W. Barry](#floyd-w-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Floyd W. Barry

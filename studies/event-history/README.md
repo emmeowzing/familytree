@@ -2,6 +2,13 @@
 
 One tall timeline merges every person's recorded events, lifespan observations and travel evidence. Time runs backward from the newest record at the top to the earliest at the bottom.
 
+<!-- toc:start -->
+- [Contents](#contents)
+- [Read the timeline](#read-the-timeline)
+- [Evidence and dates](#evidence-and-dates)
+- [Reproduce](#reproduce)
+<!-- toc:end -->
+
 ## Contents
 
 - [Read the timeline](#read-the-timeline)

@@ -1,0 +1,67 @@
+name: Locked project environment
+description: Install the declared toolchain and refresh source metadata after restoring dependencies.
+inputs:
+  diagrams:
+    description: Install the pinned Mermaid renderer and its Chromium dependency.
+    default: "false"
+  native:
+    description: Install Graphviz for layout tests and diagram checks.
+    default: "false"
+outputs:
+  cosign:
+    description: Declared Cosign release.
+    value: ${{ steps.versions.outputs.cosign }}
+runs:
+  using: composite
+  steps:
+    - id: versions
+      shell: bash
+      run: python3 -m scripts.ci.bootstrap
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0, node24
+      with:
+        python-version: ${{ steps.versions.outputs.python }}
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0, node24
+      if: inputs.diagrams == 'true'
+      with:
+        node-version: ${{ steps.versions.outputs.node }}
+        cache: npm
+        cache-dependency-path: .config/diagrams/package-lock.json
+    - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0, node24
+      id: dependencies
+      with:
+        path: |
+          .venv
+          ~/.cache/pypoetry
+        key: python-${{ runner.os }}-${{ runner.arch }}-${{ steps.versions.outputs.python }}-${{ hashFiles('poetry.lock', '**/pyproject.toml', '.config/automation.json', '.github/actions/setup/action.yml', 'scripts/ci/bootstrap.py') }}
+    - name: Install the locked environment
+      shell: bash
+      env:
+        POETRY_VERSION: ${{ steps.versions.outputs.poetry }}
+        POETRY_VIRTUALENVS_IN_PROJECT: "true"
+      run: |
+        echo 'INFO Installing locked Python dependencies' >&2
+        python -m pip install "poetry==$POETRY_VERSION"
+        poetry sync --no-interaction
+        echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
+        echo "VIRTUAL_ENV=$GITHUB_WORKSPACE/.venv" >> "$GITHUB_ENV"
+    - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0, node24
+      if: steps.dependencies.outputs.cache-hit != 'true'
+      with:
+        path: |
+          .venv
+          ~/.cache/pypoetry
+        key: ${{ steps.dependencies.outputs.cache-primary-key }}
+    - name: Install native layout dependency
+      if: inputs.native == 'true'
+      shell: bash
+      run: |
+        echo 'INFO Installing distribution-maintained Graphviz' >&2
+        sudo apt-get update -q
+        sudo apt-get install -y --no-install-recommends graphviz
+        dot -V
+    - name: Install locked diagram tooling
+      if: inputs.diagrams == 'true'
+      shell: bash
+      run: |
+        echo 'INFO Installing locked Mermaid tooling' >&2
+        npm ci --prefix .config/diagrams

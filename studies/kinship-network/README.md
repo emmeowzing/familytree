@@ -4,6 +4,13 @@ How do current relatives and earlier generations connect?
 
 Follow dated households from earlier records above to later records below. Children branch beneath their recorded household or parent. Each partnership has its own junction, and matching person references identify repeated cards across households. Dotted lines connect occurrences of the same person; dashed relationship lines retain uncertainty.[^layout]
 
+<!-- toc:start -->
+- [Historical ancestry](#historical-ancestry)
+- [All current and historical relatives](#all-current-and-historical-relatives)
+- [Expanded research tree, including unconfirmed leads](#expanded-research-tree-including-unconfirmed-leads)
+- [Sources and settings](#sources-and-settings)
+<!-- toc:end -->
+
 ## Historical ancestry
 
 [![Historical ancestry](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/kinship-network/kinship-ancestors.png)](kinship-ancestors.svg)

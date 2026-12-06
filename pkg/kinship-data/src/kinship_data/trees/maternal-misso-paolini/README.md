@@ -1,5 +1,10 @@
 # Maternal tree · Misso–Paolini and Fackler–Allis
 
+<!-- toc:start -->
+- [Earliest documented or family-confirmed people](#earliest-documented-or-family-confirmed-people)
+- [Records and research](#records-and-research)
+<!-- toc:end -->
+
 ## Earliest documented or family-confirmed people
 
 - [John Misso & Antina Paolini](c1887-john-misso-and-c1900-antina-paolini/README.md): Italy → Medina, NY.

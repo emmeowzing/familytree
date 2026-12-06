@@ -4,6 +4,17 @@ Parents named in Mary Cook marriage transcription. Relationships here are transc
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Augusta Lindke](#augusta-lindke)
+  - [William Cook](#william-cook)
+- [Life timeline](#life-timeline)
+  - [William Cook](#william-cook-1)
+  - [Augusta Lindke](#augusta-lindke-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Augusta Lindke

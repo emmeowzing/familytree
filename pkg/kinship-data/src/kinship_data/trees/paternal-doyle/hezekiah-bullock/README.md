@@ -4,6 +4,15 @@ Named as Martha Bullock Barry's father in the cemetery compilation. His dates, w
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Hezekiah Bullock](#hezekiah-bullock-1)
+- [Life timeline](#life-timeline)
+  - [Hezekiah Bullock](#hezekiah-bullock-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Hezekiah Bullock

@@ -83,7 +83,7 @@
   "inputs": {
     "family.json": "767f0490f5c9cc8bb18b6b9c80eb6f3a0f534f85db1afefcb08f1fa192cecd2a",
     "research/people.json": "3215c61260f49248036a8c257131be585eed4531cb412a7990eec95367ddf721",
-    "sources/README.md": "9487865387792e5c37971718535b71c81a063e5343787f1e6a13e38431e80971",
+    "sources/README.md": "24382243e28af53846e249ae2ee8c9bb825b4ed65dce2ffc377561e6c3581ddb",
     "studies/fackler-leads/relationships.json": "7c0e7230640a83516401146cc8580ac74269c8ab8cdb236a077f7729ba3d7a55",
     "studies/network-overrides.json": "2ee538220a0fe80d28620dbf166528e6a11f5d3a2734b8544765411e87f7a901"
   },
@@ -159,7 +159,7 @@
     "family.json#branches/paternal-doyle/people/john-f-doyle"
   ],
   "outputs": {
-    "README.md": "c90ed1bcdc060ab9dd6ac4997975f272b6eafec29bcea334d83f0cd01d30ecfe",
+    "README.md": "22453bac64997bfc26e1056c3455767b2c0defecc481d903e98b6bbcc160e641",
     "directory.md": "3f23ea2253b8689aba7a99d9ca77dc3738e92a6df6e2be54d084a805dcd9f58e",
     "family-tree.mmd": "9734af18b1a7c693d817db8d75d6d0127618af150a7d69ecb79dd3efd4160ef0",
     "people.md": "f3c9ff59792483371eeb7a4c06c9e1a391714d72bdac48b29404b8eaa0b25bed"

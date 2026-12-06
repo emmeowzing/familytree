@@ -6,6 +6,11 @@ Countries and travellers are separate nodes. Solid green links preserve census-r
 
 [Open the full travel graph](travel.svg) | [Explore all historical places](../world-map/README.md)
 
+<!-- toc:start -->
+- [Evidence table](#evidence-table)
+- [Reproduce](#reproduce)
+<!-- toc:end -->
+
 ## Evidence table
 
 The two John Fackler records may concern one migration, so observations are not unique journey counts. Bavaria retains its original country wording within the Germany grouping. No outbound or return journey has been established.[^scope]

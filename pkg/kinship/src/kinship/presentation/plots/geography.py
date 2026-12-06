@@ -18,6 +18,7 @@ import matplotlib.pyplot as plt
 
 from kinship.analysis.geography import load_geography
 from kinship.graph.topology import load_topology
+from kinship.presentation.documents.contents import with_contents
 from kinship.research.inventory import profiles
 from kinship.storage.paths import data_root, repository_root
 
@@ -281,6 +282,6 @@ def main(root: Path | None = None, debug: bool = False) -> int:
         f"[^coordinates]: [Coordinate provenance]({prefix}research/geography/coordinate-rows.json), [full evidence]({prefix}research/geography/locations.json) and [pinned basemap assets]({prefix}research/geography/assets.json). Natural Earth is public domain; the Bavaria regional coordinate is from GeoNames under CC BY 4.0.",
         "",
     ]
-    (output / "README.md").write_text("\n".join(lines))
+    (output / "README.md").write_text(with_contents("\n".join(lines)))
     logging.info("Wrote world map and coverage for %d active people", len(coverage))
     return 0

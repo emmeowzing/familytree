@@ -5,6 +5,15 @@ Janet was born in Medina on January 16, 1935 and died on August 1, 2021. She wor
 [Janet's obituary](https://www.mitchellfamilyfuneralhomes.com/obituaries/janet-wooldridge) (S38).
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Janet Barry Doyle Wooldridge](#janet-barry-doyle-wooldridge-1)
+- [Life timeline](#life-timeline)
+  - [Janet Barry Doyle Wooldridge](#janet-barry-doyle-wooldridge-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Janet Barry Doyle Wooldridge

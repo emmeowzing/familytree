@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 
 from kinship.analysis.work import WORK_PATH, load_work, summarize_work
 from kinship.domain.people import Profile
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import check_labels, save_figure
 from kinship.research.inventory import inventory, source_urls
 from kinship.storage.paths import data_root, repository_root
@@ -143,6 +144,6 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             "",
         ]
     )
-    (destination / "README.md").write_text("\n".join(lines))
+    (destination / "README.md").write_text(with_contents("\n".join(lines)))
     logging.info("Wrote occupation pie and %d sourced service callouts", len(summary.military_people))
     return 0

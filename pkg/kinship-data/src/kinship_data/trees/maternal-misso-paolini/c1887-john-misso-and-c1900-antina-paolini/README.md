@@ -14,6 +14,17 @@ On the 1940 census John is marked U in question 25, with no job or occupation re
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Antina Paolini](#antina-paolini)
+  - [John Misso](#john-misso)
+- [Life timeline](#life-timeline)
+  - [John Misso](#john-misso-1)
+  - [Antina Paolini](#antina-paolini-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Antina Paolini

@@ -4,6 +4,15 @@ The [census transcription](https://orleans.nygenweb.net/census/cl1875a.htm) (S18
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Ruth Allis](#ruth-allis-1)
+- [Life timeline](#life-timeline)
+  - [Ruth Allis](#ruth-allis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Ruth Allis

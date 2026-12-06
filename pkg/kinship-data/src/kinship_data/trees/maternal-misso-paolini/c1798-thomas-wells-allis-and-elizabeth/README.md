@@ -6,6 +6,17 @@ Source note: cited census and cemetery text is a published transcription unless 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Elizabeth Allis](#elizabeth-allis)
+  - [Thomas W. Allis](#thomas-w-allis)
+- [Life timeline](#life-timeline)
+  - [Thomas W. Allis](#thomas-w-allis-1)
+  - [Elizabeth Allis](#elizabeth-allis-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Elizabeth Allis

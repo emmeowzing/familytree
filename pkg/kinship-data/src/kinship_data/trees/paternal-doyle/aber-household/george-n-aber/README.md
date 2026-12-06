@@ -4,6 +4,15 @@ The soldier is documented in an original official report. His identification as 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [George N. Aber *](#george-n-aber--1)
+- [Life timeline](#life-timeline)
+  - [George N. Aber *](#george-n-aber--2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### George N. Aber *

@@ -4,6 +4,15 @@ Age six, daughter in Arthur and Lillian's 1915 Yates household.
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Margie Barry](#margie-barry-1)
+- [Life timeline](#life-timeline)
+  - [Margie Barry](#margie-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Margie Barry

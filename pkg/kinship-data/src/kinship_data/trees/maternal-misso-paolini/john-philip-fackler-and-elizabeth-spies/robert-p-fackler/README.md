@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Robert P. Fackler](#robert-p-fackler-1)
+- [Life timeline](#life-timeline)
+  - [Robert P. Fackler](#robert-p-fackler-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Robert P. Fackler

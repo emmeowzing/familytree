@@ -30,6 +30,7 @@ COMMANDS = {
     "timelines": ("kinship.presentation.documents.timelines", "Regenerate each person's timeline"),
     "validate": ("kinship.validation.outputs", "Check archive links, ownership and source integrity"),
     "diagrams": ("kinship.validation.diagrams", "Validate complete Mermaid syntax with the pinned local renderer"),
+    "contents": ("kinship.presentation.documents.contents", "Update or check every maintained README table of contents"),
 }
 
 
@@ -74,6 +75,7 @@ def render_all(
         "family",
         "history",
         "index",
+        "contents",
         "validate",
     )
     for command in order:
@@ -153,7 +155,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     for name, (module, description) in COMMANDS.items():
         child = commands.add_parser(name, help=description)
         child.set_defaults(module=module)
-        if name in {"history", "family"}:
+        if name in {"history", "family", "contents"}:
             child.add_argument("--check", action="store_true", help="Verify saved input and artifact hashes without rendering")
         if name in {"network", "households"}:
             add_layout_options(child, network=name == "network")
@@ -170,7 +172,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         result: object = renderer.main(
             root=root,
             debug=args.debug,
-            **({"check": args.check} if args.command in {"history", "family"} else {}),
+            **({"check": args.check} if args.command in {"history", "family", "contents"} else {}),
             **(
                 {"generation_lenience": args.generation_lenience, "time_band_years": args.time_band_years}
                 if args.command in {"network", "households"}

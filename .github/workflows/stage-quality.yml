@@ -1,0 +1,32 @@
+name: Quality
+on:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  quality:
+    # Public x64 VM: 4 CPUs, 16 GB RAM. Chromium, Graphviz and figure receipts
+    # need the full runner image; they exceed the slim runner's intended workload.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      MPLCONFIGDIR: ${{ github.workspace }}/.cache/matplotlib
+      PRE_COMMIT_HOME: ${{ github.workspace }}/.cache/pre-commit
+      SKIP: research-tests
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+        with:
+          native: "true"
+          diagrams: "true"
+      - name: Run the same source hooks as local development
+        run: pre-commit run --all-files --show-diff-on-failure
+      - name: Replay declared event routes
+        run: python -m scripts.ci events

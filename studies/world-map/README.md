@@ -10,6 +10,12 @@ Markers distinguish physical presence, property associations and document origin
 
 A coordinate represents the place at the precision stated below, from a locality to a whole country.[^coordinates]
 
+<!-- toc:start -->
+- [Places](#places)
+- [Explicit movements](#explicit-movements)
+- [Location observations](#location-observations)
+<!-- toc:end -->
+
 ## Places
 
 | Number | Place | Precision | Coordinate source |

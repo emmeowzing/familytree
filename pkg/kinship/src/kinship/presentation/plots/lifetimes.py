@@ -13,6 +13,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
 from kinship.analysis.history import Lifespan
+from kinship.presentation.documents.contents import with_contents
 from kinship.presentation.labels import NODE_FONT_SIZE, check_labels, save_figure
 from kinship.research.inventory import inventory
 from kinship.research.lifetimes import coverage_rows
@@ -228,7 +229,7 @@ def main(root: Path | None = None, debug: bool = False) -> int:
             "",
         ]
     )
-    (OUT / "README.md").write_text("\n".join(readme))
+    (OUT / "README.md").write_text(with_contents("\n".join(readme)))
     logging.info("Rendered one lifetime plot with %d people and %d dated lanes", len(people), sum(v is not None for v in spans.values()))
 
     return 0

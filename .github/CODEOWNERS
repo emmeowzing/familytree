@@ -14,3 +14,7 @@
 /.gitignore @emmeowzing
 /.config/diagrams/ @emmeowzing
 /.tool-versions @emmeowzing
+/scripts/ @emmeowzing
+/.config/automation.json @emmeowzing
+/.config/ci-events.json @emmeowzing
+/.config/signing/ @emmeowzing

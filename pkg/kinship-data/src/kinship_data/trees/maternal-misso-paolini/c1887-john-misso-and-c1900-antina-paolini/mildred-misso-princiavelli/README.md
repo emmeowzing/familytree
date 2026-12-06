@@ -4,6 +4,15 @@ S01 lists daughter Mildred, age 22, born in New York. S03 identifies Roger’s s
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Mildred Misso Princiavelli](#mildred-misso-princiavelli-1)
+- [Life timeline](#life-timeline)
+  - [Mildred Misso Princiavelli](#mildred-misso-princiavelli-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Mildred Misso Princiavelli

@@ -4,6 +4,17 @@ Parents named in Elizabeth Dayworker marriage transcription. Relationships here 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Charles Dayworker](#charles-dayworker)
+  - [Hannah Fisher](#hannah-fisher)
+- [Life timeline](#life-timeline)
+  - [Charles Dayworker](#charles-dayworker-1)
+  - [Hannah Fisher](#hannah-fisher-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Charles Dayworker

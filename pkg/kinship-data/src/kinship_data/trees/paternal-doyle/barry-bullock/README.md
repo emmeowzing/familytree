@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [James Barry](#james-barry)
+  - [Martha Bullock](#martha-bullock)
+- [Life timeline](#life-timeline)
+  - [James Barry](#james-barry-1)
+  - [Martha Bullock](#martha-bullock-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### James Barry

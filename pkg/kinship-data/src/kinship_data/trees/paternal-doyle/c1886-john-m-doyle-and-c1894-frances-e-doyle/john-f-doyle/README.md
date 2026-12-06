@@ -4,6 +4,15 @@ Cemetery names John M. Doyle and Frances E. Pratt as parents and gives death in 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [John F. Doyle](#john-f-doyle-1)
+- [Life timeline](#life-timeline)
+  - [John F. Doyle](#john-f-doyle-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### John F. Doyle

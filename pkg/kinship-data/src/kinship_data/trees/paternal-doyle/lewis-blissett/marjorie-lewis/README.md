@@ -4,6 +4,15 @@ Daughter Margie in 1915 and Marjorie Hutchison in Harriet's 1942 obituary transc
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Marjorie Lewis](#marjorie-lewis-1)
+- [Life timeline](#life-timeline)
+  - [Marjorie Lewis](#marjorie-lewis-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Marjorie Lewis

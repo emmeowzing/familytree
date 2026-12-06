@@ -2,13 +2,16 @@
 
 My family tree.
 
+<!-- toc:start -->
 - [Family tree](#family-tree)
 - [Life and work](#life-and-work)
+  - [Military service](#military-service)
 - [Places and journeys](#places-and-journeys)
 - [Current relatives](#current-relatives)
 - [Research in progress](#research-in-progress)
 - [Contribute](#contribute)
 - [Sources and methods](#sources-and-methods)
+<!-- toc:end -->
 
 ## Family tree
 
@@ -58,6 +61,8 @@ The world map brings together **40 reviewed places**. Birthplaces, residences, p
 
 [Travel and migration](studies/travel/README.md) preserves passenger candidates and census-reported arrival years. The arrival search covers U.S. and Canadian ports, land borders and possible returns, with its actual search limits recorded.[^travel]
 
+[![Travel and migration evidence](https://raw.githubusercontent.com/emmeowzing/kinship/research/political-activity-and-affiliations/studies/travel/travel.png)](studies/travel/README.md)
+
 ## Current relatives
 
 The descendant register includes Emma's sisters Lindsey, Serena and Jillian Doyle, confirmed cousins, both parents' named siblings, and wider families identified in the cited notices. Some first-name-only relatives remain unresolved identities.[^relatives]
@@ -83,12 +88,14 @@ Use Python 3.13 and Poetry. On macOS, `brew bundle` supplies native prerequisite
 
 ```sh
 poetry sync
+npm ci --prefix .config/diagrams
+poetry run pre-commit install
 poetry run kinship --root . inventory
 poetry run kinship-study all
 poetry run pytest
 ```
 
-The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. Python architecture, schema contracts and validation evidence live in the documentation.[^methods]
+The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. The [development guide](docs/development.md) covers the shared local/CI checks; [release setup](docs/releases.md) explains signed tags, artifact verification and repository-scoped keys. Python architecture, schema contracts and validation evidence live in the documentation.[^methods]
 
 ## Sources and methods
 

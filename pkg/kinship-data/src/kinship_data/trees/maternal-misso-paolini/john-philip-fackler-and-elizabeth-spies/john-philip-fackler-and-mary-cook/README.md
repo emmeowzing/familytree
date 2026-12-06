@@ -4,6 +4,17 @@ Married 1903; parents of J. Edward. Relationships here are transcription-support
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [John Philip Fackler Jr.](#john-philip-fackler-jr)
+  - [Mary A. Cook](#mary-a-cook)
+- [Life timeline](#life-timeline)
+  - [John Philip Fackler Jr.](#john-philip-fackler-jr-1)
+  - [Mary A. Cook](#mary-a-cook-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### John Philip Fackler Jr.

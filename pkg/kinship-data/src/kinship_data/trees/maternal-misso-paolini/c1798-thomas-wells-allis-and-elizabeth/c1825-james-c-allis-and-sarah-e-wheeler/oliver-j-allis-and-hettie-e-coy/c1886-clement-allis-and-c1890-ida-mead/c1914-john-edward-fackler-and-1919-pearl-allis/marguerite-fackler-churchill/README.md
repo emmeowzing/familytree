@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Marguerite Fackler Churchill](#marguerite-fackler-churchill-1)
+- [Life timeline](#life-timeline)
+  - [Marguerite Fackler Churchill](#marguerite-fackler-churchill-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Marguerite Fackler Churchill

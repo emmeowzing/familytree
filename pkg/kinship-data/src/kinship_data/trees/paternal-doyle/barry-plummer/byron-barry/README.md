@@ -4,6 +4,15 @@ Named son in 1915 and Ivan's brother in the 1950 notice, then living in Phoenix,
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Byron A. Barry](#byron-a-barry-1)
+- [Life timeline](#life-timeline)
+  - [Byron A. Barry](#byron-a-barry-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Byron A. Barry

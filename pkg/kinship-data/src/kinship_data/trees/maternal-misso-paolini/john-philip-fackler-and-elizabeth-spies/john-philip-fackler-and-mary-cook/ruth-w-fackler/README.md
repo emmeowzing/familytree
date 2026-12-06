@@ -4,6 +4,15 @@
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Ruth W. Fackler](#ruth-w-fackler-1)
+- [Life timeline](#life-timeline)
+  - [Ruth W. Fackler](#ruth-w-fackler-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Ruth W. Fackler

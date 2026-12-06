@@ -8,6 +8,8 @@ from collections.abc import Mapping
 
 from attrs import frozen
 
+from kinship.presentation.documents.contents import with_contents
+
 
 @frozen
 class Overview:
@@ -55,14 +57,6 @@ def render_overview(evidence: Overview) -> str:
         "# Kinship",
         "",
         "My family tree.",
-        "",
-        "- [Family tree](#family-tree)",
-        "- [Life and work](#life-and-work)",
-        "- [Places and journeys](#places-and-journeys)",
-        "- [Current relatives](#current-relatives)",
-        "- [Research in progress](#research-in-progress)",
-        "- [Contribute](#contribute)",
-        "- [Sources and methods](#sources-and-methods)",
         "",
         "## Family tree",
         "",
@@ -121,6 +115,8 @@ def render_overview(evidence: Overview) -> str:
         "[Travel and migration](studies/travel/README.md) preserves passenger candidates and census-reported arrival years. "
         "The arrival search covers U.S. and Canadian ports, land borders and possible returns, with its actual search limits recorded.[^travel]",
         "",
+        f"[![Travel and migration evidence]({asset}travel/travel.png)](studies/travel/README.md)",
+        "",
         "## Current relatives",
         "",
         "The descendant register includes Emma's sisters Lindsey, Serena and Jillian Doyle, confirmed cousins, both parents' named siblings, "
@@ -151,12 +147,16 @@ def render_overview(evidence: Overview) -> str:
         "",
         "```sh",
         "poetry sync",
+        "npm ci --prefix .config/diagrams",
+        "poetry run pre-commit install",
         "poetry run kinship --root . inventory",
         "poetry run kinship-study all",
         "poetry run pytest",
         "```",
         "",
         "The [research guide](docs/research.md) covers reviewed data changes; [study settings](docs/studies.md) explain generation lenience. "
+        "The [development guide](docs/development.md) covers the shared local/CI checks; "
+        "[release setup](docs/releases.md) explains signed tags, artifact verification and repository-scoped keys. "
         "Python architecture, schema contracts and validation evidence live in the documentation.[^methods]",
         "",
         "## Sources and methods",
@@ -188,4 +188,4 @@ def render_overview(evidence: Overview) -> str:
         "[^methods]: [Architecture](docs/architecture.md), [data contracts](docs/contracts.md), [reviewed checks](docs/review.md) and [agent entrypoint](SKILL.md).",
         "",
     ]
-    return "\n".join(lines)
+    return with_contents("\n".join(lines))

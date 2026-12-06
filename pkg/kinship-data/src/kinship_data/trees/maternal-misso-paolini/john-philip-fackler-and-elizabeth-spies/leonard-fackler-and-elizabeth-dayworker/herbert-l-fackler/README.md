@@ -4,6 +4,15 @@ Son in 1900 household. Relationships here are transcription-supported; original 
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Herbert L. Fackler](#herbert-l-fackler-1)
+- [Life timeline](#life-timeline)
+  - [Herbert L. Fackler](#herbert-l-fackler-2)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Herbert L. Fackler

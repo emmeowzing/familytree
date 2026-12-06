@@ -4,6 +4,17 @@ Relationships are supported by the cited transcriptions. Original records remain
 
 
 <!-- RESEARCH_START -->
+
+<!-- toc:start -->
+- [Research and obituaries](#research-and-obituaries)
+  - [Ann Elizabeth Hile](#ann-elizabeth-hile)
+  - [Walter M. Lewis](#walter-m-lewis)
+- [Life timeline](#life-timeline)
+  - [Walter M. Lewis](#walter-m-lewis-1)
+  - [Ann Elizabeth Hile](#ann-elizabeth-hile-1)
+- [Records and navigation](#records-and-navigation)
+<!-- toc:end -->
+
 ## Research and obituaries
 
 ### Ann Elizabeth Hile
